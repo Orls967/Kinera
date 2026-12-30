@@ -4,8 +4,13 @@ import * as THREE from 'three';
 import { COMPONENT_ASSETS } from '../assets/assets';
 import { COMPONENT_BY_ID } from '../data/components';
 import { useKineraStore } from '../store/useKineraStore';
+import { useLookStore } from '../store/useLookStore';
 import { useStudioStore } from '../store/useStudioStore';
 import type { QualityTier, VehicleConfiguration } from '../types/kinera';
+import { Decals } from './look/Decals';
+import { Effects } from './look/Effects';
+import { paintMaterial } from './look/materials';
+import { shaderMaterial } from './look/shaders';
 import type { HighlightState } from './materials';
 import { PowerFlowOverlay } from './PowerFlowOverlay';
 import { rimModel, VARIANT_MODELS } from './studio/catalog';
@@ -175,6 +180,30 @@ function BodyAccessories({ config }: { config: VehicleConfiguration }) {
   );
 }
 
+function shellXrayMaterial() {
+  return shaderMaterial(
+    'xray-fresnel-shell',
+    {
+      uBaseColor: { value: new THREE.Color('#0B2948') },
+      uRimColor: { value: new THREE.Color('#00E5FF') },
+      uFresnelPower: { value: 2.6 },
+      uOpacity: { value: 0.35 },
+    },
+    { transparent: true, depthWrite: false, side: THREE.DoubleSide },
+  );
+}
+
+/** Paint shaders come with a see-through alpha of their own; the transparency slider replaces it. */
+function fadeShader(mat: THREE.ShaderMaterial, opacity: number) {
+  const op = mat.name === 'shader:xray-fresnel-shell' ? '*=' : '=';
+  if (!mat.uniforms.uFade) {
+    mat.uniforms.uFade = { value: 1 };
+    mat.fragmentShader = `uniform float uFade;\n${mat.fragmentShader.replace(/\}\s*$/, `  gl_FragColor.a ${op} uFade;\n}`)}`;
+    mat.needsUpdate = true;
+  }
+  mat.uniforms.uFade.value = opacity;
+}
+
 function BodyShell({
   config,
   tier,
@@ -201,6 +230,26 @@ function BodyShell({
     return clone;
   }, [scene]);
 
+  const { view, paint, shadersReady } = useLookStore();
+  useEffect(() => {
+    model.traverse((o) => {
+      const mesh = o as THREE.Mesh;
+      if (!mesh.isMesh) return;
+      mesh.userData.glb ??= mesh.material;
+      const glb = mesh.userData.glb as THREE.MeshStandardMaterial;
+      let mat: THREE.Material | null = null;
+      if (shadersReady && glb.name.startsWith('body_') && (view === 'studio' || view === 'print')) {
+        mat = paintMaterial(paint, glb.color);
+      } else if (shadersReady && (view === 'xray' || view === 'blueprint') && !glb.name.startsWith('led_')) {
+        mat = shellXrayMaterial();
+      } else if (view === 'analysis' && shadersReady && glb.name.startsWith('body_')) {
+        mat = paintMaterial('aero', glb.color);
+      }
+      if (mesh.material !== glb) (mesh.material as THREE.Material).dispose();
+      mesh.material = mat ?? glb;
+    });
+  }, [model, view, paint, shadersReady]);
+
   const isolated = highlightState.isolatedId !== null && highlightState.isolatedId !== structureId;
   const hidden = isolated && highlightState.soloIsolation;
 
@@ -209,18 +258,27 @@ function BodyShell({
     model.traverse((o) => {
       const mesh = o as THREE.Mesh;
       if (!mesh.isMesh) return;
-      const mat = mesh.material as THREE.MeshStandardMaterial;
-      const glass = mat.name === 'cabin_glass';
-      const light = mat.name.startsWith('led_');
+      const mat = mesh.material as THREE.Material;
+      const name = (mesh.userData.glb as THREE.Material).name;
+      const glass = name === 'cabin_glass';
+      const light = name.startsWith('led_');
+      if (mat instanceof THREE.ShaderMaterial) {
+        // The shader files write their own alpha, so scale it at the end of the program.
+        fadeShader(mat, opacity);
+      }
       mat.transparent = light ? isolated : true;
       mat.opacity = light ? (isolated ? 0.25 : 1) : glass ? Math.min(0.55, opacity * 0.8) : opacity;
       mat.depthWrite = !glass && opacity > 0.75;
-      mat.side = THREE.DoubleSide;
+      // A half-transparent paint shader draws both sides in one pass, so it shows its front only.
+      mat.side =
+        mat.depthWrite || mat.name === 'shader:xray-fresnel-shell' || !(mat instanceof THREE.ShaderMaterial)
+          ? THREE.DoubleSide
+          : THREE.FrontSide;
       mat.clippingPlanes = clipPlanes;
       mat.needsUpdate = true;
       mesh.renderOrder = light ? 0 : 5;
     });
-  }, [model, shellTransparency, isolated, clipPlanes]);
+  }, [model, shellTransparency, isolated, clipPlanes, view, paint, shadersReady]);
 
   useFrame(() => {
     if (groupRef.current) groupRef.current.position.y = pose.explode * 0.95;
@@ -447,8 +505,10 @@ export function VehicleAssembly({
           <InspectionAids config={config} />
           <Overlays config={config} />
           <Hardware />
+          <Effects config={config} />
         </>
       )}
+      <Decals config={config} />
     </group>
   );
 }

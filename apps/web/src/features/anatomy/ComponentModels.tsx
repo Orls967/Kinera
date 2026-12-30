@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { assetTitle, COMPONENT_ASSETS } from '../../assets/assets';
-import { PartViewer } from '../../scene3d/PartViewer';
+import { HATCHES, MATCAPS, TEXTURE_PACKS } from '../../scene3d/look/catalog';
+import { PartViewer, type Finish } from '../../scene3d/PartViewer';
 import { hardwareFor } from '../../scene3d/studio/catalog';
 import { useKineraStore } from '../../store/useKineraStore';
 
@@ -37,6 +38,7 @@ export function ComponentModels({ componentId }: { componentId: string }) {
   const entries = useMemo(() => modelsFor(componentId), [componentId]);
   const tier = useKineraStore((s) => s.qualityTier);
   const [file, setFile] = useState(entries[0]?.file);
+  const [finish, setFinish] = useState<Finish>(null);
   const active = entries.find((e) => e.file === file) ?? entries[0];
   if (!active) return null;
   const lod = Math.min(LOD_FOR_TIER[tier], active.lods);
@@ -47,6 +49,7 @@ export function ComponentModels({ componentId }: { componentId: string }) {
       <PartViewer
         path={`assets/models/${lod > 0 ? `lod${lod}/` : ''}${active.file}.glb`}
         label={active.label}
+        finish={finish}
       />
       <label className="kin-field">
         <span>Model</span>
@@ -62,6 +65,33 @@ export function ComponentModels({ componentId }: { componentId: string }) {
                 ))}
             </optgroup>
           ))}
+        </select>
+      </label>
+      <label className="kin-field">
+        <span>Finish</span>
+        <select className="kin-select" value={finish ?? ''} onChange={(e) => setFinish(e.target.value || null)}>
+          <option value="">As built</option>
+          <optgroup label="Materials">
+            {TEXTURE_PACKS.map((p) => (
+              <option key={p.id} value={`pack:${p.id}`}>
+                {p.label}
+              </option>
+            ))}
+          </optgroup>
+          <optgroup label="Clay">
+            {MATCAPS.map((m) => (
+              <option key={m.id} value={`matcap:${m.path}`}>
+                {m.label}
+              </option>
+            ))}
+          </optgroup>
+          <optgroup label="Drawing hatches, ISO 128">
+            {HATCHES.map((h) => (
+              <option key={h.id} value={`hatch:${h.path}`}>
+                {h.label}
+              </option>
+            ))}
+          </optgroup>
         </select>
       </label>
     </div>

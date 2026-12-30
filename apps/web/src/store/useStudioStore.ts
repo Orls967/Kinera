@@ -28,7 +28,7 @@ export const NEUTRAL_TELEMETRY: SceneTelemetry = {
   slipRearRad: 0.03,
   yawRate: 0.2,
   torqueLR: [1, 1],
-  brakeHeat: 0.35,
+  brakeHeat: 0.12,
   soc: 0.85,
   speedNorm: 0.4,
 };

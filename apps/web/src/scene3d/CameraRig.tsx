@@ -4,8 +4,11 @@ import { useEffect, useRef } from 'react';
 import * as THREE from 'three';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
 import { useKineraStore } from '../store/useKineraStore';
+import { useAssetJson } from '../assets/useAssetJson';
+import { useLookStore } from '../store/useLookStore';
 import { useStudioStore } from '../store/useStudioStore';
 import type { CameraPresetId } from '../types/kinera';
+import { CAMERA_RAILS } from './look/catalog';
 
 const PRESET_MAP: Record<
   CameraPresetId,
@@ -19,6 +22,14 @@ const PRESET_MAP: Record<
   'underbody-drivetrain': { pos: [2.7, 0.58, 2.15], target: [0, 0.3, 0], fov: 40 },
   'powertrain-focus': { pos: [1.35, 1.55, 2.35], target: [0, 0.5, 0.85], fov: 36 },
 };
+
+interface Rail {
+  durationSec: number;
+  keyframes: { t: number; pos: [number, number, number]; target: [number, number, number] }[];
+}
+
+/** Rail files put +X forward and height second; the scene has +Z forward and +X left. */
+const isoToScene = ([x, y, z]: [number, number, number]) => new THREE.Vector3(z, y, x);
 
 export function CameraRig({
   autoRotate = false,
@@ -69,7 +80,27 @@ export function CameraRig({
     }
   }, [cameraPreset, cameraPresetTrigger, activeConfigId, camera, fit]);
 
+  const railId = useLookStore((s) => s.rail);
+  const rail = useAssetJson<Rail>(CAMERA_RAILS.find((r) => r.id === railId)?.path ?? null);
+  const railTime = useRef(0);
+  useEffect(() => {
+    railTime.current = 0;
+  }, [rail]);
+
   useFrame((_, delta) => {
+    if (rail && controlsRef.current) {
+      animating.current = false;
+      railTime.current += Math.min(delta, 0.1);
+      const t = Math.min(railTime.current, rail.durationSec);
+      const i = Math.max(1, rail.keyframes.findIndex((k) => k.t >= t));
+      const [a, b] = [rail.keyframes[i - 1], rail.keyframes[i]];
+      const k = THREE.MathUtils.smoothstep(t, a.t, b.t);
+      camera.position.copy(isoToScene(a.pos)).lerp(isoToScene(b.pos), k);
+      controlsRef.current.target.copy(isoToScene(a.target)).lerp(isoToScene(b.target), k);
+      controlsRef.current.update();
+      if (railTime.current >= rail.durationSec) useLookStore.getState().set({ rail: null });
+      return;
+    }
     if (!animating.current || !controlsRef.current) return;
     const alpha = Math.min(1, delta * 6.5);
     camera.position.lerp(desiredPos.current, alpha);
@@ -88,7 +119,7 @@ export function CameraRig({
   });
 
   const maxPolar =
-    cameraPreset === 'underbody-drivetrain' ? Math.PI * 0.85 : (88 * Math.PI) / 180;
+    railId || cameraPreset === 'underbody-drivetrain' ? Math.PI * 0.85 : (88 * Math.PI) / 180;
 
   return (
     <OrbitControls

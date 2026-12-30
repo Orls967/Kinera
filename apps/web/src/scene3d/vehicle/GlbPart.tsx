@@ -2,6 +2,9 @@ import { useFrame, type ThreeEvent } from '@react-three/fiber';
 import { useEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
 import { useKineraStore } from '../../store/useKineraStore';
+import { useLookStore } from '../../store/useLookStore';
+import { buildMaterial, dressMaterial } from '../look/materials';
+import { shaderMaterial, shared } from '../look/shaders';
 import { getHighlightEmissive, type HighlightState } from '../materials';
 import { registerPart, unregisterPart } from '../studio/partRegistry';
 import { pose } from './pose';
@@ -131,31 +134,81 @@ export function GlbPart({
   const hi = getHighlightEmissive(part.canonicalId, highlightState);
   const hidden = !visible || hi.hidden;
 
-  const materials = useMemo(() => part.surfaces.map((s) => s.source.clone()), [part]);
+  const requested = useLookStore((s) => s.view);
+  const shadersReady = useLookStore((s) => s.shadersReady);
+  const tier = useKineraStore((s) => s.qualityTier);
+  const offroad = useKineraStore((s) => s.activeConfigId === 'vehicle.config.ice-4wd');
+  // Views built on shader files start once those files have arrived.
+  const view = shadersReady || requested === 'matcap' || requested === 'contrast' ? requested : 'studio';
+
+  const materials = useMemo(
+    () => part.surfaces.map((s) => buildMaterial(view, s.source, part.canonicalId, part.layer)),
+    [part, view],
+  );
   useEffect(() => () => materials.forEach((m) => m.dispose()), [materials]);
 
   useEffect(() => {
+    if (view !== 'studio' && view !== 'print') return;
+    materials.forEach((mat, i) => {
+      dressMaterial(mat, part.surfaces[i].source, part.canonicalId, tier, offroad).catch(() => undefined);
+    });
+  }, [materials, part, view, tier, offroad]);
+
+  const rim = useMemo(
+    () =>
+      shadersReady
+        ? shaderMaterial(
+            'component-highlight-rim',
+            {
+              uBaseColor: { value: new THREE.Color(0) },
+              uGlowColor: { value: new THREE.Color('#00E5FF') },
+              uStrength: { value: 0 },
+              uTime: shared.uTime,
+            },
+            {
+              transparent: true,
+              depthWrite: false,
+              blending: THREE.AdditiveBlending,
+              polygonOffset: true,
+              polygonOffsetFactor: -1,
+            },
+          )
+        : null,
+    [shadersReady],
+  );
+  const lit = hi.intensity > 0;
+
+  useEffect(() => {
+    if (rim) {
+      (rim.uniforms.uGlowColor.value as THREE.Color).set(hi.color);
+      rim.uniforms.uStrength.value = hi.intensity;
+      rim.clippingPlanes = part.clippable ? clipPlanes : [];
+    }
     materials.forEach((mat, i) => {
       const src = part.surfaces[i].source;
-      if (hi.intensity > 0) {
-        mat.emissive.set(hi.color);
-        mat.emissiveIntensity = hi.intensity;
-      } else {
-        mat.emissive.copy(src.emissive);
-        mat.emissiveIntensity = src.emissiveIntensity;
-      }
+      const planes = part.clippable ? clipPlanes : [];
+      if ((mat.clippingPlanes?.length ?? 0) !== planes.length) mat.needsUpdate = true;
+      mat.clippingPlanes = planes;
       const alpha = src.opacity * opacity * hi.opacityMul;
+      if (mat instanceof THREE.ShaderMaterial) {
+        if (mat.uniforms.uOpacity) mat.uniforms.uOpacity.value = lit ? 1.6 : 0.35 * hi.opacityMul;
+        mat.visible = hi.opacityMul > 0.5;
+        return;
+      }
+      if (mat instanceof THREE.MeshStandardMaterial) {
+        // Without the rim shader the whole part glows instead.
+        const glow = lit && (!rim || hi.intensity > 0.7);
+        mat.emissive.set(glow ? hi.color : mat.emissiveMap ? '#ffffff' : src.emissive);
+        mat.emissiveIntensity = glow ? hi.intensity * (rim ? 0.6 : 1) : mat.emissiveMap ? (src.name === 'exhaust_stainless' ? 0.12 : 0.5) : src.emissiveIntensity;
+      }
       const transparent = src.transparent || alpha < 0.999;
       if (mat.transparent !== transparent) mat.needsUpdate = true;
       mat.transparent = transparent;
       mat.opacity = alpha;
       mat.depthWrite = !transparent || alpha > 0.75;
-      const planes = part.clippable ? clipPlanes : [];
-      if ((mat.clippingPlanes?.length ?? 0) !== planes.length) mat.needsUpdate = true;
-      mat.clippingPlanes = planes;
       mat.side = src.transparent || planes.length > 0 ? THREE.DoubleSide : src.side;
     });
-  }, [materials, part, hi.color, hi.intensity, hi.opacityMul, opacity, clipPlanes]);
+  }, [materials, rim, lit, part, hi.color, hi.intensity, hi.opacityMul, opacity, clipPlanes]);
 
   useFrame(() => {
     if (hidden) return;
@@ -183,7 +236,7 @@ export function GlbPart({
 
   useEffect(() => {
     lastExplode.current = -1;
-  }, [hidden, part, offset, scale, motion]);
+  }, [hidden, part, offset, scale, motion, lit, materials, rim]);
 
   if (hidden) return null;
 
@@ -211,6 +264,20 @@ export function GlbPart({
           castShadow={castShadow}
         />
       ))}
+      {lit &&
+        rim &&
+        part.surfaces.map((s, i) => (
+          <instancedMesh
+            key={`rim-${part.key}-${s.materialName}-${part.instances.length}`}
+            ref={(el) => {
+              meshRefs.current[part.surfaces.length + i] = el;
+            }}
+            args={[s.geometry, rim, part.instances.length]}
+            frustumCulled={false}
+            raycast={() => undefined}
+            renderOrder={3}
+          />
+        ))}
     </group>
   );
 }

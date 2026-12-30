@@ -1,10 +1,33 @@
 import { Bounds, Center, OrbitControls } from '@react-three/drei';
-import { Canvas } from '@react-three/fiber';
+import { Canvas, useThree } from '@react-three/fiber';
 import { Suspense, useEffect, useMemo } from 'react';
 import * as THREE from 'three';
+import { MATERIAL_PACKS } from './look/catalog';
+import { loadEnvironment } from './look/environment';
+import { applyPack, loadPack, loadTexture } from './look/textures';
 import { useModel, ModelBoundary } from './vehicle/useModel';
 
-function Model({ path }: { path: string }) {
+/** `pack:<folder>`, `matcap:<path>`, `hatch:<path>`, or null for the model's own colours. */
+export type Finish = string | null;
+
+async function applyFinish(finish: string, own: THREE.MeshStandardMaterial): Promise<THREE.Material> {
+  const [kind, id] = [finish.slice(0, finish.indexOf(':')), finish.slice(finish.indexOf(':') + 1)];
+  if (kind === 'pack') {
+    const mat = new THREE.MeshStandardMaterial();
+    applyPack(mat, await loadPack(id));
+    if (own.transparent) {
+      mat.transparent = true;
+      mat.opacity = own.opacity;
+    }
+    return mat;
+  }
+  if (kind === 'matcap') return new THREE.MeshMatcapMaterial({ matcap: await loadTexture(id, { color: true, repeat: false }) });
+  const map = (await loadTexture(id, { color: true })).clone();
+  map.repeat.set(2, 2);
+  return new THREE.MeshBasicMaterial({ map });
+}
+
+function Model({ path, finish }: { path: string; finish: Finish }) {
   const { scene } = useModel(path);
   const model = useMemo(() => {
     const clone = scene.clone(true);
@@ -22,11 +45,65 @@ function Model({ path }: { path: string }) {
       }),
     [model],
   );
+
+  useEffect(() => {
+    let live = true;
+    model.traverse((o) => {
+      const mesh = o as THREE.Mesh;
+      if (!mesh.isMesh) return;
+      const own = (mesh.userData.own ??= mesh.material) as THREE.MeshStandardMaterial;
+      if (!finish) {
+        const pack = MATERIAL_PACKS[own.name];
+        mesh.material = own;
+        if (pack && !own.map) {
+          loadPack(pack)
+            .then((p) => live && applyPack(own, p, { keepColor: own.transparent }))
+            .catch(() => undefined);
+        }
+        return;
+      }
+      applyFinish(finish, own)
+        .then((mat) => {
+          if (live) mesh.material = mat;
+        })
+        .catch(() => undefined);
+    });
+    return () => {
+      live = false;
+    };
+  }, [model, finish]);
+
   return <primitive object={model} />;
 }
 
+function StudioLight() {
+  const scene = useThree((s) => s.scene);
+  useEffect(() => {
+    let live = true;
+    loadEnvironment('studio-engineering-lab-256')
+      ?.then((t) => {
+        if (live) scene.environment = t;
+      })
+      .catch(() => undefined);
+    return () => {
+      live = false;
+    };
+  }, [scene]);
+  return <ambientLight intensity={0.3} />;
+}
+
 /** Turntable for one GLB: a component, sub-part, cutaway or fastener, framed to fit. */
-export function PartViewer({ path, label, height = 240 }: { path: string; label: string; height?: number }) {
+export function PartViewer({
+  path,
+  label,
+  finish = null,
+  height = 240,
+}: {
+  path: string;
+  label: string;
+  finish?: Finish;
+  height?: number;
+}) {
   return (
     <div
       className="kin-part-viewer"
@@ -36,14 +113,13 @@ export function PartViewer({ path, label, height = 240 }: { path: string; label:
       data-testid="part-viewer"
     >
       <Canvas dpr={[1, 2]} camera={{ position: [1.2, 0.8, 1.4], fov: 32, near: 0.001, far: 60 }}>
-        <ambientLight intensity={0.9} />
-        <directionalLight position={[3, 5, 4]} intensity={2.2} />
-        <directionalLight position={[-4, 2, -3]} intensity={1.1} color="#9ecbff" />
+        <StudioLight />
+        <directionalLight position={[3, 5, 4]} intensity={1.6} />
         <ModelBoundary resetKey={path} fallback={null}>
           <Suspense fallback={null}>
             <Bounds key={path} fit clip observe margin={1.15} maxDuration={0.01}>
               <Center>
-                <Model path={path} />
+                <Model path={path} finish={finish} />
               </Center>
             </Bounds>
           </Suspense>

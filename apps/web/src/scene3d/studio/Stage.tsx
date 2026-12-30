@@ -2,25 +2,13 @@ import { Line } from '@react-three/drei';
 import { useFrame } from '@react-three/fiber';
 import { Suspense, useMemo, useRef } from 'react';
 import * as THREE from 'three';
-import { useKineraStore } from '../../store/useKineraStore';
 import { useStudioStore } from '../../store/useStudioStore';
 import type { VehicleConfiguration } from '../../types/kinera';
+import { useTexture } from '../look/Floor';
 import { demoClock } from './demoClock';
 import { HARDWARE, labPropModel, STAGE_MODELS } from './catalog';
 import { partInstanceCount, partPosition } from './partRegistry';
 import { StudioModel } from './StudioModel';
-
-/** Turntable, metric floor ticks and, on the low tier, a baked shadow instead of shadow maps. */
-export function StageFloor() {
-  const tier = useKineraStore((s) => s.qualityTier);
-  return (
-    <Suspense fallback={null}>
-      <StudioModel name={STAGE_MODELS.turntable} position={[0, -0.032, 0]} matte />
-      <StudioModel name={STAGE_MODELS.ticks} position={[0, 0.002, 0]} />
-      {tier === 'low' && <StudioModel name={STAGE_MODELS.shadow} position={[0, 0.006, 0]} />}
-    </Suspense>
-  );
-}
 
 export function LabProp({ config }: { config: VehicleConfiguration }) {
   const id = useStudioStore((s) => s.labProp);
@@ -31,8 +19,24 @@ export function LabProp({ config }: { config: VehicleConfiguration }) {
   return (
     <Suspense fallback={null}>
       <StudioModel name={labPropModel(id)} position={[0, 0.004, z]} />
+      {id === 'overhead-softbox-rig' && <SoftboxGlow />}
     </Suspense>
   );
+}
+
+/** Lit diffuser panels under the softbox frame. */
+function SoftboxGlow() {
+  const map = useTexture('assets/textures/env-backdrops/reflection-softbox-strip-alpha.png');
+  return map ? (
+    <>
+      {[-0.9, 0.9].map((x) => (
+        <mesh key={x} position={[x, 3.27, 0]} rotation={[Math.PI / 2, 0, Math.PI / 2]} raycast={() => undefined}>
+          <planeGeometry args={[4.2, 1.1]} />
+          <meshBasicMaterial map={map} transparent side={THREE.DoubleSide} toneMapped={false} />
+        </mesh>
+      ))}
+    </>
+  ) : null;
 }
 
 const tmp = new THREE.Vector3();

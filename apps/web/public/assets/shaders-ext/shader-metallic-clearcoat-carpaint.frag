@@ -5,7 +5,7 @@ varying vec3 vNormalWorld;
 varying vec3 vWorldPos;
 varying vec2 vUv;
 void main() {
-  vec3 N = normalize(vNormalWorld);
+  vec3 N = normalize(vNormalWorld) * (gl_FrontFacing ? 1.0 : -1.0);
   vec3 V = normalize(uCameraPos - vWorldPos);
   vec3 L = normalize(vec3(0.45, 0.85, 0.35));
   float fresnel = pow(1.0 - max(dot(N, V), 0.0), 4.0);

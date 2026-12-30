@@ -1,11 +1,18 @@
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { useEffect, useRef, useState } from 'react';
+import { Suspense, useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
+import { assetUrl } from '../assets/assets';
 import { CONFIG_BY_ID } from '../data/configs';
 import { useKineraStore } from '../store/useKineraStore';
+import { useLookStore } from '../store/useLookStore';
 import { useStudioStore } from '../store/useStudioStore';
 import { CameraRig } from './CameraRig';
-import { LabProp, StageFloor, TrajectoryDemo } from './studio/Stage';
+import { VIEWS } from './look/catalog';
+import { Floor } from './look/Floor';
+import { Lighting } from './look/Lighting';
+import { CalibrationCard, LookDriver, useBackground } from './look/LookDriver';
+import { PostFx } from './look/PostFx';
+import { LabProp, TrajectoryDemo } from './studio/Stage';
 import { VehicleAssembly } from './VehicleAssembly';
 
 function RendererTelemetryAndClipping() {
@@ -22,11 +29,12 @@ function RendererTelemetryAndClipping() {
   }, [gl]);
 
   useFrame((_, delta) => {
+    // Runs before drawing, so the counters still hold the previous frame.
     accFrames.current += 1;
     accTime.current += delta;
     if (accTime.current >= 0.75) {
       const fps = Math.round(accFrames.current / accTime.current);
-      const info = gl.info.render;
+      const info = gl.info.render; // The frame that has just been drawn.
       setSceneStats({
         triangles: info.triangles,
         drawCalls: info.calls,
@@ -45,6 +53,7 @@ function RendererTelemetryAndClipping() {
       accFrames.current = 0;
       accTime.current = 0;
     }
+    gl.info.reset();
   });
 
   return null;
@@ -69,6 +78,10 @@ export function KineraViewport({
   const [webglError, setWebglError] = useState<string | null>(null);
   const config = CONFIG_BY_ID[activeConfigId];
   const softbox = useStudioStore((s) => studio && s.labProp === 'overhead-softbox-rig');
+
+  const { view, vignette } = useLookStore();
+  const windup = useKineraStore((s) => s.activeConfigId === 'vehicle.config.ice-4wd' && s.fourWdMode !== '2H');
+  const background = useBackground(VIEWS[view].palette, view === 'print' ? '#ffffff' : '#0e1116');
 
   const dpr: [number, number] =
     qualityTier === 'high' ? [1, 2] : qualityTier === 'medium' ? [1, 1.5] : [1, 1];
@@ -119,35 +132,25 @@ export function KineraViewport({
         onCreated={({ gl }) => {
           gl.localClippingEnabled = true;
           gl.toneMapping = THREE.ACESFilmicToneMapping;
-          gl.toneMappingExposure = 1.15;
+          // A composed frame is several render calls; count them all.
+          gl.info.autoReset = false;
           gl.domElement.addEventListener('webglcontextlost', (e) => {
             e.preventDefault();
             setWebglError('WebGL rendering context was lost');
           });
         }}
       >
-        <color attach="background" args={['#0b0f15']} />
-        <fog attach="fog" args={['#0b0f15', 14, 34]} />
-
-        {/* 3-Point Engineering Studio Lighting Rig */}
-        <ambientLight intensity={0.65} color="#cbd5e1" />
-        <directionalLight
-          position={[5, 8, 5]}
-          intensity={1.55}
-          color="#f8fafc"
-          castShadow={qualityTier !== 'low'}
-          shadow-mapSize-width={qualityTier === 'high' ? 1024 : 512}
-          shadow-mapSize-height={qualityTier === 'high' ? 1024 : 512}
-        />
-        <directionalLight position={[-6, 4, -4]} intensity={0.85} color="#38bdf8" />
-        <pointLight position={[0, 1.8, 0]} intensity={0.5} color="#00e5ff" />
-
+        <Lighting background={background} />
+        <LookDriver regenMode={regenMode} windup={windup} />
         {softbox && <directionalLight position={[0, 6, 0]} intensity={1.6} color="#ffffff" />}
-        <StageFloor />
+        <Suspense fallback={null}>
+          <Floor />
+        </Suspense>
         {studio && (
           <>
             <LabProp config={config} />
             <TrajectoryDemo />
+            <CalibrationCard />
           </>
         )}
 
@@ -160,7 +163,16 @@ export function KineraViewport({
 
         <CameraRig autoRotate={autoRotate} />
         <RendererTelemetryAndClipping />
+        <PostFx />
       </Canvas>
+      {vignette && view === 'studio' && (
+        <img
+          className="kin-viewport-vignette"
+          src={assetUrl('assets/textures/env-backdrops/lens-vignette-lab-subtle.png')}
+          alt=""
+          aria-hidden="true"
+        />
+      )}
     </div>
   );
 }

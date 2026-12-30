@@ -3,9 +3,13 @@ import { Suspense, useMemo, useRef, type ReactNode } from 'react';
 import * as THREE from 'three';
 import { COMPONENT_BY_ID } from '../../data/components';
 import { useKineraStore } from '../../store/useKineraStore';
+import { useLookStore } from '../../store/useLookStore';
 import { useStudioStore } from '../../store/useStudioStore';
 import type { VehicleConfiguration } from '../../types/kinera';
+import { useTexture } from '../look/Floor';
+import { shaderMaterial } from '../look/shaders';
 import { pose } from '../vehicle/pose';
+import { useModel } from '../vehicle/useModel';
 import {
   OVERLAY_IDS,
   OVERLAY_MODELS,
@@ -15,7 +19,7 @@ import {
   type OverlayId,
 } from './catalog';
 import { partCentre } from './partRegistry';
-import { StudioModel } from './StudioModel';
+import { StudioModel, useModelFile } from './StudioModel';
 
 const telemetry = () => useStudioStore.getState().telemetry;
 
@@ -26,6 +30,70 @@ function Animated({ update, children }: { update: (g: THREE.Group, t: number) =>
     if (ref.current) update(ref.current, clock.getElapsedTime());
   });
   return <group ref={ref}>{children}</group>;
+}
+
+/** Fills the friction circle with colour as the tire nears its grip limit. */
+function UtilizationRing({ corner }: { corner: number }) {
+  const ready = useLookStore((s) => s.shadersReady);
+  const material = useMemo(
+    () =>
+      ready
+        ? shaderMaterial(
+            'friction-circle-ring',
+            { uUtilization: { value: 0 } },
+            { transparent: true, depthWrite: false },
+          )
+        : null,
+    [ready],
+  );
+  useFrame(() => {
+    if (material) material.uniforms.uUtilization.value = telemetry().utilization[corner];
+  });
+  if (!material) return null;
+  return (
+    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.002, 0]} material={material} raycast={() => undefined}>
+      <planeGeometry args={[0.76, 0.76]} />
+    </mesh>
+  );
+}
+
+/** Hatched cut face of the section plane. */
+function SectionCap({ config, offset }: { config: VehicleConfiguration; offset: number }) {
+  const { scene } = useModel(useModelFile(sectionCapModel(config.id)));
+  const ready = useLookStore((s) => s.shadersReady);
+  const pattern = useTexture('assets/textures/patterns-iso128/iso128-hatch-steel-45.png', true, true);
+  const material = useMemo(() => {
+    const hatch =
+      ready &&
+      shaderMaterial(
+        'section-cut-hatch',
+        {
+          // Keeps everything above the floor; the glow line then marks the ground contact.
+          uClipPlane: { value: new THREE.Vector4(0, 1, 0, 0) },
+          uHatchColor: { value: new THREE.Color('#00E5FF') },
+          uFillColor: { value: new THREE.Color('#151A22') },
+          uHatchScale: { value: 26 },
+        },
+        { transparent: true, side: THREE.DoubleSide },
+      );
+    if (hatch) {
+      hatch.fragmentShader = hatch.fragmentShader.replace('vec4(col, 1.0)', 'vec4(col, 0.3)');
+      hatch.depthWrite = false;
+      return hatch;
+    }
+    return new THREE.MeshBasicMaterial({ map: pattern, transparent: true, opacity: 0.35, depthWrite: false });
+  }, [ready, pattern]);
+  const model = useMemo(() => {
+    const clone = scene.clone(true);
+    clone.traverse((o) => {
+      const mesh = o as THREE.Mesh;
+      if (!mesh.isMesh) return;
+      mesh.material = material;
+      mesh.raycast = () => undefined;
+    });
+    return clone;
+  }, [scene, material]);
+  return <primitive object={model} position={[offset - 0.012, 0, 0]} />;
 }
 
 function OverlayModel({ id, config }: { id: OverlayId; config: VehicleConfiguration }) {
@@ -90,7 +158,10 @@ function OverlayModel({ id, config }: { id: OverlayId; config: VehicleConfigurat
           }}
         >
           {corners.map(([x, z], i) => (
-            <StudioModel key={i} name={model} position={[x, 0.012, z]} />
+            <group key={i} position={[x, 0.012, z]}>
+              <StudioModel name={model} />
+              <UtilizationRing corner={i} />
+            </group>
           ))}
         </Animated>
       );
@@ -308,7 +379,7 @@ function SectionFrame({ config }: { config: VehicleConfiguration }) {
         </group>
       </group>
       {axis === 'x' && Math.abs(offset) < 0.75 && (
-        <StudioModel name={sectionCapModel(config.id)} position={[offset - 0.012, 0, 0]} opacity={0.35} />
+        <SectionCap config={config} offset={offset} />
       )}
     </>
   );

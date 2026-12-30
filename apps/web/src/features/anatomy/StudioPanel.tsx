@@ -11,11 +11,13 @@ import {
 import { useKineraStore } from '../../store/useKineraStore';
 import { useStudioStore } from '../../store/useStudioStore';
 import type { VehicleConfiguration } from '../../types/kinera';
+import { LookPanel } from './LookPanel';
 
-type Tab = 'demos' | 'overlays' | 'lab' | 'parts';
+type Tab = 'demos' | 'look' | 'overlays' | 'lab' | 'parts';
 
 const TABS: { id: Tab; label: string }[] = [
   { id: 'demos', label: 'Animations' },
+  { id: 'look', label: 'Look and light' },
   { id: 'overlays', label: 'Overlays' },
   { id: 'lab', label: 'Lab equipment' },
   { id: 'parts', label: 'Accessories' },
@@ -115,6 +117,8 @@ export function StudioPanel({ config }: { config: VehicleConfiguration }) {
           </div>
         </>
       )}
+
+      {tab === 'look' && <LookPanel />}
 
       {tab === 'overlays' &&
         GROUPS.map((group) => (

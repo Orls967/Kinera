@@ -1,6 +1,10 @@
 import { useFrame } from '@react-three/fiber';
 import { Suspense, useMemo, useRef } from 'react';
 import * as THREE from 'three';
+import { useKineraStore } from '../store/useKineraStore';
+import { useLookStore } from '../store/useLookStore';
+import { useTexture } from './look/Floor';
+import { shaderMaterial } from './look/shaders';
 import { STAGE_MODELS } from './studio/catalog';
 import { StudioModel } from './studio/StudioModel';
 import type { FourWdMode, VehicleConfiguration } from '../types/kinera';
@@ -162,6 +166,31 @@ export function PowerFlowOverlay({
     [branches],
   );
 
+  const flowColor = regenMode ? '#10B981' : config.powertrainType === 'ev' ? '#00E5FF' : '#F59E0B';
+  const shadersReady = useLookStore((s) => s.shadersReady);
+  const ribbon = useTexture('assets/textures/vfx/powerflow-energy-ribbon-alpha.png', true, true);
+  const glow = useTexture('assets/textures/vfx/powerflow-pulse-glow-sprite.png');
+
+  // The shafts sit inside housings, so with a see-through body the flow is drawn on top.
+  const seeThrough = useKineraStore((s) => s.shellTransparency > 0.4);
+  const tube = useMemo(() => {
+    const flow =
+      shadersReady &&
+      shaderMaterial(
+        'powerflow-energy-tube',
+        {
+          uFlowColor: { value: new THREE.Color(flowColor) },
+          // A negative speed runs the pulses back toward the battery.
+          uSpeed: { value: (regenMode ? -2.4 : 2.4) * speedMultiplier },
+        },
+        { transparent: true, depthWrite: false, depthTest: !seeThrough },
+      );
+    if (flow) return flow;
+    const map = ribbon?.clone() ?? null;
+    map?.repeat.set(3, 1);
+    return new THREE.MeshBasicMaterial({ color: flowColor, map, transparent: true, opacity: 0.8, depthTest: !seeThrough });
+  }, [seeThrough, shadersReady, flowColor, regenMode, speedMultiplier, ribbon]);
+
   useFrame(({ clock }) => {
     if (!visible || !pulseGroupRef.current) return;
     const tBase = clock.getElapsedTime() * 0.65 * speedMultiplier;
@@ -179,20 +208,11 @@ export function PowerFlowOverlay({
   });
 
   if (!visible) return null;
-  const flowColor = regenMode ? '#10B981' : config.powertrainType === 'ev' ? '#00E5FF' : '#F59E0B';
 
   return (
     <group name="PowerFlowOverlayGroup">
       {curves.map((c) => (
-        <mesh key={c.id} geometry={c.tubeGeo}>
-          <meshStandardMaterial
-            color={flowColor}
-            emissive={flowColor}
-            emissiveIntensity={0.85}
-            transparent
-            opacity={0.78}
-          />
-        </mesh>
+        <mesh key={c.id} geometry={c.tubeGeo} material={tube} renderOrder={9} raycast={() => undefined} />
       ))}
       <group ref={pulseGroupRef}>
         {curves.flatMap((c) =>
@@ -201,6 +221,18 @@ export function PowerFlowOverlay({
               <Suspense fallback={null}>
                 <StudioModel name={STAGE_MODELS.chevron} tint={flowColor} scale={1.25} />
               </Suspense>
+              {glow && (
+                <sprite scale={0.2} renderOrder={10} raycast={() => undefined}>
+                  <spriteMaterial
+                    map={glow}
+                    color={flowColor}
+                    transparent
+                    depthWrite={false}
+                    depthTest={!seeThrough}
+                    blending={THREE.AdditiveBlending}
+                  />
+                </sprite>
+              )}
             </group>
           )),
         )}
