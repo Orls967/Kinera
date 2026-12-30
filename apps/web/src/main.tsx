@@ -12,6 +12,11 @@ registerSW({
   },
 });
 
+if (import.meta.env.DEV) {
+  // Lets the render and screenshot scripts in scripts/ drive the scene.
+  Object.assign(window, { __kinera: useKineraStore });
+}
+
 const rootEl = document.getElementById('root');
 if (rootEl) {
   createRoot(rootEl).render(

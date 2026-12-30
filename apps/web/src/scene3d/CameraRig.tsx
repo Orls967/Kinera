@@ -16,7 +16,7 @@ const PRESET_MAP: Record<
   'front-axle': { pos: [1.9, 0.88, 2.15], target: [0, 0.42, 1.35], fov: 38 },
   'rear-axle': { pos: [1.9, 0.88, -2.15], target: [0, 0.42, -1.35], fov: 38 },
   'underbody-drivetrain': { pos: [2.7, 0.58, 2.15], target: [0, 0.3, 0], fov: 40 },
-  'powertrain-focus': { pos: [1.55, 0.95, 1.5], target: [0, 0.5, 0.9], fov: 36 },
+  'powertrain-focus': { pos: [1.35, 1.55, 2.35], target: [0, 0.5, 0.85], fov: 36 },
 };
 
 export function CameraRig({
@@ -26,6 +26,9 @@ export function CameraRig({
 }) {
   const controlsRef = useRef<OrbitControlsImpl | null>(null);
   const { camera } = useThree();
+  const aspect = useThree((s) => s.size.width / Math.max(1, s.size.height));
+  // Presets are framed for wide viewports; step back when the stage is narrow.
+  const fit = Math.round(Math.min(1.9, Math.max(1, 1.45 / aspect)) * 20) / 20;
   const cameraPreset = useKineraStore((s) => s.cameraPreset);
   const cameraPresetTrigger = useKineraStore((s) => s.cameraPresetTrigger);
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
@@ -43,8 +46,8 @@ export function CameraRig({
         spec = { pos: [2.5, 1.3, 0.2], target: [0, 0.35, 0], fov: 40 };
       }
     }
-    desiredPos.current.set(...spec.pos);
     desiredTarget.current.set(...spec.target);
+    desiredPos.current.set(...spec.pos).sub(desiredTarget.current).multiplyScalar(fit).add(desiredTarget.current);
     if (camera instanceof THREE.PerspectiveCamera) {
       camera.fov = spec.fov;
       camera.updateProjectionMatrix();
@@ -62,7 +65,7 @@ export function CameraRig({
     } else {
       animating.current = true;
     }
-  }, [cameraPreset, cameraPresetTrigger, activeConfigId, camera]);
+  }, [cameraPreset, cameraPresetTrigger, activeConfigId, camera, fit]);
 
   useFrame((_, delta) => {
     if (!animating.current || !controlsRef.current) return;
