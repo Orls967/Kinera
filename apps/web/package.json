@@ -5,13 +5,14 @@
   "type": "module",
   "scripts": {
     "assets:cards": "vite-node scripts/build-component-cards.ts",
+    "assets:learning": "vite-node scripts/build-learning-assets.ts && vite-node scripts/build-print-sheets.ts",
     "assets:sim": "vite-node scripts/build-sim-assets.ts",
     "assets:inventory": "node scripts/build-asset-inventory.mjs",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview --port 4173",
-    "typecheck": "tsc --noEmit",
-    "lint": "eslint src",
+    "typecheck": "tsc -b",
+    "lint": "eslint src scripts tests",
     "test": "vitest run",
     "test:e2e": "playwright test"
   },

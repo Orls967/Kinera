@@ -16,8 +16,8 @@
   <rect width="760" height="180" rx="10" fill="url(#grid)" opacity="0.55"/>
   <rect x="0.75" y="0.75" width="758.5" height="178.5" rx="9.5" fill="none" stroke="#26354D" stroke-width="1.5"/>
   <rect x="0" y="0" width="760" height="4" fill="url(#acc)"/>
-  <text x="20" y="28" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">OPERATING PRINCIPLE SEQUENCE // MOD 03 — TRANSMISSION &amp; GEAR SYSTEMS</text>
-  <text x="740" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">5-STAGE CAUSAL FLOW</text>
+  <text x="20" y="28" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">HOW IT WORKS · MOD 03 — TRANSMISSION &amp; GEAR SYSTEMS</text>
+  <text x="740" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">5 STEPS</text>
   <rect x="20" y="52" width="126" height="86" rx="8" fill="#0F172A" stroke="#3B82F6" stroke-width="1.6"/>
   <circle cx="38" cy="70" r="9" fill="#3B82F6" opacity="0.22"/>
   <text x="38" y="74" text-anchor="middle" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="10" font-weight="700">1</text>
@@ -47,5 +47,5 @@
   <text x="630" y="74" text-anchor="middle" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="10" font-weight="700">5</text>
   <text x="624" y="98" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">Wheel T_w =</text>
   <text x="624" y="114" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">T·i·η</text>
-  <text x="20" y="164" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY · VERIFIED CAUSAL CHAIN · STRICT SI</text>
+  <text x="20" y="164" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY</text>
 </svg>

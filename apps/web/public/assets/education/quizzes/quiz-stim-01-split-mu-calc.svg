@@ -3,7 +3,7 @@
   <rect x="0" y="0" width="480" height="38" rx="10" fill="#121720"/>
   <line x1="0" y1="38" x2="480" y2="38" stroke="#262F3D"/>
   <rect x="14" y="9" width="4" height="20" rx="2" fill="#00E5FF"/>
-  <text x="26" y="23" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="700">STIMULUS 01 · SPLIT-μ TORQUE PROBLEM</text>
+  <text x="26" y="23" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="700">PROBLEM 1 · SPLIT-μ TORQUE PROBLEM</text>
   <rect x="20" y="56" width="440" height="58" rx="8" fill="#131B26" stroke="#262F3D"/>
   <text x="240" y="90" text-anchor="middle" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="700">Left Ice Cap = 250 N·m  |  Right Dry Cap = 1,350 N·m</text>
   <rect x="20" y="128" width="440" height="52" rx="8" fill="#00E5FF" fill-opacity="0.10" stroke="#00E5FF" stroke-opacity="0.5"/>

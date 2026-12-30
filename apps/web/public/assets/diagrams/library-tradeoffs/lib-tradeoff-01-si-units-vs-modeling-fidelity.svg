@@ -1,35 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="Trade-Off Matrix Mod 01">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B111C"/>
-      <stop offset="100%" stop-color="#131D2E"/>
-    </linearGradient>
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#06B6D4"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E293B" stroke-width="0.6"/>
-    </pattern>
-  </defs>
-  <rect width="560" height="220" rx="10" fill="url(#bg)"/>
-  <rect width="560" height="220" rx="10" fill="url(#grid)" opacity="0.55"/>
-  <rect x="0.75" y="0.75" width="558.5" height="218.5" rx="9.5" fill="none" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="560" height="4" fill="#06B6D4"/>
-  <text x="20" y="28" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">ENGINEERING TRADE-OFF &amp; MODEL LIMITS // MOD 01</text>
-  <text x="20" y="50" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">Spektrum ketelitian model V1 (Lumped-Parameter SI) vs batas</text>
-  <text x="20" y="66" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">model 3D CFD/FEA &amp; domain validitas</text>
-  <text x="20" y="110" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">SI Precision</text>
-  <rect x="150" y="98" width="330" height="16" rx="4" fill="#0F172A" stroke="#1E293B"/>
-  <rect x="150" y="98" width="316" height="16" rx="4" fill="#06B6D4" opacity="0.55"/>
-  <text x="492" y="110" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">96%</text>
-  <text x="20" y="142" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">Real-Time 60fps</text>
-  <rect x="150" y="130" width="330" height="16" rx="4" fill="#0F172A" stroke="#1E293B"/>
-  <rect x="150" y="130" width="313" height="16" rx="4" fill="#06B6D4" opacity="0.73"/>
-  <text x="492" y="142" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">95%</text>
-  <text x="20" y="174" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">CFD / FEA Depth</text>
-  <rect x="150" y="162" width="330" height="16" rx="4" fill="#0F172A" stroke="#1E293B"/>
-  <rect x="150" y="162" width="82" height="16" rx="4" fill="#06B6D4" opacity="0.91"/>
-  <text x="492" y="174" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">25%</text>
-  <text x="20" y="204" fill="#64748B" font-family="ui-monospace,monospace" font-size="9">V1 LUMPED-PARAMETER BOUNDARY · SEE ASSUMPTIONS &amp; LIMITATIONS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 223" width="480" height="223" role="img" aria-label="Trade-off: Simple model or detailed simulation">
+  <rect x="0.75" y="0.75" width="478.5" height="221.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="18" y="26" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 1 · TRADE-OFF</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Simple model or detailed simulation</text>
+  <rect x="18" y="71" width="218" height="138" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="244" y="71" width="218" height="138" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Simple model</text>
+  <text x="28" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="41" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Answers in milliseconds</text>
+  <text x="28" y="134.2" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="41" y="134.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Every step can be checked</text>
+  <text x="41" y="150.4" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">by hand</text>
+  <text x="28" y="171.6" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="41" y="171.6" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">No flexing parts or tire</text>
+  <text x="41" y="187.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">heat</text>
+  <text x="254" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Detailed simulation</text>
+  <text x="254" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="267" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Shows local stress and</text>
+  <text x="267" y="129.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">airflow</text>
+  <text x="254" y="150.4" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="267" y="150.4" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Hours of computing</text>
+  <text x="254" y="171.60000000000002" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="267" y="171.6" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Needs data few people have</text>
 </svg>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img" aria-label="6MT SYNCHROMESH COLLAR SHIFT">
-  <style>@keyframes sh{0%,30%{transform:translateX(-32px)} 50%,80%{transform:translateX(32px)} 100%{transform:translateX(-32px)}} .sl{animation:sh 3.2s ease-in-out infinite}</style>
+  <style>@keyframes sh{0%,30%{transform:translateX(-32px)} 50%,80%{transform:translateX(32px)} 100%{transform:translateX(-32px)}} .sl{animation:sh 3.2s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
   <rect width="560" height="280" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
   <rect x="0" y="0" width="560" height="4" fill="#3B82F6"/>
-  <text x="18" y="28" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">PURE-CSS ANIMATED // 6MT SYNCHROMESH COLLAR SHIFT</text>
-  <text x="542" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ZERO-JS · CSP SAFE</text>
+  <text x="18" y="28" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">6MT SYNCHROMESH COLLAR SHIFT</text>
+  <text x="542" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5"></text>
   <rect x="90" y="132" width="380" height="20" rx="4" fill="#475569"/>
   <rect x="120" y="84" width="54" height="116" rx="6" fill="#1E293B" stroke="#06B6D4" stroke-width="2"/>
   <rect x="386" y="84" width="54" height="116" rx="6" fill="#1E293B" stroke="#10B981" stroke-width="2"/>

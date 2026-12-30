@@ -1,35 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="Trade-Off Matrix Mod 07">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B111C"/>
-      <stop offset="100%" stop-color="#131D2E"/>
-    </linearGradient>
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#14B8A6"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E293B" stroke-width="0.6"/>
-    </pattern>
-  </defs>
-  <rect width="560" height="220" rx="10" fill="url(#bg)"/>
-  <rect width="560" height="220" rx="10" fill="url(#grid)" opacity="0.55"/>
-  <rect x="0.75" y="0.75" width="558.5" height="218.5" rx="9.5" fill="none" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="560" height="4" fill="#14B8A6"/>
-  <text x="20" y="28" fill="#14B8A6" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">ENGINEERING TRADE-OFF &amp; MODEL LIMITS // MOD 07</text>
-  <text x="20" y="50" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">Perbandingan teknik PMSM (densitas torsi tinggi, rare-earth) vs</text>
-  <text x="20" y="66" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">AC Induction (tanpa drag saat coasting, tanpa magnet)</text>
-  <text x="20" y="110" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">Torque Density</text>
-  <rect x="150" y="98" width="330" height="16" rx="4" fill="#0F172A" stroke="#1E293B"/>
-  <rect x="150" y="98" width="310" height="16" rx="4" fill="#14B8A6" opacity="0.55"/>
-  <text x="492" y="110" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">94%</text>
-  <text x="20" y="142" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">Coasting Drag</text>
-  <rect x="150" y="130" width="330" height="16" rx="4" fill="#0F172A" stroke="#1E293B"/>
-  <rect x="150" y="130" width="231" height="16" rx="4" fill="#14B8A6" opacity="0.73"/>
-  <text x="492" y="142" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">70%</text>
-  <text x="20" y="174" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">Magnet-Free</text>
-  <rect x="150" y="162" width="330" height="16" rx="4" fill="#0F172A" stroke="#1E293B"/>
-  <rect x="150" y="162" width="158" height="16" rx="4" fill="#14B8A6" opacity="0.91"/>
-  <text x="492" y="174" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">48%</text>
-  <text x="20" y="204" fill="#64748B" font-family="ui-monospace,monospace" font-size="9">V1 LUMPED-PARAMETER BOUNDARY · SEE ASSUMPTIONS &amp; LIMITATIONS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" width="480" height="212" role="img" aria-label="Trade-off: Permanent magnets or induction">
+  <rect x="0.75" y="0.75" width="478.5" height="210.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="18" y="26" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 7 · TRADE-OFF</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Permanent magnets or induction</text>
+  <rect x="18" y="71" width="218" height="126.79999999999995" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="244" y="71" width="218" height="126.79999999999995" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">PMSM</text>
+  <text x="28" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="41" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">High torque for its size</text>
+  <text x="28" y="134.2" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="41" y="134.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">High efficiency in town</text>
+  <text x="28" y="155.39999999999998" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="41" y="155.4" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Needs rare-earth magnets</text>
+  <text x="28" y="176.59999999999997" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="41" y="176.6" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Drag when it only coasts</text>
+  <text x="254" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Induction</text>
+  <text x="254" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="267" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">No magnets</text>
+  <text x="254" y="134.2" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="267" y="134.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Almost no drag when off</text>
+  <text x="254" y="155.39999999999998" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="267" y="155.4" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Rotor losses</text>
+  <text x="254" y="176.59999999999997" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="267" y="176.6" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Larger for the same torque</text>
 </svg>

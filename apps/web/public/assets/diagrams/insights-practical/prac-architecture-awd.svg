@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" width="480" height="180" role="img" aria-label="Practical Application: All-Wheel Drive (AWD) &amp; Variants">
-  <rect width="480" height="180" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
-  <rect x="0" y="0" width="480" height="4" fill="#3B82F6"/>
-  <rect x="16" y="14" width="166" height="18" rx="4" fill="#3B82F6" fill-opacity="0.18" stroke="#3B82F6" stroke-width="0.9"/>
-  <text x="24" y="26.5" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="8.8" font-weight="700">PRACTICAL DESIGN · #13/37</text>
-  <text x="464" y="26.5" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="8.5">insight.architecture.awd</text>
-  <text x="16" y="52" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700">All-Wheel Drive (AWD) &amp; Variants</text>
-  <rect x="14" y="61" width="452" height="66" rx="6" fill="#0F172A" stroke="#1E293B"/>
-  <text x="20" y="78" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.5">All-weather passenger crossovers and rally-derived</text>
-  <text x="20" y="93" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.5">performance sedans.</text>
-  <line x1="16" y1="134" x2="464" y2="134" stroke="#1E293B"/>
-  <text x="20" y="148" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="9.5">Branches through `drivetrain.awd.center-differential` to</text>
-  <text x="20" y="161" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="9.5">both `drivetrain.awd.front-differential` and…</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 233" width="480" height="233" role="img" aria-label="In practice: All-Wheel Drive (AWD) &amp; Variants">
+  <rect x="0.75" y="0.75" width="478.5" height="231.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#A78BFA"/>
+  <text x="18" y="26" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">IN PRACTICE · TOPIC 13 OF 37</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">All-Wheel Drive (AWD) &amp; Variants</text>
+  <rect x="18" y="71" width="444" height="67.75" rx="6" fill="#0F172A" stroke="#A78BFA"/>
+  <text x="30" y="87" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">WHERE IT IS USED</text>
+  <text x="30" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">All-weather passenger crossovers and rally-derived</text>
+  <text x="30" y="122.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">performance sedans.</text>
+  <rect x="18" y="148.75" width="444" height="67.75" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="164.75" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">WHAT IT CONNECTS TO</text>
+  <text x="30" y="182.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Branches through AWD Center Differential to both AWD Front</text>
+  <text x="30" y="200.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Differential and AWD Rear Differential.</text>
 </svg>

@@ -79,6 +79,9 @@ export function unusedAssets() {
   }
   for (const file of ['index.html', 'vite.config.ts'].map((f) => join(ROOT, f)))
     for (const m of readFileSync(file, 'utf8').matchAll(/['"`]([^'"`\s]+\.[a-z0-9]+)['"`]/g)) patterns.add(escape(m[1]));
+  // Exams name the chart that belongs to them.
+  for (const f of files.filter((x) => /quizzes-ext\/.+\.json$/.test(x)))
+    patterns.add(escape(JSON.parse(readFileSync(join(ROOT, 'public', f), 'utf8')).stimulusAsset));
   // Models and stylesheets name their own companions.
   for (const f of files.filter((x) => ['.gltf', '.webmanifest', '.css'].includes(extname(x))))
     for (const m of readFileSync(join(ROOT, 'public', f), 'utf8').matchAll(/["'(]([^"'()\s]+\.[a-z0-9]{2,5})["')]/g))

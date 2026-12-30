@@ -1,21 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Print Light: 400V Battery Thevenin Equivalent &amp; Voltage Sag (Print)">
-  <defs><pattern id="pg" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.8"/></pattern></defs>
-  <rect width="720" height="400" rx="8" fill="#FFFFFF"/>
-  <rect width="720" height="400" rx="8" fill="url(#pg)"/>
-  <rect x="1" y="1" width="718" height="398" rx="7" fill="none" stroke="#0F172A" stroke-width="2"/>
-  <rect x="0" y="0" width="720" height="6" fill="#0F766E"/>
-  <rect x="24" y="22" width="136" height="24" rx="4" fill="#0F766E"/>
-  <text x="92" y="38" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="11" font-weight="700">CIRCUIT · #25</text>
-  <text x="696" y="38" text-anchor="end" fill="#334155" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">WCAG AAA PRINT / BRIGHT PROJECTOR</text>
-  <text x="24" y="76" fill="#0F172A" font-family="system-ui,sans-serif" font-size="20" font-weight="700">400V Battery Thevenin Equivalent &amp; Voltage Sag (Print)</text>
-  <rect x="24" y="96" width="672" height="196" rx="8" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5"/>
-  <line x1="64" y1="260" x2="656" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <line x1="64" y1="120" x2="64" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <path d="M 76 244 Q 240 128 380 156 T 640 144" fill="none" stroke="#0F766E" stroke-width="3.2"/>
-  <path d="M 76 250 L 360 190 L 640 126" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5"/>
-  <circle cx="320" cy="154" r="6" fill="#0F766E"/>
-  <rect x="24" y="308" width="672" height="50" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="1.2"/>
-  <text x="38" y="328" fill="#0F766E" font-family="ui-monospace,monospace" font-size="10" font-weight="700">GOVERNING STRICT SI EQUATION / SPEC</text>
-  <text x="38" y="348" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">V_term = V_OC(SOC) − I·R_int  |  ΔV rises linearly with load current</text>
-  <text x="24" y="384" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY · LOW-INK PRINT EDITION · ISO 8855 / STRICT SI</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 428" width="720" height="428" role="img" aria-label="Print sheet: Terminal voltage falls with current">
+  <rect x="1" y="1" width="718" height="426" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">BATTERY</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Terminal voltage falls with current</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <line x1="84" y1="92" x2="84" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="282" x2="414" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="84" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">0</text>
+  <text x="78" y="286" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">340</text>
+  <line x1="166.5" y1="92" x2="166.5" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="234.5" x2="414" y2="234.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="166.5" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">125</text>
+  <text x="78" y="238.5" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">360</text>
+  <line x1="249" y1="92" x2="249" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="187" x2="414" y2="187" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="249" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">250</text>
+  <text x="78" y="191" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">380</text>
+  <line x1="331.5" y1="92" x2="331.5" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="139.5" x2="414" y2="139.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="331.5" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">375</text>
+  <text x="78" y="143.5" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">400</text>
+  <line x1="414" y1="92" x2="414" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="92" x2="414" y2="92" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="414" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">500</text>
+  <text x="78" y="96" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">420</text>
+  <line x1="84" y1="92" x2="84" y2="282" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="84" y1="282" x2="414" y2="282" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="249" y="313" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12" text-anchor="middle">Current (A)</text>
+  <text transform="translate(38 187) rotate(-90)" text-anchor="middle" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Voltage (V)</text>
+  <polyline points="84,139.5 414,216.7" fill="none" stroke="#1D4ED8" stroke-width="2.5"/>
+  <circle cx="348" cy="201.3" r="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="348" y="223.3" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="middle">374 V at 400 A</text>
+  <rect x="430" y="98" width="34" height="18" fill="#fff"/>
+  <circle cx="490" cy="200" r="20" fill="none" stroke="#0F172A" stroke-width="2"/>
+  <text x="490" y="205" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" text-anchor="middle">V_oc</text>
+  <line x1="490" y1="180" x2="490" y2="130" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="490" y1="130" x2="530" y2="130" stroke="#0F172A" stroke-width="1.5"/>
+  <rect x="530" y="120" width="60" height="20" fill="#fff" stroke="#0F172A" stroke-width="2"/>
+  <text x="560" y="112" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="middle">R = 0.065 Ω</text>
+  <line x1="590" y1="130" x2="650" y2="130" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="490" y1="220" x2="490" y2="262" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="490" y1="262" x2="650" y2="262" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="652" cy="130" r="3" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+  <circle cx="652" cy="262" r="3" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+  <text x="652" y="200" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" text-anchor="middle">V_term</text>
+  <line x1="600" y1="146" x2="630.0" y2="146.0" stroke="#B91C1C" stroke-width="2.5"/><polygon points="636,146 626.0,141.5 626.0,150.5" fill="#B91C1C"/><text x="616" y="164" fill="#B91C1C" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">I</text>
+  <rect x="24" y="362" width="672" height="30" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="379" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">V_term = V_oc − I·R | Heat in the pack = I²·R</text>
+  <text x="24" y="416" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
 </svg>

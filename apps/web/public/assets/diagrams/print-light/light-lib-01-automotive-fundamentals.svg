@@ -1,21 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Print Light: ISO 8855 Axes, SI Units &amp; Mechanical Power Chain">
-  <defs><pattern id="pg" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.8"/></pattern></defs>
-  <rect width="720" height="400" rx="8" fill="#FFFFFF"/>
-  <rect width="720" height="400" rx="8" fill="url(#pg)"/>
-  <rect x="1" y="1" width="718" height="398" rx="7" fill="none" stroke="#0F172A" stroke-width="2"/>
-  <rect x="0" y="0" width="720" height="6" fill="#0369A1"/>
-  <rect x="24" y="22" width="136" height="24" rx="4" fill="#0369A1"/>
-  <text x="92" y="38" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="11" font-weight="700">MODULE 01 · #01</text>
-  <text x="696" y="38" text-anchor="end" fill="#334155" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">WCAG AAA PRINT / BRIGHT PROJECTOR</text>
-  <text x="24" y="76" fill="#0F172A" font-family="system-ui,sans-serif" font-size="20" font-weight="700">ISO 8855 Axes, SI Units &amp; Mechanical Power Chain</text>
-  <rect x="24" y="96" width="672" height="196" rx="8" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5"/>
-  <line x1="64" y1="260" x2="656" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <line x1="64" y1="120" x2="64" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <path d="M 76 244 Q 240 128 380 156 T 640 144" fill="none" stroke="#0369A1" stroke-width="3.2"/>
-  <path d="M 76 250 L 360 190 L 640 126" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5"/>
-  <circle cx="320" cy="154" r="6" fill="#0369A1"/>
-  <rect x="24" y="308" width="672" height="50" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="1.2"/>
-  <text x="38" y="328" fill="#0369A1" font-family="ui-monospace,monospace" font-size="10" font-weight="700">GOVERNING STRICT SI EQUATION / SPEC</text>
-  <text x="38" y="348" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">ω = 2π·RPM/60  |  P = T·ω [W]  |  F = P/v [N]</text>
-  <text x="24" y="384" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY · LOW-INK PRINT EDITION · ISO 8855 / STRICT SI</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 604" width="720" height="604" role="img" aria-label="Print sheet: Automotive Engineering Fundamentals">
+  <rect x="1" y="1" width="718" height="602" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">MODULE 1</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Automotive Engineering Fundamentals</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <text x="24" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">What to learn</text>
+  <text x="370" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Formulas</text>
+  <rect x="24" y="108" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="118" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Apply strict SI units (m, kg, s, N, N·m,</text>
+  <text x="43" y="135" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">rad/s, W, J, Pa, Ω, A, V) inside every</text>
+  <text x="43" y="152" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">vehicle engineering calculation.</text>
+  <rect x="24" y="166" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="176" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Convert deterministically between ISO 8855</text>
+  <text x="43" y="193" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">(+X forward, +Y left, +Z up) and Three.js</text>
+  <text x="43" y="210" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">rendering coordinates (+X left, +Y up, +Z</text>
+  <text x="43" y="227" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">forward) with det = +1.</text>
+  <rect x="24" y="241" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="251" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Contrast unibody monocoque torsion boxes</text>
+  <text x="43" y="268" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">against body-on-frame ladder rails and</text>
+  <text x="43" y="285" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">elastomeric subframes.</text>
+  <text x="370" y="118" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">ω = 2π·RPM / 60</text>
+  <text x="370" y="143" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">P = T·ω</text>
+  <text x="24" y="323" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Words to know</text>
+  <text x="24" y="344" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Angular Velocity: Rotational rate equal to 2π·RPM/60.</text>
+  <text x="24" y="366" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Mechanical Power: Rate of mechanical work equal to shaft torque T multiplied by angular velocity ω.</text>
+  <text x="24" y="388" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">ISO 8855: International vehicle dynamics coordinate standard (+X forward, +Y left, +Z up).</text>
+  <text x="24" y="410" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Unibody Monocoque: Integral stamped-metal body shell acting as both exterior cabin and primary</text>
+  <text x="24" y="427" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">load-bearing chassis.</text>
+  <text x="24" y="452" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Notes</text>
+  <line x1="24" y1="478" x2="696" y2="478" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="504" x2="696" y2="504" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="530" x2="696" y2="530" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="24" y="538" width="672" height="30" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="555" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">SI Unit Discipline, Coordinate Systems (ISO 8855), and Energy Conservation</text>
+  <text x="24" y="592" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
 </svg>

@@ -1,159 +1,170 @@
 {
-  "examId": "exam.mod09-tire-traction",
-  "title": "Mastery Exam \u2014 Mod 09 \u2014 Tire Mechanics and Traction",
-  "passThresholdPct": 80,
-  "questionCount": 10,
-  "stimulusAsset": "assets/education/quizzes-ext/exam-stim-mod09-tire-traction.svg",
-  "questions": [
-    {
-      "id": "Q-09-01",
-      "module": "mod09-tire-traction",
-      "topic": "Strict SI unit consistency",
-      "prompt": "[Mod 09] Which unit triplet is used natively inside KINERA's Rust/WASM physics kernel?",
-      "options": [
-        "m/s, W, rad/s",
-        "km/h, hp, RPM",
-        "mph, kW, deg/s",
-        "ft/s, lb-ft, RPM"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.dynamics.friction-circle",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-09-02",
-      "module": "mod09-tire-traction",
-      "topic": "Coordinate sign convention",
-      "prompt": "[Mod 09] Under ISO 8855, positive +X, +Y, and +Z point respectively:",
-      "options": [
-        "Forward, Left, Up",
-        "Forward, Right, Down",
-        "Left, Up, Forward",
-        "Rearward, Left, Up"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.dynamics.friction-circle",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-09-03",
-      "module": "mod09-tire-traction",
-      "topic": "Torque-speed power invariance",
-      "prompt": "[Mod 09] Through an ideal lossless 4.0:1 gear reduction, wheel shaft power compared to input power is:",
-      "options": [
-        "Identical (P_out = P_in)",
-        "Quadrupled (4\u00d7 P_in)",
-        "Quartered (0.25\u00d7 P_in)",
-        "Zero at steady speed"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.dynamics.friction-circle",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-09-04",
-      "module": "mod09-tire-traction",
-      "topic": "Numerical quantitative check",
-      "prompt": "[Mod 09] At 3,000 RPM and 200 N\u00b7m torque, instantaneous shaft power equals approximately:",
-      "options": [
-        "62.83 kW",
-        "31.42 kW",
-        "125.66 kW",
-        "600.0 kW"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.dynamics.friction-circle",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-09-05",
-      "module": "mod09-tire-traction",
-      "topic": "Drivetrain topology physics",
-      "prompt": "[Mod 09] On split-\u03bc ice (0.15) vs dry asphalt (0.90), an open differential limits total axle torque to:",
-      "options": [
-        "2\u00d7 the slippery wheel's torque limit",
-        "Sum of both wheels' maximum grip",
-        "100% sent to the dry wheel",
-        "Zero regardless of tire friction"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.dynamics.friction-circle",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-09-06",
-      "module": "mod09-tire-traction",
-      "topic": "EV operating envelope",
-      "prompt": "[Mod 09] Above base speed \u03c9_base = P_max / T_max, a PMSM traction motor transitions into:",
-      "options": [
-        "Constant-power field weakening (T \u221d 1/\u03c9)",
-        "Constant-torque rise",
-        "Mechanical gear shifting",
-        "Zero back-EMF coasting"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.dynamics.friction-circle",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-09-07",
-      "module": "mod09-tire-traction",
-      "topic": "Weight transfer consequence",
-      "prompt": "[Mod 09] Under hard forward acceleration (+a_x), dynamic vertical normal load shifts:",
-      "options": [
-        "Rearward (+\u0394Fz rear, \u2212\u0394Fz front)",
-        "Forward (+\u0394Fz front, \u2212\u0394Fz rear)",
-        "Equally to all four tires",
-        "Only laterally to the left side"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.dynamics.friction-circle",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-09-08",
-      "module": "mod09-tire-traction",
-      "topic": "2-DOF lateral stability",
-      "prompt": "[Mod 09] A vehicle with positive understeer gradient K_us > 0 exhibits:",
-      "options": [
-        "Inherently stable steering requiring more \u03b4 as speed rises",
-        "Divergent spin above critical speed",
-        "Zero tire slip angles at all speeds",
-        "Negative yaw rate during left turns"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.dynamics.friction-circle",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-09-09",
-      "module": "mod09-tire-traction",
-      "topic": "Friction circle trade-off",
-      "prompt": "[Mod 09] If a tire uses 80% of its \u03bc\u00b7Fz grip budget for cornering (Fy), maximum remaining longitudinal grip (Fx) is:",
-      "options": [
-        "60% of \u03bc\u00b7Fz",
-        "20% of \u03bc\u00b7Fz",
-        "80% of \u03bc\u00b7Fz",
-        "40% of \u03bc\u00b7Fz"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.dynamics.friction-circle",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-09-10",
-      "module": "mod09-tire-traction",
-      "topic": "Braking stability & ABS",
-      "prompt": "[Mod 09] Why is front brake bias set higher than rear static weight proportion during hard stops?",
-      "options": [
-        "Pitch transfer loads front & unloads rear, preventing rear lockup spin",
-        "Rear rotors cannot generate friction",
-        "ABS only operates on front wheels",
-        "Air resistance pushes the rear down"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.dynamics.friction-circle",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
-    }
-  ]
+ "examId": "exam.mod09-tire-traction",
+ "moduleId": "library.module.tire-traction",
+ "title": "Module 9 exam: Tire Mechanics and Traction",
+ "passThresholdPct": 80,
+ "questionCount": 10,
+ "stimulusAsset": "assets/education/quizzes-ext/exam-stim-mod09-tire-traction.svg",
+ "questions": [
+  {
+   "id": "Q-09-01",
+   "module": "mod09-tire-traction",
+   "topic": "Reading a chart",
+   "prompt": "The arc shows how much lateral force is left for each longitudinal force. At B the tire uses 80% for braking. How much is left for cornering?",
+   "usesStimulus": true,
+   "options": [
+    "20%",
+    "60%",
+    "80%",
+    "100%"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.dynamics.friction-circle",
+   "explanation": "√(1 − 0.8²) = 0.6."
+  },
+  {
+   "id": "Q-09-02",
+   "module": "mod09-tire-traction",
+   "topic": "Grip limit",
+   "prompt": "A tire carries 4,000 N on a road with μ = 0.90. What is its largest force?",
+   "usesStimulus": false,
+   "options": [
+    "3,600 N",
+    "4,444 N",
+    "4,000 N",
+    "360 N"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.dynamics.friction-limit",
+   "explanation": "F = μ·F_z = 0.90 × 4,000 = 3,600 N."
+  },
+  {
+   "id": "Q-09-03",
+   "module": "mod09-tire-traction",
+   "topic": "Surfaces",
+   "prompt": "How does grip on ice (0.15) compare with dry asphalt (0.90)?",
+   "usesStimulus": false,
+   "options": [
+    "One third",
+    "One half",
+    "One sixth",
+    "The same if the car is heavy"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.dynamics.friction-limit",
+   "explanation": "0.15 / 0.90 = 1/6, whatever the load."
+  },
+  {
+   "id": "Q-09-04",
+   "module": "mod09-tire-traction",
+   "topic": "Combined force",
+   "prompt": "A tire has 2,640 N of grip and uses 2,000 N for driving. How much lateral force is left?",
+   "usesStimulus": false,
+   "options": [
+    "640 N",
+    "2,640 N",
+    "3,312 N",
+    "1,723 N"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.friction-circle",
+   "explanation": "√(2,640² − 2,000²) = 1,723 N."
+  },
+  {
+   "id": "Q-09-05",
+   "module": "mod09-tire-traction",
+   "topic": "Tire use",
+   "prompt": "F_x and F_y are both 2,400 N and the grip limit is 3,600 N. How much of the grip is used?",
+   "usesStimulus": false,
+   "options": [
+    "94%",
+    "47%",
+    "67%",
+    "133%"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.dynamics.friction-circle",
+   "explanation": "√(2,400² + 2,400²) / 3,600 = 0.94."
+  },
+  {
+   "id": "Q-09-06",
+   "module": "mod09-tire-traction",
+   "topic": "Slip angle",
+   "prompt": "What is a slip angle?",
+   "usesStimulus": false,
+   "options": [
+    "The angle of the steering wheel",
+    "The angle of the road slope",
+    "The tilt of the body in a turn",
+    "The angle between where a wheel points and where it moves"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.tire-linear-lateral",
+   "explanation": "The tire tread bends as it rolls, and this creates lateral force."
+  },
+  {
+   "id": "Q-09-07",
+   "module": "mod09-tire-traction",
+   "topic": "Cornering force",
+   "prompt": "An axle has C_α = 55,000 N/rad and a slip angle of 0.04 rad. What is the lateral force?",
+   "usesStimulus": false,
+   "options": [
+    "1,375 N",
+    "550 N",
+    "2,200 N",
+    "22,000 N"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.dynamics.tire-linear-lateral",
+   "explanation": "55,000 × 0.04 = 2,200 N."
+  },
+  {
+   "id": "Q-09-08",
+   "module": "mod09-tire-traction",
+   "topic": "Heavier load",
+   "prompt": "In the simple friction model, what happens to the grip of a tire when its load doubles?",
+   "usesStimulus": false,
+   "options": [
+    "It stays the same",
+    "It doubles",
+    "It grows four times",
+    "It halves"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.dynamics.friction-limit",
+   "explanation": "F = μ·F_z is linear here. Real tires gain a little less than that."
+  },
+  {
+   "id": "Q-09-09",
+   "module": "mod09-tire-traction",
+   "topic": "Wheel torque",
+   "prompt": "What happens when wheel torque divided by radius exceeds μ·F_z?",
+   "usesStimulus": false,
+   "options": [
+    "The tire radius grows",
+    "The force keeps growing with torque",
+    "The wheel spins and the force stays at the grip limit",
+    "The road friction rises"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.powertrain.tractive-force",
+   "explanation": "The tire cannot pass on more than its grip, and the rest speeds up the wheel."
+  },
+  {
+   "id": "Q-09-10",
+   "module": "mod09-tire-traction",
+   "topic": "Rollover threshold",
+   "prompt": "Track width is 1.6 m and CG height 0.65 m. At what lateral acceleration do the inner wheels lift in the simple model?",
+   "usesStimulus": false,
+   "options": [
+    "1.23 g",
+    "0.41 g",
+    "2.46 g",
+    "0.65 g"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.dynamics.weight-transfer-lateral",
+   "explanation": "t / (2·h) = 1.6 / 1.3 = 1.23."
+  }
+ ]
 }

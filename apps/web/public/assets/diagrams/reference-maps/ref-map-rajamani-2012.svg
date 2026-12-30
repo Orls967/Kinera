@@ -1,10 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 228" width="560" height="228" role="img" aria-label="Rajamani (2012) Vehicle Dynamics and Control">
-  <rect width="560" height="228" rx="11" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="560" height="4.5" fill="#38BDF8"/>
-  <rect x="18" y="14" width="160" height="20" rx="5" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8"/>
-  <text x="98" y="27" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="8.8" font-weight="700">VERIFIED REFERENCE</text>
-  <text x="542" y="27" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9">REF #3378</text>
-  <text x="18" y="54" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="14.5" font-weight="800">Rajamani (2012) Vehicle Dynamics and Control</text>
-  <text x="18" y="69" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9">Canonical Reference ID: ref.book.rajamani-2012</text>
-  <rect x="18" y="78" width="524" height="36" rx="7" fill="#111827" stroke="#26354D"/><text x="30" y="92" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">EQUATION &amp; MODEL COVERAGE</text><text x="30" y="107" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.2">Persamaan state-space 2-DOF sepeda, kecepatan kritis &amp; kontrol ABS</text><rect x="18" y="122" width="524" height="36" rx="7" fill="#111827" stroke="#26354D"/><text x="30" y="136" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">SIGN &amp; UNIT COMPLIANCE</text><text x="30" y="151" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.2">Verified against Strict SI &amp; ISO 8855 (+X forward, +Y left, +Z up)</text><rect x="18" y="166" width="524" height="36" rx="7" fill="#111827" stroke="#26354D"/><text x="30" y="180" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">USED BY</text><text x="30" y="195" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.2">LibraryPage.tsx · EquationDrawer.tsx · crates/kinera-core validation</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 294" width="480" height="294" role="img" aria-label="Reference: ref.book.rajamani-2012">
+  <rect x="0.75" y="0.75" width="478.5" height="292.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#22D3EE"/>
+  <text x="18" y="26" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">REFERENCE</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Rajamani, R. Vehicle Dynamics and Control</text>
+  <text x="18" y="71" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">(2nd Edition)</text>
+  <rect x="18" y="92" width="444" height="50" rx="6" fill="#0F172A" stroke="#22D3EE"/>
+  <text x="30" y="108" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">USED FOR</text>
+  <text x="30" y="126" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">2-DOF linear bicycle model, yaw dynamics, stability</text>
+  <rect x="18" y="152" width="444" height="66.33" rx="6" fill="#0F172A" stroke="#F59E0B"/>
+  <text x="30" y="168" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">EQUATIONS</text>
+  <text x="30" y="186" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">2-DOF Bicycle Lateral Force · 2-DOF Bicycle Yaw Moment · Linear</text>
+  <text x="30" y="202.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Cornering Force</text>
+  <rect x="18" y="228.32999999999998" width="444" height="49.999999999999986" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="244.32999999999998" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">LIBRARY MODULES</text>
+  <text x="30" y="262.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">8. Vehicle Dynamics Fundamentals</text>
 </svg>

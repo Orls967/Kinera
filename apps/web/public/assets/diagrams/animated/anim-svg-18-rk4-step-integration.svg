@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img" aria-label="RUNGE-KUTTA RK4 SOLVER STEP (dt = 0.01 s)">
-  <style>@keyframes dot{0%{transform:translate(0,0)}33%{transform:translate(130px,-42px)}66%{transform:translate(260px,-95px)}100%{transform:translate(380px,-120px)}} .rk{animation:dot 3s ease-in-out infinite}</style>
+  <style>@keyframes dot{0%{transform:translate(0,0)}33%{transform:translate(130px,-42px)}66%{transform:translate(260px,-95px)}100%{transform:translate(380px,-120px)}} .rk{animation:dot 3s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
   <rect width="560" height="280" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
   <rect x="0" y="0" width="560" height="4" fill="#8B5CF6"/>
-  <text x="18" y="28" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">PURE-CSS ANIMATED // RUNGE-KUTTA RK4 SOLVER STEP (dt = 0.01 s)</text>
-  <text x="542" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ZERO-JS · CSP SAFE</text>
+  <text x="18" y="28" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">RUNGE-KUTTA RK4 SOLVER STEP (dt = 0.01 s)</text>
+  <text x="542" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5"></text>
   <path d="M 80 210 Q 240 165 460 90" fill="none" stroke="#8B5CF6" stroke-width="3"/>
   <circle class="rk" cx="80" cy="210" r="8" fill="#F59E0B" stroke="#F8FAFC" stroke-width="2"/>
-  <text x="80" y="242" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="10.5">y_{n+1} = y_n + (dt/6)·(k1 + 2k2 + 2k3 + k4)</text>
+  <text x="80" y="242" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="10.5">yₙ₊₁ = yₙ + (dt/6)·(k1 + 2k2 + 2k3 + k4)</text>
 </svg>

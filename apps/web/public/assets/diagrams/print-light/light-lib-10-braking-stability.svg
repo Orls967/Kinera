@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Print Light: Brake Bias, Pitch Weight Transfer, Regen &amp; Conceptual ABS">
-  <defs><pattern id="pg" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.8"/></pattern></defs>
-  <rect width="720" height="400" rx="8" fill="#FFFFFF"/>
-  <rect width="720" height="400" rx="8" fill="url(#pg)"/>
-  <rect x="1" y="1" width="718" height="398" rx="7" fill="none" stroke="#0F172A" stroke-width="2"/>
-  <rect x="0" y="0" width="720" height="6" fill="#BE123C"/>
-  <rect x="24" y="22" width="136" height="24" rx="4" fill="#BE123C"/>
-  <text x="92" y="38" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="11" font-weight="700">MODULE 10 · #10</text>
-  <text x="696" y="38" text-anchor="end" fill="#334155" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">WCAG AAA PRINT / BRIGHT PROJECTOR</text>
-  <text x="24" y="76" fill="#0F172A" font-family="system-ui,sans-serif" font-size="20" font-weight="700">Brake Bias, Pitch Weight Transfer, Regen &amp; Conceptual ABS</text>
-  <rect x="24" y="96" width="672" height="196" rx="8" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5"/>
-  <line x1="64" y1="260" x2="656" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <line x1="64" y1="120" x2="64" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <path d="M 76 244 Q 240 128 380 156 T 640 144" fill="none" stroke="#BE123C" stroke-width="3.2"/>
-  <path d="M 76 250 L 360 190 L 640 126" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5"/>
-  <circle cx="320" cy="154" r="6" fill="#BE123C"/>
-  <rect x="24" y="308" width="672" height="50" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="1.2"/>
-  <text x="38" y="328" fill="#BE123C" font-family="ui-monospace,monospace" font-size="10" font-weight="700">GOVERNING STRICT SI EQUATION / SPEC</text>
-  <text x="38" y="348" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">ΔFz = m·ax·h/L  |  d_stop = v₀²/(2·μ·g)</text>
-  <text x="24" y="384" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY · LOW-INK PRINT EDITION · ISO 8855 / STRICT SI</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 604" width="720" height="604" role="img" aria-label="Print sheet: Braking Systems and Vehicle Stability">
+  <rect x="1" y="1" width="718" height="602" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">MODULE 10</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Braking Systems and Vehicle Stability</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <text x="24" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">What to learn</text>
+  <text x="370" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Formulas</text>
+  <rect x="24" y="108" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="118" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Trace mechanical and hydraulic</text>
+  <text x="43" y="135" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">amplification from driver foot force to</text>
+  <text x="43" y="152" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">rotor friction torque.</text>
+  <rect x="24" y="166" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="176" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Compute ideal stopping distance d = v_0^2 /</text>
+  <text x="43" y="193" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">(2·|a|) and compare against biased</text>
+  <text x="43" y="210" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">time-stepped braking with/without conceptual</text>
+  <text x="43" y="227" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">ABS.</text>
+  <rect x="24" y="241" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="251" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Analyze rear lockup yaw instability and EV</text>
+  <text x="43" y="268" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">regenerative-to-friction brake blending.</text>
+  <text x="370" y="118" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">F = m·|a|</text>
+  <text x="370" y="143" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">d = v₀² / (2·|a|)</text>
+  <text x="370" y="168" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">ΔF_z = m·a_x·h / L</text>
+  <text x="370" y="193" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">ΔSOC = −V_oc·I·Δt / E_pack</text>
+  <text x="24" y="306" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Words to know</text>
+  <text x="24" y="327" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Brake Bias: Fraction of total hydraulic braking force allocated to the front axle (default 70%).</text>
+  <text x="24" y="349" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Conceptual ABS: Slip-limiting threshold holding saturated braking force near 0.95·μ·Fz instead of</text>
+  <text x="24" y="366" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">0.80·μ locked sliding.</text>
+  <text x="24" y="388" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Regenerative Blending: Coordinating electric motor generator braking with hydraulic caliper friction.</text>
+  <text x="24" y="410" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Stopping Distance: Road distance traveled from brake initiation to standstill, scaling quadratically</text>
+  <text x="24" y="427" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">with v0².</text>
+  <text x="24" y="452" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Notes</text>
+  <line x1="24" y1="478" x2="696" y2="478" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="504" x2="696" y2="504" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="530" x2="696" y2="530" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="24" y="520" width="672" height="48" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="537" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Hydraulic Actuation, Stopping Distance, Front/Rear Bias, Conceptual ABS &amp; EV</text>
+  <text x="36" y="555" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Regenerative Blending</text>
+  <text x="24" y="592" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
 </svg>

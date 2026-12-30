@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" width="480" height="160" role="img" aria-label="Model Validity: Braking Dynamics &amp; Stopping Distance">
-  <rect width="480" height="160" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
-  <rect x="0" y="0" width="5" height="160" rx="2" fill="#F59E0B"/>
-  <text x="16" y="21" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.8" font-weight="700">VALIDITY ENVELOPE &amp; ASSUMPTIONS // #28/37</text>
-  <text x="16" y="42" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Braking Dynamics &amp; Stopping Distance</text>
-  <rect x="16" y="56" width="448" height="38" rx="6" fill="#1A1510" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
-  <circle cx="29" cy="75" r="6" fill="#F59E0B" fill-opacity="0.24"/><text x="29" y="78" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">!</text>
-  <text x="42" y="72" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Excludes driver perception/reaction time (~0.7–1.5 s before</text>
-  <text x="42" y="85" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">pedal contact) and brake hydraulic ramp-up delay.</text>
-  <text x="16" y="150" fill="#64748B" font-family="ui-monospace,monospace" font-size="8">KINERA ENGINEERING INSIGHTS · STRICT V1 MODEL BOUNDARY</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 155" width="480" height="155" role="img" aria-label="Model limits: Braking Dynamics &amp; Stopping Distance">
+  <rect x="0.75" y="0.75" width="478.5" height="153.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="18" y="26" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">WHERE THE MODEL STOPS · TOPIC 28 OF 37</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Braking Dynamics &amp; Stopping Distance</text>
+  <rect x="18" y="71" width="444" height="67.75" rx="6" fill="#0F172A" stroke="#F59E0B"/>
+  <text x="30" y="87" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">KEEP IN MIND</text>
+  <text x="30" y="105" fill="#F59E0B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">!</text>
+  <text x="47" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Excludes driver perception/reaction time (~0.7–1.5 s</text>
+  <text x="47" y="122.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">before pedal contact) and brake hydraulic ramp-up delay.</text>
 </svg>

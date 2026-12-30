@@ -1,15 +1,26 @@
 import { AlertTriangle, ArrowRight, BookOpen, CheckCircle2, Cpu, Link2, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { assetTitle, assetUrl } from '../../assets/assets';
+import { diagramPicture, moduleAssets, moduleCover, termCard } from '../../assets/learningAssets';
 import { DYNAMICS_MODEL_INFO } from '../../data/componentKnowledge';
 import { COMPONENT_BY_ID } from '../../data/components';
-import { EQUATIONS } from '../../data/equations';
 import { ENGINEERING_INSIGHTS } from '../../data/insights';
 import { TECHNICAL_LIBRARY_MODULES } from '../../data/library';
-import { REFERENCES } from '../../data/references';
+import { AssetGallery, AssetImage } from '../../shared/AssetImage';
+import { EquationCard } from '../../shared/EquationCard';
 import { KatexMath } from '../../shared/KatexMath';
+import { ReferenceList } from '../../shared/ReferenceList';
 import { useKineraStore } from '../../store/useKineraStore';
+import { Quiz } from '../learning/Quiz';
 import { LibraryDiagram } from './LibraryDiagrams';
+
+function cardTitle(path: string): string {
+  if (path.includes('library-worked')) return 'Worked example';
+  if (path.includes('library-mechanisms')) return 'How it is built';
+  if (path.includes('library-assumptions')) return 'What the model leaves out';
+  return assetTitle(path, /^eq-supp-\d\d-/);
+}
 
 export function LibraryPage() {
   const navigate = useNavigate();
@@ -39,6 +50,8 @@ export function LibraryPage() {
     filtered[0] ??
     TECHNICAL_LIBRARY_MODULES[0];
 
+  const pictures = moduleAssets(mod.number);
+
   return (
     <div style={{ maxWidth: 1600, margin: '0 auto', padding: '1rem 1.25rem 2.5rem', width: '100%' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '0.9rem' }}>
@@ -64,7 +77,7 @@ export function LibraryPage() {
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(280px, 340px) minmax(0, 1fr)', gap: '0.9rem' }}>
+      <div className="kin-reader">
         {/* Module Navigation */}
         <aside className="kin-panel" style={{ padding: '0.65rem', height: 'fit-content' }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.38rem' }} data-testid="library-module-list">
@@ -85,10 +98,15 @@ export function LibraryPage() {
                     cursor: 'pointer',
                   }}
                 >
-                  <div className="mono" style={{ fontSize: '0.7rem', color: 'var(--accent-cyan)' }}>
-                    MODULE {m.number.toString().padStart(2, '0')}
+                  <div style={{ display: 'flex', gap: '0.65rem', alignItems: 'center' }}>
+                    <img src={assetUrl(moduleCover(m.number))} alt="" width={42} height={42} loading="lazy" />
+                    <div>
+                      <div className="mono" style={{ fontSize: '0.7rem', color: 'var(--accent-cyan)' }}>
+                        MODULE {m.number.toString().padStart(2, '0')}
+                      </div>
+                      <div style={{ fontWeight: 600, fontSize: '0.85rem' }}>{m.title}</div>
+                    </div>
                   </div>
-                  <div style={{ fontWeight: 600, fontSize: '0.85rem' }}>{m.title}</div>
                 </button>
               );
             })}
@@ -145,6 +163,10 @@ export function LibraryPage() {
               </p>
             ))}
             <LibraryDiagram diagramId={mod.diagramId} />
+            <div className="kin-pair" style={{ marginTop: '0.75rem' }}>
+              {mod.diagramId && <AssetImage path={diagramPicture(mod.diagramId)} title={`${mod.title}: overview`} />}
+              <AssetImage path={pictures.symbols} title={`${mod.title}: symbols and units`} />
+            </div>
           </section>
 
           {/* 3. Component Breakdown */}
@@ -194,6 +216,9 @@ export function LibraryPage() {
                 );
               })}
             </div>
+            <div style={{ maxWidth: 560, marginTop: '0.75rem' }}>
+              <AssetImage path={pictures.applications} title={`${mod.title}: which cars use it`} />
+            </div>
           </section>
 
           {/* 4. Operating Principles & Mechanisms */}
@@ -224,37 +249,21 @@ export function LibraryPage() {
                 ))}
               </div>
             )}
+            <AssetImage path={pictures.principle} title={`${mod.title}: how it works`} style={{ marginTop: '0.75rem' }} />
+            <div className="kin-pair" style={{ marginTop: '0.75rem' }}>
+              {pictures.animated.map((path) => (
+                <AssetImage key={path} path={path} title={assetTitle(path, /^anim-svg-\d\d-/)} caption />
+              ))}
+            </div>
           </section>
 
           {/* 5. Equations, Mathematical Models & Worked Examples */}
           <section>
             <h3 className="kin-panel-title" style={{ marginBottom: '0.45rem' }}>5. Equations, Mathematical Models & Worked Examples</h3>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-              {mod.equationIds.map((eqId) => {
-                const eq = EQUATIONS[eqId];
-                if (!eq) return null;
-                return (
-                  <div key={eq.id} style={{ border: '1px solid var(--border-hairline)', borderRadius: 6, padding: '0.75rem', background: '#0e1116' }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.3rem', flexWrap: 'wrap', gap: '0.3rem' }}>
-                      <strong>{eq.name}</strong>
-                      <span className="kin-badge mono">{eq.modelClass}</span>
-                    </div>
-                    <div style={{ margin: '0.4rem 0', overflowX: 'auto' }}>
-                      <KatexMath latex={eq.latex} displayMode />
-                    </div>
-                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.3rem', marginBottom: '0.4rem' }}>
-                      {eq.variables.map((v) => (
-                        <span key={v.symbol} className="kin-badge" style={{ fontSize: '0.71rem' }}>
-                          <KatexMath latex={v.symbol} /> : {v.meaning} [{v.unit}]
-                        </span>
-                      ))}
-                    </div>
-                    <div style={{ fontSize: '0.76rem', color: 'var(--text-secondary)' }}>
-                      <strong>Assumptions:</strong> {eq.assumptions} · <strong>Validity:</strong> {eq.validityLimits}
-                    </div>
-                  </div>
-                );
-              })}
+              {mod.equationIds.map((eqId) => (
+                <EquationCard key={eqId} id={eqId} />
+              ))}
 
               {mod.workedExamples &&
                 mod.workedExamples.map((ex, idx) => (
@@ -288,6 +297,10 @@ export function LibraryPage() {
                   </div>
                 ))}
             </div>
+            <details className="kin-details" style={{ marginTop: '0.75rem' }}>
+              <summary>Study cards{pictures.extraEquations.length > 0 ? ' and equations outside the simulator' : ''}</summary>
+              <AssetGallery paths={[pictures.worked, pictures.mechanism, pictures.assumptions, ...pictures.extraEquations]} titleOf={cardTitle} minWidth={280} />
+            </details>
           </section>
 
           {/* 6. Engineering Applications & Model Limitations */}
@@ -311,6 +324,9 @@ export function LibraryPage() {
                 </ul>
               </div>
             )}
+            <div style={{ maxWidth: 560, marginTop: '0.75rem' }}>
+              <AssetImage path={pictures.tradeoff} title={`${mod.title}: trade-off`} />
+            </div>
           </section>
 
           {/* 7. Related Simulations & Linked Engineering Insights */}
@@ -352,6 +368,10 @@ export function LibraryPage() {
                   </button>
                 </div>
               ))}
+            </div>
+
+            <div style={{ maxWidth: 480, marginBottom: '0.75rem' }}>
+              <AssetImage path={pictures.lab} title={`${mod.title}: simulator lab`} />
             </div>
 
             {mod.linkedInsightIds.length > 0 && (
@@ -401,21 +421,28 @@ export function LibraryPage() {
                 </div>
               ))}
             </div>
+            <details className="kin-details" style={{ marginTop: '0.75rem' }}>
+              <summary>Glossary cards{pictures.lookalikes.length > 0 ? ' and symbols that look alike' : ''}</summary>
+              <AssetGallery
+                paths={[...mod.glossaryTerms.flatMap((g) => termCard(g.term) ?? []), ...pictures.lookalikes]}
+                titleOf={(p) => assetTitle(p, /^(term|gloss)-\d\d-/)}
+              />
+            </details>
           </section>
 
           {/* 9. References */}
           <section style={{ borderTop: '1px solid var(--border-hairline)', paddingTop: '0.75rem' }}>
             <h3 className="kin-panel-title" style={{ marginBottom: '0.35rem' }}>9. Verified References</h3>
-            <div style={{ fontSize: '0.76rem', color: 'var(--text-muted)', display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
-              {mod.referenceIds.map((rid) => {
-                const r = REFERENCES[rid];
-                return r ? (
-                  <div key={rid}>
-                    <span className="mono">[{r.verificationStatus}]</span> {r.citation}
-                  </div>
-                ) : null;
-              })}
-            </div>
+            <ReferenceList ids={mod.referenceIds} />
+          </section>
+
+          <section>
+            <h3 className="kin-panel-title" style={{ marginBottom: '0.5rem' }}>Module Exam & Print Sheets</h3>
+            <Quiz key={pictures.exam} path={pictures.exam} title={`Module ${mod.number} exam`} />
+            <details className="kin-details" style={{ marginTop: '0.75rem' }}>
+              <summary>Print sheets on white paper</summary>
+              <AssetGallery paths={pictures.print} titleOf={(p) => assetTitle(p, /^light-(lib|phys|cfg)-(\d\d-)?/)} minWidth={260} />
+            </details>
           </section>
         </article>
       </div>

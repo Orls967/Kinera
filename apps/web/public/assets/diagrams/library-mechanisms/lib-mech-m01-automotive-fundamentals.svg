@@ -1,10 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 228" width="560" height="228" role="img" aria-label="Mod 01 — Automotive Engineering Fundamentals">
-  <rect width="560" height="228" rx="11" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="560" height="4.5" fill="#F59E0B"/>
-  <rect x="18" y="14" width="160" height="20" rx="5" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B"/>
-  <text x="98" y="27" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.8" font-weight="700">MECHANISMS &amp; ANATOMY</text>
-  <text x="542" y="27" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9">LIBRARY 9-SECTION PACK</text>
-  <text x="18" y="54" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="14.5" font-weight="800">Mod 01 — Automotive Engineering Fundamentals</text>
-  <text x="18" y="69" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9">KINERA Technical Library · Item #3346</text>
-  <rect x="18" y="78" width="524" height="36" rx="7" fill="#111827" stroke="#26354D"/><text x="30" y="92" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">MODULE SCOPE</text><text x="30" y="107" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.2">Diagram blok potongan mekanisme &amp; keterkaitan komponen 3D untuk Automotive Engineeri</text><rect x="18" y="122" width="524" height="36" rx="7" fill="#111827" stroke="#26354D"/><text x="30" y="136" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">3D SUBSYSTEM LINKAGE</text><text x="30" y="151" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.2">Grounded in strict SI units (N, N·m, rad/s, W, m/s) &amp; ISO 8855 coordinates</text><rect x="18" y="166" width="524" height="36" rx="7" fill="#111827" stroke="#26354D"/><text x="30" y="180" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">INTERACTIVE INTEGRATION</text><text x="30" y="195" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.2">Cross-linked with 3D Anatomy, Powertrain Journey &amp; Rust/WASM Simulator</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 262" width="480" height="262" role="img" aria-label="How it is built: Automotive Engineering Fundamentals">
+  <rect x="0.75" y="0.75" width="478.5" height="260.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#A78BFA"/>
+  <text x="18" y="26" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 1 · HOW IT IS BUILT</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Automotive Engineering Fundamentals</text>
+  <rect x="18" y="71" width="444" height="82.66000000000001" rx="6" fill="#0F172A" stroke="#A78BFA"/>
+  <text x="30" y="87" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">UNIBODY MONOCOQUE SHELL</text>
+  <text x="30" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Stamped AHSS/aluminum closed-section beams welded into a stiff</text>
+  <text x="30" y="121.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">passenger safety cell; EV underfloor battery trays bolt directly</text>
+  <text x="30" y="137.7" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">into rocker rails to boost torsional stiffness and drop CG height.</text>
+  <rect x="18" y="163.66000000000003" width="444" height="82.66000000000001" rx="6" fill="#0F172A" stroke="#A78BFA"/>
+  <text x="30" y="179.66000000000003" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">ISOLATED SUBFRAMES &amp; ELASTIC MOUNTS</text>
+  <text x="30" y="197.7" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Front and rear subframes hold tight suspension pickup tolerances</text>
+  <text x="30" y="214" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">while elastomeric bushings attenuate high-frequency engine/road</text>
+  <text x="30" y="230.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">NVH.</text>
 </svg>

@@ -1,35 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="Trade-Off Matrix Mod 04">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B111C"/>
-      <stop offset="100%" stop-color="#131D2E"/>
-    </linearGradient>
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E293B" stroke-width="0.6"/>
-    </pattern>
-  </defs>
-  <rect width="560" height="220" rx="10" fill="url(#bg)"/>
-  <rect width="560" height="220" rx="10" fill="url(#grid)" opacity="0.55"/>
-  <rect x="0.75" y="0.75" width="558.5" height="218.5" rx="9.5" fill="none" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="560" height="4" fill="#10B981"/>
-  <text x="20" y="28" fill="#10B981" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">ENGINEERING TRADE-OFF &amp; MODEL LIMITS // MOD 04</text>
-  <text x="20" y="50" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">Matriks trade-off diferensial: Open (halus di belokan, gagal</text>
-  <text x="20" y="66" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">split-μ) vs LSD vs Locked 4WD (risiko *wind-up*)</text>
-  <text x="20" y="110" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">Corner Smooth</text>
-  <rect x="150" y="98" width="330" height="16" rx="4" fill="#0F172A" stroke="#1E293B"/>
-  <rect x="150" y="98" width="303" height="16" rx="4" fill="#10B981" opacity="0.55"/>
-  <text x="492" y="110" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">92%</text>
-  <text x="20" y="142" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">Split-μ Grip</text>
-  <rect x="150" y="130" width="330" height="16" rx="4" fill="#0F172A" stroke="#1E293B"/>
-  <rect x="150" y="130" width="257" height="16" rx="4" fill="#10B981" opacity="0.73"/>
-  <text x="492" y="142" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">78%</text>
-  <text x="20" y="174" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">Zero Wind-Up</text>
-  <rect x="150" y="162" width="330" height="16" rx="4" fill="#0F172A" stroke="#1E293B"/>
-  <rect x="150" y="162" width="280" height="16" rx="4" fill="#10B981" opacity="0.91"/>
-  <text x="492" y="174" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">85%</text>
-  <text x="20" y="204" fill="#64748B" font-family="ui-monospace,monospace" font-size="9">V1 LUMPED-PARAMETER BOUNDARY · SEE ASSUMPTIONS &amp; LIMITATIONS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 199" width="480" height="199" role="img" aria-label="Trade-off: Three kinds of differential">
+  <rect x="0.75" y="0.75" width="478.5" height="197.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="18" y="26" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 4 · TRADE-OFF</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Three kinds of differential</text>
+  <rect x="18" y="71" width="142.66666666666666" height="113.70000000000002" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="168.66666666666666" y="71" width="142.66666666666666" height="113.70000000000002" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="319.3333333333333" y="71" width="142.66666666666666" height="113.70000000000002" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">Open</text>
+  <text x="28" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">+</text>
+  <text x="41" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">Turns smoothly</text>
+  <text x="28" y="132.175" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">+</text>
+  <text x="41" y="132.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">Simple</text>
+  <text x="28" y="151.35000000000002" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">−</text>
+  <text x="41" y="151.4" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">Weak on uneven</text>
+  <text x="41" y="165.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">grip</text>
+  <text x="178.66666666666666" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">Limited slip</text>
+  <text x="178.66666666666666" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">+</text>
+  <text x="191.66666666666666" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">Helps on uneven</text>
+  <text x="191.66666666666666" y="127.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">grip</text>
+  <text x="178.66666666666666" y="146.35" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">−</text>
+  <text x="191.66666666666666" y="146.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">Some friction heat</text>
+  <text x="329.3333333333333" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700">Locked</text>
+  <text x="329.3333333333333" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">+</text>
+  <text x="342.3333333333333" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">Uses all the grip</text>
+  <text x="329.3333333333333" y="132.175" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">−</text>
+  <text x="342.3333333333333" y="132.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">Scrubs in tight</text>
+  <text x="342.3333333333333" y="146.4" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">turns</text>
+  <text x="329.3333333333333" y="165.525" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">−</text>
+  <text x="342.3333333333333" y="165.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10.5">Driveline wind-up</text>
 </svg>

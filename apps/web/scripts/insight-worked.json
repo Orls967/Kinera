@@ -1,0 +1,335 @@
+{
+ "ins-work-01-torque-rotational.svg": {
+  "title": "Torque & Rotational Speed",
+  "check": [
+   "3,000 RPM × 2π / 60",
+   "= 314.16 rad/s"
+  ],
+  "myth": "Myth: Higher engine torque always accelerates faster",
+  "fact": "Reality: Wheel torque = T_eng × G; power P = T·ω governs thrust at speed."
+ },
+ "ins-work-02-mechanical-power.svg": {
+  "title": "Mechanical Shaft Power",
+  "check": [
+   "205 N·m @ 4,400 RPM → 94.5 kW",
+   "Peak: 118 kW @ 6,400"
+  ],
+  "myth": "Myth: Shift right at peak torque RPM",
+  "fact": "Reality: Holding gears past peak torque up to peak power yields more wheel force."
+ },
+ "ins-work-03-engine-displacement.svg": {
+  "title": "Engine Displacement",
+  "check": [
+   "(π/4)·(0.086)²·0.086·4",
+   "= 1,998 cc (2.0 L)"
+  ],
+  "myth": "Myth: Bore and stroke scale displacement equally",
+  "fact": "Reality: Bore enters squared (B²); mean piston speed hits 19.5 m/s @ 6800 RPM."
+ },
+ "ins-work-04-compression-ratio.svg": {
+  "title": "Compression Ratio & Otto",
+  "check": [
+   "r_c = 10.5 → η_Otto = 56.1%",
+   "Real BTE ≈ 34%"
+  ],
+  "myth": "Myth: Gasoline engines convert most fuel to motion",
+  "fact": "Reality: ~66% exits as exhaust & coolant heat; knock caps gasoline r_c."
+ },
+ "ins-work-05-four-stroke-cycle.svg": {
+  "title": "Four-Stroke 720° Cycle",
+  "check": [
+   "N_crank = 4,000 RPM",
+   "N_cam = 2,000 RPM (0.5×)"
+  ],
+  "myth": "Myth: Each cylinder fires once every revolution",
+  "fact": "Reality: Full cycle spans 2 crank turns (720°); 1-3-4-2 overlaps every 180°."
+ },
+ "ins-work-06-torque-power-curves.svg": {
+  "title": "ICE Torque & Power Map",
+  "check": [
+   "u_th=100% → +205 N·m",
+   "u_th=0% → −28 N·m"
+  ],
+  "myth": "Myth: Closed throttle gives zero engine torque",
+  "fact": "Reality: Pumping & friction drag create negative engine-braking torque."
+ },
+ "ins-work-07-gear-ratios.svg": {
+  "title": "Gear Ratio Multiplication",
+  "check": [
+   "Gear 1: 3.62 × 3.94 = 14.26:1",
+   "Gear 6: 0.69 × 3.94 = 2.72:1"
+  ],
+  "myth": "Myth: Gearboxes create extra power",
+  "fact": "Reality: Gears multiply torque by G and divide RPM by G; power drops slightly by η."
+ },
+ "ins-work-08-manual-transmission.svg": {
+  "title": "Manual Gearbox & Clutch",
+  "check": [
+   "Neutral: G = 0 → T_out = 0",
+   "Gear 4 ≈ 1.03:1 Direct"
+  ],
+  "myth": "Myth: Clutch stays partially slipping in cruise",
+  "fact": "Reality: Diaphragm clamps locked at η ≈ 0.99; Reverse uses idler to invert rotation."
+ },
+ "ins-work-09-differential-operation.svg": {
+  "title": "Split-μ Differential Proof",
+  "check": [
+   "Open: 250+250 = 500 N·m",
+   "LSD: 915 | Lock: 1600 N·m"
+  ],
+  "myth": "Myth: Open diff sends all torque to the spinning wheel",
+  "fact": "Reality: Open diff keeps torques EQUAL — both collapse to the icy tire cap."
+ },
+ "ins-work-10-drivetrain-efficiency.svg": {
+  "title": "Single-Pass Driveline Loss",
+  "check": [
+   "FWD 91.7% vs RWD 88.5%",
+   "AWD 84.9% @ 100 kW in"
+  ],
+  "myth": "Myth: Every extra shaft only adds negligible loss",
+  "fact": "Reality: Each hypoid/transfer gear mesh compounds efficiency loss into heat."
+ },
+ "ins-work-11-arch-fwd.svg": {
+  "title": "Front-Wheel Drive Dynamics",
+  "check": [
+   "Static 60/40 F:R",
+   "Launch −ΔF_z Unloads Front"
+  ],
+  "myth": "Myth: Front-heavy FWD always has great launch grip",
+  "fact": "Reality: Hard acceleration transfers weight rearward while steering shares front grip."
+ },
+ "ins-work-12-arch-rwd.svg": {
+  "title": "Rear-Wheel Drive Balance",
+  "check": [
+   "Static 52/48 F:R",
+   "Launch +ΔF_z Loads Rear"
+  ],
+  "myth": "Myth: RWD is inferior in every traction metric",
+  "fact": "Reality: Pitch transfer boosts rear tire cap on dry launch & keeps steering pure."
+ },
+ "ins-work-13-arch-awd.svg": {
+  "title": "All-Wheel Drive Traction",
+  "check": [
+   "Snow μ=0.30: 4 Patches",
+   "Out-launches Lighter 2WD"
+  ],
+  "myth": "Myth: AWD shortens braking distance on snow",
+  "fact": "Reality: All cars already have 4-wheel brakes; AWD helps acceleration, not stopping."
+ },
+ "ins-work-14-arch-4wd.svg": {
+  "title": "4WD 2H/4H/4L Crawler",
+  "check": [
+   "4L Total: 3.62×2.48×4.10",
+   "= 36.81:1 Low Ratio"
+  ],
+  "myth": "Myth: Use 4H on dry highways for extra safety",
+  "fact": "Reality: Locked part-time 4WD binds front/rear axles in dry turns (wind-up)."
+ },
+ "ins-work-15-arch-transaxle.svg": {
+  "title": "Transaxle vs Hypoid RWD",
+  "check": [
+   "Helical Parallel η ≈ 96%",
+   "90° Hypoid Sliding η ≈ 95.5%"
+  ],
+  "myth": "Myth: Transaxle is a weaker type of gearbox",
+  "fact": "Reality: Eliminating 90° bevel turns & propshaft reduces both mass and loss."
+ },
+ "ins-work-16-chassis-subframes.svg": {
+  "title": "Unibody vs Ladder & CG",
+  "check": [
+   "EV Unibody h = 0.48 m",
+   "4WD Ladder h = 0.65 m (+35%)"
+  ],
+  "myth": "Myth: Heavier SUVs resist weight transfer better",
+  "fact": "Reality: Higher CG height h increases ΔF_z = m·a·h/L linearly."
+ },
+ "ins-work-17-suspension.svg": {
+  "title": "Springs, Dampers & ARB",
+  "check": [
+   "F_s = k·x (Store)",
+   "F_d = c·ẋ (Dissipate)"
+  ],
+  "myth": "Myth: Shock absorbers support vehicle weight",
+  "fact": "Reality: Springs hold ride height; dampers dissipate oscillation & ARB fights roll."
+ },
+ "ins-work-18-steering.svg": {
+  "title": "Steering & Ackermann",
+  "check": [
+   "15:1 Ratio: 45° sw → 3° tire",
+   "δ_inner > δ_outer Low Speed"
+  ],
+  "myth": "Myth: Both front tires always steer the exact same angle",
+  "fact": "Reality: Inner wheel tracks a tighter circle, requiring larger Ackermann steer."
+ },
+ "ins-work-19-braking-arch.svg": {
+  "title": "Dual-Diagonal Brake Split",
+  "check": [
+   "Circuit 1: FL + RR",
+   "Circuit 2: FR + RL (50%)"
+  ],
+  "myth": "Myth: Losing brake fluid disables all four brakes",
+  "fact": "Reality: Tandem master cylinder preserves 50% balanced diagonal stopping power."
+ },
+ "ins-work-20-longitudinal.svg": {
+  "title": "Longitudinal Force Balance",
+  "check": [
+   "F_net = 4200−450−150 = 3600 N",
+   "a_x = 3600/1380 = 2.61 m/s²"
+  ],
+  "myth": "Myth: Top speed is limited by redline alone",
+  "fact": "Reality: Usually limited where F_tractive equals F_drag(v²) + F_roll."
+ },
+ "ins-work-21-aero-drag.svg": {
+  "title": "Quadratic Aero Drag Proof",
+  "check": [
+   "60 → 120 km/h (2× Speed)",
+   "4× Drag Force · 8× Drag Power"
+  ],
+  "myth": "Myth: Cruising 20% faster only uses 20% more energy",
+  "fact": "Reality: Aerodynamic power scales as v³, dominating highway Wh/km."
+ },
+ "ins-work-22-rolling-grade.svg": {
+  "title": "Rolling vs 15% Hill Grade",
+  "check": [
+   "F_roll ≈ 155 N (Flat)",
+   "15% Grade ≈ 2,180 N (14×!)"
+  ],
+  "myth": "Myth: Rolling resistance is the main hill climb load",
+  "fact": "Reality: Gravity m·g·sin(θ) dwarfs C_rr on steep slopes."
+ },
+ "ins-work-23-tire-friction.svg": {
+  "title": "Surface μ Grip Collapse",
+  "check": [
+   "Dry 0.90: F_max = 3,170 N",
+   "Ice 0.15: F_max = 528 N (−83%)"
+  ],
+  "myth": "Myth: More engine power helps on sheer ice",
+  "fact": "Reality: Excess wheel torque beyond μ·F_z simply causes wheelspin."
+ },
+ "ins-work-24-weight-transfer.svg": {
+  "title": "Braking Pitch Load Shift",
+  "check": [
+   "0.8g Stop: ΔF_z = 2,210 N",
+   "Front Load Jumps to ~76%"
+  ],
+  "myth": "Myth: Total vertical load changes on flat braking",
+  "fact": "Reality: ΣF_z stays equal to m·g; weight shifts from rear axle onto front."
+ },
+ "ins-work-25-lateral-bicycle.svg": {
+  "title": "2-DOF Slip Angle Check",
+  "check": [
+   "v=20 m/s, δ=0.025 rad",
+   "|α_f|,|α_r| < 6° (Valid)"
+  ],
+  "myth": "Myth: Tires generate lateral force with zero slip angle",
+  "fact": "Reality: Elastic tread deformation requires finite slip angle α = F_y / C_α."
+ },
+ "ins-work-26-yaw-response.svg": {
+  "title": "Step-Steer Transient",
+  "check": [
+   "v=15 m/s: Fast Damped r(t)",
+   "v=35 m/s: Slower Settling"
+  ],
+  "myth": "Myth: Vehicle yaw responds instantaneously to steering",
+  "fact": "Reality: Yaw inertia I_z & tire stiffness govern transient settling dynamics."
+ },
+ "ins-work-27-understeer-oversteer.svg": {
+  "title": "CG Shift K_us Flip",
+  "check": [
+   "a=1.08 m → K_us > 0 (US)",
+   "a=1.65 m → K_us < 0 (OS)"
+  ],
+  "myth": "Myth: Oversteer is strictly caused by RWD power",
+  "fact": "Reality: Steady-state K_us depends on CG location (a,b) & stiffnesses C_αf, C_αr."
+ },
+ "ins-work-28-braking-dynamics.svg": {
+  "title": "Quadratic Stopping Proof",
+  "check": [
+   "50 km/h → 11.4 m",
+   "100 km/h → 45.7 m (4×!)"
+  ],
+  "myth": "Myth: Locking all tires stops faster than ABS",
+  "fact": "Reality: ABS holds ~0.95μ peak rubber grip & preserves steering vs 0.80μ slide."
+ },
+ "ins-work-29-combined-tire-forces.svg": {
+  "title": "Friction Circle Budget",
+  "check": [
+   "80% Braking F_x Used",
+   "Only √(1−0.8²)=60% F_y Left"
+  ],
+  "myth": "Myth: You can brake 100% and steer 100% simultaneously",
+  "fact": "Reality: Longitudinal and lateral forces share one finite μ·F_z budget."
+ },
+ "ins-work-30-ev-battery-arch.svg": {
+  "title": "400V Pack Voltage Sag",
+  "check": [
+   "I = 410 A, R_int = 0.065 Ω",
+   "ΔV = −26.6 V · Heat = 10.9 kW"
+  ],
+  "myth": "Myth: EV pack voltage stays fixed at 400 V under WOT",
+  "fact": "Reality: Internal resistance causes Thevenin sag & I²R Joule heating."
+ },
+ "ins-work-31-ev-bms.svg": {
+  "title": "BMS SOC Guardrails",
+  "check": [
+   "SOC ≤ 2%: 0 W Propulsion",
+   "SOC > 95%: Regen Taper"
+  ],
+  "myth": "Myth: Full 100% battery allows maximum regen braking",
+  "fact": "Reality: BMS tapers regen near 100% SOC to prevent cell overvoltage."
+ },
+ "ins-work-32-ev-inverter.svg": {
+  "title": "SiC Inverter 96% Loss",
+  "check": [
+   "156.25 kW DC → 150 kW AC",
+   "6.25 kW to Liquid Cold Plate"
+  ],
+  "myth": "Myth: Battery DC connects directly to an AC traction motor",
+  "fact": "Reality: 6-switch PWM bridge synthesizes variable-frequency 3-phase AC."
+ },
+ "ins-work-33-ev-pmsm.svg": {
+  "title": "PMSM Base Speed Knee",
+  "check": [
+   "ω_base = 150,000 / 310",
+   "= 483.87 rad/s (4,621 RPM)"
+  ],
+  "myth": "Myth: EV motors keep peak torque all the way to top speed",
+  "fact": "Reality: Above ω_base, back-EMF forces hyperbolic constant-power field weakening."
+ },
+ "ins-work-34-ev-induction-motor.svg": {
+  "title": "ACIM Zero Coast Drag",
+  "check": [
+   "Inverter OFF → 0 Flux",
+   "0 W Spin Drag on Highway"
+  ],
+  "myth": "Myth: Permanent-magnet motors are always more efficient",
+  "fact": "Reality: Induction motors decouple electrically for zero back-EMF coast loss."
+ },
+ "ins-work-35-ev-reduction-gearbox.svg": {
+  "title": "Single-Speed 8.65:1",
+  "check": [
+   "14,000 RPM ÷ 8.65 = 1,618 RPM",
+   "→ 192 km/h Without Shifting"
+  ],
+  "myth": "Myth: EVs have no gearbox at all",
+  "fact": "Reality: EVs use a compact 2-stage ~8.65:1 helical reducer + coaxial diff."
+ },
+ "ins-work-36-ev-regen-braking.svg": {
+  "title": "Regen Kinetic Recovery",
+  "check": [
+   "1680 kg @ 100 km/h = 648 kJ",
+   "~70% Returned to Pack"
+  ],
+  "myth": "Myth: Regen eliminates the need for friction disc brakes",
+  "fact": "Reality: Panic stops & full SOC still require hydraulic blended disc brakes."
+ },
+ "ins-work-37-ev-energy-efficiency.svg": {
+  "title": "Cruise Energy Intensity",
+  "check": [
+   "EV: ~165 Wh/km",
+   "ICE: ~540 Wh/km Thermal (3.2×)"
+  ],
+  "myth": "Myth: Dual-motor AWD always wastes power like mechanical AWD",
+  "fact": "Reality: Software torque allocation eliminates mechanical center-diff & propshaft drag."
+ }
+}

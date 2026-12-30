@@ -48,21 +48,21 @@
       "id": "BM-07",
       "domain": "diff",
       "formula": "Open split-mu 0.15/0.90",
-      "expectedSI": 331.0,
+      "expectedSI": 330.8,
       "unit": "N·m"
     },
     {
       "id": "BM-08",
       "domain": "diff",
-      "formula": "LSD TBR=2.5 split-mu",
-      "expectedSI": 579.2,
+      "formula": "LSD TBR=2.5, preload 40 N·m, split-mu",
+      "expectedSI": 618.8,
       "unit": "N·m"
     },
     {
       "id": "BM-09",
       "domain": "diff",
       "formula": "Locked split-mu",
-      "expectedSI": 1158.0,
+      "expectedSI": 1157.6,
       "unit": "N·m"
     },
     {

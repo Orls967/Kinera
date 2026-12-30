@@ -1,21 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Print Light: Longitudinal Free-Body Diagram on Grade θ (Print Edition)">
-  <defs><pattern id="pg" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.8"/></pattern></defs>
-  <rect width="720" height="400" rx="8" fill="#FFFFFF"/>
-  <rect width="720" height="400" rx="8" fill="url(#pg)"/>
-  <rect x="1" y="1" width="718" height="398" rx="7" fill="none" stroke="#0F172A" stroke-width="2"/>
-  <rect x="0" y="0" width="720" height="6" fill="#0369A1"/>
-  <rect x="24" y="22" width="136" height="24" rx="4" fill="#0369A1"/>
-  <text x="92" y="38" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="11" font-weight="700">PHYSICS FBD · #18</text>
-  <text x="696" y="38" text-anchor="end" fill="#334155" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">WCAG AAA PRINT / BRIGHT PROJECTOR</text>
-  <text x="24" y="76" fill="#0F172A" font-family="system-ui,sans-serif" font-size="20" font-weight="700">Longitudinal Free-Body Diagram on Grade θ (Print Edition)</text>
-  <rect x="24" y="96" width="672" height="196" rx="8" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5"/>
-  <line x1="64" y1="260" x2="656" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <line x1="64" y1="120" x2="64" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <path d="M 76 244 Q 240 128 380 156 T 640 144" fill="none" stroke="#0369A1" stroke-width="3.2"/>
-  <path d="M 76 250 L 360 190 L 640 126" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5"/>
-  <circle cx="320" cy="154" r="6" fill="#0369A1"/>
-  <rect x="24" y="308" width="672" height="50" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="1.2"/>
-  <text x="38" y="328" fill="#0369A1" font-family="ui-monospace,monospace" font-size="10" font-weight="700">GOVERNING STRICT SI EQUATION / SPEC</text>
-  <text x="38" y="348" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">m·a_x = F_tractive − F_aero − F_roll − mg·sinθ</text>
-  <text x="24" y="384" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY · LOW-INK PRINT EDITION · ISO 8855 / STRICT SI</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 428" width="720" height="428" role="img" aria-label="Print sheet: Forces on a car driving up a grade">
+  <rect x="1" y="1" width="718" height="426" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">LONGITUDINAL FORCES</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Forces on a car driving up a grade</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <g transform="rotate(8 360 268)"><line x1="110" y1="280" x2="620" y2="280" stroke="#0F172A" stroke-width="1.5"/><g transform="translate(210 280) scale(1)" fill="none" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"><path d="M 0 -18 L 4 -52 L 74 -62 L 112 -98 L 214 -98 L 262 -62 L 296 -54 L 300 -18 Z"/><circle cx="62" cy="-20" r="20" fill="#fff"/><circle cx="238" cy="-20" r="20" fill="#fff"/></g><line x1="272" y1="296" x2="206.0" y2="296.0" stroke="#1D4ED8" stroke-width="2.5"/><polygon points="200,296 210.0,300.5 210.0,291.5" fill="#1D4ED8"/><text x="192" y="301" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" text-anchor="end">F_trac</text><line x1="212" y1="214" x2="294.0" y2="214.0" stroke="#B91C1C" stroke-width="2.5"/><polygon points="300,214 290.0,209.5 290.0,218.5" fill="#B91C1C"/><line x1="448" y1="296" x2="514.0" y2="296.0" stroke="#B45309" stroke-width="2.5"/><polygon points="520,296 510.0,291.5 510.0,300.5" fill="#B45309"/><text x="528" y="300" fill="#B45309" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">F_roll</text><text x="150" y="220" fill="#B91C1C" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">F_drag</text></g>
+  <line x1="362" y1="200" x2="362.0" y2="324.0" stroke="#0F172A" stroke-width="2.5"/><polygon points="362,330 366.5,320.0 357.5,320.0" fill="#0F172A"/><text x="372" y="330" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">m·g</text>
+  <line x1="500" y1="304" x2="617" y2="304" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="540" y="301" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">θ</text>
+  <text x="600" y="110" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="end">The car drives to the left, uphill</text>
+  <rect x="24" y="362" width="672" height="30" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="379" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">m·a_x = F_trac − F_drag − F_roll − m·g·sin θ</text>
+  <text x="24" y="416" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
 </svg>

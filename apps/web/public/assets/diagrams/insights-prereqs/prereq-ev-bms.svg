@@ -1,12 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" width="480" height="160" role="img" aria-label="Prerequisites: Battery Management System (BMS)">
-  <rect width="480" height="160" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
-  <rect x="0" y="0" width="480" height="4" fill="#06B6D4"/>
-  <text x="16" y="23" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="8.8" font-weight="700">PREREQUISITES → OBJECTIVES // #31/37</text>
-  <text x="16" y="44" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Battery Management System (BMS)</text>
-  <rect x="16" y="54" width="448" height="28" rx="5" fill="#131D2E" stroke="#334155"/>
-  <text x="26" y="72" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9">PREREQ: <tspan fill="#F59E0B" font-weight="700">Battery Architecture</tspan></text>
-  <rect x="16" y="90" width="448" height="52" rx="6" fill="#0F172A" stroke="#06B6D4" stroke-opacity="0.6"/>
-  <text x="26" y="102" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="8.2" font-weight="700">LEARNING OBJECTIVES</text>
-  <text x="26" y="114" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="9.8">Explain why regenerative braking tapers smoothly above</text>
-  <text x="26" y="128" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="9.8">95% SOC. • Verify safe power cutoff at SOC &lt;= 2%…</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 254" width="480" height="254" role="img" aria-label="Learning path: Battery Management System (BMS)">
+  <rect x="0.75" y="0.75" width="478.5" height="252.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#34D399"/>
+  <text x="18" y="26" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">LEARNING PATH · TOPIC 31 OF 37</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Battery Management System (BMS)</text>
+  <rect x="18" y="71" width="444" height="50" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="87" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">KNOW THIS FIRST</text>
+  <text x="30" y="105" fill="#64748B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">←</text>
+  <text x="47" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">EV Battery Pack &amp; Energy Capacity</text>
+  <rect x="18" y="131" width="444" height="107.25" rx="6" fill="#0F172A" stroke="#34D399"/>
+  <text x="30" y="147" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">AFTER THIS TOPIC YOU CAN</text>
+  <text x="30" y="165" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">✓</text>
+  <text x="47" y="165" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Explain why regenerative braking tapers smoothly above 95%</text>
+  <text x="47" y="182.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">SOC.</text>
+  <text x="30" y="204.5" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">✓</text>
+  <text x="47" y="204.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Verify safe power cutoff at SOC ≤ 2% without simulation</text>
+  <text x="47" y="222.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">crashes.</text>
 </svg>

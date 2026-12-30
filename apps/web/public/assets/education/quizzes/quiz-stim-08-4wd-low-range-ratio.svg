@@ -3,7 +3,7 @@
   <rect x="0" y="0" width="480" height="38" rx="10" fill="#121720"/>
   <line x1="0" y1="38" x2="480" y2="38" stroke="#262F3D"/>
   <rect x="14" y="9" width="4" height="20" rx="2" fill="#F59E0B"/>
-  <text x="26" y="23" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="700">STIMULUS 08 · 4WD CRAWL RATIO &amp; WIND-UP</text>
+  <text x="26" y="23" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="700">PROBLEM 8 · 4WD CRAWL RATIO &amp; WIND-UP</text>
   <rect x="20" y="56" width="440" height="58" rx="8" fill="#131B26" stroke="#262F3D"/>
   <text x="240" y="90" text-anchor="middle" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="700">Gear 1 = 3.62 · Transfer Case 4L = 2.48 · Final Drive = 4.10</text>
   <rect x="20" y="128" width="440" height="52" rx="8" fill="#F59E0B" fill-opacity="0.10" stroke="#F59E0B" stroke-opacity="0.5"/>

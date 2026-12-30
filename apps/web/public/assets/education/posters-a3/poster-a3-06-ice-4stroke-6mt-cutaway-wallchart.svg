@@ -27,7 +27,7 @@
   <rect x="44" y="930" width="1035" height="142" rx="14" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
   <circle cx="96" cy="1001" r="24" fill="#F59E0B" fill-opacity="0.22" stroke="#F59E0B" stroke-width="2"/>
   <text x="96" y="1009" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="22" font-weight="700">05</text>
-  <text x="148" y="988" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">6MT Gear Ratios: 3.62 / 2.13 / 1.48 / 1.12 / 0.90 / 0.72 +</text>
+  <text x="148" y="988" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">6MT Gear Ratios: 3.62 / 2.04 / 1.38 / 1.03 / 0.82 / 0.69 +</text>
   <text x="148" y="1020" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Final Drive 3.94:1 (4.10 on 4WD)</text>
   <rect x="44" y="1100" width="1035" height="142" rx="14" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
   <circle cx="96" cy="1171" r="24" fill="#F59E0B" fill-opacity="0.22" stroke="#F59E0B" stroke-width="2"/>

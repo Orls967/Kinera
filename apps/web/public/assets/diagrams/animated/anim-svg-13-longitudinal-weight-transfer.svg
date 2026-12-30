@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img" aria-label="LONGITUDINAL WEIGHT TRANSFER (SQUAT / DIVE)">
-  <style>@keyframes pitch{0%,100%{transform:rotate(-5deg)} 50%{transform:rotate(5deg)}} .car{transform-origin:280px 150px;animation:pitch 3.2s ease-in-out infinite}</style>
+  <style>@keyframes pitch{0%,100%{transform:rotate(-5deg)} 50%{transform:rotate(5deg)}} .car{transform-origin:280px 150px;animation:pitch 3.2s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
   <rect width="560" height="280" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
   <rect x="0" y="0" width="560" height="4" fill="#06B6D4"/>
-  <text x="18" y="28" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">PURE-CSS ANIMATED // LONGITUDINAL WEIGHT TRANSFER (SQUAT / DIVE)</text>
-  <text x="542" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ZERO-JS · CSP SAFE</text>
+  <text x="18" y="28" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">LONGITUDINAL WEIGHT TRANSFER (SQUAT / DIVE)</text>
+  <text x="542" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5"></text>
   <line x1="50" y1="205" x2="510" y2="205" stroke="#475569" stroke-width="2"/>
   <g class="car"><rect x="130" y="114" width="300" height="58" rx="14" fill="#1E293B" stroke="#06B6D4" stroke-width="2"/>
   <circle cx="195" cy="182" r="22" fill="#0F172A" stroke="#CBD5E1" stroke-width="3"/>

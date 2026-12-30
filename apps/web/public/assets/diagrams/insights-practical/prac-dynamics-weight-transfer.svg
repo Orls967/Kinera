@@ -1,15 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" width="480" height="180" role="img" aria-label="Practical Application: Longitudinal &amp; Lateral Weight Transfer">
-  <rect width="480" height="180" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
-  <rect x="0" y="0" width="480" height="4" fill="#10B981"/>
-  <rect x="16" y="14" width="166" height="18" rx="4" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-width="0.9"/>
-  <text x="24" y="26.5" fill="#10B981" font-family="ui-monospace,monospace" font-size="8.8" font-weight="700">PRACTICAL DESIGN · #24/37</text>
-  <text x="464" y="26.5" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="8.5">insight.dynamics.weight-transfer</text>
-  <text x="16" y="52" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700">Longitudinal &amp; Lateral Weight Transfer</text>
-  <rect x="14" y="61" width="452" height="66" rx="6" fill="#0F172A" stroke="#1E293B"/>
-  <text x="20" y="78" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.5">Low-slung EV skateboard packs reduce lateral and</text>
-  <text x="20" y="93" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.5">longitudinal weight transfer, improving braking</text>
-  <text x="20" y="108" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.5">stability and cornering margins.</text>
-  <line x1="16" y1="134" x2="464" y2="134" stroke="#1E293B"/>
-  <text x="20" y="148" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="9.5">Feeds instantaneous wheel normal loads `F_z[0..3]`</text>
-  <text x="20" y="161" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="9.5">directly into differential torque caps, braking lock…</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 268" width="480" height="268" role="img" aria-label="In practice: Longitudinal &amp; Lateral Weight Transfer">
+  <rect x="0.75" y="0.75" width="478.5" height="266.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#22D3EE"/>
+  <text x="18" y="26" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">IN PRACTICE · TOPIC 24 OF 37</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Longitudinal &amp; Lateral Weight Transfer</text>
+  <rect x="18" y="71" width="444" height="85.5" rx="6" fill="#0F172A" stroke="#22D3EE"/>
+  <text x="30" y="87" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">WHERE IT IS USED</text>
+  <text x="30" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Low-slung EV skateboard packs reduce lateral and</text>
+  <text x="30" y="122.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">longitudinal weight transfer, improving braking stability and</text>
+  <text x="30" y="140.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">cornering margins.</text>
+  <rect x="18" y="166.5" width="444" height="85.5" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="182.5" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">WHAT IT CONNECTS TO</text>
+  <text x="30" y="200.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Feeds instantaneous wheel normal loads F_z[0..3] directly</text>
+  <text x="30" y="218.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">into differential torque caps, braking lock limits, and</text>
+  <text x="30" y="236" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">friction circles.</text>
 </svg>

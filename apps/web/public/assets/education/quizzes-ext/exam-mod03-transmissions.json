@@ -1,159 +1,170 @@
 {
-  "examId": "exam.mod03-transmissions",
-  "title": "Mastery Exam \u2014 Mod 03 \u2014 Transmission and Gear Systems",
-  "passThresholdPct": 80,
-  "questionCount": 10,
-  "stimulusAsset": "assets/education/quizzes-ext/exam-stim-mod03-transmissions.svg",
-  "questions": [
-    {
-      "id": "Q-03-01",
-      "module": "mod03-transmissions",
-      "topic": "Strict SI unit consistency",
-      "prompt": "[Mod 03] Which unit triplet is used natively inside KINERA's Rust/WASM physics kernel?",
-      "options": [
-        "m/s, W, rad/s",
-        "km/h, hp, RPM",
-        "mph, kW, deg/s",
-        "ft/s, lb-ft, RPM"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.powertrain.wheel-torque",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.powertrain.wheel-torque) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-03-02",
-      "module": "mod03-transmissions",
-      "topic": "Coordinate sign convention",
-      "prompt": "[Mod 03] Under ISO 8855, positive +X, +Y, and +Z point respectively:",
-      "options": [
-        "Forward, Left, Up",
-        "Forward, Right, Down",
-        "Left, Up, Forward",
-        "Rearward, Left, Up"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.powertrain.wheel-torque",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.powertrain.wheel-torque) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-03-03",
-      "module": "mod03-transmissions",
-      "topic": "Torque-speed power invariance",
-      "prompt": "[Mod 03] Through an ideal lossless 4.0:1 gear reduction, wheel shaft power compared to input power is:",
-      "options": [
-        "Identical (P_out = P_in)",
-        "Quadrupled (4\u00d7 P_in)",
-        "Quartered (0.25\u00d7 P_in)",
-        "Zero at steady speed"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.powertrain.wheel-torque",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.powertrain.wheel-torque) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-03-04",
-      "module": "mod03-transmissions",
-      "topic": "Numerical quantitative check",
-      "prompt": "[Mod 03] At 3,000 RPM and 200 N\u00b7m torque, instantaneous shaft power equals approximately:",
-      "options": [
-        "62.83 kW",
-        "31.42 kW",
-        "125.66 kW",
-        "600.0 kW"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.powertrain.wheel-torque",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.powertrain.wheel-torque) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-03-05",
-      "module": "mod03-transmissions",
-      "topic": "Drivetrain topology physics",
-      "prompt": "[Mod 03] On split-\u03bc ice (0.15) vs dry asphalt (0.90), an open differential limits total axle torque to:",
-      "options": [
-        "2\u00d7 the slippery wheel's torque limit",
-        "Sum of both wheels' maximum grip",
-        "100% sent to the dry wheel",
-        "Zero regardless of tire friction"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.powertrain.wheel-torque",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.powertrain.wheel-torque) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-03-06",
-      "module": "mod03-transmissions",
-      "topic": "EV operating envelope",
-      "prompt": "[Mod 03] Above base speed \u03c9_base = P_max / T_max, a PMSM traction motor transitions into:",
-      "options": [
-        "Constant-power field weakening (T \u221d 1/\u03c9)",
-        "Constant-torque rise",
-        "Mechanical gear shifting",
-        "Zero back-EMF coasting"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.powertrain.wheel-torque",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.powertrain.wheel-torque) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-03-07",
-      "module": "mod03-transmissions",
-      "topic": "Weight transfer consequence",
-      "prompt": "[Mod 03] Under hard forward acceleration (+a_x), dynamic vertical normal load shifts:",
-      "options": [
-        "Rearward (+\u0394Fz rear, \u2212\u0394Fz front)",
-        "Forward (+\u0394Fz front, \u2212\u0394Fz rear)",
-        "Equally to all four tires",
-        "Only laterally to the left side"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.powertrain.wheel-torque",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.powertrain.wheel-torque) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-03-08",
-      "module": "mod03-transmissions",
-      "topic": "2-DOF lateral stability",
-      "prompt": "[Mod 03] A vehicle with positive understeer gradient K_us > 0 exhibits:",
-      "options": [
-        "Inherently stable steering requiring more \u03b4 as speed rises",
-        "Divergent spin above critical speed",
-        "Zero tire slip angles at all speeds",
-        "Negative yaw rate during left turns"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.powertrain.wheel-torque",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.powertrain.wheel-torque) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-03-09",
-      "module": "mod03-transmissions",
-      "topic": "Friction circle trade-off",
-      "prompt": "[Mod 03] If a tire uses 80% of its \u03bc\u00b7Fz grip budget for cornering (Fy), maximum remaining longitudinal grip (Fx) is:",
-      "options": [
-        "60% of \u03bc\u00b7Fz",
-        "20% of \u03bc\u00b7Fz",
-        "80% of \u03bc\u00b7Fz",
-        "40% of \u03bc\u00b7Fz"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.powertrain.wheel-torque",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.powertrain.wheel-torque) and Rust/WASM validation suite."
-    },
-    {
-      "id": "Q-03-10",
-      "module": "mod03-transmissions",
-      "topic": "Braking stability & ABS",
-      "prompt": "[Mod 03] Why is front brake bias set higher than rear static weight proportion during hard stops?",
-      "options": [
-        "Pitch transfer loads front & unloads rear, preventing rear lockup spin",
-        "Rear rotors cannot generate friction",
-        "ABS only operates on front wheels",
-        "Air resistance pushes the rear down"
-      ],
-      "correctIndex": 0,
-      "equationRef": "eq.powertrain.wheel-torque",
-      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.powertrain.wheel-torque) and Rust/WASM validation suite."
-    }
-  ]
+ "examId": "exam.mod03-transmissions",
+ "moduleId": "library.module.transmission-systems",
+ "title": "Module 3 exam: Transmission and Gear Systems",
+ "passThresholdPct": 80,
+ "questionCount": 10,
+ "stimulusAsset": "assets/education/quizzes-ext/exam-stim-mod03-transmissions.svg",
+ "questions": [
+  {
+   "id": "Q-03-01",
+   "module": "mod03-transmissions",
+   "topic": "Reading a chart",
+   "prompt": "The lines show road speed against engine speed in 1st and 4th gear. Which line is 1st gear?",
+   "usesStimulus": true,
+   "options": [
+    "B, the upper line",
+    "Both, because the final drive is shared",
+    "Neither, the lines show wheel torque",
+    "A, the lower line"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.powertrain.wheel-rpm",
+   "explanation": "The larger ratio of 1st gear gives less road speed at the same engine speed."
+  },
+  {
+   "id": "Q-03-02",
+   "module": "mod03-transmissions",
+   "topic": "Total ratio",
+   "prompt": "First gear is 3.62 and the final drive is 3.94. What is the total ratio?",
+   "usesStimulus": false,
+   "options": [
+    "14.26",
+    "7.56",
+    "0.92",
+    "1.09"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.powertrain.wheel-rpm",
+   "explanation": "The ratios multiply: 3.62 × 3.94 = 14.26."
+  },
+  {
+   "id": "Q-03-03",
+   "module": "mod03-transmissions",
+   "topic": "Wheel speed",
+   "prompt": "The engine turns at 3,000 RPM in 3rd gear (1.38) with a 3.94 final drive. How fast do the wheels turn?",
+   "usesStimulus": false,
+   "options": [
+    "761 RPM",
+    "1,050 RPM",
+    "552 RPM",
+    "2,174 RPM"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.powertrain.wheel-rpm",
+   "explanation": "3,000 / (1.38 × 3.94) = 552 RPM."
+  },
+  {
+   "id": "Q-03-04",
+   "module": "mod03-transmissions",
+   "topic": "Gear torque",
+   "prompt": "A gear stage has a ratio of 3.5 and an efficiency of 0.96. What is the output torque for 200 N·m at the input?",
+   "usesStimulus": false,
+   "options": [
+    "55 N·m",
+    "672 N·m",
+    "700 N·m",
+    "729 N·m"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.powertrain.gearbox-torque",
+   "explanation": "200 × 3.5 × 0.96 = 672 N·m."
+  },
+  {
+   "id": "Q-03-05",
+   "module": "mod03-transmissions",
+   "topic": "Overdrive",
+   "prompt": "Sixth gear has a ratio of 0.69. What does a ratio below 1 mean?",
+   "usesStimulus": false,
+   "options": [
+    "The car can only go backward",
+    "The gear cannot carry torque",
+    "The output shaft turns faster than the engine",
+    "The output torque is higher than the input torque"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.powertrain.wheel-rpm",
+   "explanation": "Below 1:1 the output gains speed and loses torque. This lowers engine speed on the highway."
+  },
+  {
+   "id": "Q-03-06",
+   "module": "mod03-transmissions",
+   "topic": "Synchronizer",
+   "prompt": "What does a synchronizer do during a shift?",
+   "usesStimulus": false,
+   "options": [
+    "It disengages the final drive",
+    "It matches the speed of the gear to the shaft before they lock",
+    "It raises the engine torque",
+    "It cools the gear oil"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.powertrain.angular-velocity",
+   "explanation": "Its friction cone brings both parts to the same speed so the teeth can engage."
+  },
+  {
+   "id": "Q-03-07",
+   "module": "mod03-transmissions",
+   "topic": "Clutch",
+   "prompt": "What happens to the engine torque when the clutch pedal is pressed fully?",
+   "usesStimulus": false,
+   "options": [
+    "It no longer reaches the gearbox",
+    "It doubles at the gearbox",
+    "It reverses direction",
+    "It goes to the front wheels only"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.powertrain.gearbox-torque",
+   "explanation": "The clutch disc is released, so the flywheel and the input shaft are separated."
+  },
+  {
+   "id": "Q-03-08",
+   "module": "mod03-transmissions",
+   "topic": "Electric reducer",
+   "prompt": "Why does an electric car in KINERA need only one gear?",
+   "usesStimulus": false,
+   "options": [
+    "The inverter works as a gearbox",
+    "The tires slip at low speed",
+    "The battery changes the ratio",
+    "The motor has high torque from standstill and a very wide speed range"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.ev.motor-envelope",
+   "explanation": "The motor turns up to 14,000 RPM, which covers 0 to about 192 km/h with a fixed 8.65:1 ratio."
+  },
+  {
+   "id": "Q-03-09",
+   "module": "mod03-transmissions",
+   "topic": "Neutral",
+   "prompt": "What is the gearbox output torque in neutral at 5,000 RPM?",
+   "usesStimulus": false,
+   "options": [
+    "The engine torque",
+    "The engine torque times the final drive",
+    "0 N·m",
+    "It depends on road speed"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.powertrain.gearbox-torque",
+   "explanation": "No gear is locked to the shaft, so no torque is passed on."
+  },
+  {
+   "id": "Q-03-10",
+   "module": "mod03-transmissions",
+   "topic": "Gear loss",
+   "prompt": "A gear stage with 95% efficiency carries 100 kW. How much becomes heat?",
+   "usesStimulus": false,
+   "options": [
+    "5 kW",
+    "0.5 kW",
+    "95 kW",
+    "9.5 kW"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.powertrain.gearbox-torque",
+   "explanation": "The loss is (1 − 0.95) × 100 kW = 5 kW."
+  }
+ ]
 }

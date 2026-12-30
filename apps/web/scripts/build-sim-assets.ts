@@ -426,6 +426,88 @@ csv(
   csv('friction-circle-combined-budget', 'mu,grip_cap_N,lateral_usage_pct,Fy_N,remaining_Fx_max_N,remaining_long_pct', rows);
 }
 {
+  // Road speed for each gear at a few motor or engine speeds.
+  const rows: (string | number)[][] = [];
+  const add = (name: string, gear: number, fd: number, r: number, rpms: number[]) => {
+    for (const rpm of rpms) {
+      const v = ((rpm * 2 * Math.PI) / 60 / (gear * fd)) * r;
+      rows.push([name, f(gear, 3), f(fd, 2), f(gear * fd, 3), rpm, f(v, 2), f(v * 3.6)]);
+    }
+  };
+  const ICE_RPM = [1000, 2000, 3000, 4400, 6400, 6800];
+  GEARS.forEach((g, i) => add(`ICE-6MT-G${i + 1}`, g, 3.94, CONFIG_BY_ID[RWD].specification.tireEffectiveRadiusM, ICE_RPM));
+  add('ICE-4WD-4L-G1', 3.62 * 2.48, 4.1, CONFIG_BY_ID['vehicle.config.ice-4wd'].specification.tireEffectiveRadiusM, ICE_RPM);
+  add('EV-SINGLE-1SPD', 8.65, 1, CONFIG_BY_ID[EV].specification.tireEffectiveRadiusM, [1000, 3000, 4621, 8000, 11000, 14000]);
+  csv('gear-ratios-6mt-vs-ev-speed-table', 'drivetrain,gear_ratio,final_drive,total_ratio,rpm,speed_m_s,speed_km_h', rows);
+
+  // Drag and rolling resistance of the matched baseline car.
+  csv(
+    'aerodynamic-rolling-resist-table',
+    'speed_km_h,speed_m_s,f_aero_N,f_roll_N,f_total_N,parasitic_power_kW',
+    Array.from({ length: 22 }, (_, i) => {
+      const v = ((i + 1) * 10) / 3.6;
+      const aero = 0.5 * 1.225 * 0.29 * 2.25 * v * v;
+      const roll = 0.011 * BASE_KG * D;
+      return [(i + 1) * 10, f(v, 2), f(aero), f(roll), f(aero + roll), f(((aero + roll) * v) / 1000, 2)];
+    }),
+  );
+
+  // The engine holds 95% of the grip with ABS and 80% with locked wheels.
+  const ROADS: [string, string, number, number, string][] = [
+    ['dry-asphalt', 'Dry Asphalt', 0.9, 0.011, 'Clean pavement'],
+    ['wet-asphalt', 'Wet Asphalt', 0.55, 0.013, 'Water film, risk of hydroplaning at high speed'],
+    ['gravel', 'Loose Gravel', 0.45, 0.028, 'High rolling resistance'],
+    ['packed-snow', 'Packed Snow', 0.3, 0.024, 'Winter launch'],
+    ['ice', 'Glare Ice', 0.15, 0.012, 'Very low grip'],
+  ];
+  csv('road-surfaces-friction-params', 'surface_id,label,mu_peak,mu_locked,c_rr_typical,notes', ROADS.map(([id, label, mu, crr, n]) => [id, label, mu, f(mu * 0.8, 2), crr, n.replace(',', ' and')]));
+  csv(
+    'braking-distance-abs-comparison',
+    'v0_km_h,surface,mu_abs,mu_locked,stop_dist_abs_m,stop_dist_locked_m,abs_saved_m',
+    [50, 80, 100, 130].flatMap((kmh) =>
+      ROADS.map(([id, , mu]) => {
+        const e = (kmh / 3.6) ** 2 / (2 * D);
+        return [kmh, id, f(mu * 0.95, 4), f(mu * 0.8, 3), f(e / (mu * 0.95), 2), f(e / (mu * 0.8), 2), f(e / (mu * 0.8) - e / (mu * 0.95), 2)];
+      }),
+    ),
+  );
+
+  // Split-mu launch: each wheel carries 3,500 N on a 0.315 m tire.
+  csv(
+    'differential-split-mu-torque-table',
+    'diff_mode,mu_left,mu_right,input_axle_torque_Nm,left_wheel_Nm,right_wheel_Nm,total_delivered_Nm,total_tractive_N',
+    (['open', 'lsd_2_5', 'locked'] as const).flatMap((mode) =>
+      [200, 400, 800, 1200, 1800].map((axle) => {
+        const [low, high] = [0.15 * 3500 * 0.315, 0.9 * 3500 * 0.315];
+        const l = Math.min(axle / 2, low);
+        const rest = axle - l;
+        const r = Math.min(high, rest, mode === 'open' ? l : mode === 'locked' ? rest : 2.5 * l + 40);
+        return [mode, 0.15, 0.9, axle, f(l), f(r), f(l + r), f((l + r) / 0.315)];
+      }),
+    ),
+  );
+
+  // Battery and front motor exactly as the engine models them.
+  csv(
+    'ev-battery-400v-ocv-soc-curve',
+    'soc_pct,v_oc_V,r_int_ohm,i_at_150kW_A,v_term_at_150kW_V,joule_loss_kW',
+    Array.from({ length: 21 }, (_, i) => {
+      const voc = 400 * (0.875 + 0.175 * (i / 20));
+      const amp = (voc - Math.sqrt(voc * voc - 4 * 0.065 * 150000)) / 0.13;
+      return [i * 5, f(voc, 2), '0.0650', f(amp), f(voc - amp * 0.065, 2), f((amp * amp * 0.065) / 1000, 2)];
+    }),
+  );
+  csv(
+    'ev-pmsm-110kw-front-envelope',
+    'rpm,omega_rad_s,torque_max_Nm,power_W,power_kW,regime',
+    Array.from({ length: 29 }, (_, i) => {
+      const w = (i * 500 * Math.PI) / 30;
+      const t = Math.min(200, 110000 / Math.max(w, 1e-6));
+      return [i * 500, f(w, 4), f(t, 2), f(t * w), f((t * w) / 1000, 2), t < 200 ? 'field_weakening' : 'constant_torque'];
+    }),
+  );
+}
+{
   const graph = JSON.parse(readFileSync(`${A}/datasets/canonical-76-relations-graph.json`, 'utf8'));
   const edges = new Map<string, unknown>();
   for (const c of COMPONENTS)

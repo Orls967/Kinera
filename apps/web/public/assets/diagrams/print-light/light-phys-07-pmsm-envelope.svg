@@ -1,21 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Print Light: EV PMSM 150 kW Torque/Power Envelope vs RPM (Print)">
-  <defs><pattern id="pg" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.8"/></pattern></defs>
-  <rect width="720" height="400" rx="8" fill="#FFFFFF"/>
-  <rect width="720" height="400" rx="8" fill="url(#pg)"/>
-  <rect x="1" y="1" width="718" height="398" rx="7" fill="none" stroke="#0F172A" stroke-width="2"/>
-  <rect x="0" y="0" width="720" height="6" fill="#0369A1"/>
-  <rect x="24" y="22" width="136" height="24" rx="4" fill="#0369A1"/>
-  <text x="92" y="38" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="11" font-weight="700">CURVE · #24</text>
-  <text x="696" y="38" text-anchor="end" fill="#334155" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">WCAG AAA PRINT / BRIGHT PROJECTOR</text>
-  <text x="24" y="76" fill="#0F172A" font-family="system-ui,sans-serif" font-size="20" font-weight="700">EV PMSM 150 kW Torque/Power Envelope vs RPM (Print)</text>
-  <rect x="24" y="96" width="672" height="196" rx="8" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5"/>
-  <line x1="64" y1="260" x2="656" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <line x1="64" y1="120" x2="64" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <path d="M 76 244 Q 240 128 380 156 T 640 144" fill="none" stroke="#0369A1" stroke-width="3.2"/>
-  <path d="M 76 250 L 360 190 L 640 126" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5"/>
-  <circle cx="320" cy="154" r="6" fill="#0369A1"/>
-  <rect x="24" y="308" width="672" height="50" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="1.2"/>
-  <text x="38" y="328" fill="#0369A1" font-family="ui-monospace,monospace" font-size="10" font-weight="700">GOVERNING STRICT SI EQUATION / SPEC</text>
-  <text x="38" y="348" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">Constant Torque 0–4,620 RPM → Field Weakening to 14,000 RPM</text>
-  <text x="24" y="384" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY · LOW-INK PRINT EDITION · ISO 8855 / STRICT SI</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 428" width="720" height="428" role="img" aria-label="Print sheet: Torque and power limits, 150 kW motor">
+  <rect x="1" y="1" width="718" height="426" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">ELECTRIC MOTOR</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Torque and power limits, 150 kW motor</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <line x1="84" y1="92" x2="84" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="282" x2="554" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="84" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">0</text>
+  <text x="78" y="286" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">0</text>
+  <line x1="201.5" y1="92" x2="201.5" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="234.5" x2="554" y2="234.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="201.5" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">3,500</text>
+  <text x="78" y="238.5" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">90</text>
+  <line x1="319" y1="92" x2="319" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="187" x2="554" y2="187" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="319" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">7,000</text>
+  <text x="78" y="191" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">180</text>
+  <line x1="436.5" y1="92" x2="436.5" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="139.5" x2="554" y2="139.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="436.5" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">10,500</text>
+  <text x="78" y="143.5" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">270</text>
+  <line x1="554" y1="92" x2="554" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="92" x2="554" y2="92" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="554" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">14,000</text>
+  <text x="78" y="96" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">360</text>
+  <line x1="84" y1="92" x2="84" y2="282" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="84" y1="282" x2="554" y2="282" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="319" y="313" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12" text-anchor="middle">Motor speed (RPM)</text>
+  <text transform="translate(38 187) rotate(-90)" text-anchor="middle" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">N·m or kW</text>
+  <polyline points="84,118.4 87.4,118.4 90.7,118.4 94.1,118.4 97.4,118.4 100.8,118.4 104.1,118.4 107.5,118.4 110.9,118.4 114.2,118.4 117.6,118.4 120.9,118.4 124.3,118.4 127.6,118.4 131,118.4 134.4,118.4 137.7,118.4 141.1,118.4 144.4,118.4 147.8,118.4 151.1,118.4 154.5,118.4 157.9,118.4 161.2,118.4 164.6,118.4 167.9,118.4 171.3,118.4 174.6,118.4 178,118.4 181.4,118.4 184.7,118.4 188.1,118.4 191.4,118.4 194.8,118.4 198.1,118.4 201.5,118.4 204.9,118.4 208.2,118.4 211.6,118.4 214.9,118.4 218.3,118.4 221.6,118.4 225,118.4 228.4,118.4 231.7,118.4 235.1,118.4 238.4,118.4 241.8,121.2 245.1,124.5 248.5,127.7 251.9,130.8 255.2,133.8 258.6,136.6 261.9,139.4 265.3,142 268.6,144.5 272,147 275.4,149.4 278.7,151.7 282.1,153.9 285.4,156 288.8,158.1 292.1,160.1 295.5,162 298.9,163.9 302.2,165.7 305.6,167.5 308.9,169.2 312.3,170.8 315.6,172.4 319,174 322.4,175.5 325.7,177 329.1,178.4 332.4,179.8 335.8,181.2 339.1,182.5 342.5,183.8 345.9,185.1 349.2,186.3 352.6,187.5 355.9,188.7 359.3,189.8 362.6,190.9 366,192 369.4,193.1 372.7,194.1 376.1,195.1 379.4,196.1 382.8,197.1 386.1,198 389.5,198.9 392.9,199.8 396.2,200.7 399.6,201.6 402.9,202.4 406.3,203.3 409.6,204.1 413,204.9 416.4,205.6 419.7,206.4 423.1,207.1 426.4,207.9 429.8,208.6 433.1,209.3 436.5,210 439.9,210.7 443.2,211.3 446.6,212 449.9,212.6 453.3,213.3 456.6,213.9 460,214.5 463.4,215.1 466.7,215.7 470.1,216.3 473.4,216.8 476.8,217.4 480.1,217.9 483.5,218.5 486.9,219 490.2,219.5 493.6,220 496.9,220.5 500.3,221 503.6,221.5 507,222 510.4,222.5 513.7,222.9 517.1,223.4 520.4,223.8 523.8,224.3 527.1,224.7 530.5,225.2 533.9,225.6 537.2,226 540.6,226.4 543.9,226.8 547.3,227.2 550.6,227.6 554,228" fill="none" stroke="#1D4ED8" stroke-width="2.5"/>
+  <polyline points="84,282 87.4,280.3 90.7,278.6 94.1,276.9 97.4,275.1 100.8,273.4 104.1,271.7 107.5,270 110.9,268.3 114.2,266.6 117.6,264.9 120.9,263.2 124.3,261.4 127.6,259.7 131,258 134.4,256.3 137.7,254.6 141.1,252.9 144.4,251.2 147.8,249.4 151.1,247.7 154.5,246 157.9,244.3 161.2,242.6 164.6,240.9 167.9,239.2 171.3,237.5 174.6,235.7 178,234 181.4,232.3 184.7,230.6 188.1,228.9 191.4,227.2 194.8,225.5 198.1,223.7 201.5,222 204.9,220.3 208.2,218.6 211.6,216.9 214.9,215.2 218.3,213.5 221.6,211.8 225,210 228.4,208.3 231.7,206.6 235.1,204.9 238.4,203.2 241.8,202.8 245.1,202.8 248.5,202.8 251.9,202.8 255.2,202.8 258.6,202.8 261.9,202.8 265.3,202.8 268.6,202.8 272,202.8 275.4,202.8 278.7,202.8 282.1,202.8 285.4,202.8 288.8,202.8 292.1,202.8 295.5,202.8 298.9,202.8 302.2,202.8 305.6,202.8 308.9,202.8 312.3,202.8 315.6,202.8 319,202.8 322.4,202.8 325.7,202.8 329.1,202.8 332.4,202.8 335.8,202.8 339.1,202.8 342.5,202.8 345.9,202.8 349.2,202.8 352.6,202.8 355.9,202.8 359.3,202.8 362.6,202.8 366,202.8 369.4,202.8 372.7,202.8 376.1,202.8 379.4,202.8 382.8,202.8 386.1,202.8 389.5,202.8 392.9,202.8 396.2,202.8 399.6,202.8 402.9,202.8 406.3,202.8 409.6,202.8 413,202.8 416.4,202.8 419.7,202.8 423.1,202.8 426.4,202.8 429.8,202.8 433.1,202.8 436.5,202.8 439.9,202.8 443.2,202.8 446.6,202.8 449.9,202.8 453.3,202.8 456.6,202.8 460,202.8 463.4,202.8 466.7,202.8 470.1,202.8 473.4,202.8 476.8,202.8 480.1,202.8 483.5,202.8 486.9,202.8 490.2,202.8 493.6,202.8 496.9,202.8 500.3,202.8 503.6,202.8 507,202.8 510.4,202.8 513.7,202.8 517.1,202.8 520.4,202.8 523.8,202.8 527.1,202.8 530.5,202.8 533.9,202.8 537.2,202.8 540.6,202.8 543.9,202.8 547.3,202.8 550.6,202.8 554,202.8" fill="none" stroke="#B91C1C" stroke-width="2.5" stroke-dasharray="8 4"/>
+  <line x1="568" y1="106" x2="590" y2="106" stroke="#1D4ED8" stroke-width="2.5"/><text x="596" y="110" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Torque (N·m)</text>
+  <line x1="568" y1="128" x2="590" y2="128" stroke="#B91C1C" stroke-width="2.5" stroke-dasharray="8 4"/><text x="596" y="132" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Power (kW)</text>
+  <circle cx="239.1" cy="118.4" r="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="247.1" y="107.4" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="middle">Base speed 4,621 RPM</text>
+  <rect x="24" y="344" width="672" height="48" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="361" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Below base speed the current limits torque. Above it the voltage limits power, and T = P /</text>
+  <text x="36" y="379" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">ω.</text>
+  <text x="24" y="416" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
 </svg>

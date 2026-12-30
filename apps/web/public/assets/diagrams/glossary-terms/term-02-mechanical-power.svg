@@ -28,5 +28,5 @@
   <path d="M 286 91 L 286 57 M 286 91 L 336 91" stroke="#64748B" stroke-width="1.4"/>
   <path d="M 288 87 Q 306 57 332 69" fill="none" stroke="#06B6D4" stroke-width="2.4"/>
   <circle cx="310" cy="69" r="3.5" fill="#F59E0B"/>
-  <text x="18" y="138" fill="#475569" font-family="ui-monospace,monospace" font-size="9">KINERA GLOSSARY · STRICT SI</text>
+  <text x="18" y="138" fill="#475569" font-family="ui-monospace,monospace" font-size="9">KINERA GLOSSARY</text>
 </svg>

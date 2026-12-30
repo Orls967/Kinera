@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img" aria-label="ACIM SQUIRREL-CAGE ROTOR SLIP (s &gt; 0)">
-  <style>@keyframes r1{from{transform:rotate(0deg)}to{transform:rotate(360deg)}} .st{transform-origin:280px 148px;animation:r1 2.2s linear infinite} .ro{transform-origin:280px 148px;animation:r1 3.1s linear infinite}</style>
+  <style>@keyframes r1{from{transform:rotate(0deg)}to{transform:rotate(360deg)}} .st{transform-origin:280px 148px;animation:r1 2.2s linear infinite} .ro{transform-origin:280px 148px;animation:r1 3.1s linear infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
   <rect width="560" height="280" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
   <rect x="0" y="0" width="560" height="4" fill="#0EA5E9"/>
-  <text x="18" y="28" fill="#0EA5E9" font-family="ui-monospace,monospace" font-size="11" font-weight="700">PURE-CSS ANIMATED // ACIM SQUIRREL-CAGE ROTOR SLIP (s &gt; 0)</text>
-  <text x="542" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ZERO-JS · CSP SAFE</text>
+  <text x="18" y="28" fill="#0EA5E9" font-family="ui-monospace,monospace" font-size="11" font-weight="700">ACIM SQUIRREL-CAGE ROTOR SLIP (s &gt; 0)</text>
+  <text x="542" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5"></text>
   <g class="st"><circle cx="280" cy="148" r="76" fill="none" stroke="#06B6D4" stroke-width="6" stroke-dasharray="18 14"/></g>
   <g class="ro"><circle cx="280" cy="148" r="48" fill="#1E293B" stroke="#F59E0B" stroke-width="3"/>
   <circle cx="280" cy="112" r="5" fill="#F59E0B"/><circle cx="316" cy="148" r="5" fill="#F59E0B"/>

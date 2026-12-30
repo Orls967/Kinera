@@ -1,21 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Print Light: 3-Phase SiC Inverter FOC, PMSM vs ACIM &amp; Field Weakening">
-  <defs><pattern id="pg" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.8"/></pattern></defs>
-  <rect width="720" height="400" rx="8" fill="#FFFFFF"/>
-  <rect width="720" height="400" rx="8" fill="url(#pg)"/>
-  <rect x="1" y="1" width="718" height="398" rx="7" fill="none" stroke="#0F172A" stroke-width="2"/>
-  <rect x="0" y="0" width="720" height="6" fill="#0F766E"/>
-  <rect x="24" y="22" width="136" height="24" rx="4" fill="#0F766E"/>
-  <text x="92" y="38" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="11" font-weight="700">MODULE 07 · #07</text>
-  <text x="696" y="38" text-anchor="end" fill="#334155" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">WCAG AAA PRINT / BRIGHT PROJECTOR</text>
-  <text x="24" y="76" fill="#0F172A" font-family="system-ui,sans-serif" font-size="20" font-weight="700">3-Phase SiC Inverter FOC, PMSM vs ACIM &amp; Field Weakening</text>
-  <rect x="24" y="96" width="672" height="196" rx="8" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5"/>
-  <line x1="64" y1="260" x2="656" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <line x1="64" y1="120" x2="64" y2="260" stroke="#0F172A" stroke-width="2"/>
-  <path d="M 76 244 Q 240 128 380 156 T 640 144" fill="none" stroke="#0F766E" stroke-width="3.2"/>
-  <path d="M 76 250 L 360 190 L 640 126" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5"/>
-  <circle cx="320" cy="154" r="6" fill="#0F766E"/>
-  <rect x="24" y="308" width="672" height="50" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="1.2"/>
-  <text x="38" y="328" fill="#0F766E" font-family="ui-monospace,monospace" font-size="10" font-weight="700">GOVERNING STRICT SI EQUATION / SPEC</text>
-  <text x="38" y="348" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">Constant Torque 310 N·m (0–4,620 RPM) → Constant Power 150 kW</text>
-  <text x="24" y="384" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY · LOW-INK PRINT EDITION · ISO 8855 / STRICT SI</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 570" width="720" height="570" role="img" aria-label="Print sheet: Electric Motors and Power Electronics">
+  <rect x="1" y="1" width="718" height="568" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">MODULE 7</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Electric Motors and Power Electronics</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <text x="24" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">What to learn</text>
+  <text x="370" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Formulas</text>
+  <rect x="24" y="108" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="118" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Compute base speed omega_base = P_peak /</text>
+  <text x="43" y="135" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">T_peak and motor torque across</text>
+  <text x="43" y="152" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">constant-torque and field-weakening zones.</text>
+  <rect x="24" y="166" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="176" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Chain inverter efficiency (96%) and motor</text>
+  <text x="43" y="193" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">efficiency (78%–96%) cleanly in both</text>
+  <text x="43" y="210" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">propulsion and regeneration.</text>
+  <rect x="24" y="224" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="234" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Explain why AC induction motors eliminate</text>
+  <text x="43" y="251" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">unpowered permanent-magnet back-EMF drag.</text>
+  <text x="370" y="118" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_max = min(T_peak, P_peak / |ω|)</text>
+  <text x="370" y="143" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">η = P_mech / P_ac</text>
+  <text x="370" y="168" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">P = V_term·I, V_term = V_oc − I·R</text>
+  <text x="24" y="289" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Words to know</text>
+  <text x="24" y="310" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Field Weakening: Negative d-axis stator current reducing net air-gap flux to permit rotation above</text>
+  <text x="24" y="327" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">base speed.</text>
+  <text x="24" y="349" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Base Speed: Speed P_peak / T_peak where motor transitions from constant torque to constant power.</text>
+  <text x="24" y="371" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">PMSM: Permanent Magnet Synchronous Motor with embedded rotor magnets.</text>
+  <text x="24" y="393" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">FOC: Field-Oriented Control decoupling stator flux and torque current components.</text>
+  <text x="24" y="418" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Notes</text>
+  <line x1="24" y1="444" x2="696" y2="444" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="470" x2="696" y2="470" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="496" x2="696" y2="496" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="24" y="486" width="672" height="48" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="503" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Bidirectional Traction Inverters, PMSM Field-Weakening Envelopes &amp; AC Induction</text>
+  <text x="36" y="521" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Variants</text>
+  <text x="24" y="558" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
 </svg>

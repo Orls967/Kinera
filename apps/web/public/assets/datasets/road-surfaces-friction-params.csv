@@ -1,6 +1,6 @@
 surface_id,label,mu_peak,mu_locked,c_rr_typical,notes
-dry-asphalt,Dry Asphalt,0.9,0.76,0.011,Reference proving-ground pavement
-wet-asphalt,Wet Asphalt,0.55,0.44,0.013,Rain film hydroplaning risk at high speed
-gravel,Loose Gravel,0.45,0.4,0.028,Elevated rolling drag + shear deformation
-packed-snow,Packed Snow,0.3,0.24,0.024,Low traction winter launch scenario
-ice,Glare Ice,0.15,0.11,0.012,Extreme split-mu low-grip benchmark
+dry-asphalt,Dry Asphalt,0.9,0.72,0.011,Clean pavement
+wet-asphalt,Wet Asphalt,0.55,0.44,0.013,Water film and risk of hydroplaning at high speed
+gravel,Loose Gravel,0.45,0.36,0.028,High rolling resistance
+packed-snow,Packed Snow,0.3,0.24,0.024,Winter launch
+ice,Glare Ice,0.15,0.12,0.012,Very low grip

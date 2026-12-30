@@ -361,7 +361,7 @@ export const TECHNICAL_LIBRARY_MODULES: TechnicalLibraryModule[] = [
     equationIds: ['eq.powertrain.tractive-force', 'eq.dynamics.weight-transfer-longitudinal', 'eq.dynamics.understeer-gradient'],
     workedExamples: [
       {
-        title: 'Launch Normal Load Shift: ICE-FWD vs. ICE-RWD (Matched m = 1,400 kg)',
+        title: 'Launch Normal Load Shift: ICE-FWD vs. ICE-RWD (equal mass, m = 1,400 kg)',
         given: 'L = 2.70 m, h = 0.54 m, acceleration a_x = 3.5 m/s^2; FWD static split 60/40 (a=1.08, b=1.62) vs RWD 48/52 (a=1.296, b=1.404).',
         steps: [
           'Weight transfer magnitude: Delta Fz = (1400 * 3.5 * 0.54) / 2.70 = 980 N.',

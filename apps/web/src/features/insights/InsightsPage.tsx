@@ -1,14 +1,17 @@
 import { AlertTriangle, ArrowRight, BookOpen, CheckCircle2, Layers, Link2, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { assetTitle } from '../../assets/assets';
+import { DOMAIN_LEARNING, insightAssets } from '../../assets/learningAssets';
 import { DYNAMICS_MODEL_INFO } from '../../data/componentKnowledge';
 import { COMPONENT_BY_ID } from '../../data/components';
-import { EQUATIONS } from '../../data/equations';
 import { ENGINEERING_INSIGHTS } from '../../data/insights';
 import { TECHNICAL_LIBRARY_MODULES } from '../../data/library';
-import { REFERENCES } from '../../data/references';
-import { KatexMath } from '../../shared/KatexMath';
+import { AssetImage } from '../../shared/AssetImage';
+import { EquationCard } from '../../shared/EquationCard';
+import { ReferenceList } from '../../shared/ReferenceList';
 import { useKineraStore } from '../../store/useKineraStore';
+import { Problems, Quiz } from '../learning/Quiz';
 import type { InsightDomain } from '../../types/kinera';
 
 const DOMAINS: { id: 'all' | InsightDomain; label: string }[] = [
@@ -43,6 +46,9 @@ export function InsightsPage() {
 
   const activeTopic =
     ENGINEERING_INSIGHTS.find((t) => t.id === selectedInsightId) ?? filtered[0] ?? ENGINEERING_INSIGHTS[0];
+
+  const pictures = insightAssets(activeTopic.id);
+  const practice = DOMAIN_LEARNING[activeTopic.group];
 
   const handleOpenSimLink = () => {
     if (activeTopic.simLink.configId) {
@@ -103,7 +109,7 @@ export function InsightsPage() {
         ))}
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(290px, 370px) minmax(0, 1fr)', gap: '0.9rem' }}>
+      <div className="kin-reader">
         {/* Topic List */}
         <aside className="kin-panel" style={{ maxHeight: '72vh', overflowY: 'auto', padding: '0.6rem' }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }} data-testid="insights-topic-list">
@@ -171,6 +177,8 @@ export function InsightsPage() {
             </div>
           )}
 
+          <AssetImage path={pictures.hero} title={activeTopic.title} style={{ marginBottom: '1rem', maxWidth: 860 }} />
+
           {/* Learning Objectives */}
           <div style={{ background: 'rgba(14,17,22,0.65)', border: '1px solid var(--border-hairline)', borderRadius: 8, padding: '0.85rem 1rem', marginBottom: '1rem' }}>
             <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: 'var(--accent-cyan)', fontWeight: 600, marginBottom: '0.4rem' }}>
@@ -218,6 +226,13 @@ export function InsightsPage() {
             ))}
           </div>
 
+          <div className="kin-pair" style={{ marginBottom: '1rem' }}>
+            {pictures.animated.map((path) => (
+              <AssetImage key={path} path={path} title={assetTitle(path, /^anim-svg-\d\d-/)} caption />
+            ))}
+            <AssetImage path={pictures.check} title={`Quick check: ${activeTopic.title}`} />
+          </div>
+
           {/* Equations with Variables & SI Units */}
           {activeTopic.equationIds.length > 0 && (
             <div style={{ marginBottom: '1rem' }}>
@@ -225,31 +240,9 @@ export function InsightsPage() {
                 Governing Equations, Variables & Assumptions
               </h3>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-                {activeTopic.equationIds.map((eqId) => {
-                  const eq = EQUATIONS[eqId];
-                  if (!eq) return null;
-                  return (
-                    <div key={eq.id} style={{ border: '1px solid var(--border-hairline)', borderRadius: 6, padding: '0.75rem', background: '#0e1116' }}>
-                      <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.35rem', flexWrap: 'wrap', gap: '0.3rem' }}>
-                        <strong style={{ fontSize: '0.85rem' }}>{eq.name}</strong>
-                        <span className="kin-badge mono">{eq.modelClass}</span>
-                      </div>
-                      <div style={{ margin: '0.45rem 0', overflowX: 'auto' }}>
-                        <KatexMath latex={eq.latex} displayMode />
-                      </div>
-                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.3rem', marginBottom: '0.45rem' }}>
-                        {eq.variables.map((v) => (
-                          <span key={v.symbol} className="kin-badge" style={{ fontSize: '0.72rem' }}>
-                            <KatexMath latex={v.symbol} /> : {v.meaning} [{v.unit}]
-                          </span>
-                        ))}
-                      </div>
-                      <div style={{ fontSize: '0.76rem', color: 'var(--text-secondary)' }}>
-                        <strong>Assumptions:</strong> {eq.assumptions} · <strong>Bounds:</strong> {eq.validityLimits}
-                      </div>
-                    </div>
-                  );
-                })}
+                {activeTopic.equationIds.map((eqId) => (
+                  <EquationCard key={eqId} id={eqId} />
+                ))}
               </div>
             </div>
           )}
@@ -318,6 +311,15 @@ export function InsightsPage() {
               </ul>
             </div>
           )}
+
+          <details className="kin-details" style={{ marginBottom: '1rem' }}>
+            <summary>Study cards to save or print</summary>
+            <div className="kin-asset-grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 240px), 1fr))' }}>
+              {pictures.cards.map((c) => (
+                <AssetImage key={c.path} path={c.path} title={c.title} group={pictures.cards} />
+              ))}
+            </div>
+          </details>
 
           {/* Linked Components, Library Modules & Sim Deep Link */}
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', borderTop: '1px solid var(--border-hairline)', paddingTop: '0.85rem' }}>
@@ -389,12 +391,17 @@ export function InsightsPage() {
             </button>
           </div>
 
-          {/* References */}
-          <div style={{ marginTop: '0.85rem', fontSize: '0.74rem', color: 'var(--text-muted)' }}>
-            {activeTopic.referenceIds.map((rid) => {
-              const r = REFERENCES[rid];
-              return r ? <div key={rid}>[{r.verificationStatus}] {r.citation}</div> : null;
-            })}
+          <div style={{ marginTop: '0.85rem' }}>
+            <ReferenceList ids={activeTopic.referenceIds} />
+          </div>
+
+          <h3 style={{ fontSize: '0.95rem', margin: '1.4rem 0 0.6rem' }}>Practice: {practice.label}</h3>
+          <div className="kin-stack">
+            <Quiz key={practice.quiz} path={practice.quiz} title={`${practice.label} quiz`} certificate={practice.certificate} />
+            <details className="kin-details">
+              <summary>Open problems with answers</summary>
+              <Problems problems={practice.problems} />
+            </details>
           </div>
         </article>
       </div>
