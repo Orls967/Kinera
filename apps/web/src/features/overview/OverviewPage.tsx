@@ -2,8 +2,10 @@ import { ArrowRight, Compass, Cpu, Eye, Gauge, Layers, RotateCw } from 'lucide-r
 import { useNavigate } from 'react-router-dom';
 import { CONFIG_BY_ID, VEHICLE_CONFIGURATIONS } from '../../data/configs';
 import { KineraViewport } from '../../scene3d/KineraViewport';
+import { AssetImage } from '../../shared/AssetImage';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { CameraPresetId, ConfigId } from '../../types/kinera';
+import { ConfigDossier, configSlug } from './ConfigDossier';
 
 export function OverviewPage() {
   const navigate = useNavigate();
@@ -153,7 +155,7 @@ export function OverviewPage() {
           </span>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(230px, 1fr))', gap: '0.75rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: '0.75rem' }}>
           {VEHICLE_CONFIGURATIONS.map((cfg) => {
             const isSelected = cfg.id === activeConfigId;
             return (
@@ -171,6 +173,11 @@ export function OverviewPage() {
                 }}
               >
                 <div>
+                  <AssetImage
+                    path={`assets/marketing/render-hero-${configSlug(cfg.id)}.webp`}
+                    title={`${cfg.code} illustration`}
+                    style={{ marginBottom: '0.6rem' }}
+                  />
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.35rem' }}>
                     <span className={`kin-badge mono ${cfg.powertrainType === 'ev' ? 'kin-badge-cyan' : 'kin-badge-amber'}`}>
                       {cfg.code}
@@ -226,6 +233,8 @@ export function OverviewPage() {
           })}
         </div>
       </section>
+
+      <ConfigDossier key={activeCfg.id} config={activeCfg} />
 
       {/* Three Product Pillars */}
       <section style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '0.85rem' }}>

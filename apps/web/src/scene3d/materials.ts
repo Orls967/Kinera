@@ -28,6 +28,9 @@ export function getHighlightEmissive(
     }
   }
 
+  // A journey stage fades the rest of the car so parts inside housings can be seen.
+  if (state.activeJourneyIds.size > 0 && !isJourney) opacityMul = Math.min(opacityMul, 0.3);
+
   if (isSelected) {
     return { color: '#00E5FF', intensity: 0.75, opacityMul: 1.0, hidden: false };
   }

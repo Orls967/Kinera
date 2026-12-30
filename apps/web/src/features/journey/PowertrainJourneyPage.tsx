@@ -6,11 +6,14 @@ import { COMPONENT_BY_ID } from '../../data/components';
 import { CONFIG_BY_ID } from '../../data/configs';
 import { EQUATIONS } from '../../data/equations';
 import { KineraViewport } from '../../scene3d/KineraViewport';
+import { AssetImage } from '../../shared/AssetImage';
+import { Gauge as Dial } from '../../shared/Gauge';
 import { KatexMath } from '../../shared/KatexMath';
 import { simulationClient } from '../../simulation/SimulationClient';
 import { formatAngularSpeed, formatPower, formatTorque } from '../../simulation/units';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { FourWdMode, PowertrainSnapshot, SimulationInput } from '../../types/kinera';
+import { flowDiagram, stageImages } from './stageImages';
 
 function getStageEquationId(telemetryKey: string, isEv: boolean): string {
   if (isEv) {
@@ -147,6 +150,18 @@ export function PowertrainJourneyPage() {
     () => new Set(currentStage?.componentIds ?? []),
     [currentStage],
   );
+
+  const images = currentStage ? stageImages(currentStage.id, journeyEvRegen) : null;
+  const flowPath = flowDiagram(config, journeyEvRegen && config.powertrainType === 'ev', fourWdMode);
+  const lightbox = [
+    ...(images && currentStage
+      ? [
+          { path: images.diagram, title: `${currentStage.title}: schematic` },
+          { path: images.still, title: `${currentStage.title}: 3D view` },
+        ]
+      : []),
+    { path: flowPath, title: `${config.code} energy path` },
+  ];
 
   const pmOmega = snapshot?.primeMoverOmegaRadS ?? 0;
   const pmFmt = formatAngularSpeed(pmOmega, unitMode);
@@ -353,6 +368,13 @@ export function PowertrainJourneyPage() {
                 </p>
               </div>
 
+              {images && (
+                <div className="kin-stack">
+                  <AssetImage path={images.diagram} title={`${currentStage.title}: schematic`} group={lightbox} />
+                  <AssetImage path={images.still} title={`${currentStage.title}: 3D view`} group={lightbox} />
+                </div>
+              )}
+
               <div>
                 <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)', marginBottom: '0.3rem' }}>
                   Active Stage Components (Click to inspect in 3D Anatomy)
@@ -407,6 +429,15 @@ export function PowertrainJourneyPage() {
                 Open in Powertrain Simulator
               </button>
             </>
+          )}
+
+          <AssetImage path={flowPath} title={`${config.code} energy path`} group={lightbox} caption />
+
+          {snapshot && (
+            <div style={{ display: 'flex', gap: '0.6rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+              <Dial id={config.powertrainType === 'ev' ? 'evRpm' : 'iceRpm'} value={(Math.abs(pmOmega) * 60) / (2 * Math.PI)} />
+              <Dial id="power" value={(snapshot.primeMoverPowerW ?? 0) / 1000} />
+            </div>
           )}
 
           {snapshot && (

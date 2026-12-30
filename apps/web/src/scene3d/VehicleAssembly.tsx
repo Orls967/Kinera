@@ -508,7 +508,7 @@ export function VehicleAssembly({
           <Effects config={config} />
         </>
       )}
-      <Decals config={config} />
+      {highlightState.activeJourneyIds.size === 0 && <Decals config={config} />}
     </group>
   );
 }

@@ -2,16 +2,16 @@
   <rect width="720" height="340" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
   <rect x="0" y="0" width="720" height="4" fill="#F59E0B"/>
   <text x="28" y="30" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">SUBSYSTEM MASS &amp; PACKAGING // ICE-4WD (1,880 kg)</text>
-  <text x="692" y="30" text-anchor="end" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">STATIC F/R: 53.0% / 47.0%  ·  h=0.65 m</text>
-  <text x="28" y="60" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">PROPORTIONAL MASS DISTRIBUTION (STRICT SI kg)</text>
-  <rect x="28.0" y="76" width="259.4" height="44" rx="4" fill="#475569"/>
-  <rect x="289.4" y="76" width="158.7" height="44" rx="4" fill="#F59E0B"/>
-  <rect x="450.1" y="76" width="142.8" height="44" rx="4" fill="#3B82F6"/>
-  <rect x="594.9" y="76" width="54.5" height="44" rx="4" fill="#06B6D4"/>
-  <rect x="651.4" y="76" width="38.6" height="44" rx="4" fill="#8B5CF6"/>
+  <text x="692" y="30" text-anchor="end" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">STATIC F/R: 54.0% / 46.0%  ·  h=0.65 m</text>
+  <text x="28" y="60" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">ESTIMATED SPLIT BY SUBSYSTEM [kg]</text>
+  <rect x="28.0" y="76" width="257.4" height="44" rx="4" fill="#475569"/>
+  <rect x="287.4" y="76" width="158.3" height="44" rx="4" fill="#F59E0B"/>
+  <rect x="447.7" y="76" width="142.6" height="44" rx="4" fill="#3B82F6"/>
+  <rect x="592.3" y="76" width="55.7" height="44" rx="4" fill="#06B6D4"/>
+  <rect x="650.0" y="76" width="40.0" height="44" rx="4" fill="#8B5CF6"/>
   <rect x="28" y="142" width="14" height="14" rx="3" fill="#475569"/>
   <text x="52" y="154" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">Heavy Ladder Frame &amp; Body</text>
-  <text x="692" y="154" text-anchor="end" fill="#475569" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">740 kg (39.4%)</text>
+  <text x="692" y="154" text-anchor="end" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">740 kg (39.4%)</text>
   <rect x="28" y="176" width="14" height="14" rx="3" fill="#F59E0B"/>
   <text x="52" y="188" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">2.0L I4 + Transfer Case 4L</text>
   <text x="692" y="188" text-anchor="end" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">455 kg (24.2%)</text>

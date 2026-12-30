@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="Mass Breakdown: ICE-RWD">
   <rect width="720" height="340" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
   <rect x="0" y="0" width="720" height="4" fill="#F59E0B"/>
-  <text x="28" y="30" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">SUBSYSTEM MASS &amp; PACKAGING // ICE-RWD (1,450 kg)</text>
-  <text x="692" y="30" text-anchor="end" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">STATIC F/R: 51.8% / 48.2%  ·  h=0.52 m</text>
-  <text x="28" y="60" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">PROPORTIONAL MASS DISTRIBUTION (STRICT SI kg)</text>
-  <rect x="28.0" y="76" width="245.3" height="44" rx="4" fill="#475569"/>
-  <rect x="275.3" y="76" width="151.4" height="44" rx="4" fill="#F59E0B"/>
-  <rect x="428.7" y="76" width="144.5" height="44" rx="4" fill="#3B82F6"/>
-  <rect x="575.2" y="76" width="64.4" height="44" rx="4" fill="#06B6D4"/>
-  <rect x="641.6" y="76" width="48.4" height="44" rx="4" fill="#8B5CF6"/>
+  <text x="28" y="30" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">SUBSYSTEM MASS &amp; PACKAGING // ICE-RWD (1,420 kg)</text>
+  <text x="692" y="30" text-anchor="end" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">STATIC F/R: 52.0% / 48.0%  ·  h=0.54 m</text>
+  <text x="28" y="60" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">ESTIMATED SPLIT BY SUBSYSTEM [kg]</text>
+  <rect x="28.0" y="76" width="241.8" height="44" rx="4" fill="#475569"/>
+  <rect x="271.8" y="76" width="152.0" height="44" rx="4" fill="#F59E0B"/>
+  <rect x="425.8" y="76" width="145.1" height="44" rx="4" fill="#3B82F6"/>
+  <rect x="572.9" y="76" width="64.5" height="44" rx="4" fill="#06B6D4"/>
+  <rect x="639.3" y="76" width="50.7" height="44" rx="4" fill="#8B5CF6"/>
   <rect x="28" y="142" width="14" height="14" rx="3" fill="#475569"/>
   <text x="52" y="154" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">Unibody &amp; Tunnel</text>
-  <text x="692" y="154" text-anchor="end" fill="#475569" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">540 kg (37.2%)</text>
+  <text x="692" y="154" text-anchor="end" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">525 kg (37.0%)</text>
   <rect x="28" y="176" width="14" height="14" rx="3" fill="#F59E0B"/>
   <text x="52" y="188" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">2.0L I4 + 6MT + Driveshaft</text>
-  <text x="692" y="188" text-anchor="end" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">335 kg (23.1%)</text>
+  <text x="692" y="188" text-anchor="end" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">330 kg (23.2%)</text>
   <rect x="28" y="210" width="14" height="14" rx="3" fill="#3B82F6"/>
   <text x="52" y="222" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">Rear Diff &amp; Suspension</text>
-  <text x="692" y="222" text-anchor="end" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">320 kg (22.1%)</text>
+  <text x="692" y="222" text-anchor="end" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">315 kg (22.2%)</text>
   <rect x="28" y="244" width="14" height="14" rx="3" fill="#06B6D4"/>
   <text x="52" y="256" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">Fuel, Cooling &amp; Fluids</text>
-  <text x="692" y="256" text-anchor="end" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">145 kg (10.0%)</text>
+  <text x="692" y="256" text-anchor="end" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">140 kg (9.9%)</text>
   <rect x="28" y="278" width="14" height="14" rx="3" fill="#8B5CF6"/>
   <text x="52" y="290" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">Electrical &amp; Safety</text>
-  <text x="692" y="290" text-anchor="end" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">110 kg (7.6%)</text>
+  <text x="692" y="290" text-anchor="end" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">110 kg (7.7%)</text>
 </svg>

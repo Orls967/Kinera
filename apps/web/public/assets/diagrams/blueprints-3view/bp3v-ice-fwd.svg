@@ -8,9 +8,9 @@
   <rect x="140" y="190" width="760" height="120" rx="28" fill="#0F223D" fill-opacity="0.55" stroke="#F59E0B" stroke-width="2.5"/>
   <path d="M 310 190 L 420 183 L 690 183 L 810 190" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
   <circle cx="290" cy="316" r="44" fill="#071120" stroke="#F8FAFC" stroke-width="3"/><circle cx="750" cy="316" r="44" fill="#071120" stroke="#F8FAFC" stroke-width="3"/>
-  <circle cx="473" cy="242" r="10" fill="#F59E0B" stroke="#F8FAFC" stroke-width="2"/>
+  <circle cx="474" cy="242" r="10" fill="#F59E0B" stroke="#F8FAFC" stroke-width="2"/>
   <line x1="290" y1="395" x2="750" y2="395" stroke="#10B981" stroke-width="2"/>
-  <text x="520" y="418" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="14" font-weight="700">WHEELBASE L = 2.68 m  (a = 1.07 m · b = 1.61 m · h_CG = 0.54 m)</text>
+  <text x="520" y="418" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="14" font-weight="700">WHEELBASE L = 2.70 m  (a = 1.08 m · b = 1.62 m · h_CG = 0.54 m)</text>
   <!-- TOP PLAN (Bottom-Left) -->
   <text x="48" y="476" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="15" font-weight="700">VIEW B — TOP PLAN POWERTRAIN PACKAGING</text>
   <rect x="140" y="510" width="760" height="290" rx="54" fill="#0F223D" fill-opacity="0.45" stroke="#F59E0B" stroke-width="2.5"/>
@@ -31,10 +31,10 @@
   <rect x="1030" y="510" width="520" height="330" fill="#0B1628" stroke="#38BDF8" stroke-width="2"/>
   <rect x="1030" y="510" width="520" height="58" fill="#0F2744"/>
   <text x="1054" y="547" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="22" font-weight="700">KINERA CAD // ICE-FWD</text>
-  <text x="1054" y="608" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="15">CURB MASS (SI)     : 1,400 kg</text>
-  <text x="1054" y="642" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="15">WHEELBASE / TRACK  : 2.68 m / 1.56 m</text>
-  <text x="1054" y="676" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="15">CG (a, b, h)       : 1.07 m, 1.61 m, 0.54 m</text>
-  <text x="1054" y="710" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="15">STATIC SPLIT F/R   : 60.1% / 39.9%</text>
+  <text x="1054" y="608" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="15">CURB MASS (SI)     : 1,380 kg</text>
+  <text x="1054" y="642" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="15">WHEELBASE / TRACK  : 2.70 m / 1.56 m</text>
+  <text x="1054" y="676" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="15">CG (a, b, h)       : 1.08 m, 1.62 m, 0.54 m</text>
+  <text x="1054" y="710" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="15">STATIC SPLIT F/R   : 60.0% / 40.0%</text>
   <text x="1054" y="744" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="15">COORDINATE FRAME   : ISO 8855 (+X/+Y/+Z)</text>
-  <text x="1054" y="810" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="13">STRICT SI ENGINEERING DRAFTING PLATE · SCALE 1:25</text>
+  <text x="1054" y="810" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="13">STRICT SI ENGINEERING DRAFTING PLATE · NOT TO SCALE</text>
 </svg>

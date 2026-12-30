@@ -59,6 +59,28 @@ function RendererTelemetryAndClipping() {
   return null;
 }
 
+let webglSupport: boolean | null = null;
+function hasWebgl(): boolean {
+  if (webglSupport === null) {
+    try {
+      const gl = document.createElement('canvas').getContext('webgl2');
+      webglSupport = Boolean(gl);
+      gl?.getExtension('WEBGL_lose_context')?.loseContext();
+    } catch {
+      webglSupport = false;
+    }
+  }
+  return webglSupport;
+}
+
+/** Pre-rendered picture for browsers without WebGL. */
+function fallbackStill(configId: string, preset: string): string {
+  const slug = configId.replace('vehicle.config.', '');
+  return preset === 'isometric-front'
+    ? `assets/renders/states/state-${slug}-chassis-reveal.webp`
+    : `assets/renders/camera-presets/cam-${slug}-${preset}.webp`;
+}
+
 export function KineraViewport({
   autoRotate = false,
   journeyHighlightIds,
@@ -75,7 +97,10 @@ export function KineraViewport({
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
   const qualityTier = useKineraStore((s) => s.qualityTier);
   const selectComponent = useKineraStore((s) => s.selectComponent);
-  const [webglError, setWebglError] = useState<string | null>(null);
+  const [webglError, setWebglError] = useState<string | null>(() =>
+    hasWebgl() ? null : 'This browser cannot show WebGL graphics',
+  );
+  const cameraPreset = useKineraStore((s) => s.cameraPreset);
   const config = CONFIG_BY_ID[activeConfigId];
   const softbox = useStudioStore((s) => studio && s.labProp === 'overhead-softbox-rig');
 
@@ -99,18 +124,23 @@ export function KineraViewport({
         }}
       >
         <div>
+          <img
+            src={assetUrl(fallbackStill(activeConfigId, cameraPreset))}
+            alt={`${config.code} still view`}
+            style={{ width: '100%', maxWidth: 720, borderRadius: 'var(--radius-md)', marginBottom: '0.9rem' }}
+          />
           <h4 style={{ margin: '0 0 0.5rem', color: 'var(--accent-amber)' }}>
-            WebGL 3D Viewport Recovery
+            Showing a still picture
           </h4>
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', maxWidth: 420 }}>
-            {webglError}. Architecture: <strong>{config.code}</strong> ({config.topology.placement}).
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', maxWidth: 420, margin: '0 auto 0.8rem' }}>
+            {webglError}. This is <strong>{config.code}</strong> from the selected camera angle.
           </p>
           <button
             type="button"
             className="kin-btn kin-btn-primary"
             onClick={() => setWebglError(null)}
           >
-            Retry WebGL Context
+            Try 3D again
           </button>
         </div>
       </div>
