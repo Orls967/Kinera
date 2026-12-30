@@ -41,7 +41,7 @@
       <line x1="0" y1="-16" x2="0" y2="-98" stroke="#00E5FF" stroke-width="2.8" marker-end="url(#arrCyan)"/>
     </g>
     <line x1="575" y1="290" x2="665" y2="290" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
-    <text x="615" y="266" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5" font-weight="700">δ (Steer)</text>
+    <text x="622" y="292" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5" font-weight="700">δ (Steer)</text>
     <text x="480" y="182" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5" font-weight="700">F_yf = C_αf · α_f</text>
     <!-- CG + Velocity + Yaw -->
     <circle cx="385" cy="290" r="11" fill="#F59E0B" stroke="#0E1116" stroke-width="2.5"/>
@@ -56,7 +56,7 @@
     <line x1="145" y1="395" x2="575" y2="395" stroke="#475569" stroke-width="1.5"/>
     <text x="360" y="415" text-anchor="middle" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5">Wheelbase L = a + b</text>
     <rect x="56" y="432" width="628" height="44" rx="6" fill="#0E1116" stroke="#F59E0B" stroke-opacity="0.5"/>
-    <text x="72" y="458" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">Linear Validity Bounds: |α| ≤ 6° (0.105 rad), |a_y| ≤ 0.4 g | Below v_x = 1.0 m/s -> Ackermann blend</text>
+    <text textLength="606" lengthAdjust="spacingAndGlyphs" x="72" y="458" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">Linear Validity Bounds: |α| ≤ 6° (0.105 rad), |a_y| ≤ 0.4 g | Below v_x = 1.0 m/s -> Ackermann blend</text>
 
     <!-- Right: Understeer / Neutral / Oversteer Paths -->
     <rect x="725" y="96" width="440" height="398" rx="10" fill="#121720" stroke="#262F3D"/>
@@ -64,7 +64,7 @@
     <path d="M 780 420 Q 820 260 1110 215" stroke="#00E5FF" stroke-width="3" fill="none" stroke-dasharray="6 4"/>
     <path d="M 780 420 Q 835 280 1090 270" stroke="#10B981" stroke-width="3" fill="none"/>
     <path d="M 780 420 Q 860 320 1045 360" stroke="#EF4444" stroke-width="3" fill="none"/>
-    <text x="1030" y="198" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">Understeer (K_us &gt; 0)</text>
+    <text textLength="129" lengthAdjust="spacingAndGlyphs" x="1030" y="198" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">Understeer (K_us &gt; 0)</text>
     <text x="1015" y="258" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">Neutral (K_us = 0)</text>
     <text x="975" y="382" fill="#FCA5A5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">Oversteer (K_us &lt; 0)</text>
     <text x="752" y="456" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">m(v̇_y + v_x·r) = F_yf + F_yr | I_z·ṙ = a·F_yf − b·F_yr</text>

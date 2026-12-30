@@ -2,7 +2,7 @@
   <rect width="1123" height="1587" fill="#0B111C"/>
   <rect x="0" y="0" width="1123" height="14" fill="#8B5CF6"/>
   <text x="44" y="76" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA ENGINEERING LAB WALL POSTER · A3 (05 / 10)</text>
-  <text x="44" y="142" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="40" font-weight="700">Vehicle Dynamics: Forces, 2-DOF Stability &amp; Weight Transfer</text>
+  <text textLength="1073" lengthAdjust="spacingAndGlyphs" x="44" y="142" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="40" font-weight="700">Vehicle Dynamics: Forces, 2-DOF Stability &amp; Weight Transfer</text>
   <line x1="44" y1="184" x2="1079" y2="184" stroke="#26354D" stroke-width="2"/>
   <rect x="44" y="250" width="1035" height="142" rx="14" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
   <circle cx="96" cy="321" r="24" fill="#8B5CF6" fill-opacity="0.22" stroke="#8B5CF6" stroke-width="2"/>

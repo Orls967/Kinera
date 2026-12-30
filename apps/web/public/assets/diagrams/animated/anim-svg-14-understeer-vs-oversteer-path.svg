@@ -7,6 +7,6 @@
   <path d="M 70 220 Q 250 220 350 72" fill="none" stroke="#10B981" stroke-width="2.5" stroke-dasharray="6 4"/>
   <path class="p1" d="M 70 220 Q 310 225 460 112" fill="none" stroke="#06B6D4" stroke-width="3.2"/>
   <path class="p1" d="M 70 220 Q 200 205 268 74" fill="none" stroke="#E11D48" stroke-width="3.2"/>
-  <text x="455" y="102" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10">UNDERSTEER (K_us&gt;0)</text>
+  <text textLength="99" lengthAdjust="spacingAndGlyphs" x="455" y="102" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10">UNDERSTEER (K_us&gt;0)</text>
   <text x="260" y="66" fill="#E11D48" font-family="ui-monospace,monospace" font-size="10">OVERSTEER (K_us&lt;0)</text>
 </svg>

@@ -753,3 +753,18 @@ select:focus-visible {
 [data-testid='kinera-3d-viewport'] ~ div .kin-badge {
   background: rgba(11, 15, 21, 0.82);
 }
+
+.kin-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.kin-details summary {
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.kin-details[open] summary {
+  margin-bottom: 0.6rem;
+}

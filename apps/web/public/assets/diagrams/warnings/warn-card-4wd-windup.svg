@@ -7,5 +7,5 @@
   <text x="14" y="54" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">Trigger: Part-time 4H/4L on High-μ Turn</text>
   <text x="14" y="78" fill="#C8D0DC" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="9">Locked center transfer case forces front &amp; rear shafts equal ω.</text>
   <rect x="14" y="94" width="332" height="32" rx="5" fill="#0E141D" stroke="#262F3D"/>
-  <text x="22" y="114" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">Action: Use 2H on dry pavement; reserve 4H/4L for loose/slick surfaces.</text>
+  <text textLength="318" lengthAdjust="spacingAndGlyphs" x="22" y="114" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">Action: Use 2H on dry pavement; reserve 4H/4L for loose/slick surfaces.</text>
 </svg>

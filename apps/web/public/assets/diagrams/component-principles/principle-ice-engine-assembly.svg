@@ -1,35 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" width="480" height="150" role="img" aria-label="Working Principle: 2.0L Inline-4 Gasoline Engine">
-  <rect width="480" height="150" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
-  <rect x="0" y="0" width="480" height="3.5" fill="#F59E0B"/>
-  <text x="14" y="20" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">WORKING PRINCIPLE // ice.engine.assembly</text>
-  <text x="466" y="20" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="8.5">TAB 1 · #06/76</text>
-  <text x="14" y="36" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12" font-weight="700">2.0L Inline-4 Gasoline Engine</text>
-  <rect x="14" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
-  <circle cx="28" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="28" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">1</text>
-  <text x="21" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Throttle</text>
-  <text x="21" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">butterfly</text>
-  <text x="21" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">opening u_th in</text>
-  <text x="21" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">[0, 1] regulate…</text>
-  <polygon points="126,87 120,83 120,91" fill="#F59E0B"/>
-  <rect x="128" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#26354D" stroke-width="1.2"/>
-  <circle cx="142" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="142" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">2</text>
-  <text x="135" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Each cylinder</text>
-  <text x="135" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">executes Intake</text>
-  <text x="135" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">(0–180°),</text>
-  <text x="135" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Compression…</text>
-  <polygon points="240,87 234,83 234,91" fill="#F59E0B"/>
-  <rect x="242" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#26354D" stroke-width="1.2"/>
-  <circle cx="256" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="256" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">3</text>
-  <text x="249" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">With firing</text>
-  <text x="249" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">order 1-3-4-2,</text>
-  <text x="249" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">one cylinder</text>
-  <text x="249" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">fires every 180…</text>
-  <polygon points="354,87 348,83 348,91" fill="#F59E0B"/>
-  <rect x="356" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
-  <circle cx="370" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="370" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">4</text>
-  <text x="363" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Net torque T_eng</text>
-  <text x="363" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">follows the</text>
-  <text x="363" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">steady-state WOT</text>
-  <text x="363" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">lookup curve…</text>
-  <text x="14" y="143" fill="#475569" font-family="ui-monospace,monospace" font-size="7.8">KINERA COMPONENT INSPECTOR · 4-STAGE CAUSAL MECHANISM</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 232" width="560" height="232" role="img" aria-label="Working principle: 2.0L Inline-4 Gasoline Engine">
+  <rect x="0.75" y="0.75" width="558.5" height="230.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">2.0L Inline-4 Gasoline Engine</text>
+  <text x="546" y="24" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">ice.engine.assembly</text>
+  <rect x="14" y="52" width="122.5" height="166" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="30" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Throttle butterfly</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">opening u_th in [0,</text>
+  <text x="22" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">1] regulates air</text>
+  <text x="22" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">mass entering the</text>
+  <text x="22" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">intake manifold;</text>
+  <text x="22" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">injectors meter</text>
+  <text x="22" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">gasoline near</text>
+  <text x="22" y="181" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">stoichiometric</text>
+  <text x="22" y="194" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">14.7:1 AFR.</text>
+  <rect x="150.5" y="52" width="122.5" height="166" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="166.5" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="166.5" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="158.5" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Each cylinder</text>
+  <text x="158.5" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">executes Intake</text>
+  <text x="158.5" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">(0–180°),</text>
+  <text x="158.5" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Compression</text>
+  <text x="158.5" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">(180–360°), Power</text>
+  <text x="158.5" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">(360–540°), and</text>
+  <text x="158.5" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Exhaust (540–720°)</text>
+  <text x="158.5" y="181" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">over two crank</text>
+  <text x="158.5" y="194" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">revolutions.</text>
+  <path d="M 139.5 131 l 7 4 l -7 4 z" fill="#F59E0B"/>
+  <rect x="287" y="52" width="122.5" height="166" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="303" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="303" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="295" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">With firing order</text>
+  <text x="295" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">1-3-4-2, one</text>
+  <text x="295" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">cylinder fires every</text>
+  <text x="295" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">180° of crank</text>
+  <text x="295" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">rotation, turning</text>
+  <text x="295" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">piston pressure into</text>
+  <text x="295" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">flywheel torque.</text>
+  <path d="M 276 131 l 7 4 l -7 4 z" fill="#F59E0B"/>
+  <rect x="423.5" y="52" width="122.5" height="166" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="439.5" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="439.5" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">4</text>
+  <text x="431.5" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Net torque T_eng</text>
+  <text x="431.5" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">follows the</text>
+  <text x="431.5" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">steady-state WOT</text>
+  <text x="431.5" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">lookup curve</text>
+  <text x="431.5" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">(peaking at 205 N·m</text>
+  <text x="431.5" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">@ 4,400 RPM) minus</text>
+  <text x="431.5" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">closed-throttle</text>
+  <text x="431.5" y="181" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">pumping/friction</text>
+  <text x="431.5" y="194" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">drag, with fuel cut</text>
+  <text x="431.5" y="207" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">above 6,800 RPM.</text>
+  <path d="M 412.5 131 l 7 4 l -7 4 z" fill="#F59E0B"/>
 </svg>

@@ -10,12 +10,14 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { useMemo, useState } from 'react';
+import { assetUrl } from '../../assets/assets';
 import { COMPONENT_BY_ID, COMPONENTS } from '../../data/components';
 import { CONFIG_BY_ID } from '../../data/configs';
 import { KineraViewport } from '../../scene3d/KineraViewport';
 import { EquationDrawer } from '../../shared/EquationDrawer';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { CameraPresetId, FourWdMode, SystemLayerId } from '../../types/kinera';
+import { componentThumb } from './ComponentDiagrams';
 import { ComponentInspectorPanel } from './ComponentInspectorPanel';
 import { StudioPanel } from './StudioPanel';
 
@@ -195,6 +197,9 @@ export function VehicleAnatomyPage() {
                             type="button"
                             onClick={() => selectComponent(comp.id)}
                             style={{
+                              display: 'flex',
+                              alignItems: 'center',
+                              gap: '0.45rem',
                               textAlign: 'left',
                               background: active ? 'var(--accent-cyan-dim)' : 'transparent',
                               color: active ? 'var(--accent-cyan)' : 'var(--text-secondary)',
@@ -205,6 +210,14 @@ export function VehicleAnatomyPage() {
                               cursor: 'pointer',
                             }}
                           >
+                            <img
+                              src={assetUrl(componentThumb(comp.id))}
+                              alt=""
+                              width={26}
+                              height={26}
+                              loading="lazy"
+                              style={{ borderRadius: 4, objectFit: 'cover', flex: 'none' }}
+                            />
                             {comp.name}
                           </button>
                         );

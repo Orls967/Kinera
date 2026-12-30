@@ -9,7 +9,7 @@
   <text x="76" y="212" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12" font-weight="700">Konfigurasi Uji: [ ] ICE-FWD [ ] ICE-RWD [ ] AWD [ ] 4WD [ ] EV-Dual  Tgl: ___/___/202_</text>
   <text x="60" y="268" fill="#0369A1" font-family="system-ui,sans-serif" font-size="15" font-weight="800">1. TUJUAN PRAKTIKUM &amp; STANDAR SATUAN SI</text>
   <line x1="60" y1="276" x2="734" y2="276" stroke="#0369A1" stroke-width="1.5"/>
-  <text x="60" y="302" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12.5">• Memverifikasi hukum mekanika otomotif pada Mod 01 — Automotive Engineering Fundamentals menggunakan solver Rust/WASM KINERA.</text>
+  <text textLength="692" lengthAdjust="spacingAndGlyphs" x="60" y="302" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12.5">• Memverifikasi hukum mekanika otomotif pada Mod 01 — Automotive Engineering Fundamentals menggunakan solver Rust/WASM KINERA.</text>
   <text x="60" y="324" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12.5">• Mencatat besaran fisika dalam Satuan Internasional ketat (m, kg, s, N, N·m, rad/s, W) &amp; ISO 8855.</text>
   <text x="60" y="346" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12.5">• Membandingkan hasil perhitungan analitik manual terhadap keluaran numerik RK4 (toleransi &lt; 1%).</text>
   <text x="60" y="394" fill="#0369A1" font-family="system-ui,sans-serif" font-size="15" font-weight="800">2. PROSEDUR EKSPERIMEN DI SIMULATOR KINERA (MODE OFFLINE)</text>

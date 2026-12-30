@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="Energy Sankey: EV-FWD">
-  <rect width="760" height="340" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 394" width="760" height="394" role="img" aria-label="Energy Sankey: EV-FWD">
+  <rect width="760" height="394" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
   <rect x="0" y="0" width="760" height="4" fill="#06B6D4"/>
   <text x="24" y="30" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">ENERGY &amp; THERMAL LOSS SANKEY // EV-FWD</text>
   <text x="736" y="30" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">100% STORED ENERGY BALANCE</text>

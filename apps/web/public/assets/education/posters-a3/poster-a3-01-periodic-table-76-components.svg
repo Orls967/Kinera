@@ -3,7 +3,7 @@
   <rect x="0" y="0" width="1123" height="14" fill="#06B6D4"/>
   <text x="36" y="72" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA ENGINEERING LAB WALL POSTER · A3 (01 / 10)</text>
   <text x="36" y="132" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="44" font-weight="700">Periodic Table of 76 Automotive Components</text>
-  <text x="36" y="176" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="20">Complete Canonical Taxonomy: Structure (STR) · ICE Powerplant · EV Drive · Drivetrain (DRV) · Suspension/Steering (SUS) · Braking (BRK) · Wheels (WHL)</text>
+  <text textLength="1081" lengthAdjust="spacingAndGlyphs" x="36" y="176" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="20">Complete Canonical Taxonomy: Structure (STR) · ICE Powerplant · EV Drive · Drivetrain (DRV) · Suspension/Steering (SUS) · Braking (BRK) · Wheels (WHL)</text>
   <rect x="32" y="224" width="122" height="114" rx="8" fill="#0F172A" stroke="#94A3B8" stroke-width="1.6"/>
   <text x="40" y="242" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11" font-weight="700">01</text>
   <text x="146" y="242" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">STR</text>

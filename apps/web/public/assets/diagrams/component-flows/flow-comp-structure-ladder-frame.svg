@@ -10,7 +10,7 @@
   <!-- Upstream -->
   <rect x="10" y="30" width="84" height="48" rx="6" fill="#101B2B" stroke="#3B82F6" stroke-width="1.2"/>
   <text x="52" y="44" text-anchor="middle" fill="#60A5FA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="6.8" font-weight="700">UPSTREAM</text>
-  <text x="52" y="61" text-anchor="middle" fill="#E2E8F0" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="7.6">Suspension + Powertrain</text>
+  <text textLength="76" lengthAdjust="spacingAndGlyphs" x="52" y="61" text-anchor="middle" fill="#E2E8F0" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="7.6">Suspension + Powertrain</text>
 
   <line x1="94" y1="54" x2="112" y2="54" stroke="#3B82F6" stroke-width="2" marker-end="url(#arB)"/>
 

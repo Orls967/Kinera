@@ -13,6 +13,6 @@
   <text x="94" y="1332" fill="#92400E" font-family="JetBrains Mono, ui-monospace, monospace" font-size="22" font-weight="700">LAB VERIFICATION &amp; VALIDITY NOTES</text>
   <text x="94" y="1380" fill="#78350F" font-family="Inter, system-ui, sans-serif" font-size="21">• Always cross-check outputs against V1 linear validity limits (|α| ≤ 6°, |a_y| ≤ 0.4g) and strict SI units.</text>
   <text x="94" y="1424" fill="#78350F" font-family="Inter, system-ui, sans-serif" font-size="21">• Verify Matched Baseline Lock ON/OFF when comparing architectures across ICE-FWD .. EV-DUAL-AWD.</text>
-  <text x="94" y="1466" fill="#78350F" font-family="JetBrains Mono, ui-monospace, monospace" font-size="18">Source: KINERA Technical Library (VERIFIED Gillespie, Milliken, Rajamani, Wong, Heywood, Ehsani, ISO 8855)</text>
+  <text textLength="1036" lengthAdjust="spacingAndGlyphs" x="94" y="1466" fill="#78350F" font-family="JetBrains Mono, ui-monospace, monospace" font-size="18">Source: KINERA Technical Library (VERIFIED Gillespie, Milliken, Rajamani, Wong, Heywood, Ehsani, ISO 8855)</text>
   <text x="600" y="1552" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="16">KINERA Open Automotive Engineering Laboratory · Print-Ready Quick-Reference Sheet</text>
 </svg>

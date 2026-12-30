@@ -1,17 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 140" width="440" height="140" role="img" aria-label="Model Limits: Rear-Left Axle Shaft">
-  <rect width="440" height="140" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
-  <rect x="0" y="0" width="5" height="140" rx="2" fill="#F59E0B"/>
-  <text x="16" y="20" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">MODELING SCOPE &amp; LIMITS // drivetrain.common.axle-shaft-rear-left</text>
-  <text x="16" y="36" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700">Rear-Left Axle Shaft</text>
-  <rect x="16" y="46" width="194" height="76" rx="6" fill="#06221B" stroke="#10B981" stroke-width="1.1"/>
-  <text x="26" y="61" fill="#10B981" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">✓ INCLUDED IN V1 SOLVER</text>
-  <text x="26" y="76" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">• Exact SI energy &amp; force balance</text>
-  <text x="26" y="90" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">• Deterministic RK4 &amp; topology</text>
-  <text x="26" y="104" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">• ISO 8855 sign conventions</text>
-  <rect x="218" y="46" width="208" height="76" rx="6" fill="#23170A" stroke="#F59E0B" stroke-width="1.1"/>
-  <text x="228" y="61" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">△ V1 ASSUMPTIONS / V2+ SCOPE</text>
-  <text x="228" y="74" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">Shaft torsional elasticity and</text>
-  <text x="228" y="87" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">shock-load wind-up are omitted in</text>
-  <text x="228" y="100" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">V1.</text>
-  <text x="16" y="133" fill="#64748B" font-family="ui-monospace,monospace" font-size="7.8">SCIENTIFIC TRANSPARENCY AUDIT · TAB 4 SYSTEMS &amp; LIMITS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" width="480" height="122" role="img" aria-label="Model scope: Rear-Left Axle Shaft">
+  <rect x="0.75" y="0.75" width="478.5" height="120.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Rear-Left Axle Shaft</text>
+  <text x="466" y="24" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">MODEL SCOPE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">drivetrain.common.axle-shaft-rear-left</text>
+  <rect x="14" y="52" width="190" height="56" rx="6" fill="#06221B" stroke="#10B981"/>
+  <text x="24" y="68" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">USED BY THE MODEL</text>
+  <text x="24" y="84" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">• Wheel Tractive Force</text>
+  <text x="24" y="97" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">• Open Differential Split</text>
+  <rect x="212" y="52" width="254" height="56" rx="6" fill="#23170A" stroke="#F59E0B"/>
+  <text x="222" y="68" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">SIMPLIFIED OR LEFT OUT</text>
+  <text x="222" y="84" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">• Shaft torsional elasticity and shock-load</text>
+  <text x="222" y="97" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">wind-up are omitted in V1.</text>
 </svg>

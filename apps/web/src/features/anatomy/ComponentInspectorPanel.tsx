@@ -17,7 +17,9 @@ import { EQUATIONS } from '../../data/equations';
 import { ENGINEERING_INSIGHTS } from '../../data/insights';
 import { TECHNICAL_LIBRARY_MODULES } from '../../data/library';
 import { REFERENCES } from '../../data/references';
+import { AssetImage } from '../../shared/AssetImage';
 import { KatexMath } from '../../shared/KatexMath';
+import { ComponentDiagrams, componentThumb, ComponentStills } from './ComponentDiagrams';
 import { ComponentModels } from './ComponentModels';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { ComponentMetadata, ConfigId } from '../../types/kinera';
@@ -77,7 +79,9 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem' }} data-testid="component-inspector">
       {/* Component Identity */}
-      <div>
+      <div style={{ display: 'flex', gap: '0.65rem', alignItems: 'flex-start' }}>
+        <AssetImage path={componentThumb(selectedComp.id)} title={selectedComp.name} style={{ flex: '0 0 76px' }} />
+        <div style={{ minWidth: 0 }}>
         <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap', marginBottom: '0.3rem' }}>
           <span className="kin-badge kin-badge-cyan mono">{selectedComp.id}</span>
           <span className="kin-badge mono">{selectedComp.kind}</span>
@@ -90,6 +94,7 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
         )}
         <div style={{ fontSize: '0.73rem', color: 'var(--text-muted)' }}>
           {know?.classification ?? selectedComp.category} · {selectedComp.subsystemId}
+        </div>
         </div>
       </div>
 
@@ -146,6 +151,8 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
             )}
           </div>
 
+          <ComponentDiagrams componentId={selectedComp.id} tab="overview" />
+
           {Object.keys(selectedComp.technicalSpecifications).length > 0 && (
             <div>
               <div style={{ fontSize: '0.74rem', fontWeight: 600, marginBottom: '0.3rem' }}>Reference Specifications</div>
@@ -178,6 +185,8 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
       {tab === 'anatomy' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
           <ComponentModels componentId={selectedComp.id} />
+          <ComponentDiagrams componentId={selectedComp.id} tab="anatomy" />
+          <ComponentStills componentId={selectedComp.id} />
           {know ? (
             <>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
@@ -222,6 +231,7 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
       {/* TAB 3: Parameters & Governing Equations */}
       {tab === 'physics' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem' }}>
+          <ComponentDiagrams componentId={selectedComp.id} tab="physics" />
           {know && know.parameters.length > 0 && (
             <div>
               <div style={{ fontSize: '0.74rem', fontWeight: 600, marginBottom: '0.35rem', color: 'var(--accent-cyan)' }}>
@@ -381,6 +391,8 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
               </ul>
             </div>
           )}
+
+          <ComponentDiagrams componentId={selectedComp.id} tab="limits" />
 
           <div style={{ fontSize: '0.71rem', color: 'var(--text-muted)', lineHeight: 1.4 }}>
             <strong style={{ color: 'var(--text-secondary)' }}>Verified References:</strong>

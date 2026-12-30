@@ -11,5 +11,5 @@
   <path d="M 100 24 V 35 M 100 89 V 100 M 62 62 H 73 M 127 62 H 138" stroke="#F59E0B" stroke-width="3.6" stroke-linecap="round"/>
   <path d="M 88 46 V 78 M 88 62 L 110 46 M 96 56 L 112 78" stroke="#F1F5F9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="100" y="146" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="26" font-weight="700" letter-spacing="6">KINERA</text>
-  <text x="100" y="166" text-anchor="middle" fill="#7B879B" font-family="Inter, system-ui, sans-serif" font-size="9.5" letter-spacing="0.4">Explore the Mechanics. Understand the Motion.</text>
+  <text textLength="192" lengthAdjust="spacingAndGlyphs" x="100" y="166" text-anchor="middle" fill="#7B879B" font-family="Inter, system-ui, sans-serif" font-size="9.5" letter-spacing="0.4">Explore the Mechanics. Understand the Motion.</text>
 </svg>

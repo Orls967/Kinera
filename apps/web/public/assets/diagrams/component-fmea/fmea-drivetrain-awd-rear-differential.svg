@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" width="480" height="160" role="img" aria-label="FMEA Failure Mode Strip: AWD Rear Differential">
-  <rect width="480" height="160" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="480" height="4" rx="2" fill="#E11D48"/>
-  <text x="14" y="23" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">AWD Rear Differential</text>
-  <text x="466" y="22" text-anchor="end" fill="#FB7185" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">FMEA STRESS AUDIT</text>
-  <text x="14" y="38" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="8.8">drivetrain.awd.rear-differential · Differentials</text>
-  <rect x="14" y="48" width="108" height="98" rx="7" fill="#1F121A" stroke="#E11D48" stroke-width="1.1"/>
-  <text x="21" y="64" fill="#FB7185" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">1. FAILURE MODE</text>
-  <text x="21" y="84" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="9.8" font-weight="600">Gear Tooth Pitting</text>
-  <text x="21" y="100" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9"> / Diff Spin-Out</text>
-  <rect x="129" y="48" width="108" height="98" rx="7" fill="#1C1911" stroke="#F59E0B" stroke-width="1.1"/>
-  <text x="136" y="64" fill="#FBBF24" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">2. CAUSE</text>
-  <text x="136" y="84" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="9.5">Shock load or split-</text>
-  <text x="136" y="100" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9">μ open-diff stall</text>
-  <rect x="244" y="48" width="108" height="98" rx="7" fill="#111C2D" stroke="#38BDF8" stroke-width="1.1"/>
-  <text x="251" y="64" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">3. SYMPTOM</text>
-  <text x="251" y="84" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="9.5">Tractive collapse to</text>
-  <text x="251" y="100" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9"> 2x low-μ wheel</text>
-  <rect x="359" y="48" width="107" height="98" rx="7" fill="#0E201C" stroke="#10B981" stroke-width="1.1"/>
-  <text x="366" y="64" fill="#34D399" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">4. SAFEGUARD</text>
-  <text x="366" y="84" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="9.5">LSD TBR bias / heli</text>
-  <text x="366" y="100" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9">cal contact ratio</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 125" width="560" height="125" role="img" aria-label="Failure modes: AWD Rear Differential">
+  <rect x="0.75" y="0.75" width="558.5" height="123.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#E11D48"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">AWD Rear Differential</text>
+  <text x="546" y="24" fill="#FB7185" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">FAILURE MODES</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">drivetrain.awd.rear-differential</text>
+  <rect x="14" y="52" width="127.8" height="59" rx="6" fill="#1F121A" stroke="#E11D48"/>
+  <text x="22" y="67" fill="#FB7185" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">FAILURE MODE</text>
+  <text x="22" y="84" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">Gear wear or seal</text>
+  <text x="22" y="97.5" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">leak</text>
+  <rect x="148.8" y="52" width="127.8" height="59" rx="6" fill="#1C1911" stroke="#F59E0B"/>
+  <text x="156.8" y="67" fill="#FBBF24" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">CAUSE</text>
+  <text x="156.8" y="84" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">Long loose-surface</text>
+  <text x="156.8" y="97.5" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">driving, low oil</text>
+  <rect x="283.5" y="52" width="127.8" height="59" rx="6" fill="#111C2D" stroke="#38BDF8"/>
+  <text x="291.5" y="67" fill="#38BDF8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">SYMPTOM</text>
+  <text x="291.5" y="84" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">Whine, oil on the</text>
+  <text x="291.5" y="97.5" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">housing</text>
+  <rect x="418.3" y="52" width="127.8" height="59" rx="6" fill="#0E201C" stroke="#10B981"/>
+  <text x="426.3" y="67" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">SAFEGUARD</text>
+  <text x="426.3" y="84" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">Oil level check and</text>
+  <text x="426.3" y="97.5" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">coupling protection</text>
 </svg>

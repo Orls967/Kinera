@@ -1,35 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" width="480" height="150" role="img" aria-label="Working Principle: DOHC Cylinder Head">
-  <rect width="480" height="150" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
-  <rect x="0" y="0" width="480" height="3.5" fill="#F59E0B"/>
-  <text x="14" y="20" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">WORKING PRINCIPLE // ice.engine.cylinder-head</text>
-  <text x="466" y="20" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="8.5">TAB 1 · #08/76</text>
-  <text x="14" y="36" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12" font-weight="700">DOHC Cylinder Head</text>
-  <rect x="14" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
-  <circle cx="28" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="28" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">1</text>
-  <text x="21" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Intake ports</text>
-  <text x="21" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">admit fresh air-</text>
-  <text x="21" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">fuel mixture</text>
-  <text x="21" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">when intake…</text>
-  <polygon points="126,87 120,83 120,91" fill="#F59E0B"/>
-  <rect x="128" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#26354D" stroke-width="1.2"/>
-  <circle cx="142" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="142" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">2</text>
-  <text x="135" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">With all four</text>
-  <text x="135" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">valves sealed</text>
-  <text x="135" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">shut, the piston</text>
-  <text x="135" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">compresses the…</text>
-  <polygon points="240,87 234,83 234,91" fill="#F59E0B"/>
-  <rect x="242" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#26354D" stroke-width="1.2"/>
-  <circle cx="256" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="256" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">3</text>
-  <text x="249" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">The centrally</text>
-  <text x="249" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">mounted spark</text>
-  <text x="249" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">plug ignites the</text>
-  <text x="249" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">compressed…</text>
-  <polygon points="354,87 348,83 348,91" fill="#F59E0B"/>
-  <rect x="356" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
-  <circle cx="370" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="370" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">4</text>
-  <text x="363" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Exhaust valves</text>
-  <text x="363" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">open during</text>
-  <text x="363" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">540–720° to</text>
-  <text x="363" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">expel burned…</text>
-  <text x="14" y="143" fill="#475569" font-family="ui-monospace,monospace" font-size="7.8">KINERA COMPONENT INSPECTOR · 4-STAGE CAUSAL MECHANISM</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 206" width="560" height="206" role="img" aria-label="Working principle: DOHC Cylinder Head">
+  <rect x="0.75" y="0.75" width="558.5" height="204.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">DOHC Cylinder Head</text>
+  <text x="546" y="24" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">ice.engine.cylinder-head</text>
+  <rect x="14" y="52" width="122.5" height="140" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="30" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Intake ports admit</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">fresh air-fuel</text>
+  <text x="22" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">mixture when intake</text>
+  <text x="22" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">valves open during</text>
+  <text x="22" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">the 0–180° intake</text>
+  <text x="22" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">stroke.</text>
+  <rect x="150.5" y="52" width="122.5" height="140" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="166.5" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="166.5" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="158.5" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">With all four</text>
+  <text x="158.5" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">valves sealed shut,</text>
+  <text x="158.5" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">the piston</text>
+  <text x="158.5" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">compresses the</text>
+  <text x="158.5" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">charge into the</text>
+  <text x="158.5" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">clearance volume</text>
+  <text x="158.5" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">V_c (10.5:1</text>
+  <text x="158.5" y="181" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">compression ratio).</text>
+  <path d="M 139.5 118 l 7 4 l -7 4 z" fill="#F59E0B"/>
+  <rect x="287" y="52" width="122.5" height="140" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="303" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="303" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="295" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">The centrally</text>
+  <text x="295" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">mounted spark plug</text>
+  <text x="295" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">ignites the</text>
+  <text x="295" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">compressed mixture</text>
+  <text x="295" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">near TDC,</text>
+  <text x="295" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">triggering rapid</text>
+  <text x="295" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">flame propagation.</text>
+  <path d="M 276 118 l 7 4 l -7 4 z" fill="#F59E0B"/>
+  <rect x="423.5" y="52" width="122.5" height="140" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="439.5" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="439.5" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">4</text>
+  <text x="431.5" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Exhaust valves open</text>
+  <text x="431.5" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">during 540–720° to</text>
+  <text x="431.5" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">expel burned gases</text>
+  <text x="431.5" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">into the exhaust</text>
+  <text x="431.5" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">manifold.</text>
+  <path d="M 412.5 118 l 7 4 l -7 4 z" fill="#F59E0B"/>
 </svg>
