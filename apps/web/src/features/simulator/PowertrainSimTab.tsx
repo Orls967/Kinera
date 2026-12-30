@@ -1,15 +1,23 @@
-import { AlertCircle, BookOpen, RotateCcw } from 'lucide-react';
+import { BookOpen, RotateCcw } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { CONFIG_BY_ID } from '../../data/configs';
 import { SIMULATOR_GUIDES } from '../../data/simulatorGuides';
 import { simulationClient } from '../../simulation/SimulationClient';
 import { formatAngularSpeed, formatPower, formatTorque } from '../../simulation/units';
 import { EngineeringChart } from '../../shared/EngineeringChart';
+import { Gauge } from '../../shared/Gauge';
 import { EquationDrawer } from '../../shared/EquationDrawer';
 import { InputParamHelp, OutputMetricHelp } from '../../shared/ParamHelp';
 import { useKineraStore } from '../../store/useKineraStore';
-import type { DiffMode, ErrorEnvelope, FourWdMode, SimulationInput } from '../../types/kinera';
+import type { DiffMode, ErrorEnvelope, FourWdMode } from '../../types/kinera';
+import { ReportButton } from '../../shared/ReportButton';
+import { ConceptSketches } from './ConceptSketches';
+import { SimErrorPanel, SimWarnings } from './Diagnostics';
+import { HudWidget } from './HudWidget';
+import { OperatingMap } from './OperatingMap';
 import { SimModelGuidePanel } from './SimModelGuidePanel';
+import { buildPowertrainInput } from './simInputs';
+import { powertrainReport } from './simReports';
 
 const SURFACE_PRESETS = [
   { label: 'Dry Asphalt (0.90)', mu: 0.9 },
@@ -31,6 +39,7 @@ export function PowertrainSimTab() {
   const simInitialSoc = useKineraStore((s) => s.simInitialSoc);
   const simAggregateEffOverride = useKineraStore((s) => s.simAggregateEffOverride);
   const fourWdMode = useKineraStore((s) => s.fourWdMode);
+  const simSteeringAngleRad = useKineraStore((s) => s.simSteeringAngleRad);
   const setFourWdMode = useKineraStore((s) => s.setFourWdMode);
   const powertrainOutput = useKineraStore((s) => s.powertrainOutput);
   const lastComputeMs = useKineraStore((s) => s.lastComputeMs);
@@ -44,44 +53,12 @@ export function PowertrainSimTab() {
 
   const config = CONFIG_BY_ID[activeConfigId];
   const isEv = config.powertrainType === 'ev';
-  const maxRpm = isEv ? 14000 : 6800;
+  // The ICE slider passes the 6,800 RPM redline so the fuel cut can be seen.
+  const maxRpm = isEv ? 14000 : 7500;
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      const input: SimulationInput = {
-        schemaVersion: '1.0.0',
-        mode: 'single_point_powertrain',
-        configurationIds: [activeConfigId],
-        parameterOverrides:
-          simAggregateEffOverride !== null
-            ? { aggregateEfficiencyOverride: simAggregateEffOverride }
-            : undefined,
-        driverInputs: {
-          throttle: simThrottle,
-          brakeDemand: 0.0,
-          steeringAngleRad: 0.0,
-          gearIndex: isEv ? Math.max(-1, Math.min(1, simGearIndex)) : simGearIndex,
-          primeMoverRpm: simPrimeMoverRpm,
-          fourWdMode: config.id === 'vehicle.config.ice-4wd' ? fourWdMode : null,
-          diffMode: simDiffMode,
-          evFrontSplit:
-            config.id === 'vehicle.config.ev-dual-awd' || config.id === 'vehicle.config.ice-awd'
-              ? simEvFrontSplit
-              : null,
-        },
-        environment: {
-          roadGradeRad: 0.0,
-          airDensityKgM3: 1.225,
-          wheelMu: simWheelMu,
-          gravityMps2: 9.80665,
-        },
-        solverConfig: {
-          dtSec: 0.01,
-          durationSec: 1.0,
-          initialSoc: simInitialSoc,
-          matchedBaselineLock: false,
-        },
-      };
+      const input = buildPowertrainInput(useKineraStore.getState());
 
       setSimResults({ simRunning: true });
       simulationClient
@@ -117,6 +94,7 @@ export function PowertrainSimTab() {
     simInitialSoc,
     simAggregateEffOverride,
     fourWdMode,
+    simSteeringAngleRad,
     setSimResults,
   ]);
 
@@ -311,6 +289,22 @@ export function PowertrainSimTab() {
                   </button>
                 ))}
               </div>
+              <div className="kin-slider-row" style={{ marginTop: '0.6rem', marginBottom: 0 }}>
+                <div className="kin-slider-label">
+                  <span>Road wheel angle (wind-up check)</span>
+                  <span className="mono">{((simSteeringAngleRad * 180) / Math.PI).toFixed(1)}°</span>
+                </div>
+                <input
+                  type="range"
+                  min={-0.4}
+                  max={0.4}
+                  step={0.01}
+                  value={simSteeringAngleRad}
+                  onChange={(e) => updateSimParams({ simSteeringAngleRad: Number(e.target.value) })}
+                  className="kin-range"
+                  aria-label="Road wheel angle"
+                />
+              </div>
             </div>
           )}
 
@@ -443,24 +437,36 @@ export function PowertrainSimTab() {
 
       {/* Results & Curves */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
-        {simError && (
-          <div className="kin-panel" style={{ borderColor: 'var(--accent-red)', padding: '0.75rem' }} role="alert">
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', color: '#fca5a5', fontWeight: 600 }}>
-              <AlertCircle size={16} />
-              <span className="mono">{simError.error.code}</span>
-            </div>
-            <div style={{ fontSize: '0.82rem', marginTop: '0.25rem' }}>{simError.error.message}</div>
-          </div>
-        )}
+        {simError && <SimErrorPanel error={simError} />}
+        <SimWarnings warnings={powertrainOutput?.warnings ?? []} />
 
-        {powertrainOutput?.warnings && powertrainOutput.warnings.length > 0 && (
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
-            {powertrainOutput.warnings.map((w) => (
-              <div key={w.code} className="kin-disclaimer">
-                <span className="mono" style={{ fontWeight: 700 }}>{w.code}</span>
-                <span>{w.message}</span>
-              </div>
-            ))}
+        {snap && (
+          <div className="kin-instruments" data-testid="powertrain-instruments">
+            <Gauge id={isEv ? 'evRpm' : 'iceRpm'} value={snap.primeMoverRpm} />
+            <Gauge id="power" value={snap.primeMoverPowerW / 1000} />
+            {isEv && <Gauge id="soc" value={simInitialSoc * 100} />}
+            {!isEv && <HudWidget id="gear" value={{ gear: simGearIndex }} />}
+            {config.id === 'vehicle.config.ice-4wd' && <HudWidget id="transfer" value={{ mode: fourWdMode }} height={84} />}
+            {isEv && (
+              <>
+                <HudWidget
+                  id="battery"
+                  value={{
+                    soc: simInitialSoc,
+                    volts: snap.batteryCurrentA ? (snap.batteryPowerW ?? 0) / snap.batteryCurrentA : null,
+                    amps: snap.batteryCurrentA ?? 0,
+                  }}
+                  height={84}
+                />
+                <HudWidget id="evPower" value={{ kw: (snap.batteryPowerW ?? 0) / 1000, maxKw: 300 }} height={78} />
+              </>
+            )}
+            <HudWidget
+              id="split"
+              value={{ front: snap.axleTorquesNm[0] / (snap.axleTorquesNm[0] + snap.axleTorquesNm[1] || 1) }}
+              height={84}
+            />
+            <HudWidget id="splitMu" value={{ left: simWheelMu[0], right: simWheelMu[1] }} height={84} />
           </div>
         )}
 
@@ -468,9 +474,12 @@ export function PowertrainSimTab() {
           <div className="kin-panel">
             <div className="kin-panel-header">
               <h3 className="kin-panel-title">Drivetrain Torque & Power Cascade</h3>
-              {lastComputeMs !== null && (
-                <span className="kin-badge kin-badge-emerald mono">WASM {lastComputeMs.toFixed(2)} ms</span>
-              )}
+              <div style={{ display: 'flex', gap: '0.4rem', alignItems: 'center' }}>
+                {lastComputeMs !== null && (
+                  <span className="kin-badge kin-badge-emerald mono">WASM {lastComputeMs.toFixed(2)} ms</span>
+                )}
+                <ReportButton source={() => powertrainReport(curveSeries)} />
+              </div>
             </div>
             <div className="kin-panel-body">
               <div className="kin-metric-grid" data-testid="powertrain-metrics">
@@ -595,7 +604,15 @@ export function PowertrainSimTab() {
           yLabel="Torque (N·m) / Power (kW)"
           series={curveSeries}
           height={230}
+          markers={[
+            isEv
+              ? { x: 4621, label: 'Base speed 4,621 RPM', color: '#A855F7' }
+              : { x: 6800, label: 'Redline 6,800 RPM', color: '#EF4444' },
+            { x: snap?.primeMoverRpm ?? simPrimeMoverRpm, label: 'Now', color: '#F8FAFC' },
+          ]}
         />
+        {snap && <OperatingMap kind={isEv ? 'ev' : 'ice'} snap={snap} dual={config.id === 'vehicle.config.ev-dual-awd'} />}
+        <ConceptSketches set={isEv ? 'ev' : 'ice'} />
       </div>
       </div>
 

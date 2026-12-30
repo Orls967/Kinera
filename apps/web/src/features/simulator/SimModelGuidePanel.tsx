@@ -1,8 +1,28 @@
 import { ChevronDown, ChevronUp, Compass, PlayCircle } from 'lucide-react';
 import { useState } from 'react';
 import { EQUATIONS } from '../../data/equations';
+import { AssetGallery } from '../../shared/AssetImage';
 import { KatexMath } from '../../shared/KatexMath';
 import type { SimulatorTabGuide } from '../../types/kinera';
+
+const PICTURES: Record<string, { fbd?: string; scenario: string }> = {
+  powertrain: { fbd: 'powertrain', scenario: '01-powertrain-split-mu' },
+  'dynamics-longitudinal': { fbd: 'dynamics-longitudinal', scenario: '02-dyn-long-15pct-grade' },
+  'dynamics-lateral': { fbd: 'dynamics-lateral', scenario: '03-dyn-lat-cg-shift' },
+  'dynamics-braking': { fbd: 'dynamics-braking', scenario: '04-dyn-brake-wet-abs' },
+  'dynamics-traction': { fbd: 'dynamics-traction-comp', scenario: '05-dyn-trac-corner-exit' },
+  comparison: { scenario: '06-cmp-snow-matched-baseline' },
+};
+
+function guidePictures(id: string): { path: string; title: string }[] {
+  const p = PICTURES[id];
+  if (!p) return [];
+  return [
+    ...(p.fbd ? [{ path: `assets/diagrams/simulator/sim-fbd-${p.fbd}.svg`, title: 'Forces and torques' }] : []),
+    { path: `assets/diagrams/sim-model-cards/sim-model-${id}.svg`, title: 'Model summary' },
+    { path: `assets/diagrams/sim-scenarios-guide/guide-scen-${p.scenario}.svg`, title: 'Example, step by step' },
+  ];
+}
 
 interface Props {
   guide: SimulatorTabGuide;
@@ -12,6 +32,7 @@ interface Props {
 
 export function SimModelGuidePanel({ guide, onApplyExample, defaultOpen = false }: Props) {
   const [open, setOpen] = useState(defaultOpen);
+  const pictures = guidePictures(guide.id);
   const eqs = guide.governingEquationIds.map((id) => EQUATIONS[id]).filter(Boolean);
 
   return (
@@ -58,6 +79,13 @@ export function SimModelGuidePanel({ guide, onApplyExample, defaultOpen = false 
             color: 'var(--text-secondary)',
           }}
         >
+          <div style={{ gridColumn: '1 / -1' }}>
+            <AssetGallery
+              paths={pictures.map((p) => p.path)}
+              titleOf={(path) => pictures.find((p) => p.path === path)?.title ?? path}
+              minWidth={280}
+            />
+          </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
             <div>
               <strong style={{ color: 'var(--accent-cyan)' }}>1. Physical Model:</strong> {guide.physicalModel}

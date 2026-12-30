@@ -3,7 +3,7 @@
   <rect x="0" y="0" width="520" height="4" fill="#8B5CF6"/>
   <text x="18" y="26" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="10" font-weight="700">PANDUAN SIMULATOR: KOMPARASI 7 CONFIG</text>
   <text x="18" y="52" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="14.5" font-weight="700">Eksperimen Terkendali dengan Toggle Matched Baseline</text>
-  <rect x="18" y="78" width="484" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/><text x="30" y="98" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5">1. Aktifkan Matched Baseline (m = 1.400 kg, ban &amp; aero identik).</text>
+  <rect x="18" y="78" width="484" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/><text x="30" y="98" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5">1. Aktifkan Matched Baseline (m = 1.550 kg, ban &amp; aero identik).</text>
   <rect x="18" y="118" width="484" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/><text x="30" y="138" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5">2. Uji start salju (μ=0,30) atau kering (μ=0,90) lintas 7 config.</text>
   <rect x="18" y="158" width="484" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/><text x="30" y="178" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5">3. Matikan toggle untuk melihat efek massa baterai &amp; ladder frame.</text>
   <text x="18" y="208" fill="#64748B" font-family="ui-monospace,monospace" font-size="8.8">KINERA PANDUAN BAHASA INDONESIA · STRICT SI</text>

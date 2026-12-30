@@ -19,7 +19,7 @@
   <rect x="96" y="766" width="1728" height="114" rx="16" fill="#0F172A" stroke="#26354D" stroke-width="2"/>
   <circle cx="152" cy="823" r="18" fill="#8B5CF6"/>
   <text x="152" y="831" text-anchor="middle" fill="#0B111C" font-family="ui-monospace,monospace" font-size="20" font-weight="700">3</text>
-  <text x="200" y="833" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="30" font-weight="600">Matched Baseline (m = 1,400 kg) isolates drivetrain physics from vehicle mass differences</text>
+  <text x="200" y="833" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="30" font-weight="600">Matched Baseline (m = 1,550 kg) isolates drivetrain physics from vehicle mass differences</text>
   <line x1="96" y1="985" x2="1824" y2="985" stroke="#1E293B" stroke-width="2"/>
   <text x="96" y="1032" fill="#64748B" font-family="ui-monospace,monospace" font-size="20">KINERA — Explore the Mechanics. Understand the Motion.  |  ISO 8855 · Strict SI · Offline Classroom Ready</text>
 </svg>

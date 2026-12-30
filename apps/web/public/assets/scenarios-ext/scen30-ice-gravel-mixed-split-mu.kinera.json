@@ -15,9 +15,9 @@
   "solver": {
     "method": "RK4",
     "dtSec": 0.01,
-    "durationSec": 12.0
+    "durationSec": 12
   },
   "expectedWarnings": [
-    "WARN_SPLIT_MU_ASYMMETRY"
+    "WARN_TRACTION_SATURATED"
   ]
 }

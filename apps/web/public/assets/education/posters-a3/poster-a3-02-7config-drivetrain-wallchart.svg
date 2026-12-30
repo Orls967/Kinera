@@ -7,15 +7,15 @@
   <rect x="44" y="250" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
   <circle cx="96" cy="321" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
   <text x="96" y="329" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">01</text>
-  <text x="148" y="308" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">ICE-FWD: 1,400 kg · 60F/40R · 6MT Transaxle · η=90%</text>
+  <text x="148" y="308" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">ICE-FWD: 1,380 kg · 60F/40R · 6MT Transaxle · η=90%</text>
   <rect x="44" y="420" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
   <circle cx="96" cy="491" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
   <text x="96" y="499" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">02</text>
-  <text x="148" y="478" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">ICE-RWD: 1,450 kg · 52F/48R · Longitudinal 6MT · η=88.5%</text>
+  <text x="148" y="478" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">ICE-RWD: 1,420 kg · 52F/48R · Longitudinal 6MT · η=88.5%</text>
   <rect x="44" y="590" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
   <circle cx="96" cy="661" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
   <text x="96" y="669" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">03</text>
-  <text x="148" y="648" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">ICE-AWD: 1,540 kg · 54F/46R · 40:60 Center Diff · η=85%</text>
+  <text x="148" y="648" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">ICE-AWD: 1,520 kg · 56F/44R · 40:60 Center Diff · η=85%</text>
   <rect x="44" y="760" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
   <circle cx="96" cy="831" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
   <text x="96" y="839" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">04</text>
@@ -31,7 +31,7 @@
   <rect x="44" y="1270" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
   <circle cx="96" cy="1341" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
   <text x="96" y="1349" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">07</text>
-  <text x="148" y="1328" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">EV-DUAL-AWD: 1,860 kg · 77.4 kWh · 260 kW Dual-Motor ·</text>
+  <text x="148" y="1328" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">EV-DUAL-AWD: 1,840 kg · 77.4 kWh · 240 kW Dual-Motor ·</text>
   <text x="148" y="1360" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">50/50</text>
   <line x1="44" y1="1496" x2="1079" y2="1496" stroke="#26354D" stroke-width="2"/>
   <text x="44" y="1542" fill="#64748B" font-family="ui-monospace,monospace" font-size="15">KINERA — Explore the Mechanics. Understand the Motion.  |  Printable A3 Vector Edition</text>

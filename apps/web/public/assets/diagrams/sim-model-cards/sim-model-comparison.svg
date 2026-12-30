@@ -5,10 +5,10 @@
   <text x="22" y="56" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="18" font-weight="800">MULTI-CONFIG COMPARATOR ENGINE</text>
   <rect x="22" y="72" width="636" height="44" rx="8" fill="#111827" stroke="#38BDF8" stroke-width="1.2"/>
   <text x="36" y="90" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9">NUMERICAL METHOD</text>
-  <text x="36" y="106" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Controlled Matched Baseline (1,400 kg) vs Stock</text>
+  <text x="36" y="106" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Controlled Matched Baseline (1,550 kg) vs Stock</text>
   <rect x="22" y="128" width="636" height="50" rx="8" fill="#0F172A" stroke="#26354D"/>
   <text x="36" y="146" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="9" font-weight="700">GOVERNING PHYSICAL MODEL (SI)</text>
-  <text x="36" y="165" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5">Parallel deterministic evaluation across 2–3 selected configs under identical road μ &amp; grade</text>
+  <text x="36" y="165" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5">Parallel deterministic evaluation across 2 to 7 selected configs under identical road μ &amp; grade</text>
   <rect x="22" y="190" width="636" height="48" rx="8" fill="#1C1911" stroke="#F59E0B" stroke-width="1"/>
   <text x="36" y="208" fill="#FBBF24" font-family="ui-monospace,monospace" font-size="9" font-weight="700">VALIDITY DOMAIN &amp; GUARDRAILS</text>
   <text x="36" y="226" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11">Isolates drivetrain topology impact (FWD/RWD/AWD/4WD/EV) free of curb-weight bias</text>

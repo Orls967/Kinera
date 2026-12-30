@@ -1,6 +1,6 @@
 {
   "nodeCount": 76,
-  "edgeCount": 0,
+  "edgeCount": 46,
   "nodes": [
     {
       "id": "vehicle.structure.unibody",
@@ -383,5 +383,236 @@
       "category": "Vehicle Axles"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "ice.engine.piston",
+      "to": "ice.engine.connecting-rod",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.engine.connecting-rod",
+      "to": "ice.engine.crankshaft",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.engine.crankshaft",
+      "to": "ice.clutch.flywheel",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ev.battery.pack",
+      "to": "ev.bms.controller",
+      "type": "control_signal"
+    },
+    {
+      "from": "ev.battery.pack",
+      "to": "ev.hv.pdu-cabling",
+      "type": "electrical_hv_dc"
+    },
+    {
+      "from": "ev.hv.pdu-cabling",
+      "to": "ev.inverter.front",
+      "type": "electrical_hv_dc"
+    },
+    {
+      "from": "ev.hv.pdu-cabling",
+      "to": "ev.inverter.rear",
+      "type": "electrical_hv_dc"
+    },
+    {
+      "from": "ev.inverter.front",
+      "to": "ev.motor.front",
+      "type": "electrical_ac_phase"
+    },
+    {
+      "from": "ev.inverter.rear",
+      "to": "ev.motor.rear",
+      "type": "electrical_ac_phase"
+    },
+    {
+      "from": "ev.motor.front",
+      "to": "ev.transmission.reduction-gearbox-front",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ev.motor.rear",
+      "to": "ev.transmission.reduction-gearbox-rear",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.clutch.flywheel",
+      "to": "ice.clutch.disc-pressure-plate",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.clutch.disc-pressure-plate",
+      "to": "ice.transmission.transaxle",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.clutch.disc-pressure-plate",
+      "to": "ice.transmission.manual.gear-set",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.transmission.manual.gear-set",
+      "to": "drivetrain.common.universal-joint",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.transmission.manual.gear-set",
+      "to": "drivetrain.awd.center-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.transmission.manual.gear-set",
+      "to": "drivetrain.4wd.transfer-case",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.transmission.transaxle",
+      "to": "drivetrain.fwd.front-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ev.transmission.reduction-gearbox-front",
+      "to": "drivetrain.ev.front-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ev.transmission.reduction-gearbox-rear",
+      "to": "drivetrain.ev.rear-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.universal-joint",
+      "to": "drivetrain.common.driveshaft-main",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.driveshaft-main",
+      "to": "drivetrain.rwd.rear-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.awd.center-differential",
+      "to": "drivetrain.common.driveshaft-front",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.driveshaft-front",
+      "to": "drivetrain.awd.front-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.4wd.transfer-case",
+      "to": "drivetrain.common.driveshaft-front",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.driveshaft-front",
+      "to": "drivetrain.4wd.front-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.awd.center-differential",
+      "to": "drivetrain.common.driveshaft-rear",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.driveshaft-rear",
+      "to": "drivetrain.awd.rear-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.4wd.transfer-case",
+      "to": "drivetrain.common.driveshaft-rear",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.driveshaft-rear",
+      "to": "drivetrain.4wd.rear-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.fwd.front-differential",
+      "to": "drivetrain.common.axle-shaft-front-left",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.rwd.rear-differential",
+      "to": "drivetrain.common.axle-shaft-rear-left",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.ev.front-differential",
+      "to": "drivetrain.common.axle-shaft-front-left",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.ev.rear-differential",
+      "to": "drivetrain.common.axle-shaft-rear-left",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.steering.column-wheel",
+      "to": "vehicle.steering.rack-pinion",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.steering.rack-pinion",
+      "to": "vehicle.steering.tie-rod",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.steering.tie-rod",
+      "to": "vehicle.wheel.hub-bearing",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.braking.pedal-booster",
+      "to": "vehicle.braking.master-cylinder",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.braking.master-cylinder",
+      "to": "vehicle.braking.abs-modulator",
+      "type": "hydraulic_pressure"
+    },
+    {
+      "from": "vehicle.braking.abs-modulator",
+      "to": "vehicle.braking.hydraulic-lines",
+      "type": "hydraulic_pressure"
+    },
+    {
+      "from": "vehicle.braking.hydraulic-lines",
+      "to": "vehicle.braking.caliper",
+      "type": "hydraulic_pressure"
+    },
+    {
+      "from": "vehicle.braking.caliper",
+      "to": "vehicle.braking.pads",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.braking.pads",
+      "to": "vehicle.braking.disc-rotor",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.braking.disc-rotor",
+      "to": "vehicle.wheel.hub-bearing",
+      "type": "structural_mount"
+    },
+    {
+      "from": "vehicle.wheel.hub-bearing",
+      "to": "vehicle.wheel.tire",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.wheel.tire",
+      "to": "vehicle.wheel.contact-patch",
+      "type": "tire_road_contact"
+    }
+  ]
 }

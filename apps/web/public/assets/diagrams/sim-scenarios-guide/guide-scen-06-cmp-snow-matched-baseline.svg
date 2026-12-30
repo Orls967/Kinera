@@ -1,33 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" width="520" height="210" role="img" aria-label="Scenario Guide: Snow Launch Comparison (Matched Baseline ON vs OFF)">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B111C"/>
-      <stop offset="100%" stop-color="#131D2E"/>
-    </linearGradient>
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#06B6D4"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E293B" stroke-width="0.6"/>
-    </pattern>
-  </defs>
-  <rect width="520" height="210" rx="10" fill="url(#bg)"/>
-  <rect width="520" height="210" rx="10" fill="url(#grid)" opacity="0.55"/>
-  <rect x="0.75" y="0.75" width="518.5" height="208.5" rx="9.5" fill="none" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="6" height="210" fill="#06B6D4"/>
-  <text x="20" y="26" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10" font-weight="700">EXAMPLE SCENARIO GUIDE // COMPARISON</text>
-  <text x="20" y="50" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="14.5" font-weight="700">Snow Launch Comparison (Matched Baseline ON vs OFF</text>
-  <text x="20" y="74" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="11">Kartu panduan kontrol eksperimen ilmiah: dampak toggle</text>
-  <text x="20" y="90" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="11">*Matched Baseline* ($m = 1.400\text{ kg}$) saat start di</text>
-  <text x="20" y="106" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="11">salju ($\mu=0.30$)</text>
-  <rect x="20" y="132" width="150" height="54" rx="7" fill="#0F172A" stroke="#06B6D4" stroke-width="1.2"/>
-  <text x="32" y="152" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">STEP 1</text>
-  <text x="32" y="172" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">Load Preset</text>
-  <rect x="182" y="132" width="150" height="54" rx="7" fill="#0F172A" stroke="#06B6D4" stroke-width="1.2"/>
-  <text x="194" y="152" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">STEP 2</text>
-  <text x="194" y="172" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">Run RK4 / Sweep</text>
-  <rect x="344" y="132" width="150" height="54" rx="7" fill="#0F172A" stroke="#06B6D4" stroke-width="1.2"/>
-  <text x="356" y="152" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">STEP 3</text>
-  <text x="356" y="172" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">Inspect Telemetry</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 200" width="520" height="200" role="img" aria-label="Example: Launching on snow">
+  <rect x="0.75" y="0.75" width="518.5" height="198.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="502" height="3.5" fill="#8B5CF6"/>
+  <text x="20" y="26" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">EXAMPLE · COMPARISON</text>
+  <text x="20" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700">Launching on snow</text>
+  <text x="20" y="72" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11">All seven cars at friction 0.30. Turn on the matched baseline (1,550 kg for</text>
+  <text x="20" y="88" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11">every car) to compare the drivetrain alone.</text>
+  <rect x="20" y="128" width="154" height="52" rx="6" fill="#0F172A" stroke="#8B5CF6"/>
+  <text x="32" y="147" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700">STEP 1</text>
+  <text x="32" y="166" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="700">Load the example</text>
+  <rect x="183" y="128" width="154" height="52" rx="6" fill="#0F172A" stroke="#8B5CF6"/>
+  <text x="195" y="147" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700">STEP 2</text>
+  <text x="195" y="166" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="700">Toggle the baseline</text>
+  <rect x="346" y="128" width="154" height="52" rx="6" fill="#0F172A" stroke="#8B5CF6"/>
+  <text x="358" y="147" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700">STEP 3</text>
+  <text x="358" y="166" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="700">Read the table</text>
 </svg>

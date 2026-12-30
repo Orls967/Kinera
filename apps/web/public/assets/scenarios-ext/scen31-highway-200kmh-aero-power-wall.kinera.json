@@ -6,15 +6,15 @@
   "configId": "vehicle.config.ice-rwd",
   "simulationMode": "dynamics_longitudinal",
   "parameters": {
-    "throttle": 1.0,
+    "throttle": 1,
     "initialSpeedMps": 55.56,
-    "gradePct": 0.0,
+    "gradePct": 0,
     "mu": 0.9
   },
   "solver": {
     "method": "RK4",
     "dtSec": 0.01,
-    "durationSec": 12.0
+    "durationSec": 12
   },
   "expectedWarnings": []
 }

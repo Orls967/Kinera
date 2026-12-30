@@ -21,6 +21,7 @@ import { AssetImage } from '../../shared/AssetImage';
 import { KatexMath } from '../../shared/KatexMath';
 import { ComponentDiagrams, componentThumb, ComponentStills } from './ComponentDiagrams';
 import { ComponentModels } from './ComponentModels';
+import { ReportButton } from '../../shared/ReportButton';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { ComponentMetadata, ConfigId } from '../../types/kinera';
 
@@ -429,6 +430,31 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
               <Gauge size={13} />
               {know.simulatorLink.label}
             </button>
+          )}
+          {know && (
+            <ReportButton
+              label="Spec sheet"
+              testId="component-spec-btn"
+              source={() => ({
+                name: `kinera-${selectedComp.id.replace(/\./g, '-')}`,
+                data: {
+                  template: 'component-spec-export',
+                  inputs: [
+                    ['Component', selectedComp.name],
+                    ['Id', selectedComp.id],
+                    ['Type', know.classification],
+                    ['Category', selectedComp.category],
+                    ['Main parts', String(know.internalAnatomy.parts.length)],
+                    ['Equations', String(compEqs.length)],
+                  ],
+                  chart: null,
+                  side: { title: 'How it works', lines: know.workingPrincipleSteps.map((t, i) => `${i + 1}. ${t}`) },
+                  results: know.parameters.map((p) => [p.name, p.typicalRange]),
+                  notes: [know.overview, `Before it: ${know.systemRelationships.upstreamSummary}`, `After it: ${know.systemRelationships.downstreamSummary}`],
+                  footer: new Date().toISOString().slice(0, 10),
+                },
+              })}
+            />
           )}
         </div>
 

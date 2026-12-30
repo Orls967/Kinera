@@ -16,6 +16,6 @@
   <circle cx="320" cy="154" r="6" fill="#047857"/>
   <rect x="24" y="308" width="672" height="50" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="1.2"/>
   <text x="38" y="328" fill="#047857" font-family="ui-monospace,monospace" font-size="10" font-weight="700">GOVERNING STRICT SI EQUATION / SPEC</text>
-  <text x="38" y="348" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">m=1,860 kg · L=2.80 m · 50F/50R · 260 kW · 520 N·m</text>
+  <text x="38" y="348" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">m=1,840 kg · L=2.70 m · 50F/50R · 240 kW · 510 N·m</text>
   <text x="24" y="384" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY · LOW-INK PRINT EDITION · ISO 8855 / STRICT SI</text>
 </svg>

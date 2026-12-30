@@ -1,6 +1,37 @@
 import { HelpCircle } from 'lucide-react';
 import { useState } from 'react';
+import { listAssets } from '../assets/assets';
 import type { SimulatorInputGuide, SimulatorOutputGuide } from '../types/kinera';
+import { AssetImage } from './AssetImage';
+
+const PARAMS = 'assets/diagrams/params';
+/** Values without a picture of their own. */
+const PARAM_ALIAS: Record<string, string> = {
+  mu_traction: 'in-split-mu',
+  comp_mu: 'in-split-mu',
+  steer_traction: 'in-steer',
+  zero_to_100: 'out-perf-energy',
+  cruise_wh_km: 'out-perf-energy',
+  power_to_weight: 'out-perf-energy',
+};
+
+/** The symbol card and the curve computed by the engine for one parameter. */
+function ParamPictures({ id, side }: { id: string; side: 'in' | 'out' }) {
+  const dashed = id.replace(/_/g, '-');
+  const card = `${PARAMS}/param-${PARAM_ALIAS[id] ?? `${side}-${dashed}`}.svg`;
+  const curve = `assets/diagrams/param-sensitivity/sens-${dashed}.svg`;
+  const images = [
+    ...(listAssets('assets/diagrams/param-sensitivity').includes(curve) ? [{ path: curve, title: 'Curve from the simulator' }] : []),
+    ...(listAssets(PARAMS).includes(card) ? [{ path: card, title: 'In short' }] : []),
+  ];
+  return (
+    <div className="kin-stack" style={{ marginTop: '0.45rem', gap: '0.4rem' }}>
+      {images.map((i) => (
+        <AssetImage key={i.path} path={i.path} title={i.title} group={images} />
+      ))}
+    </div>
+  );
+}
 
 interface InputHelpProps {
   guide: SimulatorInputGuide;
@@ -42,6 +73,8 @@ export function InputParamHelp({ guide }: InputHelpProps) {
             borderRadius: 8,
             padding: '0.6rem 0.7rem',
             boxShadow: '0 10px 26px rgba(0,0,0,0.65)',
+            maxHeight: 'min(520px, 70vh)',
+            overflowY: 'auto',
             fontSize: '0.73rem',
             lineHeight: 1.45,
             color: 'var(--text-secondary)',
@@ -68,6 +101,7 @@ export function InputParamHelp({ guide }: InputHelpProps) {
           <div className="mono" style={{ marginTop: '0.2rem', fontSize: '0.66rem', color: 'var(--text-muted)' }}>
             Control: {guide.controlType === 'user_controlled' ? 'User-controlled input' : 'Derived'}
           </div>
+          <ParamPictures id={guide.id} side="in" />
         </div>
       )}
     </span>
@@ -114,6 +148,8 @@ export function OutputMetricHelp({ guide }: OutputHelpProps) {
             borderRadius: 8,
             padding: '0.6rem 0.7rem',
             boxShadow: '0 10px 26px rgba(0,0,0,0.65)',
+            maxHeight: 'min(520px, 70vh)',
+            overflowY: 'auto',
             fontSize: '0.72rem',
             lineHeight: 1.45,
             color: 'var(--text-secondary)',
@@ -135,6 +171,7 @@ export function OutputMetricHelp({ guide }: OutputHelpProps) {
           <div style={{ color: 'var(--accent-amber)', marginTop: '0.15rem' }}>
             <strong>Limit:</strong> {guide.limitations}
           </div>
+          <ParamPictures id={guide.id} side="out" />
         </div>
       )}
     </span>

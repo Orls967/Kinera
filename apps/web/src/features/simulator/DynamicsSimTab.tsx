@@ -1,17 +1,22 @@
-import { AlertCircle, BookOpen, RotateCcw } from 'lucide-react';
+import { BookOpen, RotateCcw } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { CONFIG_BY_ID } from '../../data/configs';
 import { SIMULATOR_GUIDES } from '../../data/simulatorGuides';
 import { simulationClient } from '../../simulation/SimulationClient';
 import { formatAngle, formatSpeed, radToDeg } from '../../simulation/units';
 import { EngineeringChart } from '../../shared/EngineeringChart';
+import { LutBar } from '../../shared/LutBar';
 import { EquationDrawer } from '../../shared/EquationDrawer';
 import { InputParamHelp, OutputMetricHelp } from '../../shared/ParamHelp';
 import { useKineraStore } from '../../store/useKineraStore';
-import type { ErrorEnvelope, SimulationInput } from '../../types/kinera';
+import type { ErrorEnvelope } from '../../types/kinera';
+import { ReportButton } from '../../shared/ReportButton';
+import { ConceptSketches } from './ConceptSketches';
+import { SimErrorPanel, SimWarnings } from './Diagnostics';
+import { DynamicsInstruments } from './DynamicsInstruments';
 import { SimModelGuidePanel } from './SimModelGuidePanel';
-
-type DynamicsSubTab = 'longitudinal' | 'lateral' | 'braking' | 'traction';
+import { buildDynamicsInput, type DynamicsSubTab } from './simInputs';
+import { dynamicsReport } from './simReports';
 
 export function DynamicsSimTab() {
   const subTab = useKineraStore((s) => s.dynamicsSubTab);
@@ -34,6 +39,8 @@ export function DynamicsSimTab() {
   const simAbsEnabled = useKineraStore((s) => s.simAbsEnabled);
   const simDurationSec = useKineraStore((s) => s.simDurationSec);
   const simDiffMode = useKineraStore((s) => s.simDiffMode);
+  const simDynamicsGear = useKineraStore((s) => s.simDynamicsGear);
+  const simInitialSoc = useKineraStore((s) => s.simInitialSoc);
   const fourWdMode = useKineraStore((s) => s.fourWdMode);
 
   const dynamicsOutput = useKineraStore((s) => s.dynamicsOutput);
@@ -54,47 +61,7 @@ export function DynamicsSimTab() {
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      const throttleToUse = subTab === 'braking' ? 0.0 : simThrottle;
-      const brakeToUse = subTab === 'braking' ? Math.max(0.2, simBrakeDemand || 0.85) : 0.0;
-      const steerToUse = subTab === 'lateral' || subTab === 'traction' ? simSteeringAngleRad : 0.0;
-      const v0 = subTab === 'braking' ? Math.max(5.0, simInitialSpeedMps) : subTab === 'lateral' ? Math.max(1.0, simInitialSpeedMps) : simInitialSpeedMps;
-
-      const input: SimulationInput = {
-        schemaVersion: '1.0.0',
-        mode: 'time_series_dynamics',
-        configurationIds: [activeConfigId],
-        parameterOverrides: {
-          massKg: effectiveMass,
-          dragCoefficient: effectiveCd,
-          rollingResistanceCoeff: effectiveCrr,
-          cgToFrontAxleM: effectiveCgFront,
-          frontBrakeBias: simFrontBrakeBias,
-        },
-        driverInputs: {
-          throttle: throttleToUse,
-          brakeDemand: brakeToUse,
-          steeringAngleRad: steerToUse,
-          gearIndex: config.powertrainType === 'ev' ? 1 : 2,
-          primeMoverRpm: null,
-          fourWdMode: config.id === 'vehicle.config.ice-4wd' ? fourWdMode : null,
-          diffMode: simDiffMode,
-          evFrontSplit: config.id === 'vehicle.config.ev-dual-awd' ? 0.4 : null,
-        },
-        environment: {
-          roadGradeRad: simRoadGradeRad,
-          airDensityKgM3: 1.225,
-          wheelMu: simWheelMu,
-          gravityMps2: 9.80665,
-        },
-        solverConfig: {
-          dtSec: 0.01,
-          durationSec: simDurationSec,
-          initialSpeedMps: v0,
-          initialSoc: 0.85,
-          absConceptualEnabled: simAbsEnabled,
-          matchedBaselineLock: false,
-        },
-      };
+      const input = buildDynamicsInput(useKineraStore.getState(), subTab);
 
       setSimResults({ simRunning: true });
       Promise.all([
@@ -120,8 +87,6 @@ export function DynamicsSimTab() {
   }, [
     subTab,
     activeConfigId,
-    config.id,
-    config.powertrainType,
     effectiveMass,
     effectiveCd,
     effectiveCrr,
@@ -136,6 +101,8 @@ export function DynamicsSimTab() {
     simAbsEnabled,
     simDurationSec,
     simDiffMode,
+    simDynamicsGear,
+    simInitialSoc,
     fourWdMode,
     setSimResults,
   ]);
@@ -264,6 +231,12 @@ export function DynamicsSimTab() {
           {lastComputeMs !== null && (
             <span className="kin-badge kin-badge-emerald mono">RK4 WASM {lastComputeMs.toFixed(2)} ms</span>
           )}
+          <ReportButton
+            disabled={!lastFrame}
+            source={() =>
+              dynamicsReport(subTab, subTab === 'lateral' ? latYawSeries : longSpeedSeries)
+            }
+          />
           <button type="button" className="kin-btn kin-btn-sm" onClick={() => setShowEq(true)}>
             <BookOpen size={13} />
             Equations
@@ -277,28 +250,11 @@ export function DynamicsSimTab() {
 
       <SimModelGuidePanel key={guide.id} guide={guide} onApplyExample={applySubTabExample} />
 
-      {simError && (
-        <div className="kin-panel" style={{ borderColor: 'var(--accent-red)', padding: '0.75rem' }} role="alert">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', color: '#fca5a5', fontWeight: 600 }}>
-            <AlertCircle size={16} />
-            <span className="mono">{simError.error.code}</span>
-          </div>
-          <div style={{ fontSize: '0.82rem', marginTop: '0.25rem' }}>{simError.error.message}</div>
-        </div>
-      )}
+      {simError && <SimErrorPanel error={simError} />}
+      <SimWarnings warnings={dynamicsOutput?.warnings ?? []} />
+      {lastFrame && <DynamicsInstruments frames={frames} subTab={subTab} kus={kusVal} warnings={dynamicsOutput?.warnings ?? []} />}
 
-      {dynamicsOutput?.warnings && dynamicsOutput.warnings.length > 0 && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-          {dynamicsOutput.warnings.map((w) => (
-            <div key={w.code} className="kin-disclaimer">
-              <span className="mono" style={{ fontWeight: 700 }}>{w.code}</span>
-              <span>{w.message}</span>
-            </div>
-          ))}
-        </div>
-      )}
-
-      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(290px, 340px) minmax(0, 1fr)', gap: '0.9rem' }}>
+      <div style={{ display: 'grid', gap: '0.9rem' }} className="kin-sim-split">
         {/* Left Parameters */}
         <div className="kin-panel">
           <div className="kin-panel-header">
@@ -512,6 +468,22 @@ export function DynamicsSimTab() {
             )}
 
             <div className="kin-slider-row" style={{ marginTop: '0.6rem' }}>
+              {config.powertrainType === 'ice' && subTab !== 'braking' && (
+                <label className="kin-field" style={{ margin: '0 0 0.7rem' }}>
+                  <span>Gear held during the run</span>
+                  <select
+                    className="kin-select mono"
+                    value={simDynamicsGear}
+                    onChange={(e) => updateSimParams({ simDynamicsGear: Number(e.target.value) })}
+                  >
+                    {[1, 2, 3, 4, 5, 6].map((g) => (
+                      <option key={g} value={g}>
+                        {g}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
               <div className="kin-slider-label">
                 <span>Simulation Duration</span>
                 <span className="mono">{simDurationSec.toFixed(1)} s</span>
@@ -519,7 +491,7 @@ export function DynamicsSimTab() {
               <input
                 type="range"
                 min={1}
-                max={20}
+                max={30}
                 step={0.5}
                 value={simDurationSec}
                 onChange={(e) => updateSimParams({ simDurationSec: Number(e.target.value) })}
@@ -535,7 +507,10 @@ export function DynamicsSimTab() {
             <>
               <div className="kin-metric-grid">
                 <div className="kin-metric-card">
-                  <div className="kin-metric-label">Final Speed</div>
+                  <div className="kin-metric-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span>Final Speed</span>
+                    {outGuide.final_speed && <OutputMetricHelp guide={outGuide.final_speed} />}
+                  </div>
                   <div className="kin-metric-value">
                     {formatSpeed(lastFrame?.speedMps ?? 0, unitMode).value}
                     <span className="kin-metric-unit">{speedUnit}</span>
@@ -549,7 +524,10 @@ export function DynamicsSimTab() {
                   </div>
                 </div>
                 <div className="kin-metric-card">
-                  <div className="kin-metric-label">Peak Acceleration</div>
+                  <div className="kin-metric-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span>Peak Acceleration</span>
+                    {outGuide.peak_accel && <OutputMetricHelp guide={outGuide.peak_accel} />}
+                  </div>
                   <div className="kin-metric-value">
                     {Math.max(0, ...frames.map((f) => f.accelLongMps2)).toFixed(2)}
                     <span className="kin-metric-unit">m/s²</span>
@@ -657,7 +635,10 @@ export function DynamicsSimTab() {
                   </div>
                 </div>
                 <div className="kin-metric-card">
-                  <div className="kin-metric-label">Total Normal Load Sum</div>
+                  <div className="kin-metric-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span>Total Normal Load Sum</span>
+                    {outGuide.wheel_loads && <OutputMetricHelp guide={outGuide.wheel_loads} />}
+                  </div>
                   <div className="kin-metric-value">
                     {lastFrame.wheelNormalLoadsN.reduce((a, b) => a + b, 0).toFixed(0)}
                     <span className="kin-metric-unit">N</span>
@@ -696,6 +677,15 @@ export function DynamicsSimTab() {
                 series={longSpeedSeries}
                 height={215}
               />
+              <div className="kin-panel" style={{ padding: '0.8rem 0.9rem' }}>
+                <LutBar
+                  lut="heat"
+                  label="Highest brake power, which becomes heat"
+                  value={Math.max(0, ...frames.map((f) => (-f.accelLongMps2 * effectiveMass * f.speedMps) / 1000))}
+                  max={800}
+                  unit="kW"
+                />
+              </div>
             </>
           )}
 
@@ -733,6 +723,18 @@ export function DynamicsSimTab() {
                 </div>
               )}
 
+              {lastFrame && (
+                <div className="kin-panel" style={{ padding: '0.8rem 0.9rem' }}>
+                  <LutBar
+                    lut="friction"
+                    label="Highest tire use in the run"
+                    value={Math.max(...frames.map((f) => Math.max(...f.frictionUtilization))) * 100}
+                    max={100}
+                    unit="%"
+                  />
+                </div>
+              )}
+
               {perf && (
                 <div className="kin-panel" style={{ padding: '0.9rem' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem', flexWrap: 'wrap', gap: '0.4rem' }}>
@@ -743,7 +745,10 @@ export function DynamicsSimTab() {
                   </div>
                   <div className="kin-metric-grid" data-testid="performance-estimates">
                     <div className="kin-metric-card">
-                      <div className="kin-metric-label">0–100 km/h</div>
+                      <div className="kin-metric-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                        <span>0–100 km/h</span>
+                        {outGuide.zero_to_100 && <OutputMetricHelp guide={outGuide.zero_to_100} />}
+                      </div>
                       <div className="kin-metric-value">{perf.zeroTo100KmhSec.value.toFixed(2)}<span className="kin-metric-unit">s</span></div>
                     </div>
                     <div className="kin-metric-card">
@@ -782,6 +787,7 @@ export function DynamicsSimTab() {
               )}
             </>
           )}
+          <ConceptSketches set={subTab} />
         </div>
       </div>
 

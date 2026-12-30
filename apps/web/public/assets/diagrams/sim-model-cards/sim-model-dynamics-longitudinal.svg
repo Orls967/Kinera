@@ -11,7 +11,7 @@
   <text x="36" y="165" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5">dv/dt = (F_tractive - F_drag - F_roll - F_grade) / m · Dynamic Axial Weight Transfer ΔF_z</text>
   <rect x="22" y="190" width="636" height="48" rx="8" fill="#1C1911" stroke="#F59E0B" stroke-width="1"/>
   <text x="36" y="208" fill="#FBBF24" font-family="ui-monospace,monospace" font-size="9" font-weight="700">VALIDITY DOMAIN &amp; GUARDRAILS</text>
-  <text x="36" y="226" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11">Validates mass [300..10000 kg], grade [-30..+45%], tire friction cap F_x ≤ μ·F_z</text>
+  <text x="36" y="226" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11">Validates mass [100..50000 kg], grade [-30°..+30°], tire friction cap F_x ≤ μ·F_z</text>
   <rect x="22" y="250" width="636" height="48" rx="8" fill="#0E201C" stroke="#10B981" stroke-width="1"/>
   <text x="36" y="268" fill="#34D399" font-family="ui-monospace,monospace" font-size="9" font-weight="700">DETERMINISTIC TELEMETRY OUTPUTS</text>
   <text x="36" y="286" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11">Output: v(t) [m/s], a_x(t) [m/s²], 0–100 km/h Time, Front/Rear Normal Load Shift</text>

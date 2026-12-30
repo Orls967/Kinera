@@ -6,18 +6,18 @@
   "configId": "vehicle.config.ice-4wd",
   "simulationMode": "dynamics_longitudinal",
   "parameters": {
-    "throttle": 1.0,
+    "throttle": 1,
     "gear": 1,
     "fourWdMode": "4L",
-    "gradePct": 30.0,
+    "gradePct": 30,
     "mu": 0.65
   },
   "solver": {
     "method": "RK4",
     "dtSec": 0.01,
-    "durationSec": 12.0
+    "durationSec": 12
   },
   "expectedWarnings": [
-    "WARN_EXTREME_GRADE"
+    "WARN_TRACTION_SATURATED"
   ]
 }

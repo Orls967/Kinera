@@ -8,8 +8,15 @@ import { EngineeringChart } from '../../shared/EngineeringChart';
 import { EquationDrawer } from '../../shared/EquationDrawer';
 import { InputParamHelp, OutputMetricHelp } from '../../shared/ParamHelp';
 import { useKineraStore } from '../../store/useKineraStore';
-import type { ConfigId, ErrorEnvelope, SimulationInput } from '../../types/kinera';
+import type { ConfigId, ErrorEnvelope } from '../../types/kinera';
+import { ReportButton } from '../../shared/ReportButton';
+import { ConceptSketches } from './ConceptSketches';
+import { SimErrorPanel } from './Diagnostics';
+import { HeadToHead } from './HeadToHead';
+import { HudWidget } from './HudWidget';
 import { SimModelGuidePanel } from './SimModelGuidePanel';
+import { buildComparisonInput } from './simInputs';
+import { comparisonReport } from './simReports';
 
 const SERIES_COLORS = ['#00E5FF', '#3B82F6', '#F59E0B', '#10B981', '#A855F7', '#FB7185', '#CBD5E1'];
 
@@ -24,6 +31,7 @@ export function ComparisonSimTab() {
   const updateSimParams = useKineraStore((s) => s.updateSimParams);
   const comparisonOutput = useKineraStore((s) => s.comparisonOutput);
   const lastComputeMs = useKineraStore((s) => s.lastComputeMs);
+  const simError = useKineraStore((s) => s.simError);
   const setSimResults = useKineraStore((s) => s.setSimResults);
 
   const toggleConfig = (id: ConfigId) => {
@@ -37,35 +45,7 @@ export function ComparisonSimTab() {
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      const input: SimulationInput = {
-        schemaVersion: '1.0.0',
-        mode: 'multi_config_comparison',
-        configurationIds: comparisonConfigIds,
-        driverInputs: {
-          throttle: 1.0,
-          brakeDemand: 0.0,
-          steeringAngleRad: 0.0,
-          gearIndex: 1,
-          primeMoverRpm: null,
-          fourWdMode: comparisonConfigIds.includes('vehicle.config.ice-4wd') ? '4H' : null,
-          diffMode: 'open',
-          evFrontSplit: 0.4,
-        },
-        environment: {
-          roadGradeRad: 0.0,
-          airDensityKgM3: 1.225,
-          wheelMu: simWheelMu,
-          gravityMps2: 9.80665,
-        },
-        solverConfig: {
-          dtSec: 0.01,
-          durationSec: 6.0,
-          initialSpeedMps: 0.0,
-          initialSoc: 0.85,
-          absConceptualEnabled: true,
-          matchedBaselineLock,
-        },
-      };
+      const input = buildComparisonInput(comparisonConfigIds, simWheelMu, matchedBaselineLock);
 
       setSimResults({ simRunning: true });
       simulationClient
@@ -75,6 +55,7 @@ export function ComparisonSimTab() {
             wasmStatus: 'ready',
             simRunning: false,
             lastComputeMs: durationMs,
+            simError: null,
             comparisonOutput: output,
           });
         })
@@ -209,6 +190,8 @@ export function ComparisonSimTab() {
         )}
       </div>
 
+      {simError && <SimErrorPanel error={simError} />}
+
       {/* Charts */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '0.85rem' }}>
         <EngineeringChart
@@ -232,7 +215,11 @@ export function ComparisonSimTab() {
         <div className="kin-panel" style={{ overflowX: 'auto' }}>
           <div className="kin-panel-header">
             <h3 className="kin-panel-title">Controlled Architecture Trade-Off Matrix</h3>
-            <span className="kin-badge kin-badge-amber">Simulated Model Estimate</span>
+            <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
+              <HudWidget id="matched" value={{ on: matchedBaselineLock }} height={40} />
+              <span className="kin-badge kin-badge-amber">Simulated Model Estimate</span>
+              <ReportButton source={() => comparisonReport(speedSeries)} />
+            </div>
           </div>
           <table className="kin-table" data-testid="comparison-results-table">
             <thead>
@@ -267,6 +254,9 @@ export function ComparisonSimTab() {
           </table>
         </div>
       )}
+
+      <HeadToHead selected={comparisonConfigIds} />
+      <ConceptSketches set="comparison" />
 
       {/* Parameter Divergence Audit Table */}
       {diffs.length > 0 && (

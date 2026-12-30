@@ -7,6 +7,7 @@ import { COMPONENT_KNOWLEDGE } from '../src/data/componentKnowledge';
 import { COMPONENT_BY_ID } from '../src/data/components';
 import { CONFIG_BY_ID } from '../src/data/configs';
 import { EQUATIONS } from '../src/data/equations';
+import { box, card, lines, text, wrap } from './svg-card';
 
 const OUT = 'public/assets/diagrams';
 const LAYER_COLOR: Record<string, string> = {
@@ -16,53 +17,6 @@ const LAYER_COLOR: Record<string, string> = {
   braking: '#EF4444',
   wheels: '#CBD5E1',
 };
-const SANS = 'Inter,system-ui,sans-serif';
-const MONO = "'JetBrains Mono',ui-monospace,monospace";
-
-const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-
-/** Breaks on spaces; `width` and `size` are in SVG units. */
-function wrap(text: string, width: number, size: number, mono = false): string[] {
-  const max = Math.max(4, Math.floor(width / (size * (mono ? 0.62 : 0.545))));
-  // Capitals are wider than lower case in the text face.
-  const len = (t: string) => t.length + (mono ? 0 : 0.25 * t.replace(/[^A-Z_]/g, '').length);
-  const lines: string[] = [];
-  let line = '';
-  // Long codes may also break after an underscore.
-  for (const word of text.split(/\s+/).flatMap((w) => (len(w) > max * 0.9 ? w.split(/(?<=_)/) : [w]))) {
-    const glue = line.endsWith('_') ? '' : ' ';
-    if (line && len(line + glue + word) > max) {
-      lines.push(line);
-      line = word;
-    } else line = line ? line + glue + word : word;
-  }
-  if (line) lines.push(line);
-  return lines;
-}
-
-interface TextStyle {
-  size: number;
-  fill: string;
-  bold?: boolean;
-  mono?: boolean;
-  anchor?: 'end' | 'middle';
-}
-const text = (x: number, y: number, s: string, o: TextStyle) =>
-  `<text x="${x}" y="${y}" fill="${o.fill}" font-family="${o.mono ? MONO : SANS}" font-size="${o.size}"${o.bold ? ' font-weight="700"' : ''}${o.anchor ? ` text-anchor="${o.anchor}"` : ''}>${esc(s)}</text>`;
-const lines = (x: number, y: number, ls: string[], lead: number, o: TextStyle) =>
-  ls.map((l, i) => text(x, +(y + i * lead).toFixed(1), l, o)).join('\n  ');
-const box = (x: number, y: number, w: number, h: number, fill: string, stroke: string) =>
-  `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${fill}" stroke="${stroke}"/>`;
-
-function card(w: number, h: number, label: string, accent: string, body: string[]) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(label)}">
-  <rect x="0.75" y="0.75" width="${w - 1.5}" height="${h - 1.5}" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="9" y="0" width="${w - 18}" height="3.5" fill="${accent}"/>
-  ${body.join('\n  ')}
-</svg>
-`;
-}
-
 const header = (w: number, name: string, id: string, kind: string, accent: string) => [
   text(14, 25, name, { size: 14, fill: '#F8FAFC', bold: true }),
   text(w - 14, 24, kind, { size: 9, fill: accent, bold: true, mono: true, anchor: 'end' }),

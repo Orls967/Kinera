@@ -121,6 +121,8 @@ export interface KineraState {
   simThrottle: number;
   simBrakeDemand: number;
   simGearIndex: number;
+  /** Gear held during a dynamics run; ICE only. */
+  simDynamicsGear: number;
   simPrimeMoverRpm: number;
   simDiffMode: DiffMode;
   simEvFrontSplit: number;
@@ -344,6 +346,7 @@ export const useKineraStore = create<KineraState>((set, get) => ({
   simThrottle: 1.0,
   simBrakeDemand: 0.0,
   simGearIndex: 3,
+  simDynamicsGear: 2,
   simPrimeMoverRpm: 3500,
   simDiffMode: 'open',
   simEvFrontSplit: 0.4,
@@ -406,6 +409,7 @@ export const useKineraStore = create<KineraState>((set, get) => ({
             : cfg.id === 'vehicle.config.ice-4wd'
               ? 'locked'
               : 'open',
+      simDynamicsGear: 2,
       simEvFrontSplit: 0.4,
       simWheelMu: [0.9, 0.9, 0.9, 0.9],
       simRoadGradeRad: 0.0,

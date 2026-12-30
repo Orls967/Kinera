@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "assets:cards": "vite-node scripts/build-component-cards.ts",
+    "assets:sim": "vite-node scripts/build-sim-assets.ts",
     "assets:inventory": "node scripts/build-asset-inventory.mjs",
     "dev": "vite",
     "build": "tsc -b && vite build",
