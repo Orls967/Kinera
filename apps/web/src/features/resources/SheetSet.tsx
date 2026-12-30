@@ -77,7 +77,7 @@ export function SheetSet({
       <div className="kin-asset-grid" style={{ gridTemplateColumns: `repeat(auto-fill, minmax(min(100%, ${minWidth}px), 1fr))` }}>
         {group.map((g) => (
           <div key={g.path} className="kin-resource-item">
-            <AssetImage path={g.path} title={g.title} group={group} style={g.path.endsWith('-light.svg') ? { background: '#fff' } : undefined} />
+            <AssetImage path={g.path} title={g.title} group={group} className={g.path.endsWith('-light.svg') ? 'kin-on-light' : ''} />
             <div className="kin-resource-actions">
               <span>{g.title}</span>
               {paper && (

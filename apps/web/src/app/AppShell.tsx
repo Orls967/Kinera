@@ -53,6 +53,11 @@ export function AppShell({ children }: { children: ReactNode }) {
     if (nav.current && link) nav.current.scrollLeft = link.offsetLeft - (nav.current.clientWidth - link.offsetWidth) / 2;
   }, [pathname, lang]);
 
+  // A new page starts at the top, also when it was opened from the footer.
+  useEffect(() => {
+    document.documentElement.scrollTop = 0;
+  }, [pathname]);
+
   useShortcuts();
   useSoundscape();
 

@@ -1304,3 +1304,7 @@ select:focus-visible {
 [data-testid='kinera-3d-viewport'] ~ div .kin-btn-primary {
   background: #0c3a45;
 }
+.kin-on-light .kin-asset-zoom,
+.kin-on-light img {
+  background: #fff;
+}
