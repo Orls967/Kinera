@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "assets:cards": "vite-node scripts/build-component-cards.ts",
+    "assets:id": "vite-node scripts/build-indonesian-cards.ts",
     "assets:learning": "vite-node scripts/build-learning-assets.ts && vite-node scripts/build-print-sheets.ts",
     "assets:sim": "vite-node scripts/build-sim-assets.ts",
     "assets:inventory": "node scripts/build-asset-inventory.mjs",
