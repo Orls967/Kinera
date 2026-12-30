@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Accessibility Guide Board: OKABE-ITO COLORBLIND-SAFE LEGEND">
+  <rect width="720" height="400" rx="14" fill="#0B111C" stroke="#26354D" stroke-width="2"/>
+  <rect x="0" y="0" width="720" height="5" fill="#8B5CF6"/>
+  <text x="28" y="38" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">KINERA WCAG 2.1 AA/AAA ACCESSIBILITY BOARD</text>
+  <text x="28" y="70" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="22" font-weight="800">OKABE-ITO COLORBLIND-SAFE LEGEND</text>
+  <rect x="28" y="96" width="664" height="196" rx="12" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.4"/>
+  <text x="360" y="186" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="15.5" font-weight="700">8-Channel Distinct Hues + Unique Dash Patterns for Deuteranopia / Protanopia</text>
+  <text x="360" y="220" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11.5"> / Tritanopia</text>
+  <rect x="28" y="314" width="664" height="58" rx="10" fill="#111827" stroke="#1E3A5F"/>
+  <text x="48" y="348" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="11.5">Compliant with NON_FUNCTIONAL_REQUIREMENTS.md (KIN-NFR-014) · Muted Audio by Default</text>
+</svg>

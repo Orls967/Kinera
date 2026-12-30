@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" fill="none">
+  
+  <defs>
+    <marker id="aCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00E5FF"/>
+    </marker>
+    <marker id="aAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F97316"/>
+    </marker>
+    <marker id="aEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="aRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EF4444"/>
+    </marker>
+  </defs>
+
+  <rect width="480" height="220" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="480" height="36" rx="10" fill="#121720"/>
+  <line x1="0" y1="36" x2="480" y2="36" stroke="#262F3D"/>
+  <rect x="12" y="9" width="4" height="18" rx="2" fill="#10B981"/>
+  <text x="23" y="21" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="700">HEV-eCVT · Series-Parallel Power-Split (V1.2)</text>
+  <text x="23" y="31" fill="#8E99AA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">Atkinson ICE + Planetary Power-Split (MG1 Sun / ICE Carrier / MG2 Ring)</text>
+
+  <!-- Chassis X-ray -->
+  <rect x="16" y="48" width="286" height="158" rx="8" fill="#10151E" stroke="#262F3D"/>
+  <rect x="44" y="70" width="230" height="104" rx="18" fill="#141C28" stroke="#334155" stroke-width="1.5"/>
+  <!-- Wheels -->
+  <rect x="216" y="64" width="32" height="12" rx="3" fill="#182433" stroke="#10B981" stroke-width="1.8"/>
+  <rect x="216" y="168" width="32" height="12" rx="3" fill="#182433" stroke="#10B981" stroke-width="1.8"/>
+  <rect x="76" y="64" width="32" height="12" rx="3" fill="#11161F" stroke="#475569" stroke-width="1.6"/>
+  <rect x="76" y="168" width="32" height="12" rx="3" fill="#11161F" stroke="#475569" stroke-width="1.6"/>
+  <line x1="232" y1="76" x2="232" y2="168" stroke="#10B981" stroke-width="2.6"/>
+  <!-- Rear HV Battery & Fuel Tank -->
+  <rect x="92" y="90" width="46" height="30" rx="4" fill="#0B2230" stroke="#00E5FF" stroke-width="1.5"/>
+  <text x="115" y="108" text-anchor="middle" fill="#67E8F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.5">HV BATT</text>
+  <rect x="92" y="126" width="46" height="28" rx="4" fill="#2A1F12" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="115" y="143" text-anchor="middle" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.5">FUEL</text>
+  <!-- Dual energy paths -->
+  <line x1="138" y1="105" x2="206" y2="105" stroke="#F97316" stroke-width="2.4" marker-end="url(#aOrange)"/>
+  <line x1="138" y1="140" x2="206" y2="140" stroke="#F59E0B" stroke-width="2.4" marker-end="url(#aAmber)"/>
+  <!-- Front eCVT Power-Split Block -->
+  <rect x="210" y="92" width="42" height="60" rx="5" fill="#13252A" stroke="#10B981" stroke-width="1.8"/>
+  <text x="231" y="114" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7">ICE</text>
+  <text x="231" y="126" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.5" font-weight="700">eCVT</text>
+  <text x="231" y="138" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7">MG1/2</text>
+
+  <!-- Right power-split diagram -->
+  <rect x="312" y="48" width="154" height="158" rx="8" fill="#121720" stroke="#262F3D"/>
+  <text x="322" y="66" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="700">PLANETARY SPLIT</text>
+  <circle cx="389" cy="116" r="34" fill="#141C28" stroke="#00E5FF" stroke-width="2"/>
+  <circle cx="389" cy="116" r="11" fill="#F97316" fill-opacity="0.3" stroke="#F97316" stroke-width="1.6"/>
+  <circle cx="389" cy="94" r="7" fill="#2A1F12" stroke="#F59E0B" stroke-width="1.4"/>
+  <circle cx="408" cy="127" r="7" fill="#2A1F12" stroke="#F59E0B" stroke-width="1.4"/>
+  <circle cx="370" cy="127" r="7" fill="#2A1F12" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="322" y="168" fill="#F97316" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">Sun     : MG1 (Gen)</text>
+  <text x="322" y="181" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">Carrier : ICE Input</text>
+  <text x="322" y="194" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">Ring    : MG2 + Wheel</text>
+</svg>

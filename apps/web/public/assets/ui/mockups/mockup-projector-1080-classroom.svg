@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="PROJECTOR 1920×1080 — OFFLINE LECTURE MODE">
+  <rect width="960" height="540" fill="#070B12"/>
+  <rect x="80" y="42" width="800" height="448" rx="18" fill="#0B111C" stroke="#334155" stroke-width="3"/>
+  <rect x="90" y="52" width="780" height="28" rx="6" fill="#111827"/>
+  <circle cx="104" cy="66" r="4" fill="#E11D48"/><circle cx="118" cy="66" r="4" fill="#F59E0B"/><circle cx="132" cy="66" r="4" fill="#10B981"/>
+  <text x="152" y="70" fill="#E11D48" font-family="ui-monospace,monospace" font-size="11" font-weight="700">KINERA // PROJECTOR 1920×1080 — OFFLINE LECTURE MO</text>
+  <rect x="92" y="90" width="199" height="384" rx="8" fill="#131D2E" stroke="#1E293B"/>
+  <rect x="299" y="90" width="552" height="231" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.4"/>
+  <path d="M 321 284 Q 543 110 848 183" fill="none" stroke="#E11D48" stroke-width="3"/>
+  <rect x="299" y="331" width="552" height="134" rx="8" fill="#131D2E" stroke="#1E293B"/>
+  <text x="480" y="524" text-anchor="middle" fill="#64748B" font-family="ui-monospace,monospace" font-size="11">PROJECTOR 1920×1080 — OFFLINE LECTURE MODE</text>
+</svg>

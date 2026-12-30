@@ -1,0 +1,21 @@
+{
+  "presets": [
+    "isometric-front",
+    "side-profile",
+    "top-plan",
+    "front-axle",
+    "rear-axle",
+    "underbody-drivetrain",
+    "powertrain-focus"
+  ],
+  "configs": [
+    "ice-fwd",
+    "ice-rwd",
+    "ice-awd",
+    "ice-4wd",
+    "ev-fwd",
+    "ev-rwd",
+    "ev-dual-awd"
+  ],
+  "fallbackRendersDir": "assets/renders/camera-presets"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0.0",
+  "configId": "vehicle.config.ice-fwd",
+  "rpm": 3000.0,
+  "throttle": 0.65,
+  "gear": 4,
+  "dtSec": 0.01,
+  "roadMuLeft": 0.85,
+  "roadMuRight": 0.85,
+  "gradePct": 0.0
+}

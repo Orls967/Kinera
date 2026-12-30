@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" fill="none">
+  <defs>
+  <marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#00E5FF"/></marker>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#F59E0B"/></marker>
+  <marker id="e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#10B981"/></marker>
+  <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#EF4444"/></marker>
+</defs>
+  <rect width="360" height="150" rx="8" fill="#0B0E13" stroke="#262F3D" stroke-width="1.3"/>
+  <rect x="0" y="0" width="360" height="32" rx="8" fill="#121720"/>
+  <line x1="0" y1="32" x2="360" y2="32" stroke="#262F3D"/>
+  <line x1="36" y1="36" x2="36" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="72" y1="36" x2="72" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="108" y1="36" x2="108" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="144" y1="36" x2="144" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="180" y1="36" x2="180" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="216" y1="36" x2="216" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="252" y1="36" x2="252" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="288" y1="36" x2="288" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="324" y1="36" x2="324" y2="144" stroke="#151C26" stroke-width="0.8"/>
+  <rect x="10" y="7" width="3.5" height="18" rx="1.5" fill="#00E5FF"/>
+  <text x="19" y="18" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="10.2" font-weight="700">Viscous Damping Force</text>
+  <text x="19" y="28.5" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8">F_d = c · ẋ_s</text>
+  <text x="350" y="19" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.2">Comp / Rebound</text>
+  <line x1="36" y1="90" x2="224" y2="90" stroke="#475569"/><line x1="130" y1="44" x2="130" y2="136" stroke="#475569"/><line x1="50" y1="112" x2="130" y2="90" stroke="#F59E0B" stroke-width="2.4"/><line x1="130" y1="90" x2="210" y2="52" stroke="#00E5FF" stroke-width="2.6"/><text x="234" y="68" fill="#00E5FF" font-family="JetBrains Mono,monospace" font-size="8">Rebound (stiffer)</text><text x="234" y="92" fill="#F59E0B" font-family="JetBrains Mono,monospace" font-size="8">Bump / Comp</text><text x="234" y="114" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="7.6">Heat dissipation</text>
+</svg>

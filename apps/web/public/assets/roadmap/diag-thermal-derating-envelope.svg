@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" fill="none">
+  
+  <defs>
+    <marker id="aCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00E5FF"/>
+    </marker>
+    <marker id="aAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F97316"/>
+    </marker>
+    <marker id="aEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="aRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EF4444"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="360" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="880" height="46" rx="10" fill="#121720"/>
+  <line x1="0" y1="46" x2="880" y2="46" stroke="#262F3D"/>
+  <rect x="16" y="11" width="4" height="24" rx="2" fill="#F97316"/>
+  <text x="28" y="25" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">Thermal Derating Envelope: EV Powertrain &amp; Brake Rotor Fade (V1.2)</text>
+  <text x="28" y="39" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">Sustained High-Load Thermal Protection · Cell/Stator Power Taper &amp; Cast-Iron Friction μ(T) Fade</text>
+
+  <!-- Left Chart: EV Thermal Power Derating vs Temp -->
+  <rect x="24" y="62" width="416" height="278" rx="8" fill="#111722" stroke="#262F3D"/>
+  <text x="40" y="84" fill="#00E5FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="700">EV Battery &amp; Stator Thermal Derating</text>
+  <line x1="72" y1="292" x2="414" y2="292" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="72" y1="104" x2="72" y2="292" stroke="#64748B" stroke-width="1.5"/>
+  <!-- Optimal green window -->
+  <rect x="132" y="104" width="126" height="188" fill="#10B981" fill-opacity="0.08"/>
+  <!-- Battery pack power envelope -->
+  <polyline points="72,226 112,130 258,130 330,192 384,274 410,288" stroke="#00E5FF" stroke-width="2.8"/>
+  <!-- PMSM Stator/Inverter continuous curve -->
+  <polyline points="72,136 286,136 352,188 410,260" stroke="#F97316" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <text x="195" y="122" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">OPTIMAL 15–45 °C (100%)</text>
+  <text x="336" y="176" fill="#FCA5A5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">DERATING ZONE</text>
+  <text x="244" y="320" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">Component Temperature [°C] (−10° → +65° Cell / 150° Stator)</text>
+
+  <!-- Right Chart: Brake Rotor Fade mu(T) -->
+  <rect x="456" y="62" width="400" height="278" rx="8" fill="#111722" stroke="#262F3D"/>
+  <text x="472" y="84" fill="#EF4444" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="700">Brake Pad Friction μ(T) &amp; Thermal Fade</text>
+  <line x1="504" y1="292" x2="830" y2="292" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="504" y1="104" x2="504" y2="292" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="708" y="104" width="122" height="188" fill="#EF4444" fill-opacity="0.09"/>
+  <!-- Street ceramic pad curve -->
+  <path d="M 504,174 Q 580,148 670,152 Q 724,158 760,214 L 826,268" stroke="#EF4444" stroke-width="2.8"/>
+  <!-- Track metallic pad curve -->
+  <path d="M 504,218 Q 590,176 700,136 Q 768,128 826,162" stroke="#F59E0B" stroke-width="2.3" stroke-dasharray="6 3"/>
+  <text x="582" y="142" fill="#FCA5A5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">Street Pad (Fades &gt;450°C)</text>
+  <text x="720" y="124" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">Track Pad</text>
+  <text x="666" y="320" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">Rotor Surface Temperature [°C] (50° → 750°C)</text>
+</svg>

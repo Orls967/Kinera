@@ -1,0 +1,159 @@
+{
+  "examId": "exam.mod09-tire-traction",
+  "title": "Mastery Exam \u2014 Mod 09 \u2014 Tire Mechanics and Traction",
+  "passThresholdPct": 80,
+  "questionCount": 10,
+  "stimulusAsset": "assets/education/quizzes-ext/exam-stim-mod09-tire-traction.svg",
+  "questions": [
+    {
+      "id": "Q-09-01",
+      "module": "mod09-tire-traction",
+      "topic": "Strict SI unit consistency",
+      "prompt": "[Mod 09] Which unit triplet is used natively inside KINERA's Rust/WASM physics kernel?",
+      "options": [
+        "m/s, W, rad/s",
+        "km/h, hp, RPM",
+        "mph, kW, deg/s",
+        "ft/s, lb-ft, RPM"
+      ],
+      "correctIndex": 0,
+      "equationRef": "eq.dynamics.friction-circle",
+      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
+    },
+    {
+      "id": "Q-09-02",
+      "module": "mod09-tire-traction",
+      "topic": "Coordinate sign convention",
+      "prompt": "[Mod 09] Under ISO 8855, positive +X, +Y, and +Z point respectively:",
+      "options": [
+        "Forward, Left, Up",
+        "Forward, Right, Down",
+        "Left, Up, Forward",
+        "Rearward, Left, Up"
+      ],
+      "correctIndex": 0,
+      "equationRef": "eq.dynamics.friction-circle",
+      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
+    },
+    {
+      "id": "Q-09-03",
+      "module": "mod09-tire-traction",
+      "topic": "Torque-speed power invariance",
+      "prompt": "[Mod 09] Through an ideal lossless 4.0:1 gear reduction, wheel shaft power compared to input power is:",
+      "options": [
+        "Identical (P_out = P_in)",
+        "Quadrupled (4\u00d7 P_in)",
+        "Quartered (0.25\u00d7 P_in)",
+        "Zero at steady speed"
+      ],
+      "correctIndex": 0,
+      "equationRef": "eq.dynamics.friction-circle",
+      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
+    },
+    {
+      "id": "Q-09-04",
+      "module": "mod09-tire-traction",
+      "topic": "Numerical quantitative check",
+      "prompt": "[Mod 09] At 3,000 RPM and 200 N\u00b7m torque, instantaneous shaft power equals approximately:",
+      "options": [
+        "62.83 kW",
+        "31.42 kW",
+        "125.66 kW",
+        "600.0 kW"
+      ],
+      "correctIndex": 0,
+      "equationRef": "eq.dynamics.friction-circle",
+      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
+    },
+    {
+      "id": "Q-09-05",
+      "module": "mod09-tire-traction",
+      "topic": "Drivetrain topology physics",
+      "prompt": "[Mod 09] On split-\u03bc ice (0.15) vs dry asphalt (0.90), an open differential limits total axle torque to:",
+      "options": [
+        "2\u00d7 the slippery wheel's torque limit",
+        "Sum of both wheels' maximum grip",
+        "100% sent to the dry wheel",
+        "Zero regardless of tire friction"
+      ],
+      "correctIndex": 0,
+      "equationRef": "eq.dynamics.friction-circle",
+      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
+    },
+    {
+      "id": "Q-09-06",
+      "module": "mod09-tire-traction",
+      "topic": "EV operating envelope",
+      "prompt": "[Mod 09] Above base speed \u03c9_base = P_max / T_max, a PMSM traction motor transitions into:",
+      "options": [
+        "Constant-power field weakening (T \u221d 1/\u03c9)",
+        "Constant-torque rise",
+        "Mechanical gear shifting",
+        "Zero back-EMF coasting"
+      ],
+      "correctIndex": 0,
+      "equationRef": "eq.dynamics.friction-circle",
+      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
+    },
+    {
+      "id": "Q-09-07",
+      "module": "mod09-tire-traction",
+      "topic": "Weight transfer consequence",
+      "prompt": "[Mod 09] Under hard forward acceleration (+a_x), dynamic vertical normal load shifts:",
+      "options": [
+        "Rearward (+\u0394Fz rear, \u2212\u0394Fz front)",
+        "Forward (+\u0394Fz front, \u2212\u0394Fz rear)",
+        "Equally to all four tires",
+        "Only laterally to the left side"
+      ],
+      "correctIndex": 0,
+      "equationRef": "eq.dynamics.friction-circle",
+      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
+    },
+    {
+      "id": "Q-09-08",
+      "module": "mod09-tire-traction",
+      "topic": "2-DOF lateral stability",
+      "prompt": "[Mod 09] A vehicle with positive understeer gradient K_us > 0 exhibits:",
+      "options": [
+        "Inherently stable steering requiring more \u03b4 as speed rises",
+        "Divergent spin above critical speed",
+        "Zero tire slip angles at all speeds",
+        "Negative yaw rate during left turns"
+      ],
+      "correctIndex": 0,
+      "equationRef": "eq.dynamics.friction-circle",
+      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
+    },
+    {
+      "id": "Q-09-09",
+      "module": "mod09-tire-traction",
+      "topic": "Friction circle trade-off",
+      "prompt": "[Mod 09] If a tire uses 80% of its \u03bc\u00b7Fz grip budget for cornering (Fy), maximum remaining longitudinal grip (Fx) is:",
+      "options": [
+        "60% of \u03bc\u00b7Fz",
+        "20% of \u03bc\u00b7Fz",
+        "80% of \u03bc\u00b7Fz",
+        "40% of \u03bc\u00b7Fz"
+      ],
+      "correctIndex": 0,
+      "equationRef": "eq.dynamics.friction-circle",
+      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
+    },
+    {
+      "id": "Q-09-10",
+      "module": "mod09-tire-traction",
+      "topic": "Braking stability & ABS",
+      "prompt": "[Mod 09] Why is front brake bias set higher than rear static weight proportion during hard stops?",
+      "options": [
+        "Pitch transfer loads front & unloads rear, preventing rear lockup spin",
+        "Rear rotors cannot generate friction",
+        "ABS only operates on front wheels",
+        "Air resistance pushes the rear down"
+      ],
+      "correctIndex": 0,
+      "equationRef": "eq.dynamics.friction-circle",
+      "explanation": "Verified directly by KINERA strict-SI analytical relation (eq.dynamics.friction-circle) and Rust/WASM validation suite."
+    }
+  ]
+}

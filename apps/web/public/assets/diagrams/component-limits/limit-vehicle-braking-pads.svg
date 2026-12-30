@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 140" width="440" height="140" role="img" aria-label="Model Limits: Friction Brake Pads">
+  <rect width="440" height="140" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="5" height="140" rx="2" fill="#F59E0B"/>
+  <text x="16" y="20" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">MODELING SCOPE &amp; LIMITS // vehicle.braking.pads</text>
+  <text x="16" y="36" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700">Friction Brake Pads</text>
+  <rect x="16" y="46" width="194" height="76" rx="6" fill="#06221B" stroke="#10B981" stroke-width="1.1"/>
+  <text x="26" y="61" fill="#10B981" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">✓ INCLUDED IN V1 SOLVER</text>
+  <text x="26" y="76" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">• Exact SI energy &amp; force balance</text>
+  <text x="26" y="90" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">• Deterministic RK4 &amp; topology</text>
+  <text x="26" y="104" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">• ISO 8855 sign conventions</text>
+  <rect x="218" y="46" width="208" height="76" rx="6" fill="#23170A" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="228" y="61" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">△ V1 ASSUMPTIONS / V2+ SCOPE</text>
+  <text x="228" y="74" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">Pad thermal fade at elevated</text>
+  <text x="228" y="87" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">temperatures and EV regenerative</text>
+  <text x="228" y="100" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">blending wear reduction are</text>
+  <text x="228" y="113" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.8">discussed educationally rather…</text>
+  <text x="16" y="133" fill="#64748B" font-family="ui-monospace,monospace" font-size="7.8">SCIENTIFIC TRANSPARENCY AUDIT · TAB 4 SYSTEMS &amp; LIMITS</text>
+</svg>

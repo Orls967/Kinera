@@ -1,0 +1,62 @@
+{
+  "id": "anim.journey.ice-4wd-flow",
+  "schemaVersion": "1.0.0",
+  "title": "ICE-4WD Transfer Case (2H / 4H / 4L) Flow",
+  "category": "journey",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-4wd"
+  ],
+  "durationSec": 18.0,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "engine-gb",
+      "label": "Longitudinal Engine & Heavy-Duty Gearbox",
+      "startTimeSec": 0.0,
+      "endTimeSec": 5.0,
+      "targetComponentIds": [
+        "ice.engine.assembly",
+        "ice.transmission.manual.gear-set"
+      ],
+      "cameraPresetId": "powertrain-focus",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Delivers input torque into the two-speed transfer case."
+    },
+    {
+      "stepIndex": 1,
+      "id": "transfer-modes",
+      "label": "Transfer Case 2H / 4H / 4L (2.48:1) Engagement",
+      "startTimeSec": 5.0,
+      "endTimeSec": 12.0,
+      "targetComponentIds": [
+        "drivetrain.4wd.transfer-case",
+        "drivetrain.common.driveshaft-front",
+        "drivetrain.common.driveshaft-rear"
+      ],
+      "cameraPresetId": "underbody-drivetrain",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Illustrates planetary 2.48:1 low-range multiplication and rigid front shaft lock.",
+      "dependsOnStepIds": [
+        "engine-gb"
+      ]
+    },
+    {
+      "stepIndex": 2,
+      "id": "axles-4wd",
+      "label": "4.10:1 Front & Rear Axles (36.81:1 Crawl)",
+      "startTimeSec": 12.0,
+      "endTimeSec": 18.0,
+      "targetComponentIds": [
+        "drivetrain.4wd.front-differential",
+        "drivetrain.4wd.rear-differential",
+        "vehicle.wheel.tire"
+      ],
+      "cameraPresetId": "top-plan",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Maximizes low-speed off-road torque and gradeability on loose terrain.",
+      "dependsOnStepIds": [
+        "transfer-modes"
+      ]
+    }
+  ]
+}

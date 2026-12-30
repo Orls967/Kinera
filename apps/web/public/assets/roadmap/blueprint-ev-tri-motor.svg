@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" fill="none">
+  
+  <defs>
+    <marker id="aCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00E5FF"/>
+    </marker>
+    <marker id="aAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F97316"/>
+    </marker>
+    <marker id="aEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="aRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EF4444"/>
+    </marker>
+  </defs>
+
+  <rect width="480" height="220" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="480" height="36" rx="10" fill="#121720"/>
+  <line x1="0" y1="36" x2="480" y2="36" stroke="#262F3D"/>
+  <rect x="12" y="9" width="4" height="18" rx="2" fill="#00E5FF"/>
+  <text x="23" y="21" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="700">EV-TRI-MOTOR · Active Yaw Torque Vectoring (V1.2)</text>
+  <text x="23" y="31" fill="#8E99AA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">1× Front PMSM + 2× Independent Rear E-Motors (T_RL ≠ T_RR Direct Yaw Moment)</text>
+
+  <rect x="16" y="48" width="292" height="158" rx="8" fill="#10151E" stroke="#262F3D"/>
+  <rect x="44" y="70" width="236" height="104" rx="18" fill="#141C28" stroke="#334155" stroke-width="1.5"/>
+  <!-- 4 active cyan wheels -->
+  <rect x="220" y="64" width="32" height="12" rx="3" fill="#0E2B38" stroke="#00E5FF" stroke-width="1.8"/>
+  <rect x="220" y="168" width="32" height="12" rx="3" fill="#0E2B38" stroke="#00E5FF" stroke-width="1.8"/>
+  <rect x="74" y="64" width="32" height="12" rx="3" fill="#0E2B38" stroke="#00E5FF" stroke-width="1.8"/>
+  <rect x="74" y="168" width="32" height="12" rx="3" fill="#0E2B38" stroke="#10B981" stroke-width="2.2"/>
+  <!-- Battery pack -->
+  <rect x="120" y="94" width="84" height="56" rx="5" fill="#0B2230" stroke="#00E5FF" stroke-width="1.5"/>
+  <text x="162" y="125" text-anchor="middle" fill="#67E8F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">100 kWh 800V</text>
+  <!-- Front single motor -->
+  <rect x="224" y="106" width="24" height="32" rx="4" fill="#083344" stroke="#00E5FF" stroke-width="1.8"/>
+  <line x1="236" y1="76" x2="236" y2="168" stroke="#00E5FF" stroke-width="2.4"/>
+  <!-- Dual independent rear motors -->
+  <rect x="78" y="90" width="24" height="24" rx="4" fill="#083344" stroke="#00E5FF" stroke-width="1.8"/>
+  <rect x="78" y="130" width="24" height="24" rx="4" fill="#0C352C" stroke="#10B981" stroke-width="2"/>
+  <line x1="90" y1="76" x2="90" y2="90" stroke="#00E5FF" stroke-width="2.4"/>
+  <line x1="90" y1="154" x2="90" y2="168" stroke="#10B981" stroke-width="3.2"/>
+  <!-- HV orange bus -->
+  <path d="M 204,122 L 224,122 M 120,104 L 102,104 M 120,140 L 102,140" stroke="#F97316" stroke-width="2.4"/>
+  <!-- Torque vectoring yaw arrow -->
+  <path d="M 150,78 A 34,34 0 0,1 186,78" stroke="#10B981" stroke-width="2.2" marker-end="url(#aEm)"/>
+  <text x="168" y="64" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8" font-weight="700">+M_z YAW TV</text>
+
+  <!-- Right panel -->
+  <rect x="318" y="48" width="148" height="158" rx="8" fill="#121720" stroke="#262F3D"/>
+  <text x="328" y="68" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="700">DIRECT YAW MOMENT</text>
+  <text x="328" y="92" fill="#E2E8F0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.4">M_z = (F_RR − F_RL)·t/2</text>
+  <text x="328" y="114" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">• No rear diff loss</text>
+  <text x="328" y="132" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">• Independent L/R</text>
+  <text x="328" y="148" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">  drive &amp; regen split</text>
+  <text x="328" y="170" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">• Counters understeer</text>
+  <text x="328" y="186" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">  without brake drag</text>
+</svg>

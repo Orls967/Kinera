@@ -1,0 +1,7 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "anim.powertrain.ice-fwd.journey",
+  "durationSec": 8.0,
+  "flowMode": "mechanical",
+  "cameraPreset": "powertrain-focus"
+}

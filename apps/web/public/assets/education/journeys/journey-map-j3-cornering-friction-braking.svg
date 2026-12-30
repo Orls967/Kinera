@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-label="J3: CORNERING, FRICTION CIRCLE &amp; BRAKING">
+  <rect width="960" height="260" rx="12" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="5" fill="#10B981"/>
+  <text x="28" y="38" fill="#10B981" font-family="ui-monospace,monospace" font-size="12" font-weight="700">GUIDED LEARNING JOURNEY // J3: CORNERING, FRICTION CIRCLE &amp; BRAKING</text>
+  <text x="28" y="60" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="12">End-to-end curriculum path connecting 3D cutaway inspection to Rust/WASM numerical experiments</text>
+  <rect x="28" y="86" width="156" height="108" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <circle cx="106" cy="116" r="16" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+  <text x="106" y="121" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="12" font-weight="700">01</text>
+  <text x="106" y="158" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">Library 08–10</text>
+  <line x1="186" y1="140" x2="208" y2="140" stroke="#10B981" stroke-width="2.5"/><polygon points="211,140 203,134 203,146" fill="#10B981"/>
+  <rect x="212" y="86" width="156" height="108" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <circle cx="290" cy="116" r="16" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+  <text x="290" y="121" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="12" font-weight="700">02</text>
+  <text x="290" y="158" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">2-DOF Understeer</text>
+  <line x1="370" y1="140" x2="392" y2="140" stroke="#10B981" stroke-width="2.5"/><polygon points="395,140 387,134 387,146" fill="#10B981"/>
+  <rect x="396" y="86" width="156" height="108" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <circle cx="474" cy="116" r="16" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+  <text x="474" y="121" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="12" font-weight="700">03</text>
+  <text x="474" y="158" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">Friction Circle</text>
+  <line x1="554" y1="140" x2="576" y2="140" stroke="#10B981" stroke-width="2.5"/><polygon points="579,140 571,134 571,146" fill="#10B981"/>
+  <rect x="580" y="86" width="156" height="108" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <circle cx="658" cy="116" r="16" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+  <text x="658" y="121" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="12" font-weight="700">04</text>
+  <text x="658" y="158" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">Wet ABS Stop</text>
+  <line x1="738" y1="140" x2="760" y2="140" stroke="#10B981" stroke-width="2.5"/><polygon points="763,140 755,134 755,146" fill="#10B981"/>
+  <rect x="764" y="86" width="156" height="108" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <circle cx="842" cy="116" r="16" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+  <text x="842" y="121" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="12" font-weight="700">05</text>
+  <text x="842" y="158" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">Dynamics Synthesis</text>
+  <text x="28" y="236" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">KINERA PEDAGOGICAL TRACK · 100% OFFLINE READY</text>
+</svg>

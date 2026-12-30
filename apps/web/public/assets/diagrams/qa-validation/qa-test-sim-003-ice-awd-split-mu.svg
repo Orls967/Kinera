@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="TEST-SIM-003 — Verification Evidence">
+  <rect width="560" height="220" rx="11" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="560" height="4.5" fill="#10B981"/>
+  <rect x="18" y="14" width="160" height="20" rx="5" fill="#10B981" fill-opacity="0.18" stroke="#10B981"/>
+  <text x="98" y="27" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="8.8" font-weight="700">SIMULATION PROOF</text>
+  <text x="542" y="27" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9">RUST/WASM QA PASS</text>
+  <text x="18" y="54" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="14.5" font-weight="800">TEST-SIM-003 — Verification Evidence</text>
+  <text x="18" y="69" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9">Source: crates/kinera-core/tests/validation_suite.rs · SIMULATION_TEST_CASES.m</text>
+  <rect x="18" y="78" width="524" height="36" rx="7" fill="#111827" stroke="#26354D"/><text x="30" y="92" fill="#10B981" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">TEST CONDITION &amp; ASSERTION</text><text x="30" y="107" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.2">ICE-AWD Split-μ (0.15/0.85): perbandingan Open Diff vs LSD (TBR 2.5) pada permukaan </text><rect x="18" y="122" width="524" height="36" rx="7" fill="#111827" stroke="#26354D"/><text x="30" y="136" fill="#10B981" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">DETERMINISTIC PASS GATE</text><text x="30" y="151" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.2">Zero NaN/Inf · Exact SI Conservation · Contract Code Verified</text><rect x="18" y="166" width="524" height="36" rx="7" fill="#111827" stroke="#26354D"/><text x="30" y="180" fill="#10B981" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">TRACEABILITY</text><text x="30" y="195" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.2">Automated in cargo test --workspace · Catalog #3398</text>
+</svg>

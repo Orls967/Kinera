@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260" role="img" aria-label="Persona: Dito">
+  <rect width="480" height="260" rx="12" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="480" height="5" fill="#8B5CF6"/>
+  <circle cx="54" cy="58" r="28" fill="#8B5CF6" fill-opacity="0.2" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="54" cy="49" r="9" fill="#8B5CF6"/>
+  <path d="M 38 74 Q 54 60 70 74" fill="none" stroke="#8B5CF6" stroke-width="3" stroke-linecap="round"/>
+  <text x="98" y="48" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="18" font-weight="700">Dito</text>
+  <text x="98" y="68" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">Analytical Automotive Enthusiast</text>
+  <text x="20" y="108" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="11.5">Debunks FWD/RWD/AWD/4WD myths with split-μ differentials, friction</text>
+  <text x="20" y="126" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="11.5"> circle &amp; understeer sweeps.</text>
+  <text x="20" y="148" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">PRIMARY KINERA WORKFLOW</text>
+  <rect x="20" y="156" width="440" height="22" rx="4" fill="#0F172A" stroke="#1E293B"/><circle cx="32" cy="167" r="3.5" fill="#8B5CF6"/><text x="44" y="171" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="11">Test split-μ Open/LSD</text>
+  <rect x="20" y="184" width="440" height="22" rx="4" fill="#0F172A" stroke="#1E293B"/><circle cx="32" cy="195" r="3.5" fill="#8B5CF6"/><text x="44" y="199" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="11">Sweep CG for K_us</text>
+  <rect x="20" y="212" width="440" height="22" rx="4" fill="#0F172A" stroke="#1E293B"/><circle cx="32" cy="223" r="3.5" fill="#8B5CF6"/><text x="44" y="227" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="11">Audit 4WD wind-up</text>
+</svg>

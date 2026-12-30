@@ -1,0 +1,11 @@
+trial_no,config_id,surface_mu,gear_or_mode,input_rpm_or_steer,measured_F_tractive_N,measured_ax_m_s2,measured_Fz_front_N,measured_Fz_rear_N,notes
+1,vehicle.config.ice-rwd,0.9,G1,,,,,,
+2,vehicle.config.ice-rwd,0.9,G1,,,,,,
+3,vehicle.config.ice-rwd,0.9,G1,,,,,,
+4,vehicle.config.ice-rwd,0.9,G1,,,,,,
+5,vehicle.config.ice-rwd,0.9,G1,,,,,,
+6,vehicle.config.ice-rwd,0.9,G1,,,,,,
+7,vehicle.config.ice-rwd,0.9,G1,,,,,,
+8,vehicle.config.ice-rwd,0.9,G1,,,,,,
+9,vehicle.config.ice-rwd,0.9,G1,,,,,,
+10,vehicle.config.ice-rwd,0.9,G1,,,,,,

@@ -1,0 +1,17 @@
+{
+  "locale": "id-ID",
+  "nav": {
+    "overview": "Ringkasan",
+    "anatomy": "Anatomi 3D",
+    "journey": "Alur Energi",
+    "simulator": "Simulator Fisika",
+    "insights": "Wawasan Teknik",
+    "library": "Pustaka Teknik"
+  },
+  "controls": {
+    "strictSI": "SI Ketat",
+    "displayMetric": "km/h · kW",
+    "matchedBaseline": "Baseline Terkendali (1.400 kg)",
+    "offlineReady": "Mode Offline Siap"
+  }
+}

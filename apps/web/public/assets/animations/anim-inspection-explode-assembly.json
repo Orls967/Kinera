@@ -1,0 +1,67 @@
+{
+  "id": "anim.inspection.explode-assembly",
+  "schemaVersion": "1.0.0",
+  "title": "3-Stage Parametric Assembly Explosion",
+  "category": "inspection",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-fwd",
+    "vehicle.config.ice-rwd",
+    "vehicle.config.ice-awd",
+    "vehicle.config.ice-4wd",
+    "vehicle.config.ev-fwd",
+    "vehicle.config.ev-rwd",
+    "vehicle.config.ev-dual-awd"
+  ],
+  "durationSec": 3.0,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "stage1-outer",
+      "label": "Stage 1: Lift Body Shell & Expand Wheels/Brakes",
+      "startTimeSec": 0.0,
+      "endTimeSec": 1.05,
+      "targetComponentIds": [
+        "vehicle.wheel.tire",
+        "vehicle.wheel.rim",
+        "vehicle.braking.disc-rotor"
+      ],
+      "cameraPresetId": "isometric-front",
+      "flowMode": null,
+      "educationalPurpose": "Clears exterior silhouette and corner wheel assemblies along mounting axes (explodeFactor 0.00 -> 0.35)."
+    },
+    {
+      "stepIndex": 1,
+      "id": "stage2-casings",
+      "label": "Stage 2: Separate Subframes & Powertrain Casings",
+      "startTimeSec": 1.05,
+      "endTimeSec": 2.1,
+      "targetComponentIds": [
+        "vehicle.structure.front-subframe",
+        "vehicle.structure.rear-subframe"
+      ],
+      "cameraPresetId": "side-profile",
+      "flowMode": null,
+      "educationalPurpose": "Separates subframes, suspension arms, and transmission housings axially (explodeFactor 0.35 -> 0.70).",
+      "dependsOnStepIds": [
+        "stage1-outer"
+      ]
+    },
+    {
+      "stepIndex": 2,
+      "id": "stage3-internals",
+      "label": "Stage 3: Fan Internal Pistons, Gears & Modules",
+      "startTimeSec": 2.1,
+      "endTimeSec": 3.0,
+      "targetComponentIds": [
+        "ice.engine.piston",
+        "ev.battery.cell-module"
+      ],
+      "cameraPresetId": "powertrain-focus",
+      "flowMode": null,
+      "educationalPurpose": "Exposes internal moving mechanisms for individual raycast inspection (explodeFactor 0.70 -> 1.00).",
+      "dependsOnStepIds": [
+        "stage2-casings"
+      ]
+    }
+  ]
+}

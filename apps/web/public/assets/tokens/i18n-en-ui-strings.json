@@ -1,0 +1,17 @@
+{
+  "locale": "en-US",
+  "nav": {
+    "overview": "Overview",
+    "anatomy": "3D Anatomy",
+    "journey": "Powertrain Journey",
+    "simulator": "Physics Simulator",
+    "insights": "Engineering Insights",
+    "library": "Technical Library"
+  },
+  "controls": {
+    "strictSI": "Strict SI",
+    "displayMetric": "km/h · kW",
+    "matchedBaseline": "Matched Baseline (1,400 kg)",
+    "offlineReady": "100% Offline Ready"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "moduleCount": 10,
+  "modules": [
+    "library.module.automotive-fundamentals",
+    "library.module.internal-combustion-engine",
+    "library.module.transmission-systems",
+    "library.module.drivetrain-differential",
+    "library.module.vehicle-architecture",
+    "library.module.ev-powertrain",
+    "library.module.ev-motors-electronics",
+    "library.module.vehicle-dynamics",
+    "library.module.tire-traction",
+    "library.module.braking-stability"
+  ],
+  "referenceIds": [
+    "ref.book.gillespie-2021",
+    "ref.book.milliken-1995",
+    "ref.book.rajamani-2012",
+    "ref.book.wong-2022",
+    "ref.book.heywood-2018",
+    "ref.book.ehsani-2018",
+    "ref.standard.iso-8855",
+    "ref.standard.sae-j670"
+  ],
+  "insightCount": 37,
+  "equationCount": 29
+}

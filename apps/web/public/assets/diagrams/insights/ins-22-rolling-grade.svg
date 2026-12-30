@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" fill="none">
+  <defs>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#00E5FF"/></marker>
+    <marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#F59E0B"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#10B981"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#3B82F6"/></marker>
+  </defs>
+  <rect width="880" height="360" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.8"/>
+  <rect width="880" height="58" rx="10" fill="#121720"/>
+  <line x1="0" y1="58" x2="880" y2="58" stroke="#262F3D"/>
+  <line x1="40" y1="62" x2="40" y2="322" stroke="#141B25" stroke-width="1"/><line x1="80" y1="62" x2="80" y2="322" stroke="#141B25" stroke-width="1"/><line x1="120" y1="62" x2="120" y2="322" stroke="#141B25" stroke-width="1"/><line x1="160" y1="62" x2="160" y2="322" stroke="#141B25" stroke-width="1"/><line x1="200" y1="62" x2="200" y2="322" stroke="#141B25" stroke-width="1"/><line x1="240" y1="62" x2="240" y2="322" stroke="#141B25" stroke-width="1"/><line x1="280" y1="62" x2="280" y2="322" stroke="#141B25" stroke-width="1"/><line x1="320" y1="62" x2="320" y2="322" stroke="#141B25" stroke-width="1"/><line x1="360" y1="62" x2="360" y2="322" stroke="#141B25" stroke-width="1"/><line x1="400" y1="62" x2="400" y2="322" stroke="#141B25" stroke-width="1"/><line x1="440" y1="62" x2="440" y2="322" stroke="#141B25" stroke-width="1"/><line x1="480" y1="62" x2="480" y2="322" stroke="#141B25" stroke-width="1"/><line x1="520" y1="62" x2="520" y2="322" stroke="#141B25" stroke-width="1"/><line x1="560" y1="62" x2="560" y2="322" stroke="#141B25" stroke-width="1"/><line x1="600" y1="62" x2="600" y2="322" stroke="#141B25" stroke-width="1"/><line x1="640" y1="62" x2="640" y2="322" stroke="#141B25" stroke-width="1"/><line x1="680" y1="62" x2="680" y2="322" stroke="#141B25" stroke-width="1"/><line x1="720" y1="62" x2="720" y2="322" stroke="#141B25" stroke-width="1"/><line x1="760" y1="62" x2="760" y2="322" stroke="#141B25" stroke-width="1"/><line x1="800" y1="62" x2="800" y2="322" stroke="#141B25" stroke-width="1"/><line x1="840" y1="62" x2="840" y2="322" stroke="#141B25" stroke-width="1"/><line x1="20" y1="80" x2="860" y2="80" stroke="#141B25" stroke-width="1"/><line x1="20" y1="120" x2="860" y2="120" stroke="#141B25" stroke-width="1"/><line x1="20" y1="160" x2="860" y2="160" stroke="#141B25" stroke-width="1"/><line x1="20" y1="200" x2="860" y2="200" stroke="#141B25" stroke-width="1"/><line x1="20" y1="240" x2="860" y2="240" stroke="#141B25" stroke-width="1"/><line x1="20" y1="280" x2="860" y2="280" stroke="#141B25" stroke-width="1"/><line x1="20" y1="320" x2="860" y2="320" stroke="#141B25" stroke-width="1"/>
+  <rect x="18" y="14" width="4" height="30" rx="2" fill="#10B981"/>
+  <text x="30" y="31" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="16" font-weight="700">Rolling Resistance &amp; Road Grade Gravity Force</text>
+  <text x="30" y="48" fill="#7B879B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">insight.dynamics.rolling-resistance · VEHICLE DYNAMICS</text>
+  <rect x="605" y="13" width="257" height="32" rx="6" fill="#0E1116" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="733" y="33" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="700">F_grade = m·g·sin(θ)</text>
+  
+        <line x1="70" y1="286" x2="490" y2="146" stroke="#64748B" stroke-width="3"/>
+        <line x1="70" y1="286" x2="490" y2="286" stroke="#374357" stroke-dasharray="5 4"/>
+        <text x="192" y="274" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5">θ = arctan(grade%)</text>
+        <g transform="translate(285, 204) rotate(-18.4)">
+          <rect x="-66" y="-36" width="132" height="36" rx="8" fill="#1C232E" stroke="#00E5FF" stroke-width="2"/>
+          <line x1="0" y1="-18" x2="-92" y2="-18" stroke="#EF4444" stroke-width="3" marker-end="url(#aR)"/>
+        </g>
+        <line x1="285" y1="196" x2="285" y2="290" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4 3" marker-end="url(#aA)"/>
+        <text x="296" y="268" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">m·g</text>
+        <rect x="520" y="96" width="320" height="202" rx="8" fill="#121720" stroke="#262F3D"/>
+        <text x="540" y="128" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700">Magnitude Check (m = 1,500 kg)</text>
+        <text x="540" y="168" fill="#93C5FD" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Rolling (C_rr=0.011):</text>
+        <rect x="540" y="176" width="28" height="16" rx="3" fill="#3B82F6"/>
+        <text x="578" y="189" fill="#93C5FD" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">161.9 N</text>
+        <text x="540" y="226" fill="#FCA5A5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">10% Uphill Grade:</text>
+        <rect x="540" y="234" width="252" height="16" rx="3" fill="#EF4444"/>
+        <text x="540" y="274" fill="#FCA5A5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5" font-weight="700">1,464.2 N (~9× larger than rolling!)</text>
+        
+  <line x1="18" y1="326" x2="862" y2="326" stroke="#262F3D"/>
+  <text x="24" y="346" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.8">At standstill v_x = 0, rolling resistance acts as static holding friction preventing phantom backward creep.</text>
+</svg>

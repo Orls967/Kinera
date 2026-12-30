@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "palette.studio-dark",
+  "name": "KINERA Premium Dark Automotive Lab",
+  "canvasBg": "#0E1116",
+  "materials": {
+    "bodyShell": {
+      "color": "#1E3A5F",
+      "metalness": 0.6,
+      "roughness": 0.24,
+      "opacity": 0.48
+    },
+    "castAluminum": {
+      "color": "#64748B",
+      "metalness": 0.75,
+      "roughness": 0.42
+    },
+    "machinedAluminum": {
+      "color": "#94A3B8",
+      "metalness": 0.88,
+      "roughness": 0.22
+    },
+    "forgedSteel": {
+      "color": "#475569",
+      "metalness": 0.85,
+      "roughness": 0.34
+    },
+    "hvOrange": {
+      "color": "#F97316",
+      "metalness": 0.25,
+      "roughness": 0.46
+    },
+    "evCyan": {
+      "color": "#00E5FF",
+      "metalness": 0.4,
+      "roughness": 0.25,
+      "emissiveIntensity": 0.45
+    },
+    "iceAmber": {
+      "color": "#F59E0B",
+      "metalness": 0.45,
+      "roughness": 0.3,
+      "emissiveIntensity": 0.4
+    }
+  }
+}

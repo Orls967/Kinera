@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "quiz-powertrain",
+  "title": "Powertrain Fundamentals Quiz",
+  "domain": "powertrain-fundamentals",
+  "questions": [
+    {
+      "index": 1,
+      "prompt": "What is the angular velocity \u03c9 of a shaft spinning at 3,000 RPM?",
+      "choices": [
+        "104.72 rad/s",
+        "314.16 rad/s",
+        "477.46 rad/s",
+        "628.32 rad/s"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.powertrain.angular-velocity",
+      "explanation": "\u03c9 = 2\u03c0\u00b73000/60 = 314.16 rad/s."
+    },
+    {
+      "index": 2,
+      "prompt": "Why does KINERA upshift ICE comparisons at 6,450 RPM instead of peak torque (4,400 RPM)?",
+      "choices": [
+        "Fuel economy only",
+        "Power P=T\u00b7\u03c9 peaks near 6,400 RPM maximizing wheel thrust at speed",
+        "Lower gears break at 4,400 RPM",
+        "Torque is zero below 4,400 RPM"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.powertrain.mechanical-power",
+      "explanation": "Wheel thrust at fixed speed v scales with shaft power P/v."
+    },
+    {
+      "index": 3,
+      "prompt": "On split-\u03bc ice (250 N\u00b7m cap) and dry asphalt (1350 N\u00b7m cap), what total axle torque can an OPEN differential transmit?",
+      "choices": [
+        "500 N\u00b7m",
+        "1,350 N\u00b7m",
+        "1,600 N\u00b7m",
+        "250 N\u00b7m"
+      ],
+      "correctIndex": 0,
+      "equationId": "eq.powertrain.open-diff",
+      "explanation": "Open diff enforces T_L = T_R \u2264 T_min \u2192 2 \u00d7 250 = 500 N\u00b7m."
+    },
+    {
+      "index": 4,
+      "prompt": "What happens to ICE shaft torque above 6,800 RPM in KINERA?",
+      "choices": [
+        "Continues rising linearly",
+        "Holds constant",
+        "Fuel cut forces 0 N\u00b7m + WARN_RPM_CLAMPED",
+        "Reverses direction"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.powertrain.ice-torque-output",
+      "explanation": "Rev-limiter fuel cut protects reciprocating inertia."
+    },
+    {
+      "index": 5,
+      "prompt": "What is the camshaft speed relative to a 4-stroke crankshaft at 4,000 RPM?",
+      "choices": [
+        "8,000 RPM",
+        "4,000 RPM",
+        "2,000 RPM",
+        "1,000 RPM"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.powertrain.angular-velocity",
+      "explanation": "4-stroke cycle spans 720\u00b0 = 2 crank turns per valve cycle (0.5\u00d7)."
+    },
+    {
+      "index": 6,
+      "prompt": "In Neutral (G = 0), what is gearbox output torque at 5,000 RPM?",
+      "choices": [
+        "0 N\u00b7m",
+        "205 N\u00b7m",
+        "100 N\u00b7m",
+        "Infinite"
+      ],
+      "correctIndex": 0,
+      "equationId": "eq.powertrain.gearbox-torque",
+      "explanation": "Neutral decouples engine from drivetrain completely."
+    },
+    {
+      "index": 7,
+      "prompt": "How does smaller effective tire radius r_eff affect wheel tractive force for fixed wheel torque?",
+      "choices": [
+        "Decreases force",
+        "Increases force (F = T_w / r_eff)",
+        "No effect",
+        "Halves RPM"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.powertrain.tractive-force",
+      "explanation": "Shorter lever arm r_eff raises longitudinal thrust."
+    },
+    {
+      "index": 8,
+      "prompt": "Which drivetrain layout typically achieves the highest single-pass mechanical efficiency?",
+      "choices": [
+        "ICE-FWD transverse transaxle (~91.7%)",
+        "ICE-RWD longitudinal",
+        "ICE-AWD center diff",
+        "ICE-4WD 4L"
+      ],
+      "correctIndex": 0,
+      "equationId": "eq.powertrain.gearbox-torque",
+      "explanation": "Parallel helical transaxle avoids 90\u00b0 hypoid & extra propshafts."
+    },
+    {
+      "index": 9,
+      "prompt": "With TBR = 2.5 and 40 N\u00b7m preload, if low-grip tire holds 250 N\u00b7m, max torque on dry tire is:",
+      "choices": [
+        "250 N\u00b7m",
+        "500 N\u00b7m",
+        "665 N\u00b7m",
+        "1,350 N\u00b7m"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.powertrain.lsd-diff",
+      "explanation": "T_high \u2264 2.5 \u00d7 250 + 40 = 665 N\u00b7m."
+    },
+    {
+      "index": 10,
+      "prompt": "Doubling cylinder bore B (at fixed stroke S) scales swept displacement V_d by:",
+      "choices": [
+        "2\u00d7",
+        "4\u00d7",
+        "8\u00d7",
+        "1.41\u00d7"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.powertrain.ice-displacement",
+      "explanation": "V_d = (\u03c0/4)\u00b7B\u00b2\u00b7S\u00b7N_cyl scales quadratically with B."
+    }
+  ]
+}

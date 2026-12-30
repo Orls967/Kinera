@@ -1,0 +1,83 @@
+{
+  "id": "anim.journey.ice-four-stroke",
+  "schemaVersion": "1.0.0",
+  "title": "Four-Stroke Otto Cycle Synchronization (720\u00b0)",
+  "category": "journey",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-fwd",
+    "vehicle.config.ice-rwd",
+    "vehicle.config.ice-awd",
+    "vehicle.config.ice-4wd"
+  ],
+  "durationSec": 4.0,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "intake",
+      "label": "Intake Stroke (0\u2013180\u00b0)",
+      "startTimeSec": 0.0,
+      "endTimeSec": 1.0,
+      "targetComponentIds": [
+        "ice.intake.manifold",
+        "ice.engine.valvetrain",
+        "ice.engine.piston"
+      ],
+      "cameraPresetId": "powertrain-focus",
+      "flowMode": "chemical",
+      "educationalPurpose": "Intake valves open as piston descends to draw fresh air-fuel mixture."
+    },
+    {
+      "stepIndex": 1,
+      "id": "compression",
+      "label": "Compression Stroke (180\u2013360\u00b0)",
+      "startTimeSec": 1.0,
+      "endTimeSec": 2.0,
+      "targetComponentIds": [
+        "ice.engine.piston",
+        "ice.engine.cylinder-head"
+      ],
+      "cameraPresetId": "powertrain-focus",
+      "flowMode": "chemical",
+      "educationalPurpose": "Both valves seal as piston compresses charge 10.5:1 toward TDC.",
+      "dependsOnStepIds": [
+        "intake"
+      ]
+    },
+    {
+      "stepIndex": 2,
+      "id": "power",
+      "label": "Power / Expansion Stroke (360\u2013540\u00b0)",
+      "startTimeSec": 2.0,
+      "endTimeSec": 3.0,
+      "targetComponentIds": [
+        "ice.engine.piston",
+        "ice.engine.connecting-rod",
+        "ice.engine.crankshaft"
+      ],
+      "cameraPresetId": "powertrain-focus",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Spark ignition expands gas pressure into crankpin torque.",
+      "dependsOnStepIds": [
+        "compression"
+      ]
+    },
+    {
+      "stepIndex": 3,
+      "id": "exhaust",
+      "label": "Exhaust Stroke (540\u2013720\u00b0)",
+      "startTimeSec": 3.0,
+      "endTimeSec": 4.0,
+      "targetComponentIds": [
+        "ice.engine.piston",
+        "ice.engine.valvetrain",
+        "ice.exhaust.manifold-system"
+      ],
+      "cameraPresetId": "powertrain-focus",
+      "flowMode": "chemical",
+      "educationalPurpose": "Exhaust valves lift as rising piston scavenges combustion gases.",
+      "dependsOnStepIds": [
+        "power"
+      ]
+    }
+  ]
+}

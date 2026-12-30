@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="DC FAST CHARGE CC–CV CURVE: 400V vs 800V">
+  <rect width="640" height="320" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="640" height="4" fill="#0EA5E9"/>
+  <text x="20" y="28" fill="#0EA5E9" font-family="ui-monospace,monospace" font-size="11" font-weight="700">V2.0 NON-LINEAR MODEL // DC FAST CHARGE CC–CV CURVE: 400V vs 800V</text>
+  <text x="20" y="48" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="11.5">800V Halves Current I for Equal Power → 75% Lower I²R Cable Heat</text>
+  <rect x="52" y="66" width="554" height="202" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <line x1="76" y1="250" x2="588" y2="250" stroke="#475569" stroke-width="1.5"/>
+  <line x1="76" y1="80" x2="76" y2="250" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 76 105 L 330 105 Q 440 115 580 230" fill="none" stroke="#0EA5E9" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="378" y="76" width="214" height="26" rx="5" fill="#0EA5E9" fill-opacity="0.16" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="485" y="93" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10" font-weight="700">10% → 80% SOC in ~18 min</text>
+  <text x="20" y="298" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">KINERA ROADMAP V1.2–V2.0 · HIGH-FIDELITY EXTENSION PREVIEW</text>
+</svg>

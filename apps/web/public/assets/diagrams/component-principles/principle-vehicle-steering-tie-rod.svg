@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" width="480" height="150" role="img" aria-label="Working Principle: Steering Tie Rods">
+  <rect width="480" height="150" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="480" height="3.5" fill="#3B82F6"/>
+  <text x="14" y="20" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">WORKING PRINCIPLE // vehicle.steering.tie-rod</text>
+  <text x="466" y="20" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="8.5">TAB 1 · #63/76</text>
+  <text x="14" y="36" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Steering Tie Rods</text>
+  <rect x="14" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-width="1.2"/>
+  <circle cx="28" cy="58" r="7.5" fill="#3B82F6" fill-opacity="0.22"/><text x="28" y="61" text-anchor="middle" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">1</text>
+  <text x="21" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Lateral</text>
+  <text x="21" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">displacement of</text>
+  <text x="21" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">the steering</text>
+  <text x="21" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">rack pushes one…</text>
+  <polygon points="126,87 120,83 120,91" fill="#3B82F6"/>
+  <rect x="128" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#26354D" stroke-width="1.2"/>
+  <circle cx="142" cy="58" r="7.5" fill="#3B82F6" fill-opacity="0.22"/><text x="142" y="61" text-anchor="middle" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">2</text>
+  <text x="135" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Each tie rod</text>
+  <text x="135" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">acts at a lever</text>
+  <text x="135" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">arm offset from</text>
+  <text x="135" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">the knuckle…</text>
+  <polygon points="240,87 234,83 234,91" fill="#3B82F6"/>
+  <rect x="242" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#26354D" stroke-width="1.2"/>
+  <circle cx="256" cy="58" r="7.5" fill="#3B82F6" fill-opacity="0.22"/><text x="256" y="61" text-anchor="middle" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">3</text>
+  <text x="249" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Threaded</text>
+  <text x="249" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">turnbuckles</text>
+  <text x="249" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">allow static</text>
+  <text x="249" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">front wheel toe…</text>
+  <polygon points="354,87 348,83 348,91" fill="#3B82F6"/>
+  <rect x="356" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-width="1.2"/>
+  <circle cx="370" cy="58" r="7.5" fill="#3B82F6" fill-opacity="0.22"/><text x="370" y="61" text-anchor="middle" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">4</text>
+  <text x="363" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Maintain coupled</text>
+  <text x="363" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">equilibrium with</text>
+  <text x="363" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">downstream</text>
+  <text x="363" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">KINERA assembly.</text>
+  <text x="14" y="143" fill="#475569" font-family="ui-monospace,monospace" font-size="7.8">KINERA COMPONENT INSPECTOR · 4-STAGE CAUSAL MECHANISM</text>
+</svg>

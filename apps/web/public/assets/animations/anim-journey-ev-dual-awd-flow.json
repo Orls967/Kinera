@@ -1,0 +1,65 @@
+{
+  "id": "anim.journey.ev-dual-awd-flow",
+  "schemaVersion": "1.0.0",
+  "title": "EV Dual-Motor Software Torque Allocation & Dual Regen",
+  "category": "journey",
+  "vehicleConfigurations": [
+    "vehicle.config.ev-dual-awd"
+  ],
+  "durationSec": 14.0,
+  "supportsReverseRegen": true,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "dual-dc-bus",
+      "label": "77.4 kWh Pack -> Parallel Front & Rear HV Bus",
+      "startTimeSec": 0.0,
+      "endTimeSec": 4.5,
+      "targetComponentIds": [
+        "ev.battery.pack",
+        "ev.bms.controller",
+        "ev.hv.pdu-cabling"
+      ],
+      "cameraPresetId": "underbody-drivetrain",
+      "flowMode": "electrical_dc",
+      "educationalPurpose": "Splits up to 240 kW DC power electrically to both axles with zero mechanical driveshaft."
+    },
+    {
+      "stepIndex": 1,
+      "id": "dual-eaxles",
+      "label": "Independent Front (110 kW) & Rear (150 kW) E-Axles",
+      "startTimeSec": 4.5,
+      "endTimeSec": 9.5,
+      "targetComponentIds": [
+        "ev.inverter.front",
+        "ev.motor.front",
+        "ev.inverter.rear",
+        "ev.motor.rear"
+      ],
+      "cameraPresetId": "top-plan",
+      "flowMode": "electrical_ac",
+      "educationalPurpose": "Varies front/rear torque split s_F dynamically in software (0:100 to 100:0).",
+      "dependsOnStepIds": [
+        "dual-dc-bus"
+      ]
+    },
+    {
+      "stepIndex": 2,
+      "id": "dual-wheels",
+      "label": "All-Four-Wheel Propulsion & Dual-Axle Regen",
+      "startTimeSec": 9.5,
+      "endTimeSec": 14.0,
+      "targetComponentIds": [
+        "drivetrain.ev.front-differential",
+        "drivetrain.ev.rear-differential",
+        "vehicle.wheel.contact-patch"
+      ],
+      "cameraPresetId": "isometric-front",
+      "flowMode": "regen",
+      "educationalPurpose": "Captures regenerative braking energy simultaneously across both front and rear axles.",
+      "dependsOnStepIds": [
+        "dual-eaxles"
+      ]
+    }
+  ]
+}

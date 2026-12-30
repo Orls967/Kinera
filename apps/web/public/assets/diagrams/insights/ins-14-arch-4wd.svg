@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" fill="none">
+  <defs>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#00E5FF"/></marker>
+    <marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#F59E0B"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#10B981"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#3B82F6"/></marker>
+  </defs>
+  <rect width="880" height="360" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.8"/>
+  <rect width="880" height="58" rx="10" fill="#121720"/>
+  <line x1="0" y1="58" x2="880" y2="58" stroke="#262F3D"/>
+  <line x1="40" y1="62" x2="40" y2="322" stroke="#141B25" stroke-width="1"/><line x1="80" y1="62" x2="80" y2="322" stroke="#141B25" stroke-width="1"/><line x1="120" y1="62" x2="120" y2="322" stroke="#141B25" stroke-width="1"/><line x1="160" y1="62" x2="160" y2="322" stroke="#141B25" stroke-width="1"/><line x1="200" y1="62" x2="200" y2="322" stroke="#141B25" stroke-width="1"/><line x1="240" y1="62" x2="240" y2="322" stroke="#141B25" stroke-width="1"/><line x1="280" y1="62" x2="280" y2="322" stroke="#141B25" stroke-width="1"/><line x1="320" y1="62" x2="320" y2="322" stroke="#141B25" stroke-width="1"/><line x1="360" y1="62" x2="360" y2="322" stroke="#141B25" stroke-width="1"/><line x1="400" y1="62" x2="400" y2="322" stroke="#141B25" stroke-width="1"/><line x1="440" y1="62" x2="440" y2="322" stroke="#141B25" stroke-width="1"/><line x1="480" y1="62" x2="480" y2="322" stroke="#141B25" stroke-width="1"/><line x1="520" y1="62" x2="520" y2="322" stroke="#141B25" stroke-width="1"/><line x1="560" y1="62" x2="560" y2="322" stroke="#141B25" stroke-width="1"/><line x1="600" y1="62" x2="600" y2="322" stroke="#141B25" stroke-width="1"/><line x1="640" y1="62" x2="640" y2="322" stroke="#141B25" stroke-width="1"/><line x1="680" y1="62" x2="680" y2="322" stroke="#141B25" stroke-width="1"/><line x1="720" y1="62" x2="720" y2="322" stroke="#141B25" stroke-width="1"/><line x1="760" y1="62" x2="760" y2="322" stroke="#141B25" stroke-width="1"/><line x1="800" y1="62" x2="800" y2="322" stroke="#141B25" stroke-width="1"/><line x1="840" y1="62" x2="840" y2="322" stroke="#141B25" stroke-width="1"/><line x1="20" y1="80" x2="860" y2="80" stroke="#141B25" stroke-width="1"/><line x1="20" y1="120" x2="860" y2="120" stroke="#141B25" stroke-width="1"/><line x1="20" y1="160" x2="860" y2="160" stroke="#141B25" stroke-width="1"/><line x1="20" y1="200" x2="860" y2="200" stroke="#141B25" stroke-width="1"/><line x1="20" y1="240" x2="860" y2="240" stroke="#141B25" stroke-width="1"/><line x1="20" y1="280" x2="860" y2="280" stroke="#141B25" stroke-width="1"/><line x1="20" y1="320" x2="860" y2="320" stroke="#141B25" stroke-width="1"/>
+  <rect x="18" y="14" width="4" height="30" rx="2" fill="#00E5FF"/>
+  <text x="30" y="31" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="16" font-weight="700">Four-Wheel Drive (4WD) 2H / 4H / 4L Transfer Case</text>
+  <text x="30" y="48" fill="#7B879B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">insight.architecture.4wd · VEHICLE ARCHITECTURE</text>
+  <rect x="605" y="13" width="257" height="32" rx="6" fill="#0E1116" stroke="#00E5FF" stroke-opacity="0.5"/>
+  <text x="733" y="33" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="700">G_tot = 3.62 × 2.48 × 4.10</text>
+  
+        <rect x="44" y="96" width="380" height="202" rx="10" fill="#121720" stroke="#262F3D"/>
+        <!-- Top-down schematic -->
+        <rect x="115" y="136" width="236" height="122" rx="24" fill="#0E1116" stroke="#475569" stroke-width="2"/>
+        <rect x="288" y="122" width="38" height="16" rx="4" fill="#00E5FF"/>
+        <rect x="288" y="256" width="38" height="16" rx="4" fill="#00E5FF"/>
+        <rect x="142" y="122" width="38" height="16" rx="4" fill="#F59E0B"/>
+        <rect x="142" y="256" width="38" height="16" rx="4" fill="#F59E0B"/>
+        <line x1="307" y1="138" x2="307" y2="256" stroke="#00E5FF" stroke-width="4"/>
+        <line x1="161" y1="138" x2="161" y2="256" stroke="#F59E0B" stroke-width="4"/>
+        <rect x="284" y="176" width="46" height="42" rx="6" fill="#F59E0B" fill-opacity="0.32" stroke="#F59E0B" stroke-width="2"/>
+        <line x1="284" y1="197" x2="161" y2="197" stroke="#F59E0B" stroke-width="5"/>
+        <rect x="214" y="181" width="32" height="32" rx="5" fill="#0E1116" stroke="#00E5FF" stroke-width="2.2"/>
+        <text x="234" y="286" text-anchor="middle" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">REAR ← ─────── → FRONT (+X)</text>
+        <rect x="448" y="96" width="392" height="202" rx="10" fill="#121720" stroke="#00E5FF" stroke-opacity="0.45"/>
+        <text x="468" y="128" fill="#F59E0B" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700">Part-Time Transfer Case Modes</text><text x="468" y="160" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">2H: RWD only (1.00:1) — Dry highway</text><text x="468" y="190" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">4H: Locked F+R (1.00:1) — Gravel/Snow</text><text x="468" y="220" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">4L: Locked F+R (2.48:1) — Steep climb</text><text x="468" y="256" fill="#FCA5A5" font-family="Inter, system-ui, sans-serif" font-size="11.5">Locked F-R shafts bind on high-μ paved turns.</text>
+        
+  <line x1="18" y1="326" x2="862" y2="326" stroke="#262F3D"/>
+  <text x="24" y="346" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.8">Total 4L crawl reduction = 36.81:1 | Avoid 4H/4L tight turns on dry asphalt due to driveline wind-up!</text>
+</svg>

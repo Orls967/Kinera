@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="140" height="140" role="img" aria-label="Steering Angle Dial">
+  <rect width="140" height="140" rx="8" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="140" height="3" rx="1.5" fill="#06B6D4"/>
+
+  <text x="70" y="18" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">STEER ANGLE δ</text>
+  <circle cx="70" cy="76" r="42" fill="none" stroke="#CBD5E1" stroke-width="5"/>
+  <circle cx="70" cy="76" r="11" fill="#1E293B" stroke="#06B6D4" stroke-width="1.6"/>
+  <line x1="32" y1="68" x2="108" y2="84" stroke="#94A3B8" stroke-width="4"/>
+  <line x1="70" y1="76" x2="62" y2="114" stroke="#94A3B8" stroke-width="4"/>
+  <rect x="67" y="31" width="6" height="9" rx="1" fill="#F59E0B" transform="rotate(12 70 76)"/>
+  <text x="70" y="133" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="9" font-weight="700">-35° … +35°</text>
+</svg>

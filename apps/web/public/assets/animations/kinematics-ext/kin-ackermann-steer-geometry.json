@@ -1,0 +1,67 @@
+{
+  "mechanism": "Ackermann Rack-and-Pinion",
+  "wheelbaseM": 2.7,
+  "trackM": 1.56,
+  "samples": [
+    {
+      "steerAvgDeg": 0,
+      "innerDeg": 0.0,
+      "outerDeg": 0.0
+    },
+    {
+      "steerAvgDeg": 3,
+      "innerDeg": 3.05,
+      "outerDeg": 2.96
+    },
+    {
+      "steerAvgDeg": 6,
+      "innerDeg": 6.19,
+      "outerDeg": 5.82
+    },
+    {
+      "steerAvgDeg": 9,
+      "innerDeg": 9.42,
+      "outerDeg": 8.61
+    },
+    {
+      "steerAvgDeg": 12,
+      "innerDeg": 12.76,
+      "outerDeg": 11.32
+    },
+    {
+      "steerAvgDeg": 15,
+      "innerDeg": 16.19,
+      "outerDeg": 13.97
+    },
+    {
+      "steerAvgDeg": 18,
+      "innerDeg": 19.73,
+      "outerDeg": 16.54
+    },
+    {
+      "steerAvgDeg": 21,
+      "innerDeg": 23.35,
+      "outerDeg": 19.06
+    },
+    {
+      "steerAvgDeg": 24,
+      "innerDeg": 27.06,
+      "outerDeg": 21.53
+    },
+    {
+      "steerAvgDeg": 27,
+      "innerDeg": 30.86,
+      "outerDeg": 23.95
+    },
+    {
+      "steerAvgDeg": 30,
+      "innerDeg": 34.72,
+      "outerDeg": 26.33
+    },
+    {
+      "steerAvgDeg": 33,
+      "innerDeg": 38.64,
+      "outerDeg": 28.67
+    }
+  ]
+}

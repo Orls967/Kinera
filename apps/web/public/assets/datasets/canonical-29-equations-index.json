@@ -1,0 +1,179 @@
+{
+  "count": 29,
+  "equations": [
+    {
+      "id": "eq.powertrain.angular-velocity",
+      "name": "Angular Velocity",
+      "latex": "\\\\omega = \\\\frac{2\\\\pi \\\\cdot \\\\mathrm{RPM}}{60}",
+      "modelClass": "exact_identity"
+    },
+    {
+      "id": "eq.powertrain.mechanical-power",
+      "name": "Mechanical Shaft Power",
+      "latex": "P = T \\\\cdot \\\\omega",
+      "modelClass": "exact_identity"
+    },
+    {
+      "id": "eq.powertrain.ice-displacement",
+      "name": "ICE Swept Displacement",
+      "latex": "V_d = \\\\frac{\\\\pi}{4} B^2 S N_{\\\\mathrm{cyl}}",
+      "modelClass": "exact_identity"
+    },
+    {
+      "id": "eq.powertrain.ice-torque-output",
+      "name": "Throttle-Modulated ICE Torque",
+      "latex": "T_{\\\\mathrm{eng}} = u_{\\\\mathrm{th}} T_{\\\\mathrm{WOT}}(\\\\mathrm{RPM}) - (1 - u_{\\\\mathrm{th}}) T_{\\\\mathrm{fric}}(\\\\mathrm{RPM})",
+      "modelClass": "empirical_map"
+    },
+    {
+      "id": "eq.powertrain.gearbox-torque",
+      "name": "Gear Stage Torque Multiplication",
+      "latex": "T_{\\\\mathrm{out}} = T_{\\\\mathrm{in}} \\\\cdot G \\\\cdot \\\\eta",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.powertrain.wheel-rpm",
+      "name": "Driven Wheel Rotational Speed",
+      "latex": "\\\\mathrm{RPM}_{\\\\mathrm{wheel}} = \\\\frac{\\\\mathrm{RPM}_{\\\\mathrm{in}}}{|G| \\\\cdot F}",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.powertrain.tractive-force",
+      "name": "Wheel Tractive Force",
+      "latex": "F_{\\\\mathrm{tractive},i} = \\\\frac{T_{\\\\mathrm{wheel},i}}{r_{\\\\mathrm{eff}}}",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.powertrain.open-diff",
+      "name": "Open Differential Split",
+      "latex": "T_L = T_R = \\\\min\\\\!\\\\left(\\\\frac{T_{\\\\mathrm{axle}}}{2},\\\\; T_{\\\\mathrm{cap},L},\\\\; T_{\\\\mathrm{cap},R}\\\\right)",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.powertrain.lsd-diff",
+      "name": "Simplified LSD Split",
+      "latex": "T_{\\\\mathrm{high}} \\\\le \\\\mathrm{TBR} \\\\cdot T_{\\\\mathrm{low}} + T_{\\\\mathrm{preload}}",
+      "modelClass": "educational_approximation"
+    },
+    {
+      "id": "eq.powertrain.locked-diff",
+      "name": "Locked Differential",
+      "latex": "\\\\omega_L = \\\\omega_R, \\\\qquad T_i \\\\le T_{\\\\mathrm{cap},i}",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.ev.motor-envelope",
+      "name": "EV Motor Torque-Speed Envelope",
+      "latex": "T_{\\\\max}(\\\\omega) = \\\\min\\\\!\\\\left(T_{\\\\mathrm{peak}},\\\\; \\\\frac{P_{\\\\mathrm{peak}}}{|\\\\omega|}\\\\right)",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.ev.electrical-power",
+      "name": "DC Electrical Power",
+      "latex": "P_{\\\\mathrm{elec}} = V_{\\\\mathrm{term}} \\\\cdot I_{\\\\mathrm{batt}}, \\\\qquad V_{\\\\mathrm{term}} = V_{\\\\mathrm{oc}}(\\\\mathrm{SOC}) - I_{\\\\mathrm{batt}} R_{\\\\mathrm{int}}",
+      "modelClass": "exact_identity"
+    },
+    {
+      "id": "eq.ev.motor-efficiency",
+      "name": "Motor Conversion Efficiency",
+      "latex": "\\\\eta_{\\\\mathrm{motor}} = \\\\frac{P_{\\\\mathrm{mech}}}{P_{\\\\mathrm{elec,ac}}}",
+      "modelClass": "empirical_map"
+    },
+    {
+      "id": "eq.ev.energy-consumption",
+      "name": "Battery Energy & SOC Evolution",
+      "latex": "\\\\Delta \\\\mathrm{SOC} = -\\\\frac{V_{\\\\mathrm{oc}} I_{\\\\mathrm{batt}} \\\\Delta t}{E_{\\\\mathrm{pack}}}",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.dynamics.longitudinal-net-force",
+      "name": "Longitudinal Force Sum",
+      "latex": "F_{\\\\mathrm{net}} = F_{\\\\mathrm{tractive}} - F_{\\\\mathrm{drag}} - F_{\\\\mathrm{rolling}} - F_{\\\\mathrm{grade}}",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.dynamics.longitudinal-accel",
+      "name": "Longitudinal Acceleration",
+      "latex": "a_x = \\\\frac{F_{\\\\mathrm{net}}}{m}",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.dynamics.aero-drag",
+      "name": "Aerodynamic Drag",
+      "latex": "F_{\\\\mathrm{drag}} = \\\\frac{1}{2} \\\\rho C_d A v_x |v_x|",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.dynamics.rolling-resistance",
+      "name": "Rolling Resistance",
+      "latex": "F_{\\\\mathrm{rolling}} = \\\\operatorname{sgn}(v_x)\\\\, C_{rr} m g \\\\cos(\\\\theta)",
+      "modelClass": "empirical_map"
+    },
+    {
+      "id": "eq.dynamics.grade-resistance",
+      "name": "Road Gradient Force",
+      "latex": "F_{\\\\mathrm{grade}} = m g \\\\sin(\\\\theta)",
+      "modelClass": "exact_identity"
+    },
+    {
+      "id": "eq.dynamics.bicycle-lateral",
+      "name": "2-DOF Bicycle Lateral Force",
+      "latex": "m(\\\\dot{v}_y + v_x r) = F_{yf} + F_{yr}",
+      "modelClass": "educational_approximation"
+    },
+    {
+      "id": "eq.dynamics.bicycle-yaw",
+      "name": "2-DOF Bicycle Yaw Moment",
+      "latex": "I_z \\\\dot{r} = a F_{yf} - b F_{yr}",
+      "modelClass": "educational_approximation"
+    },
+    {
+      "id": "eq.dynamics.tire-linear-lateral",
+      "name": "Linear Cornering Force",
+      "latex": "F_y = C_\\\\alpha \\\\alpha",
+      "modelClass": "educational_approximation"
+    },
+    {
+      "id": "eq.dynamics.understeer-gradient",
+      "name": "Understeer Gradient",
+      "latex": "K_{\\\\mathrm{us}} = \\\\frac{m b}{L C_{\\\\alpha f}} - \\\\frac{m a}{L C_{\\\\alpha r}}",
+      "modelClass": "educational_approximation"
+    },
+    {
+      "id": "eq.dynamics.braking-force",
+      "name": "Ideal Braking Force",
+      "latex": "F_{\\\\mathrm{brake}} = m |a|",
+      "modelClass": "idealized_model"
+    },
+    {
+      "id": "eq.dynamics.stopping-distance",
+      "name": "Constant-Deceleration Stopping Distance",
+      "latex": "d = \\\\frac{v_0^2}{2 |a|}",
+      "modelClass": "exact_identity"
+    },
+    {
+      "id": "eq.dynamics.weight-transfer-longitudinal",
+      "name": "Longitudinal Weight Transfer",
+      "latex": "\\\\Delta F_{z,\\\\mathrm{long}} = \\\\frac{m a_x h}{L}",
+      "modelClass": "educational_approximation"
+    },
+    {
+      "id": "eq.dynamics.weight-transfer-lateral",
+      "name": "Lateral Weight Transfer",
+      "latex": "\\\\Delta F_{z,\\\\mathrm{lat}} \\\\approx \\\\frac{m a_y h}{t}",
+      "modelClass": "educational_approximation"
+    },
+    {
+      "id": "eq.dynamics.friction-limit",
+      "name": "Peak Tire Friction Limit",
+      "latex": "F_{\\\\max} = \\\\mu F_z",
+      "modelClass": "educational_approximation"
+    },
+    {
+      "id": "eq.dynamics.friction-circle",
+      "name": "Simplified Friction Circle",
+      "latex": "\\\\left(\\\\frac{F_x}{\\\\mu F_z}\\\\right)^2 + \\\\left(\\\\frac{F_y}{\\\\mu F_z}\\\\right)^2 \\\\le 1",
+      "modelClass": "educational_approximation"
+    }
+  ]
+}

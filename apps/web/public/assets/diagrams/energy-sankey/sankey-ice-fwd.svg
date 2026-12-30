@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="Energy Sankey: ICE-FWD">
+  <rect width="760" height="340" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="760" height="4" fill="#F59E0B"/>
+  <text x="24" y="30" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">ENERGY &amp; THERMAL LOSS SANKEY // ICE-FWD</text>
+  <text x="736" y="30" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">100% STORED ENERGY BALANCE</text>
+  <rect x="24" y="66" width="132" height="220" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
+  <text x="90" y="168" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="12" font-weight="700">FUEL TANK</text>
+  <text x="90" y="188" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="15" font-weight="700">100%</text>
+  <path d="M 156 101.2 C 310 101.2 350 101.2 488 101.2" fill="none" stroke="#10B981" stroke-width="60.5" stroke-opacity="0.58"/>
+  <rect x="488" y="66.0" width="244" height="70.4" rx="5" fill="#0F172A" stroke="#10B981" stroke-width="1.3"/>
+  <text x="500" y="105.2" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Wheel Propulsion</text>
+  <text x="722" y="105.2" text-anchor="end" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">32.0%</text>
+  <path d="M 156 174.9 C 310 174.9 350 182.9 488 182.9" fill="none" stroke="#E11D48" stroke-width="66.2" stroke-opacity="0.58"/>
+  <rect x="488" y="144.4" width="244" height="77.0" rx="5" fill="#0F172A" stroke="#E11D48" stroke-width="1.3"/>
+  <text x="500" y="186.9" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Exhaust Enthalpy Loss</text>
+  <text x="722" y="186.9" text-anchor="end" fill="#E11D48" font-family="ui-monospace,monospace" font-size="11" font-weight="700">35.0%</text>
+  <path d="M 156 244.2 C 310 244.2 350 260.2 488 260.2" fill="none" stroke="#F59E0B" stroke-width="53.0" stroke-opacity="0.58"/>
+  <rect x="488" y="229.4" width="244" height="61.6" rx="5" fill="#0F172A" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="500" y="264.2" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Radiator Coolant Rejection</text>
+  <text x="722" y="264.2" text-anchor="end" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">28.0%</text>
+  <path d="M 156 282.0 C 310 282.0 350 306.0 488 306.0" fill="none" stroke="#64748B" stroke-width="12.0" stroke-opacity="0.58"/>
+  <rect x="488" y="299.0" width="244" height="22.0" rx="5" fill="#0F172A" stroke="#64748B" stroke-width="1.3"/>
+  <text x="500" y="314.0" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Drivetrain &amp; Aux Friction</text>
+  <text x="722" y="314.0" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">5.0%</text>
+</svg>

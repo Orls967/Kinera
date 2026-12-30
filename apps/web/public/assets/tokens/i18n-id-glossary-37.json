@@ -1,0 +1,154 @@
+{
+  "locale": "id-ID",
+  "count": 37,
+  "terms": [
+    {
+      "en": "Angular Velocity",
+      "id": "Angular Velocity (Istilah Teknik SI)"
+    },
+    {
+      "en": "Mechanical Power",
+      "id": "Mechanical Power (Istilah Teknik SI)"
+    },
+    {
+      "en": "ISO 8855",
+      "id": "ISO 8855 (Istilah Teknik SI)"
+    },
+    {
+      "en": "Unibody Monocoque",
+      "id": "Unibody Monocoque (Istilah Teknik SI)"
+    },
+    {
+      "en": "Swept Displacement",
+      "id": "Swept Displacement (Istilah Teknik SI)"
+    },
+    {
+      "en": "Compression Ratio",
+      "id": "Compression Ratio (Istilah Teknik SI)"
+    },
+    {
+      "en": "WOT",
+      "id": "WOT (Istilah Teknik SI)"
+    },
+    {
+      "en": "Volumetric Efficiency",
+      "id": "Volumetric Efficiency (Istilah Teknik SI)"
+    },
+    {
+      "en": "Overdrive",
+      "id": "Overdrive (Istilah Teknik SI)"
+    },
+    {
+      "en": "Transaxle",
+      "id": "Transaxle (Istilah Teknik SI)"
+    },
+    {
+      "en": "Synchromesh",
+      "id": "Synchromesh (Istilah Teknik SI)"
+    },
+    {
+      "en": "Torque Converter",
+      "id": "Torque Converter (Istilah Teknik SI)"
+    },
+    {
+      "en": "Torque Bias Ratio",
+      "id": "Torque Bias Ratio (Istilah Teknik SI)"
+    },
+    {
+      "en": "Hypoid Gearset",
+      "id": "Hypoid Gearset (Istilah Teknik SI)"
+    },
+    {
+      "en": "Driveline Wind-Up",
+      "id": "Driveline Wind-Up (Istilah Teknik SI)"
+    },
+    {
+      "en": "Matched Baseline",
+      "id": "Matched Baseline (Istilah Teknik SI)"
+    },
+    {
+      "en": "Drivetrain Topology",
+      "id": "Drivetrain Topology (Istilah Teknik SI)"
+    },
+    {
+      "en": "Parameter Baseline Audit",
+      "id": "Parameter Baseline Audit (Istilah Teknik SI)"
+    },
+    {
+      "en": "State of Charge",
+      "id": "State of Charge (Istilah Teknik SI)"
+    },
+    {
+      "en": "BMS",
+      "id": "BMS (Istilah Teknik SI)"
+    },
+    {
+      "en": "Open-Circuit Voltage",
+      "id": "Open-Circuit Voltage (Istilah Teknik SI)"
+    },
+    {
+      "en": "Joule Heating",
+      "id": "Joule Heating (Istilah Teknik SI)"
+    },
+    {
+      "en": "Field Weakening",
+      "id": "Field Weakening (Istilah Teknik SI)"
+    },
+    {
+      "en": "Base Speed",
+      "id": "Base Speed (Istilah Teknik SI)"
+    },
+    {
+      "en": "PMSM",
+      "id": "PMSM (Istilah Teknik SI)"
+    },
+    {
+      "en": "FOC",
+      "id": "FOC (Istilah Teknik SI)"
+    },
+    {
+      "en": "Understeer Gradient",
+      "id": "Understeer Gradient (Istilah Teknik SI)"
+    },
+    {
+      "en": "Slip Angle",
+      "id": "Slip Angle (Istilah Teknik SI)"
+    },
+    {
+      "en": "Cornering Stiffness",
+      "id": "Cornering Stiffness (Istilah Teknik SI)"
+    },
+    {
+      "en": "Yaw Rate",
+      "id": "Yaw Rate (Istilah Teknik SI)"
+    },
+    {
+      "en": "Friction Circle",
+      "id": "Friction Circle (Istilah Teknik SI)"
+    },
+    {
+      "en": "Friction Utilization",
+      "id": "Friction Utilization (Istilah Teknik SI)"
+    },
+    {
+      "en": "Effective Rolling Radius",
+      "id": "Effective Rolling Radius (Istilah Teknik SI)"
+    },
+    {
+      "en": "Brake Bias",
+      "id": "Brake Bias (Istilah Teknik SI)"
+    },
+    {
+      "en": "Conceptual ABS",
+      "id": "Conceptual ABS (Istilah Teknik SI)"
+    },
+    {
+      "en": "Regenerative Blending",
+      "id": "Regenerative Blending (Istilah Teknik SI)"
+    },
+    {
+      "en": "Stopping Distance",
+      "id": "Stopping Distance (Istilah Teknik SI)"
+    }
+  ]
+}

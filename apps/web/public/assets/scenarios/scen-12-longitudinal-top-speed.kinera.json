@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0.0",
+  "mode": "time_series_dynamics",
+  "configurationIds": [
+    "vehicle.config.ev-rwd"
+  ],
+  "driverInputs": {
+    "throttle": 1.0,
+    "brakeDemand": 0,
+    "steeringAngleRad": 0,
+    "gearIndex": 1,
+    "primeMoverRpm": null,
+    "fourWdMode": null,
+    "diffMode": "open",
+    "evFrontSplit": null
+  },
+  "environment": {
+    "roadGradeRad": 0.0,
+    "airDensityKgM3": 1.225,
+    "wheelMu": [
+      0.9,
+      0.9,
+      0.9,
+      0.9
+    ],
+    "gravityMps2": 9.80665
+  },
+  "solverConfig": {
+    "dtSec": 0.01,
+    "durationSec": 30.0,
+    "initialSpeedMps": 5.0,
+    "initialSoc": 0.9,
+    "absConceptualEnabled": true,
+    "matchedBaselineLock": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tier0CriticalPrecache": [
+    "icons/*",
+    "fonts/*",
+    "assets/tokens/*",
+    "assets/ui/icons/*",
+    "assets/models/lod2/*"
+  ],
+  "tier1OnDemandCacheFirst": [
+    "assets/models/assemblies/*",
+    "assets/models/components/*",
+    "assets/models/lod1/*",
+    "assets/diagrams/*",
+    "assets/renders/*",
+    "assets/env/*",
+    "assets/textures/*"
+  ],
+  "tier2OptionalDownload": [
+    "assets/education/posters-a3/*",
+    "assets/education/slides/*",
+    "assets/roadmap/*",
+    "assets/audio/*"
+  ]
+}

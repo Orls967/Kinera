@@ -1,0 +1,64 @@
+{
+  "id": "anim.journey.ice-rwd-flow",
+  "schemaVersion": "1.0.0",
+  "title": "ICE-RWD Longitudinal Driveshaft Torque Flow",
+  "category": "journey",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-rwd"
+  ],
+  "durationSec": 16.0,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "long-engine",
+      "label": "Front Longitudinal Engine & Clutch",
+      "startTimeSec": 0.0,
+      "endTimeSec": 4.0,
+      "targetComponentIds": [
+        "ice.engine.assembly",
+        "ice.clutch.flywheel",
+        "ice.clutch.disc-pressure-plate"
+      ],
+      "cameraPresetId": "powertrain-focus",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Feeds longitudinal torque into the 6-speed gearbox."
+    },
+    {
+      "stepIndex": 1,
+      "id": "gearbox-shaft",
+      "label": "6-Speed Gearbox, U-Joint & Main Driveshaft",
+      "startTimeSec": 4.0,
+      "endTimeSec": 10.0,
+      "targetComponentIds": [
+        "ice.transmission.manual.gear-set",
+        "drivetrain.common.universal-joint",
+        "drivetrain.common.driveshaft-main"
+      ],
+      "cameraPresetId": "underbody-drivetrain",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Routes torque down the chassis tunnel at driveshaft RPM.",
+      "dependsOnStepIds": [
+        "long-engine"
+      ]
+    },
+    {
+      "stepIndex": 2,
+      "id": "rdiff-wheels",
+      "label": "90\u00b0 Hypoid Rear Diff & Rear Driven Tires",
+      "startTimeSec": 10.0,
+      "endTimeSec": 16.0,
+      "targetComponentIds": [
+        "drivetrain.rwd.rear-differential",
+        "drivetrain.common.axle-shaft-rear-left",
+        "drivetrain.common.axle-shaft-rear-right",
+        "vehicle.wheel.contact-patch"
+      ],
+      "cameraPresetId": "rear-axle",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Turns torque 90\u00b0 (3.94:1) to dedicated rear propulsion tires.",
+      "dependsOnStepIds": [
+        "gearbox-shaft"
+      ]
+    }
+  ]
+}

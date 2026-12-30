@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="3D Automotive Powertrain &amp; Dynamics Lab">
+  <rect width="1280" height="720" rx="16" fill="#0B111C"/>
+  <rect x="0" y="0" width="1280" height="10" fill="#E11D48"/>
+  <circle cx="1090" cy="360" r="180" fill="none" stroke="#E11D48" stroke-width="3" stroke-dasharray="16 10" opacity="0.35"/>
+  <rect x="64" y="74" width="340" height="40" rx="8" fill="#E11D48" fill-opacity="0.2" stroke="#E11D48" stroke-width="1.8"/>
+  <text x="234" y="100" text-anchor="middle" fill="#E11D48" font-family="ui-monospace,monospace" font-size="16" font-weight="700">INTERACTIVE DEMO</text>
+  <text x="64" y="316" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="44" font-weight="700">3D Automotive Powertrain &amp; Dynamics </text>
+  <text x="64" y="388" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="44" font-weight="700">Lab</text>
+  <text x="64" y="475" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="23">Explore 76 Parts · Simulate Split-μ, Understeer &amp; EV Regen</text>
+  <line x1="64" y1="628" x2="1216" y2="628" stroke="#26354D" stroke-width="2"/>
+  <text x="64" y="672" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA — Explore the Mechanics. Understand the Motion.</text>
+</svg>

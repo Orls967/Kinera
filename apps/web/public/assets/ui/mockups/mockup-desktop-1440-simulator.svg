@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="DESKTOP 1440×900 — RUST/WASM PHYSICS SIMULATOR">
+  <rect width="960" height="540" fill="#070B12"/>
+  <rect x="120" y="44" width="720" height="420" rx="18" fill="#0B111C" stroke="#334155" stroke-width="3"/>
+  <rect x="130" y="54" width="700" height="28" rx="6" fill="#111827"/>
+  <circle cx="144" cy="68" r="4" fill="#E11D48"/><circle cx="158" cy="68" r="4" fill="#F59E0B"/><circle cx="172" cy="68" r="4" fill="#10B981"/>
+  <text x="192" y="72" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">KINERA // DESKTOP 1440×900 — RUST/WASM PHYSICS SIM</text>
+  <rect x="132" y="92" width="178" height="356" rx="8" fill="#131D2E" stroke="#1E293B"/>
+  <rect x="318" y="92" width="495" height="214" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.4"/>
+  <path d="M 340 271 Q 537 112 808 178" fill="none" stroke="#F59E0B" stroke-width="3"/>
+  <rect x="318" y="316" width="495" height="124" rx="8" fill="#131D2E" stroke="#1E293B"/>
+  <text x="480" y="524" text-anchor="middle" fill="#64748B" font-family="ui-monospace,monospace" font-size="11">DESKTOP 1440×900 — RUST/WASM PHYSICS SIMULATOR</text>
+</svg>

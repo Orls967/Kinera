@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="SUSPENSION INSTANT CENTER: ANTI-DIVE &amp; ANTI-SQUAT">
+  <rect width="640" height="320" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="640" height="4" fill="#F59E0B"/>
+  <text x="20" y="28" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">V2.0 NON-LINEAR MODEL // SUSPENSION INSTANT CENTER: ANTI-DIVE &amp; ANTI-SQUAT</text>
+  <text x="20" y="48" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="11.5">Linkage Pitch Reaction Line Relative to CG Height h</text>
+  <rect x="52" y="66" width="554" height="202" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <line x1="76" y1="250" x2="588" y2="250" stroke="#475569" stroke-width="1.5"/>
+  <line x1="76" y1="80" x2="76" y2="250" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 76 242 L 340 120 L 580 185" fill="none" stroke="#F59E0B" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="378" y="76" width="214" height="26" rx="5" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1"/>
+  <text x="485" y="93" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10" font-weight="700">IC Elevation → Pitch Stiffness</text>
+  <text x="20" y="298" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">KINERA ROADMAP V1.2–V2.0 · HIGH-FIDELITY EXTENSION PREVIEW</text>
+</svg>

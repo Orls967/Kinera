@@ -1,0 +1,111 @@
+{
+  "mechanism": "Double Wishbone",
+  "unit": "mm / deg",
+  "samples": [
+    {
+      "jounceMm": -80,
+      "camberDeg": 1.08,
+      "rollCenterHeightMm": 84.0
+    },
+    {
+      "jounceMm": -72,
+      "camberDeg": 0.872,
+      "rollCenterHeightMm": 82.8
+    },
+    {
+      "jounceMm": -64,
+      "camberDeg": 0.664,
+      "rollCenterHeightMm": 81.6
+    },
+    {
+      "jounceMm": -56,
+      "camberDeg": 0.456,
+      "rollCenterHeightMm": 80.4
+    },
+    {
+      "jounceMm": -48,
+      "camberDeg": 0.248,
+      "rollCenterHeightMm": 79.2
+    },
+    {
+      "jounceMm": -40,
+      "camberDeg": 0.04,
+      "rollCenterHeightMm": 78.0
+    },
+    {
+      "jounceMm": -32,
+      "camberDeg": -0.168,
+      "rollCenterHeightMm": 76.8
+    },
+    {
+      "jounceMm": -24,
+      "camberDeg": -0.376,
+      "rollCenterHeightMm": 75.6
+    },
+    {
+      "jounceMm": -16,
+      "camberDeg": -0.584,
+      "rollCenterHeightMm": 74.4
+    },
+    {
+      "jounceMm": -8,
+      "camberDeg": -0.792,
+      "rollCenterHeightMm": 73.2
+    },
+    {
+      "jounceMm": 0,
+      "camberDeg": -1.0,
+      "rollCenterHeightMm": 72.0
+    },
+    {
+      "jounceMm": 8,
+      "camberDeg": -1.208,
+      "rollCenterHeightMm": 70.8
+    },
+    {
+      "jounceMm": 16,
+      "camberDeg": -1.416,
+      "rollCenterHeightMm": 69.6
+    },
+    {
+      "jounceMm": 24,
+      "camberDeg": -1.624,
+      "rollCenterHeightMm": 68.4
+    },
+    {
+      "jounceMm": 32,
+      "camberDeg": -1.832,
+      "rollCenterHeightMm": 67.2
+    },
+    {
+      "jounceMm": 40,
+      "camberDeg": -2.04,
+      "rollCenterHeightMm": 66.0
+    },
+    {
+      "jounceMm": 48,
+      "camberDeg": -2.248,
+      "rollCenterHeightMm": 64.8
+    },
+    {
+      "jounceMm": 56,
+      "camberDeg": -2.456,
+      "rollCenterHeightMm": 63.6
+    },
+    {
+      "jounceMm": 64,
+      "camberDeg": -2.664,
+      "rollCenterHeightMm": 62.4
+    },
+    {
+      "jounceMm": 72,
+      "camberDeg": -2.872,
+      "rollCenterHeightMm": 61.2
+    },
+    {
+      "jounceMm": 80,
+      "camberDeg": -3.08,
+      "rollCenterHeightMm": 60.0
+    }
+  ]
+}

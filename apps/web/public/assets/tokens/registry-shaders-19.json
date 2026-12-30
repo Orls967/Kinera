@@ -1,0 +1,24 @@
+{
+  "shaderPairCount": 19,
+  "shaders": [
+    "shader-aero-pressure-cp",
+    "shader-battery-soc-glow",
+    "shader-blueprint-wireframe-grid",
+    "shader-brake-rotor-thermal",
+    "shader-combustion-chamber-flame",
+    "shader-component-highlight-rim",
+    "shader-coolant-thermal-flow",
+    "shader-depth-edge-contour",
+    "shader-driveline-torsion-twist",
+    "shader-em-stator-flux",
+    "shader-exhaust-gas-pulse",
+    "shader-friction-circle-ring",
+    "shader-metallic-clearcoat-carpaint",
+    "shader-powerflow-energy-tube",
+    "shader-road-surface-blend",
+    "shader-section-cut-hatch",
+    "shader-suspension-stress-strain",
+    "shader-tire-contact-pressure",
+    "shader-xray-fresnel-shell"
+  ]
+}

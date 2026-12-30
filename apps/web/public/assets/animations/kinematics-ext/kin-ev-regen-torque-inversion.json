@@ -1,0 +1,110 @@
+{
+  "mechanism": "EV Regenerative Energy Reversal",
+  "samples": [
+    {
+      "t": 0.0,
+      "torqueNm": 240.0,
+      "flowMode": "electrical_ac"
+    },
+    {
+      "t": 0.05,
+      "torqueNm": 237.0,
+      "flowMode": "electrical_ac"
+    },
+    {
+      "t": 0.1,
+      "torqueNm": 228.3,
+      "flowMode": "electrical_ac"
+    },
+    {
+      "t": 0.15,
+      "torqueNm": 213.8,
+      "flowMode": "electrical_ac"
+    },
+    {
+      "t": 0.2,
+      "torqueNm": 194.2,
+      "flowMode": "electrical_ac"
+    },
+    {
+      "t": 0.25,
+      "torqueNm": 169.7,
+      "flowMode": "electrical_ac"
+    },
+    {
+      "t": 0.3,
+      "torqueNm": 141.1,
+      "flowMode": "electrical_ac"
+    },
+    {
+      "t": 0.35,
+      "torqueNm": 109.0,
+      "flowMode": "electrical_ac"
+    },
+    {
+      "t": 0.4,
+      "torqueNm": 74.2,
+      "flowMode": "electrical_ac"
+    },
+    {
+      "t": 0.45,
+      "torqueNm": 37.5,
+      "flowMode": "electrical_ac"
+    },
+    {
+      "t": 0.5,
+      "torqueNm": 0.0,
+      "flowMode": "regen"
+    },
+    {
+      "t": 0.55,
+      "torqueNm": -37.5,
+      "flowMode": "regen"
+    },
+    {
+      "t": 0.6,
+      "torqueNm": -74.2,
+      "flowMode": "regen"
+    },
+    {
+      "t": 0.65,
+      "torqueNm": -109.0,
+      "flowMode": "regen"
+    },
+    {
+      "t": 0.7,
+      "torqueNm": -141.1,
+      "flowMode": "regen"
+    },
+    {
+      "t": 0.75,
+      "torqueNm": -169.7,
+      "flowMode": "regen"
+    },
+    {
+      "t": 0.8,
+      "torqueNm": -194.2,
+      "flowMode": "regen"
+    },
+    {
+      "t": 0.85,
+      "torqueNm": -213.8,
+      "flowMode": "regen"
+    },
+    {
+      "t": 0.9,
+      "torqueNm": -228.3,
+      "flowMode": "regen"
+    },
+    {
+      "t": 0.95,
+      "torqueNm": -237.0,
+      "flowMode": "regen"
+    },
+    {
+      "t": 1.0,
+      "torqueNm": -240.0,
+      "flowMode": "regen"
+    }
+  ]
+}

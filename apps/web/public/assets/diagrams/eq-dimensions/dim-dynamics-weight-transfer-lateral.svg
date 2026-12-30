@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" width="480" height="180" role="img" aria-label="Dimensional Analysis: Lateral Weight Transfer">
+  <rect width="480" height="180" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="480" height="4" fill="#10B981"/>
+  <text x="16" y="24" fill="#10B981" font-family="ui-monospace,monospace" font-size="9" font-weight="700">SI DIMENSIONAL ANALYSIS // EQ #27/29</text>
+  <text x="464" y="24" text-anchor="end" fill="#10B981" font-family="ui-monospace,monospace" font-size="9" font-weight="700">✓ HOMOGENEOUS</text>
+  <text x="16" y="46" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700">Lateral Weight Transfer</text>
+  <rect x="16" y="58" width="448" height="36" rx="6" fill="#0F172A" stroke="#10B981" stroke-opacity="0.6"/>
+  <text x="240" y="80" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="12" font-weight="700">Δ F_z,lat approx (m a_y h)/(t)</text>
+  <rect x="16" y="102" width="448" height="52" rx="6" fill="#06221B" stroke="#10B981" stroke-width="1.1"/>
+  <text x="26" y="120" fill="#10B981" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">DIMENSIONAL BASIS: [M·L·T] STRICT SI</text>
+  <text x="26" y="140" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="9.5">Left-Hand Side Units ≡ Right-Hand Side SI Units (Verified)</text>
+  <text x="16" y="170" fill="#64748B" font-family="ui-monospace,monospace" font-size="8">eq.dynamics.weight-transfer-lateral · ZERO IMPLICIT IMPERIAL FACTORS</text>
+</svg>

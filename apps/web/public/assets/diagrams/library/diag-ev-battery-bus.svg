@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" fill="none">
+  <defs>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00E5FF"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EF4444"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3B82F6"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="520" rx="12" fill="#0B0E13" stroke="#262F3D" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="74" rx="12" fill="#121720"/>
+  <line x1="0" y1="74" x2="1200" y2="74" stroke="#262F3D" stroke-width="1.5"/>
+  <line x1="40" y1="78" x2="40" y2="504" stroke="#151C26" stroke-width="1"/><line x1="80" y1="78" x2="80" y2="504" stroke="#151C26" stroke-width="1"/><line x1="120" y1="78" x2="120" y2="504" stroke="#151C26" stroke-width="1"/><line x1="160" y1="78" x2="160" y2="504" stroke="#151C26" stroke-width="1"/><line x1="200" y1="78" x2="200" y2="504" stroke="#151C26" stroke-width="1"/><line x1="240" y1="78" x2="240" y2="504" stroke="#151C26" stroke-width="1"/><line x1="280" y1="78" x2="280" y2="504" stroke="#151C26" stroke-width="1"/><line x1="320" y1="78" x2="320" y2="504" stroke="#151C26" stroke-width="1"/><line x1="360" y1="78" x2="360" y2="504" stroke="#151C26" stroke-width="1"/><line x1="400" y1="78" x2="400" y2="504" stroke="#151C26" stroke-width="1"/><line x1="440" y1="78" x2="440" y2="504" stroke="#151C26" stroke-width="1"/><line x1="480" y1="78" x2="480" y2="504" stroke="#151C26" stroke-width="1"/><line x1="520" y1="78" x2="520" y2="504" stroke="#151C26" stroke-width="1"/><line x1="560" y1="78" x2="560" y2="504" stroke="#151C26" stroke-width="1"/><line x1="600" y1="78" x2="600" y2="504" stroke="#151C26" stroke-width="1"/><line x1="640" y1="78" x2="640" y2="504" stroke="#151C26" stroke-width="1"/><line x1="680" y1="78" x2="680" y2="504" stroke="#151C26" stroke-width="1"/><line x1="720" y1="78" x2="720" y2="504" stroke="#151C26" stroke-width="1"/><line x1="760" y1="78" x2="760" y2="504" stroke="#151C26" stroke-width="1"/><line x1="800" y1="78" x2="800" y2="504" stroke="#151C26" stroke-width="1"/><line x1="840" y1="78" x2="840" y2="504" stroke="#151C26" stroke-width="1"/><line x1="880" y1="78" x2="880" y2="504" stroke="#151C26" stroke-width="1"/><line x1="920" y1="78" x2="920" y2="504" stroke="#151C26" stroke-width="1"/><line x1="960" y1="78" x2="960" y2="504" stroke="#151C26" stroke-width="1"/><line x1="1000" y1="78" x2="1000" y2="504" stroke="#151C26" stroke-width="1"/><line x1="1040" y1="78" x2="1040" y2="504" stroke="#151C26" stroke-width="1"/><line x1="1080" y1="78" x2="1080" y2="504" stroke="#151C26" stroke-width="1"/><line x1="1120" y1="78" x2="1120" y2="504" stroke="#151C26" stroke-width="1"/><line x1="1160" y1="78" x2="1160" y2="504" stroke="#151C26" stroke-width="1"/><line x1="20" y1="80" x2="1180" y2="80" stroke="#151C26" stroke-width="1"/><line x1="20" y1="120" x2="1180" y2="120" stroke="#151C26" stroke-width="1"/><line x1="20" y1="160" x2="1180" y2="160" stroke="#151C26" stroke-width="1"/><line x1="20" y1="200" x2="1180" y2="200" stroke="#151C26" stroke-width="1"/><line x1="20" y1="240" x2="1180" y2="240" stroke="#151C26" stroke-width="1"/><line x1="20" y1="280" x2="1180" y2="280" stroke="#151C26" stroke-width="1"/><line x1="20" y1="320" x2="1180" y2="320" stroke="#151C26" stroke-width="1"/><line x1="20" y1="360" x2="1180" y2="360" stroke="#151C26" stroke-width="1"/><line x1="20" y1="400" x2="1180" y2="400" stroke="#151C26" stroke-width="1"/><line x1="20" y1="440" x2="1180" y2="440" stroke="#151C26" stroke-width="1"/><line x1="20" y1="480" x2="1180" y2="480" stroke="#151C26" stroke-width="1"/>
+  <rect x="24" y="18" width="4" height="38" rx="2" fill="#00E5FF"/>
+  <text x="38" y="37" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="19" font-weight="700">Module 06 — EV Thevenin Battery Pack, BMS Guardrails &amp; Bidirectional 400 V HV Bus</text>
+  <text x="38" y="57" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">Exact quadratic battery current solution | Single-motor 165 kW vs Dual-motor 240 kW | Zero driveshaft tunnel</text>
+  <text x="1176" y="38" text-anchor="end" fill="#374357" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700">KINERA CAD SPEC · SI</text>
+  
+    <!-- Thevenin Equivalent Circuit -->
+    <rect x="35" y="96" width="380" height="392" rx="10" fill="#121720" stroke="#00E5FF" stroke-width="1.8"/>
+    <text x="55" y="128" fill="#00E5FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15.5" font-weight="700">1. Thevenin Traction Pack Model</text>
+    <!-- Voltage source V_oc(SOC) -->
+    <circle cx="110" cy="255" r="34" fill="#0E1116" stroke="#00E5FF" stroke-width="2.5"/>
+    <text x="110" y="250" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">V_oc</text>
+    <text x="110" y="268" text-anchor="middle" fill="#7B879B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10">(SOC)</text>
+    <line x1="110" y1="221" x2="110" y2="178" stroke="#F97316" stroke-width="3"/>
+    <line x1="110" y1="178" x2="180" y2="178" stroke="#F97316" stroke-width="3"/>
+    <!-- Resistor R_int zigzag -->
+    <polyline points="180,178 192,164 206,192 220,164 234,192 248,164 260,178" stroke="#F59E0B" stroke-width="3" fill="none"/>
+    <text x="220" y="154" text-anchor="middle" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">R_int (0.055–0.065 Ω)</text>
+    <line x1="260" y1="178" x2="355" y2="178" stroke="#F97316" stroke-width="3" marker-end="url(#arrAmber)"/>
+    <text x="315" y="166" fill="#F97316" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">I_batt (+)</text>
+    <line x1="110" y1="289" x2="110" y2="330" stroke="#64748B" stroke-width="3"/>
+    <line x1="110" y1="330" x2="355" y2="330" stroke="#64748B" stroke-width="3"/>
+    <circle cx="362" cy="178" r="6" fill="#F97316"/><circle cx="362" cy="330" r="6" fill="#94A3B8"/>
+    <text x="362" y="260" text-anchor="middle" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="700">V_term</text>
+    <rect x="55" y="362" width="340" height="108" rx="8" fill="#0E1116" stroke="#262F3D"/>
+    <text x="70" y="388" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5">V_term = V_oc(SOC) − I_batt · R_int</text>
+    <text x="70" y="414" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Joule Heat: P_loss = I_batt² · R_int</text>
+    <text x="70" y="440" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">ΔSOC = −(V_oc · I_batt · Δt) / E_pack</text>
+    <text x="70" y="460" fill="#7B879B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">64 kWh = 230.4 MJ | 77.4 kWh = 278.64 MJ</text>
+
+    <!-- Middle: BMS &amp; HV PDU -->
+    <line x1="415" y1="265" x2="465" y2="265" stroke="#F97316" stroke-width="4" marker-end="url(#arrAmber)"/>
+    <line x1="465" y1="305" x2="415" y2="305" stroke="#10B981" stroke-width="3.5" stroke-dasharray="6 4" marker-end="url(#arrEmerald)"/>
+    <rect x="472" y="96" width="305" height="392" rx="10" fill="#121720" stroke="#F59E0B" stroke-width="1.8"/>
+    <text x="492" y="128" fill="#FCD34D" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15.5" font-weight="700">2. BMS &amp; 400 V HV PDU</text>
+    <rect x="492" y="150" width="265" height="90" rx="7" fill="#0E1116" stroke="#F97316"/>
+    <text x="506" y="176" fill="#F97316" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5" font-weight="700">Discharge Power Caps</text>
+    <text x="506" y="200" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Single Motor: 165 kW max</text>
+    <text x="506" y="222" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Dual Motor:   240 kW max</text>
+    <rect x="492" y="258" width="265" height="100" rx="7" fill="#0E1116" stroke="#EF4444"/>
+    <text x="506" y="284" fill="#FCA5A5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5" font-weight="700">SOC Safety Guardrails</text>
+    <text x="506" y="308" fill="#CBD5E1" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">• SOC ≤ 2%: Propulsion Cut (0 N·m)</text>
+    <text x="506" y="330" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">• SOC &gt; 95%: Smooth Regen Taper</text>
+    <text x="506" y="348" fill="#7B879B" font-family="Inter, system-ui, sans-serif" font-size="10.5">Friction brakes seamlessly absorb balance</text>
+    <rect x="492" y="376" width="265" height="92" rx="7" fill="#0E1116" stroke="#3B82F6"/>
+    <text x="506" y="402" fill="#93C5FD" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">Liquid Thermal Cold Plate</text>
+    <text x="506" y="426" fill="#A8B3C5" font-family="Inter, system-ui, sans-serif" font-size="11.5">Maintains cell window 20–40 °C;</text>
+    <text x="506" y="446" fill="#A8B3C5" font-family="Inter, system-ui, sans-serif" font-size="11.5">Skateboard pack drops CG h = 0.48 m.</text>
+
+    <!-- Right: Parallel Dual Inverters &amp; E-Axles -->
+    <line x1="777" y1="205" x2="835" y2="205" stroke="#00E5FF" stroke-width="3.5" marker-end="url(#arrCyan)"/>
+    <line x1="777" y1="380" x2="835" y2="380" stroke="#00E5FF" stroke-width="3.5" marker-end="url(#arrCyan)"/>
+    <rect x="842" y="96" width="324" height="186" rx="10" fill="#121720" stroke="#00E5FF" stroke-width="1.8"/>
+    <text x="862" y="128" fill="#00E5FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">Front E-Axle (EV-FWD / DUAL)</text>
+    <text x="862" y="156" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Inverter η = 96% -> 3-Phase AC</text>
+    <text x="862" y="182" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">PMSM: 150 kW (FWD) / 110 kW (DUAL)</text>
+    <text x="862" y="208" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Helical Reducer: 8.65:1 / 8.90:1</text>
+    <text x="862" y="246" fill="#7B879B" font-family="Inter, system-ui, sans-serif" font-size="11.5">Bidirectional propulsion &amp; regen</text>
+
+    <rect x="842" y="302" width="324" height="186" rx="10" fill="#121720" stroke="#10B981" stroke-width="1.8"/>
+    <text x="862" y="334" fill="#6EE7B7" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">Rear E-Axle (EV-RWD / DUAL)</text>
+    <text x="862" y="362" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Inverter η = 96% -> 3-Phase AC</text>
+    <text x="862" y="388" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">PMSM: 150 kW / 310 N·m (14k RPM)</text>
+    <text x="862" y="414" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Helical Reducer: 8.65:1 Coaxial</text>
+    <text x="862" y="452" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">Software F/R Split s_F ∈ [0, 1]</text>
+    
+</svg>

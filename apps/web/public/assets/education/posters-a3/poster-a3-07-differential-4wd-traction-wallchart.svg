@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1123 1587" width="1123" height="1587" role="img" aria-label="Differentials, Split-μ Traction &amp; 4WD Transfer Case">
+  <rect width="1123" height="1587" fill="#0B111C"/>
+  <rect x="0" y="0" width="1123" height="14" fill="#10B981"/>
+  <text x="44" y="76" fill="#10B981" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA ENGINEERING LAB WALL POSTER · A3 (07 / 10)</text>
+  <text x="44" y="142" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="40" font-weight="700">Differentials, Split-μ Traction &amp; 4WD Transfer Case</text>
+  <line x1="44" y1="184" x2="1079" y2="184" stroke="#26354D" stroke-width="2"/>
+  <rect x="44" y="250" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
+  <circle cx="96" cy="321" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
+  <text x="96" y="329" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">01</text>
+  <text x="148" y="308" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Open Differential: Equalizes left/right torque → total</text>
+  <text x="148" y="340" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">output collapses to 2× slippery wheel</text>
+  <rect x="44" y="420" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
+  <circle cx="96" cy="491" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
+  <text x="96" y="499" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">02</text>
+  <text x="148" y="478" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Limited-Slip Differential (LSD): Clutch pack TBR = 2.5</text>
+  <text x="148" y="510" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">multiplies torque toward high-μ tire</text>
+  <rect x="44" y="590" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
+  <circle cx="96" cy="661" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
+  <text x="96" y="669" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">03</text>
+  <text x="148" y="648" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Mechanical Locker: 100% rigid dog-collar lock delivers</text>
+  <text x="148" y="680" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">full grip on off-road split-μ</text>
+  <rect x="44" y="760" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
+  <circle cx="96" cy="831" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
+  <text x="96" y="839" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">04</text>
+  <text x="148" y="818" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Full-Time AWD Center Differential: Continuous 40:60 split</text>
+  <text x="148" y="850" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">safe on all paved &amp; wet roads</text>
+  <rect x="44" y="930" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
+  <circle cx="96" cy="1001" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
+  <text x="96" y="1009" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">05</text>
+  <text x="148" y="988" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Part-Time 4WD Transfer Case: 2H (RWD) · 4H (50:50 Locked)</text>
+  <text x="148" y="1020" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">· 4L (2.48:1 Low-Range Crawl)</text>
+  <rect x="44" y="1100" width="1035" height="142" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
+  <circle cx="96" cy="1171" r="24" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2"/>
+  <text x="96" y="1179" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">06</text>
+  <text x="148" y="1158" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Driveline Wind-Up Hazard: Never lock 4H/4L while cornering</text>
+  <text x="148" y="1190" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">on dry high-μ pavement</text>
+  <line x1="44" y1="1496" x2="1079" y2="1496" stroke="#26354D" stroke-width="2"/>
+  <text x="44" y="1542" fill="#64748B" font-family="ui-monospace,monospace" font-size="15">KINERA — Explore the Mechanics. Understand the Motion.  |  Printable A3 Vector Edition</text>
+</svg>

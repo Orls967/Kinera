@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Drivetrain Topologies, Split-μ Differentials &amp; 4WD Wind-Up">
+  <rect width="1920" height="1080" fill="#0B111C"/>
+  <rect x="0" y="0" width="1920" height="12" fill="#10B981"/>
+  <rect x="96" y="72" width="240" height="48" rx="8" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-width="2"/>
+  <text x="216" y="105" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="22" font-weight="700">LECTURE 04</text>
+  <text x="1824" y="105" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="22">KINERA · UNIVERSITY OFFLINE SLIDE PACK</text>
+  <text x="96" y="210" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="54" font-weight="700">Drivetrain Topologies, Split-μ Differentials &amp; 4WD Wind-Up</text>
+  <rect x="96" y="276" width="1728" height="126" rx="14" fill="#131D2E" stroke="#10B981" stroke-width="2.5"/>
+  <text x="140" y="318" fill="#10B981" font-family="ui-monospace,monospace" font-size="18" font-weight="700">CANONICAL GOVERNING EQUATIONS (STRICT SI)</text>
+  <text x="140" y="370" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="31" font-weight="700">Open: T_total = 2·min(T_L, T_R)   |   LSD: T_high ≤ TBR·T_low   |   4L Ratio = 2.48:1</text>
+  <rect x="96" y="470" width="1728" height="114" rx="16" fill="#0F172A" stroke="#26354D" stroke-width="2"/>
+  <circle cx="152" cy="527" r="18" fill="#10B981"/>
+  <text x="152" y="535" text-anchor="middle" fill="#0B111C" font-family="ui-monospace,monospace" font-size="20" font-weight="700">1</text>
+  <text x="200" y="537" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="30" font-weight="600">Open differential divides torque 50/50 but collapses traction on split-μ ice/asphalt</text>
+  <rect x="96" y="618" width="1728" height="114" rx="16" fill="#0F172A" stroke="#26354D" stroke-width="2"/>
+  <circle cx="152" cy="675" r="18" fill="#10B981"/>
+  <text x="152" y="683" text-anchor="middle" fill="#0B111C" font-family="ui-monospace,monospace" font-size="20" font-weight="700">2</text>
+  <text x="200" y="685" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="30" font-weight="600">LSD (TBR = 2.5) biases torque toward the high-grip tire without harsh lockup</text>
+  <rect x="96" y="766" width="1728" height="114" rx="16" fill="#0F172A" stroke="#26354D" stroke-width="2"/>
+  <circle cx="152" cy="823" r="18" fill="#10B981"/>
+  <text x="152" y="831" text-anchor="middle" fill="#0B111C" font-family="ui-monospace,monospace" font-size="20" font-weight="700">3</text>
+  <text x="200" y="833" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="30" font-weight="600">Locked part-time 4H/4L causes severe driveline wind-up on dry high-μ pavement</text>
+  <line x1="96" y1="985" x2="1824" y2="985" stroke="#1E293B" stroke-width="2"/>
+  <text x="96" y="1032" fill="#64748B" font-family="ui-monospace,monospace" font-size="20">KINERA — Explore the Mechanics. Understand the Motion.  |  ISO 8855 · Strict SI · Offline Classroom Ready</text>
+</svg>

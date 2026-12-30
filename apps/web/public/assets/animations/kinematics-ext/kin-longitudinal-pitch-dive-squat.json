@@ -1,0 +1,40 @@
+{
+  "mechanism": "Longitudinal Body Pitch (Squat / Dive)",
+  "samples": [
+    {
+      "axMs2": -9,
+      "pitchDeg": 3.42,
+      "regime": "dive"
+    },
+    {
+      "axMs2": -6,
+      "pitchDeg": 2.28,
+      "regime": "dive"
+    },
+    {
+      "axMs2": -3,
+      "pitchDeg": 1.14,
+      "regime": "dive"
+    },
+    {
+      "axMs2": 0,
+      "pitchDeg": 0.0,
+      "regime": "level"
+    },
+    {
+      "axMs2": 2,
+      "pitchDeg": -0.76,
+      "regime": "squat"
+    },
+    {
+      "axMs2": 4,
+      "pitchDeg": -1.52,
+      "regime": "squat"
+    },
+    {
+      "axMs2": 6,
+      "pitchDeg": -2.28,
+      "regime": "squat"
+    }
+  ]
+}

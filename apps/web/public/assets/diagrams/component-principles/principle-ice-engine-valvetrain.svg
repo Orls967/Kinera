@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" width="480" height="150" role="img" aria-label="Working Principle: Camshaft &amp; Valvetrain">
+  <rect width="480" height="150" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="480" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="20" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">WORKING PRINCIPLE // ice.engine.valvetrain</text>
+  <text x="466" y="20" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="8.5">TAB 1 · #12/76</text>
+  <text x="14" y="36" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Camshaft &amp; Valvetrain</text>
+  <rect x="14" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <circle cx="28" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="28" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">1</text>
+  <text x="21" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Timing</text>
+  <text x="21" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">belt/chain</text>
+  <text x="21" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">reduces</text>
+  <text x="21" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">crankshaft spee…</text>
+  <polygon points="126,87 120,83 120,91" fill="#F59E0B"/>
+  <rect x="128" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#26354D" stroke-width="1.2"/>
+  <circle cx="142" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="142" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">2</text>
+  <text x="135" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Intake cam lobes</text>
+  <text x="135" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">depress intake</text>
+  <text x="135" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">valves during</text>
+  <text x="135" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">0–180° (with…</text>
+  <polygon points="240,87 234,83 234,91" fill="#F59E0B"/>
+  <rect x="242" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#26354D" stroke-width="1.2"/>
+  <circle cx="256" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="256" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">3</text>
+  <text x="249" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Both valve sets</text>
+  <text x="249" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">remain shut</text>
+  <text x="249" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">during</text>
+  <text x="249" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">compression and…</text>
+  <polygon points="354,87 348,83 348,91" fill="#F59E0B"/>
+  <rect x="356" y="44" width="104" height="86" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <circle cx="370" cy="58" r="7.5" fill="#F59E0B" fill-opacity="0.22"/><text x="370" y="61" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">4</text>
+  <text x="363" y="76.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">Exhaust cam</text>
+  <text x="363" y="88.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">lobes open</text>
+  <text x="363" y="101.0" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">exhaust valves</text>
+  <text x="363" y="113.5" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="8.5">across 540–720°…</text>
+  <text x="14" y="143" fill="#475569" font-family="ui-monospace,monospace" font-size="7.8">KINERA COMPONENT INSPECTOR · 4-STAGE CAUSAL MECHANISM</text>
+</svg>

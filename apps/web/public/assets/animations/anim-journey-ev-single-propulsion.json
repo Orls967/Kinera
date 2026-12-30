@@ -1,0 +1,64 @@
+{
+  "id": "anim.journey.ev-single-propulsion",
+  "schemaVersion": "1.0.0",
+  "title": "EV Single-Motor Propulsion & Reverse Regen",
+  "category": "journey",
+  "vehicleConfigurations": [
+    "vehicle.config.ev-fwd",
+    "vehicle.config.ev-rwd"
+  ],
+  "durationSec": 12.0,
+  "supportsReverseRegen": true,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "dc-bus",
+      "label": "400 V Battery Pack & HV DC Bus",
+      "startTimeSec": 0.0,
+      "endTimeSec": 3.5,
+      "targetComponentIds": [
+        "ev.battery.pack",
+        "ev.bms.controller",
+        "ev.hv.pdu-cabling"
+      ],
+      "cameraPresetId": "underbody-drivetrain",
+      "flowMode": "electrical_dc",
+      "educationalPurpose": "Supplies 400 V DC electrochemical power under BMS supervision."
+    },
+    {
+      "stepIndex": 1,
+      "id": "inv-motor",
+      "label": "SiC Inverter (96%) & PMSM Motor (0\u201314k RPM)",
+      "startTimeSec": 3.5,
+      "endTimeSec": 8.0,
+      "targetComponentIds": [
+        "ev.inverter.rear",
+        "ev.motor.rear"
+      ],
+      "cameraPresetId": "rear-axle",
+      "flowMode": "electrical_ac",
+      "educationalPurpose": "Converts DC into 3-phase AC for instant 310 N\u00b7m rotor torque (reverses during regen).",
+      "dependsOnStepIds": [
+        "dc-bus"
+      ]
+    },
+    {
+      "stepIndex": 2,
+      "id": "reduction-wheels",
+      "label": "8.65:1 Single-Speed Reducer, Diff & Wheels",
+      "startTimeSec": 8.0,
+      "endTimeSec": 12.0,
+      "targetComponentIds": [
+        "ev.transmission.reduction-gearbox-rear",
+        "drivetrain.ev.rear-differential",
+        "vehicle.wheel.contact-patch"
+      ],
+      "cameraPresetId": "isometric-front",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Multiplies motor torque cleanly without multi-gear shifting.",
+      "dependsOnStepIds": [
+        "inv-motor"
+      ]
+    }
+  ]
+}

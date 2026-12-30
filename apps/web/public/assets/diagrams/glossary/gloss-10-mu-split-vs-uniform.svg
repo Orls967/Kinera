@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="none">
+  <rect width="360" height="120" rx="8" fill="#0B0E13" stroke="#262F3D" stroke-width="1.3"/>
+  <text x="14" y="19" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.5" font-weight="700">SYMBOL DISAMBIGUATION · GLOSSARY_AND_TERMINOLOGY.md</text>
+  <rect x="12" y="28" width="158" height="80" rx="6" fill="#0D2230" stroke="#00E5FF" stroke-width="1.4"/>
+  <text x="91" y="56" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="700">μ_i  [-]</text>
+  <text x="91" y="82" text-anchor="middle" fill="#E2E8F0" font-family="Inter, system-ui, sans-serif" font-size="8.8">Per-wheel split-μ adhesion</text>
+  <text x="180" y="72" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700">≠</text>
+  <rect x="190" y="28" width="158" height="80" rx="6" fill="#231A10" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="269" y="56" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="700">μ  [-]</text>
+  <text x="269" y="82" text-anchor="middle" fill="#E2E8F0" font-family="Inter, system-ui, sans-serif" font-size="8.8">Uniform road surface friction</text>
+</svg>

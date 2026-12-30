@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "quiz-ev",
+  "title": "EV Engineering Quiz",
+  "domain": "ev-engineering",
+  "questions": [
+    {
+      "index": 1,
+      "prompt": "For a 150 kW / 310 N\u00b7m PMSM, what is base speed \u03c9_base where field weakening begins?",
+      "choices": [
+        "150 rad/s",
+        "310 rad/s",
+        "483.87 rad/s (~4,621 RPM)",
+        "1,400 rad/s"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.ev.motor-envelope",
+      "explanation": "\u03c9_base = P_peak / T_peak = 150,000 / 310 = 483.87 rad/s."
+    },
+    {
+      "index": 2,
+      "prompt": "Why does battery terminal voltage V_term drop under full-throttle launch?",
+      "choices": [
+        "Motor stops",
+        "Internal resistance Thevenin drop V_term = V_oc \u2212 I\u00b7R_int",
+        "Inverter turns off",
+        "Gear ratio changes"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.ev.electrical-power",
+      "explanation": "High discharge current I creates ohmic voltage sag and I\u00b2R heat."
+    },
+    {
+      "index": 3,
+      "prompt": "What happens in KINERA when EV battery SOC drops to \u2264 2%?",
+      "choices": [
+        "Double power",
+        "BMS cuts propulsion to 0 W + WARN_BATTERY_DEPLETED",
+        "Switches to ICE",
+        "Nothing"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.ev.energy-consumption",
+      "explanation": "BMS safety guard prevents deep cell over-discharge."
+    },
+    {
+      "index": 4,
+      "prompt": "Why does regenerative braking taper off above 95% SOC?",
+      "choices": [
+        "Tires lose grip",
+        "Protect fully charged cells from overvoltage damage",
+        "Inverter melts",
+        "Motor reverses"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.ev.energy-consumption",
+      "explanation": "Near 100% SOC cells cannot safely absorb high charging current."
+    },
+    {
+      "index": 5,
+      "prompt": "What is the core electrical function of the traction inverter?",
+      "choices": [
+        "Store DC energy",
+        "Convert 400V DC \u2194 3-phase variable-frequency AC PWM",
+        "Cool the cabin",
+        "Lock the axle"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.ev.motor-efficiency",
+      "explanation": "6-switch SiC/IGBT bridge drives AC motor and rectifies regen."
+    },
+    {
+      "index": 6,
+      "prompt": "Why do many dual-motor EVs pair a rear PMSM with a front AC Induction Motor (ACIM)?",
+      "choices": [
+        "ACIM costs more",
+        "ACIM produces zero permanent-magnet drag when unpowered at highway cruise",
+        "PMSM cannot regen",
+        "ACIM needs 6 gears"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.ev.motor-efficiency",
+      "explanation": "Decoupling excitation eliminates back-EMF spin losses."
+    },
+    {
+      "index": 7,
+      "prompt": "How does EV-FWD reach ~192 km/h using only one 8.65:1 gear ratio?",
+      "choices": [
+        "Huge tires",
+        "Wide electric motor band (0\u201314,000 RPM) covers full road speed span",
+        "Hidden CVT",
+        "Low redline"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.powertrain.wheel-rpm",
+      "explanation": "14,000 / 8.65 = 1,618 wheel RPM \u2192 ~192 km/h."
+    },
+    {
+      "index": 8,
+      "prompt": "How does EV blended braking handle an emergency panic stop?",
+      "choices": [
+        "Regen only",
+        "Applies available regen first, then hydraulic calipers supply remaining torque",
+        "Friction only",
+        "Shuts off ABS"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.dynamics.braking-force",
+      "explanation": "Hydraulic brakes ensure full stopping power beyond motor/SOC regen caps."
+    },
+    {
+      "index": 9,
+      "prompt": "What is the usable energy of KINERA's 64.0 kWh EV battery pack in SI Joules?",
+      "choices": [
+        "64,000 J",
+        "23.04 MJ",
+        "230.40 MJ",
+        "640 MJ"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.ev.energy-consumption",
+      "explanation": "64 kWh \u00d7 3.6 MJ/kWh = 230.40 MJ."
+    },
+    {
+      "index": 10,
+      "prompt": "Roughly how much less primary onboard energy per km does an EV use at cruise vs ICE?",
+      "choices": [
+        "Same",
+        "1.2\u00d7 less",
+        "3\u20134\u00d7 less (~165 vs ~540 Wh/km thermal equiv)",
+        "10\u00d7 more"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.ev.motor-efficiency",
+      "explanation": "EV ~85-90% battery-to-wheel vs ICE ~34% peak thermal efficiency."
+    }
+  ]
+}

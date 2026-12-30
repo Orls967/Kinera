@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="7 Vehicle Topologies Compared Under One Strict-SI Physics Engine">
+  <rect width="1200" height="630" rx="16" fill="#0B111C"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#F59E0B"/>
+  <circle cx="1010" cy="315" r="180" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="16 10" opacity="0.35"/>
+  <rect x="64" y="74" width="340" height="40" rx="8" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="234" y="100" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="16" font-weight="700">TECHNICAL THREAD</text>
+  <text x="64" y="277" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="44" font-weight="700">7 Vehicle Topologies Compared Under </text>
+  <text x="64" y="340" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="44" font-weight="700">One Strict-SI Physics Engine</text>
+  <text x="64" y="415" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="23">ICE-FWD · RWD · AWD · 4WD · EV-FWD · EV-RWD · EV-DUAL-AWD</text>
+  <line x1="64" y1="538" x2="1136" y2="538" stroke="#26354D" stroke-width="2"/>
+  <text x="64" y="582" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA — Explore the Mechanics. Understand the Motion.</text>
+</svg>

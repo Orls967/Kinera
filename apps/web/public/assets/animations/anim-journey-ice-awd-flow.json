@@ -1,0 +1,62 @@
+{
+  "id": "anim.journey.ice-awd-flow",
+  "schemaVersion": "1.0.0",
+  "title": "ICE-AWD Center Differential Split Flow",
+  "category": "journey",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-awd"
+  ],
+  "durationSec": 18.0,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "engine-gb",
+      "label": "Engine, Clutch & 6-Speed Gearbox",
+      "startTimeSec": 0.0,
+      "endTimeSec": 5.0,
+      "targetComponentIds": [
+        "ice.engine.assembly",
+        "ice.transmission.manual.gear-set"
+      ],
+      "cameraPresetId": "powertrain-focus",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Generates and multiplies engine torque before center split."
+    },
+    {
+      "stepIndex": 1,
+      "id": "center-split",
+      "label": "Center Differential -> Front & Rear Shafts",
+      "startTimeSec": 5.0,
+      "endTimeSec": 11.5,
+      "targetComponentIds": [
+        "drivetrain.awd.center-differential",
+        "drivetrain.common.driveshaft-front",
+        "drivetrain.common.driveshaft-rear"
+      ],
+      "cameraPresetId": "underbody-drivetrain",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Divides torque continuously to both axles while allowing paved-turn speed differences.",
+      "dependsOnStepIds": [
+        "engine-gb"
+      ]
+    },
+    {
+      "stepIndex": 2,
+      "id": "four-wheels",
+      "label": "Front & Rear Differentials -> All 4 Tires",
+      "startTimeSec": 11.5,
+      "endTimeSec": 18.0,
+      "targetComponentIds": [
+        "drivetrain.awd.front-differential",
+        "drivetrain.awd.rear-differential",
+        "vehicle.wheel.contact-patch"
+      ],
+      "cameraPresetId": "top-plan",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Distributes tractive thrust across all four tire contact patches.",
+      "dependsOnStepIds": [
+        "center-split"
+      ]
+    }
+  ]
+}

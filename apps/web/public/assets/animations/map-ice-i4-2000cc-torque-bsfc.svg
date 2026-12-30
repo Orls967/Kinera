@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" fill="none">
+  <defs>
+    <clipPath id="iceEnvClip"><path d="M 145.9 255.0 L 252.9 215.6 L 405.9 174.4 L 558.8 147.0 L 696.5 135.0 L 864.7 153.9 L 1002.4 184.7 L 1063.5 208.7 L 1063.5 486.4 L 145.9 486.4 Z"/></clipPath>
+    <radialGradient id="bteIsland" cx="46%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#F59E0B" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0.12"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="640" rx="12" fill="#0B0E13" stroke="#262F3D" stroke-width="2"/>
+  <text x="100" y="38" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="700">2.0L NA Inline-4 ICE — WOT Torque, Power, Engine Braking &amp; Peak BTE Island</text>
+  <text x="100" y="58" fill="#A8B3C5" font-family="JetBrains Mono, monospace" font-size="12">1,998 cc (B=86, S=86 mm) | Peak 205 N·m @ 4,400 RPM | 118 kW @ 6,400 RPM | Redline Fuel-Cut &gt; 6,800 RPM</text>
+  <line x1="176.5" y1="75" x2="176.5" y2="555" stroke="#1E2736" stroke-width="1"/><text x="176.5" y="579" text-anchor="middle" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">1000</text><line x1="329.4" y1="75" x2="329.4" y2="555" stroke="#1E2736" stroke-width="1"/><text x="329.4" y="579" text-anchor="middle" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">2000</text><line x1="482.4" y1="75" x2="482.4" y2="555" stroke="#1E2736" stroke-width="1"/><text x="482.4" y="579" text-anchor="middle" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">3000</text><line x1="635.3" y1="75" x2="635.3" y2="555" stroke="#1E2736" stroke-width="1"/><text x="635.3" y="579" text-anchor="middle" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">4000</text><line x1="788.2" y1="75" x2="788.2" y2="555" stroke="#1E2736" stroke-width="1"/><text x="788.2" y="579" text-anchor="middle" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">5000</text><line x1="941.2" y1="75" x2="941.2" y2="555" stroke="#1E2736" stroke-width="1"/><text x="941.2" y="579" text-anchor="middle" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">6000</text><line x1="1094.1" y1="75" x2="1094.1" y2="555" stroke="#1E2736" stroke-width="1"/><text x="1094.1" y="579" text-anchor="middle" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">7000</text>
+  <line x1="100" y1="555.0" x2="1140" y2="555.0" stroke="#1E2736" stroke-width="1"/><text x="88" y="560.0" text-anchor="end" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">-40</text><line x1="100" y1="486.4" x2="1140" y2="486.4" stroke="#1E2736" stroke-width="1"/><text x="88" y="491.4" text-anchor="end" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">0</text><line x1="100" y1="417.9" x2="1140" y2="417.9" stroke="#1E2736" stroke-width="1"/><text x="88" y="422.9" text-anchor="end" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">40</text><line x1="100" y1="349.3" x2="1140" y2="349.3" stroke="#1E2736" stroke-width="1"/><text x="88" y="354.3" text-anchor="end" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">80</text><line x1="100" y1="280.7" x2="1140" y2="280.7" stroke="#1E2736" stroke-width="1"/><text x="88" y="285.7" text-anchor="end" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">120</text><line x1="100" y1="212.1" x2="1140" y2="212.1" stroke="#1E2736" stroke-width="1"/><text x="88" y="217.1" text-anchor="end" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">160</text><line x1="100" y1="143.6" x2="1140" y2="143.6" stroke="#1E2736" stroke-width="1"/><text x="88" y="148.6" text-anchor="end" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">200</text><line x1="100" y1="75.0" x2="1140" y2="75.0" stroke="#1E2736" stroke-width="1"/><text x="88" y="80.0" text-anchor="end" fill="#7B879B" font-family="JetBrains Mono, monospace" font-size="13">240</text>
+  <line x1="100" y1="486.4" x2="1140" y2="486.4" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <g clip-path="url(#iceEnvClip)">
+    <rect x="100" y="75" width="1040" height="480" fill="url(#bteIsland)"/>
+    <ellipse cx="528.2" cy="225.9" rx="165" ry="52" stroke="#10B981" stroke-width="2" fill="rgba(16,185,129,0.16)"/>
+    <text x="528.2" y="230.9" text-anchor="middle" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">Peak BTE ~34%</text>
+  </g>
+  <rect x="1063.5" y="75" width="76.5" height="480" fill="rgba(239,68,68,0.14)"/>
+  <line x1="1063.5" y1="75" x2="1063.5" y2="555" stroke="#EF4444" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="1071.5" y="99" fill="#FCA5A5" font-family="JetBrains Mono, monospace" font-size="12">FUEL CUT</text>
+  <path d="M 145.9 255.0 L 252.9 215.6 L 405.9 174.4 L 558.8 147.0 L 696.5 135.0 L 864.7 153.9 L 1002.4 184.7 L 1063.5 208.7" stroke="#00E5FF" stroke-width="3.5" fill="none"/>
+  <path d="M 145.9 516.2 L 252.9 469.9 L 405.9 391.6 L 558.8 306.2 L 696.5 231.1 L 864.7 171.9 L 1002.4 150.6 L 1063.5 159.5" stroke="#F59E0B" stroke-width="2.6" stroke-dasharray="8 5" fill="none"/>
+  <path d="M 145.9 515.6 L 252.9 518.6 L 405.9 522.9 L 558.8 527.1 L 696.5 531.0 L 864.7 535.7 L 1002.4 539.6 L 1063.5 541.3" stroke="#EF4444" stroke-width="2.2" stroke-dasharray="4 4" fill="none"/>
+  <circle cx="696.5" cy="135.0" r="6" fill="#00E5FF"/>
+  <text x="696.5" y="123.0" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">205 N·m @ 4400</text>
+  <circle cx="1002.4" cy="150.4" r="6" fill="#F59E0B"/>
+  <text x="992.4" y="138.4" text-anchor="end" fill="#FCD34D" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">118 kW @ 6400</text>
+  <text x="451.8" y="534.4" fill="#FCA5A5" font-family="JetBrains Mono, monospace" font-size="11.5">Closed-Throttle Engine Braking (-T_fric)</text>
+  <rect x="100" y="75" width="1040" height="480" stroke="#374357" stroke-width="1.5" fill="none"/>
+  <text x="620.0" y="618" text-anchor="middle" fill="#A8B3C5" font-family="Inter, sans-serif" font-size="14" font-weight="600">Engine Crankshaft Speed (RPM)</text>
+  <text x="32" y="315.0" text-anchor="middle" fill="#00E5FF" font-family="Inter, sans-serif" font-size="14" font-weight="600" transform="rotate(-90 32 315.0)">Torque (N·m) / Braking Drag</text>
+</svg>

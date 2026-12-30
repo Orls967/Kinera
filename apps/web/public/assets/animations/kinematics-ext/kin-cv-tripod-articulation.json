@@ -1,0 +1,61 @@
+{
+  "mechanism": "CV Rzeppa / Tripod Joint",
+  "velocityRatio": 1.0,
+  "samples": [
+    {
+      "angleDeg": 0,
+      "axialPlungeMm": 0.0,
+      "efficiency": 0.992
+    },
+    {
+      "angleDeg": 4,
+      "axialPlungeMm": 1.26,
+      "efficiency": 0.99
+    },
+    {
+      "angleDeg": 8,
+      "axialPlungeMm": 2.51,
+      "efficiency": 0.988
+    },
+    {
+      "angleDeg": 12,
+      "axialPlungeMm": 3.74,
+      "efficiency": 0.986
+    },
+    {
+      "angleDeg": 16,
+      "axialPlungeMm": 4.96,
+      "efficiency": 0.984
+    },
+    {
+      "angleDeg": 20,
+      "axialPlungeMm": 6.16,
+      "efficiency": 0.982
+    },
+    {
+      "angleDeg": 24,
+      "axialPlungeMm": 7.32,
+      "efficiency": 0.98
+    },
+    {
+      "angleDeg": 28,
+      "axialPlungeMm": 8.45,
+      "efficiency": 0.978
+    },
+    {
+      "angleDeg": 32,
+      "axialPlungeMm": 9.54,
+      "efficiency": 0.976
+    },
+    {
+      "angleDeg": 36,
+      "axialPlungeMm": 10.58,
+      "efficiency": 0.974
+    },
+    {
+      "angleDeg": 40,
+      "axialPlungeMm": 11.57,
+      "efficiency": 0.972
+    }
+  ]
+}

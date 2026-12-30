@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" fill="none">
+  <rect width="640" height="180" rx="9" fill="#0B0E13" stroke="#262F3D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="640" height="32" rx="9" fill="#121720"/>
+  <line x1="0" y1="32" x2="640" y2="32" stroke="#262F3D"/>
+  <rect x="12" y="7" width="4" height="18" rx="2" fill="#10B981"/>
+  <text x="24" y="21" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">26 · Step-Steer Transient · Worked Proof &amp; Misconception Check</text>
+
+  <!-- Left: Worked Calculation -->
+  <rect x="14" y="44" width="296" height="122" rx="7" fill="#111924" stroke="#10B981" stroke-opacity="0.6"/>
+  <text x="26" y="64" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="700">WORKED NUMERICAL CHECK (SI)</text>
+  <text x="26" y="92" fill="#E2E8F0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">v=15 m/s: Fast Damped r(t)</text>
+  <rect x="24" y="106" width="274" height="30" rx="5" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="34" y="125" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700">v=35 m/s: Slower Settling</text>
+  <text x="26" y="154" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.5">Verified against KINERA Rust/WASM reference solver</text>
+
+  <!-- Right: Myth vs Physics -->
+  <rect x="326" y="44" width="300" height="122" rx="7" fill="#12161E" stroke="#262F3D"/>
+  <rect x="338" y="54" width="276" height="44" rx="5" fill="#2A1216" stroke="#EF4444" stroke-opacity="0.6"/>
+  <text x="348" y="70" fill="#FCA5A5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" font-weight="700">× COMMON MISCONCEPTION</text>
+  <text x="348" y="88" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="9.2">Myth: Vehicle yaw responds instantaneously to steering</text>
+  <rect x="338" y="106" width="276" height="50" rx="5" fill="#0D231C" stroke="#10B981" stroke-opacity="0.6"/>
+  <text x="348" y="121" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" font-weight="700">✓ ENGINEERING PHYSICS</text>
+  <text x="348" y="137" fill="#E2E8F0" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="8.6">Reality: Yaw inertia I_z &amp; tire stiffness govern tra</text>
+  <text x="348" y="149" fill="#C8D0DC" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="8.6">nsient settling dynamics.</text>
+</svg>

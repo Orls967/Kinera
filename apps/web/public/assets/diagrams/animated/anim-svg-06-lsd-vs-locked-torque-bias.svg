@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img" aria-label="LSD &amp; LOCKED DIFFERENTIAL BIAS">
+  <style>@keyframes flow{from{stroke-dashoffset:48}to{stroke-dashoffset:0}} .fl{stroke-dasharray:12 8;animation:flow 1.2s linear infinite}</style>
+  <rect width="560" height="280" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="560" height="4" fill="#10B981"/>
+  <text x="18" y="28" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">PURE-CSS ANIMATED // LSD &amp; LOCKED DIFFERENTIAL BIAS</text>
+  <text x="542" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ZERO-JS · CSP SAFE</text>
+  <line x1="100" y1="145" x2="460" y2="145" stroke="#1E293B" stroke-width="14"/>
+  <line class="fl" x1="280" y1="145" x2="100" y2="145" stroke="#38BDF8" stroke-width="5"/>
+  <line class="fl" x1="280" y1="145" x2="460" y2="145" stroke="#10B981" stroke-width="10"/>
+  <rect x="234" y="106" width="92" height="78" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="2.4"/>
+  <text x="280" y="142" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">LSD / LOCK</text>
+  <text x="280" y="160" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="9.5">TBR = 2.5 : 1</text>
+  <text x="145" y="208" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="10">28% TORQUE (ICE)</text>
+  <text x="415" y="208" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="10">72% TORQUE (DRY)</text>
+</svg>

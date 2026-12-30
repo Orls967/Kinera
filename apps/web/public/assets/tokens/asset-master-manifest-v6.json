@@ -1,0 +1,52 @@
+{
+  "project": "KINERA",
+  "manifestVersion": "6.0.0",
+  "totalWaves": 6,
+  "totalCategories": 82,
+  "totalCatalogItems": 3619,
+  "totalProductionFiles": 3761,
+  "waves": [
+    {
+      "wave": 1,
+      "range": "#1-#513",
+      "items": 513,
+      "files": 572,
+      "guide": "ASSET_PLACEMENT_GUIDE.md"
+    },
+    {
+      "wave": 2,
+      "range": "#514-#1028",
+      "items": 515,
+      "files": 525,
+      "guide": "ASSET_PLACEMENT_GUIDE_WAVE2.md"
+    },
+    {
+      "wave": 3,
+      "range": "#1029-#1597",
+      "items": 569,
+      "files": 585,
+      "guide": "ASSET_PLACEMENT_GUIDE_WAVE3.md"
+    },
+    {
+      "wave": 4,
+      "range": "#1598-#2156",
+      "items": 559,
+      "files": 583,
+      "guide": "ASSET_PLACEMENT_GUIDE_WAVE4.md"
+    },
+    {
+      "wave": 5,
+      "range": "#2157-#2722",
+      "items": 566,
+      "files": 575,
+      "guide": "ASSET_PLACEMENT_GUIDE_WAVE5.md"
+    },
+    {
+      "wave": 6,
+      "range": "#2723-#3619",
+      "items": 897,
+      "files": 921,
+      "guide": "ASSET_PLACEMENT_GUIDE_WAVE6.md"
+    }
+  ]
+}

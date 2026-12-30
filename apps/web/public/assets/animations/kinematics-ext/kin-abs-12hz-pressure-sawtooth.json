@@ -1,0 +1,130 @@
+{
+  "mechanism": "ABS 12 Hz Hydraulic Modulator",
+  "samples": [
+    {
+      "tSec": 0.0,
+      "linePressureMPa": 8.5,
+      "slipRatio": 0.15
+    },
+    {
+      "tSec": 0.02,
+      "linePressureMPa": 11.29,
+      "slipRatio": 0.18
+    },
+    {
+      "tSec": 0.04,
+      "linePressureMPa": 8.85,
+      "slipRatio": 0.154
+    },
+    {
+      "tSec": 0.06,
+      "linePressureMPa": 5.75,
+      "slipRatio": 0.121
+    },
+    {
+      "tSec": 0.08,
+      "linePressureMPa": 7.8,
+      "slipRatio": 0.143
+    },
+    {
+      "tSec": 0.1,
+      "linePressureMPa": 11.16,
+      "slipRatio": 0.179
+    },
+    {
+      "tSec": 0.12,
+      "linePressureMPa": 9.53,
+      "slipRatio": 0.161
+    },
+    {
+      "tSec": 0.14,
+      "linePressureMPa": 5.97,
+      "slipRatio": 0.123
+    },
+    {
+      "tSec": 0.16,
+      "linePressureMPa": 7.15,
+      "slipRatio": 0.136
+    },
+    {
+      "tSec": 0.18,
+      "linePressureMPa": 10.86,
+      "slipRatio": 0.175
+    },
+    {
+      "tSec": 0.2,
+      "linePressureMPa": 10.15,
+      "slipRatio": 0.168
+    },
+    {
+      "tSec": 0.22,
+      "linePressureMPa": 6.34,
+      "slipRatio": 0.127
+    },
+    {
+      "tSec": 0.24,
+      "linePressureMPa": 6.58,
+      "slipRatio": 0.129
+    },
+    {
+      "tSec": 0.26,
+      "linePressureMPa": 10.42,
+      "slipRatio": 0.171
+    },
+    {
+      "tSec": 0.28,
+      "linePressureMPa": 10.66,
+      "slipRatio": 0.173
+    },
+    {
+      "tSec": 0.3,
+      "linePressureMPa": 6.85,
+      "slipRatio": 0.132
+    },
+    {
+      "tSec": 0.32,
+      "linePressureMPa": 6.14,
+      "slipRatio": 0.125
+    },
+    {
+      "tSec": 0.34,
+      "linePressureMPa": 9.85,
+      "slipRatio": 0.164
+    },
+    {
+      "tSec": 0.36,
+      "linePressureMPa": 11.03,
+      "slipRatio": 0.177
+    },
+    {
+      "tSec": 0.38,
+      "linePressureMPa": 7.47,
+      "slipRatio": 0.139
+    },
+    {
+      "tSec": 0.4,
+      "linePressureMPa": 5.84,
+      "slipRatio": 0.121
+    },
+    {
+      "tSec": 0.42,
+      "linePressureMPa": 9.2,
+      "slipRatio": 0.157
+    },
+    {
+      "tSec": 0.44,
+      "linePressureMPa": 11.25,
+      "slipRatio": 0.179
+    },
+    {
+      "tSec": 0.46,
+      "linePressureMPa": 8.15,
+      "slipRatio": 0.146
+    },
+    {
+      "tSec": 0.48,
+      "linePressureMPa": 5.71,
+      "slipRatio": 0.12
+    }
+  ]
+}

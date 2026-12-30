@@ -1,0 +1,111 @@
+{
+  "mechanism": "Helical Gear Pair 3.54:1",
+  "helixAngleDeg": 24.0,
+  "samples": [
+    {
+      "t": 0.0,
+      "inputAngleRad": 0.0,
+      "outputAngleRad": -0.0
+    },
+    {
+      "t": 0.05,
+      "inputAngleRad": 0.3142,
+      "outputAngleRad": -0.0887
+    },
+    {
+      "t": 0.1,
+      "inputAngleRad": 0.6283,
+      "outputAngleRad": -0.1775
+    },
+    {
+      "t": 0.15,
+      "inputAngleRad": 0.9425,
+      "outputAngleRad": -0.2662
+    },
+    {
+      "t": 0.2,
+      "inputAngleRad": 1.2566,
+      "outputAngleRad": -0.355
+    },
+    {
+      "t": 0.25,
+      "inputAngleRad": 1.5708,
+      "outputAngleRad": -0.4437
+    },
+    {
+      "t": 0.3,
+      "inputAngleRad": 1.885,
+      "outputAngleRad": -0.5325
+    },
+    {
+      "t": 0.35,
+      "inputAngleRad": 2.1991,
+      "outputAngleRad": -0.6212
+    },
+    {
+      "t": 0.4,
+      "inputAngleRad": 2.5133,
+      "outputAngleRad": -0.71
+    },
+    {
+      "t": 0.45,
+      "inputAngleRad": 2.8274,
+      "outputAngleRad": -0.7987
+    },
+    {
+      "t": 0.5,
+      "inputAngleRad": 3.1416,
+      "outputAngleRad": -0.8875
+    },
+    {
+      "t": 0.55,
+      "inputAngleRad": 3.4558,
+      "outputAngleRad": -0.9762
+    },
+    {
+      "t": 0.6,
+      "inputAngleRad": 3.7699,
+      "outputAngleRad": -1.0649
+    },
+    {
+      "t": 0.65,
+      "inputAngleRad": 4.0841,
+      "outputAngleRad": -1.1537
+    },
+    {
+      "t": 0.7,
+      "inputAngleRad": 4.3982,
+      "outputAngleRad": -1.2424
+    },
+    {
+      "t": 0.75,
+      "inputAngleRad": 4.7124,
+      "outputAngleRad": -1.3312
+    },
+    {
+      "t": 0.8,
+      "inputAngleRad": 5.0265,
+      "outputAngleRad": -1.4199
+    },
+    {
+      "t": 0.85,
+      "inputAngleRad": 5.3407,
+      "outputAngleRad": -1.5087
+    },
+    {
+      "t": 0.9,
+      "inputAngleRad": 5.6549,
+      "outputAngleRad": -1.5974
+    },
+    {
+      "t": 0.95,
+      "inputAngleRad": 5.969,
+      "outputAngleRad": -1.6862
+    },
+    {
+      "t": 1.0,
+      "inputAngleRad": 6.2832,
+      "outputAngleRad": -1.7749
+    }
+  ]
+}

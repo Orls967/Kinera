@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-label="Lembar Praktikum A4 Indonesia: Mod 08 — Vehicle Dynamics Fundamentals">
+  <rect width="794" height="1123" fill="#FFFFFF"/>
+  <rect x="36" y="36" width="722" height="1051" fill="none" stroke="#0F172A" stroke-width="2"/>
+  <rect x="36" y="36" width="722" height="96" fill="#0F172A"/>
+  <text x="60" y="72" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="13" font-weight="700">KINERA · LEMBAR KERJA PRAKTIKUM MAHASISWA (A4 CETAK · id-ID)</text>
+  <text x="60" y="108" fill="#FFFFFF" font-family="system-ui,sans-serif" font-size="21" font-weight="800">Mod 08 — Vehicle Dynamics Fundamentals</text>
+  <rect x="60" y="154" width="674" height="78" fill="#F8FAFC" stroke="#334155" stroke-width="1.2"/>
+  <text x="76" y="180" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12" font-weight="700">Nama Mahasiswa: __________________________   NIM: ___________________</text>
+  <text x="76" y="212" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12" font-weight="700">Konfigurasi Uji: [ ] ICE-FWD [ ] ICE-RWD [ ] AWD [ ] 4WD [ ] EV-Dual  Tgl: ___/___/202_</text>
+  <text x="60" y="268" fill="#0369A1" font-family="system-ui,sans-serif" font-size="15" font-weight="800">1. TUJUAN PRAKTIKUM &amp; STANDAR SATUAN SI</text>
+  <line x1="60" y1="276" x2="734" y2="276" stroke="#0369A1" stroke-width="1.5"/>
+  <text x="60" y="302" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12.5">• Memverifikasi hukum mekanika otomotif pada Mod 08 — Vehicle Dynamics Fundamentals menggunakan solver Rust/WASM KINERA.</text>
+  <text x="60" y="324" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12.5">• Mencatat besaran fisika dalam Satuan Internasional ketat (m, kg, s, N, N·m, rad/s, W) &amp; ISO 8855.</text>
+  <text x="60" y="346" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12.5">• Membandingkan hasil perhitungan analitik manual terhadap keluaran numerik RK4 (toleransi &lt; 1%).</text>
+  <text x="60" y="394" fill="#0369A1" font-family="system-ui,sans-serif" font-size="15" font-weight="800">2. PROSEDUR EKSPERIMEN DI SIMULATOR KINERA (MODE OFFLINE)</text>
+  <line x1="60" y1="402" x2="734" y2="402" stroke="#0369A1" stroke-width="1.5"/>
+  <text x="60" y="428" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12.5">1) Aktifkan mode satuan "Strict SI" pada bilah atas dan muat preset skenario Modul 08.</text>
+  <text x="60" y="450" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12.5">2) Inspeksi komponen 3D terkait pada halaman Vehicle Anatomy (gunakan Explode &amp; Section Cut).</text>
+  <text x="60" y="472" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12.5">3) Lakukan 5 variasi input parameter utama, catat hasil telemetri &amp; kode peringatan WARN_* bila muncul.</text>
+  <text x="60" y="520" fill="#0369A1" font-family="system-ui,sans-serif" font-size="15" font-weight="800">3. TABEL PENGAMATAN DATA NUMERIK (SI)</text>
+  <line x1="60" y1="528" x2="734" y2="528" stroke="#0369A1" stroke-width="1.5"/>
+  <rect x="60" y="544" width="674" height="34" fill="#E2E8F0" stroke="#0F172A"/>
+  <text x="74" y="566" fill="#0F172A" font-family="ui-monospace,monospace" font-size="11" font-weight="700">Uji # | Parameter Input (SI)   | Hasil Analitik | Output WASM  | Galat (%) | Catatan WARN_*</text>
+  <rect x="60" y="578" width="674" height="44" fill="#FFFFFF" stroke="#475569"/>
+  <rect x="60" y="622" width="674" height="44" fill="#F8FAFC" stroke="#475569"/>
+  <rect x="60" y="666" width="674" height="44" fill="#FFFFFF" stroke="#475569"/>
+  <rect x="60" y="710" width="674" height="44" fill="#F8FAFC" stroke="#475569"/>
+  <rect x="60" y="754" width="674" height="44" fill="#FFFFFF" stroke="#475569"/>
+  <text x="60" y="844" fill="#0369A1" font-family="system-ui,sans-serif" font-size="15" font-weight="800">4. PERTANYAAN ANALISIS &amp; BATAS VALIDITAS MODEL</text>
+  <line x1="60" y1="852" x2="734" y2="852" stroke="#0369A1" stroke-width="1.5"/>
+  <text x="60" y="878" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12">a) Jelaskan hubungan fisik antara parameter input dan respons kurva telemetri pada percobaan di atas:</text>
+  <line x1="60" y1="908" x2="734" y2="908" stroke="#94A3B8" stroke-dasharray="4 4"/>
+  <line x1="60" y1="936" x2="734" y2="936" stroke="#94A3B8" stroke-dasharray="4 4"/>
+  <text x="60" y="968" fill="#1E293B" font-family="system-ui,sans-serif" font-size="12">b) Sebutkan asumsi pemodelan V1 yang dapat menyebabkan deviasi pada kondisi ekstrem lapangan:</text>
+  <line x1="60" y1="998" x2="734" y2="998" stroke="#94A3B8" stroke-dasharray="4 4"/>
+  <line x1="60" y1="1026" x2="734" y2="1026" stroke="#94A3B8" stroke-dasharray="4 4"/>
+  <text x="60" y="1070" fill="#475569" font-family="ui-monospace,monospace" font-size="10">KINERA Open Automotive Engineering Lab · Mod 08 · Katalog #3495 · Kontras WCAG AAA Cetak</text>
+</svg>

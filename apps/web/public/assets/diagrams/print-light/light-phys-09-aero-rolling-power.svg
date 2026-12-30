@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Print Light: Aerodynamic Drag vs Rolling Resistance Power Curves (Print)">
+  <defs><pattern id="pg" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.8"/></pattern></defs>
+  <rect width="720" height="400" rx="8" fill="#FFFFFF"/>
+  <rect width="720" height="400" rx="8" fill="url(#pg)"/>
+  <rect x="1" y="1" width="718" height="398" rx="7" fill="none" stroke="#0F172A" stroke-width="2"/>
+  <rect x="0" y="0" width="720" height="6" fill="#1D4ED8"/>
+  <rect x="24" y="22" width="136" height="24" rx="4" fill="#1D4ED8"/>
+  <text x="92" y="38" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="11" font-weight="700">CURVE · #26</text>
+  <text x="696" y="38" text-anchor="end" fill="#334155" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">WCAG AAA PRINT / BRIGHT PROJECTOR</text>
+  <text x="24" y="76" fill="#0F172A" font-family="system-ui,sans-serif" font-size="20" font-weight="700">Aerodynamic Drag vs Rolling Resistance Power Curves (Print)</text>
+  <rect x="24" y="96" width="672" height="196" rx="8" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="64" y1="260" x2="656" y2="260" stroke="#0F172A" stroke-width="2"/>
+  <line x1="64" y1="120" x2="64" y2="260" stroke="#0F172A" stroke-width="2"/>
+  <path d="M 76 244 Q 240 128 380 156 T 640 144" fill="none" stroke="#1D4ED8" stroke-width="3.2"/>
+  <path d="M 76 250 L 360 190 L 640 126" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5"/>
+  <circle cx="320" cy="154" r="6" fill="#1D4ED8"/>
+  <rect x="24" y="308" width="672" height="50" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="1.2"/>
+  <text x="38" y="328" fill="#1D4ED8" font-family="ui-monospace,monospace" font-size="10" font-weight="700">GOVERNING STRICT SI EQUATION / SPEC</text>
+  <text x="38" y="348" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">P_aero = ½ρCdAv³ dominates above v ≈ 21 m/s (~75 km/h)</text>
+  <text x="24" y="384" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY · LOW-INK PRINT EDITION · ISO 8855 / STRICT SI</text>
+</svg>

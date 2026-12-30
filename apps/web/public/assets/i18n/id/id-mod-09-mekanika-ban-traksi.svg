@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="Lingkaran Friksi Ban, Beban Normal Fz &amp; Saturasi Grip">
+  <rect width="560" height="220" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="560" height="4" fill="#EC4899"/>
+  <rect x="18" y="16" width="290" height="20" rx="4" fill="#EC4899" fill-opacity="0.18" stroke="#EC4899" stroke-width="1"/>
+  <text x="26" y="30" fill="#EC4899" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">MODUL 09 · MEKANIKA BAN &amp; TRAKSI</text>
+  <text x="542" y="30" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9">EDISI BAHASA INDONESIA</text>
+  <text x="18" y="64" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="16" font-weight="700">Lingkaran Friksi Ban, Beban Normal Fz &amp; Saturasi Grip</text>
+  <rect x="18" y="84" width="524" height="58" rx="7" fill="#0F172A" stroke="#EC4899" stroke-opacity="0.6"/>
+  <text x="30" y="104" fill="#64748B" font-family="ui-monospace,monospace" font-size="9" font-weight="700">RUMUS &amp; PARAMETER KUNCI (SI KETAT)</text>
+  <text x="30" y="128" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="12" font-weight="700">√(Fx² + Fy²) ≤ μ·Fz  |  Sisa grip longitudinal berkurang saat belok</text>
+  <text x="18" y="172" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="11.5">Terhubung langsung ke 3D Cutaway, Engineering Insights, &amp; Simulator RK4 KINERA.</text>
+  <text x="18" y="202" fill="#475569" font-family="ui-monospace,monospace" font-size="9">KINERA PUSTAKA TEKNIK (ID) · ISO 8855 · 100% OFFLINE</text>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "scenarioId": "scenario.ext.scen32-ev-dual-awd-100kmh-regen-stop",
+  "title": "EV-DUAL-AWD 100\u21920 km/h Dual Regen Stop",
+  "unitSystem": "Strict SI",
+  "configId": "vehicle.config.ev-dual-awd",
+  "simulationMode": "dynamics_braking",
+  "parameters": {
+    "brake": 0.45,
+    "soc": 0.6,
+    "initialSpeedMps": 27.78,
+    "mu": 0.9,
+    "absEnabled": true
+  },
+  "solver": {
+    "method": "RK4",
+    "dtSec": 0.01,
+    "durationSec": 12.0
+  },
+  "expectedWarnings": []
+}

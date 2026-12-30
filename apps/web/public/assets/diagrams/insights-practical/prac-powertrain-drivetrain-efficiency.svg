@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" width="480" height="180" role="img" aria-label="Practical Application: Drivetrain Efficiency &amp; Stage Losses">
+  <rect width="480" height="180" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="480" height="4" fill="#F59E0B"/>
+  <rect x="16" y="14" width="166" height="18" rx="4" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-width="0.9"/>
+  <text x="24" y="26.5" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="8.8" font-weight="700">PRACTICAL DESIGN · #10/37</text>
+  <text x="464" y="26.5" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="8.5">insight.powertrain.drivetrain-effi</text>
+  <text x="16" y="52" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700">Drivetrain Efficiency &amp; Stage Losses</text>
+  <rect x="14" y="61" width="452" height="66" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="20" y="78" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.5">Part-time 4WD transfer cases disconnect the front</text>
+  <text x="20" y="93" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.5">driveline in 2H highway mode specifically to eliminate</text>
+  <text x="20" y="108" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="10.5">parasitic front-axle losses.</text>
+  <line x1="16" y1="134" x2="464" y2="134" stroke="#1E293B"/>
+  <text x="20" y="148" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="9.5">Links transmission stage efficiency, transfer case /</text>
+  <text x="20" y="161" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="9.5">center differential losses, hypoid vs. helical final…</text>
+</svg>

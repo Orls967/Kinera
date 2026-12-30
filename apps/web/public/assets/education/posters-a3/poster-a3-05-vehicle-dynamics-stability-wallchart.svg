@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1123 1587" width="1123" height="1587" role="img" aria-label="Vehicle Dynamics: Forces, 2-DOF Stability &amp; Weight Transfer">
+  <rect width="1123" height="1587" fill="#0B111C"/>
+  <rect x="0" y="0" width="1123" height="14" fill="#8B5CF6"/>
+  <text x="44" y="76" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA ENGINEERING LAB WALL POSTER · A3 (05 / 10)</text>
+  <text x="44" y="142" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="40" font-weight="700">Vehicle Dynamics: Forces, 2-DOF Stability &amp; Weight Transfer</text>
+  <line x1="44" y1="184" x2="1079" y2="184" stroke="#26354D" stroke-width="2"/>
+  <rect x="44" y="250" width="1035" height="142" rx="14" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="96" cy="321" r="24" fill="#8B5CF6" fill-opacity="0.22" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="96" y="329" text-anchor="middle" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="22" font-weight="700">01</text>
+  <text x="148" y="308" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">ISO 8855 Coordinate Standard: +X Forward, +Y Left, +Z Up,</text>
+  <text x="148" y="340" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">+r Counter-Clockwise Yaw</text>
+  <rect x="44" y="420" width="1035" height="142" rx="14" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="96" cy="491" r="24" fill="#8B5CF6" fill-opacity="0.22" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="96" y="499" text-anchor="middle" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="22" font-weight="700">02</text>
+  <text x="148" y="478" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Longitudinal Pitch Transfer: Acceleration loads rear axle</text>
+  <text x="148" y="510" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">(+ΔFz); braking loads front axle</text>
+  <rect x="44" y="590" width="1035" height="142" rx="14" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="96" cy="661" r="24" fill="#8B5CF6" fill-opacity="0.22" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="96" y="669" text-anchor="middle" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="22" font-weight="700">03</text>
+  <text x="148" y="648" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Lateral Roll Transfer: Cornering shifts load to outer</text>
+  <text x="148" y="680" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">wheels proportional to m·a_y·h / t</text>
+  <rect x="44" y="760" width="1035" height="142" rx="14" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="96" cy="831" r="24" fill="#8B5CF6" fill-opacity="0.22" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="96" y="839" text-anchor="middle" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="22" font-weight="700">04</text>
+  <text x="148" y="818" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Understeer (K_us &gt; 0): Inherently stable; requires</text>
+  <text x="148" y="850" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">increasing steering angle with speed</text>
+  <rect x="44" y="930" width="1035" height="142" rx="14" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="96" cy="1001" r="24" fill="#8B5CF6" fill-opacity="0.22" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="96" y="1009" text-anchor="middle" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="22" font-weight="700">05</text>
+  <text x="148" y="988" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Oversteer (K_us &lt; 0): Diverges above critical speed v_crit</text>
+  <text x="148" y="1020" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">= √(L / |K_us|)</text>
+  <rect x="44" y="1100" width="1035" height="142" rx="14" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="96" cy="1171" r="24" fill="#8B5CF6" fill-opacity="0.22" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="96" y="1179" text-anchor="middle" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="22" font-weight="700">06</text>
+  <text x="148" y="1158" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Numerical Integration: 4th-Order Runge-Kutta (RK4) at</text>
+  <text x="148" y="1190" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">fixed dt = 0.01 s in Rust/WASM</text>
+  <line x1="44" y1="1496" x2="1079" y2="1496" stroke="#26354D" stroke-width="2"/>
+  <text x="44" y="1542" fill="#64748B" font-family="ui-monospace,monospace" font-size="15">KINERA — Explore the Mechanics. Understand the Motion.  |  Printable A3 Vector Edition</text>
+</svg>

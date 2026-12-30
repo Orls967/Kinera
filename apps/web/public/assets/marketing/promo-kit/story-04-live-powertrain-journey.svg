@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Storyboard: Synchronized Powertrain Energy Flow &amp; EV Regen">
+  <rect width="1920" height="1080" fill="#0B111C"/>
+  <rect x="0" y="0" width="1920" height="10" fill="#0EA5E9"/>
+  <rect x="72" y="56" width="320" height="44" rx="8" fill="#0EA5E9" fill-opacity="0.2" stroke="#0EA5E9" stroke-width="2"/>
+  <text x="232" y="85" text-anchor="middle" fill="#0EA5E9" font-family="ui-monospace,monospace" font-size="20" font-weight="700">SCENE 04 · 0:26–0:36</text>
+  <text x="1848" y="85" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="20">KINERA LAUNCH DEMO STORYBOARD · 16:9</text>
+  <rect x="72" y="132" width="1776" height="670" rx="18" fill="#0F172A" stroke="#26354D" stroke-width="3"/>
+  <line x1="72" y1="467" x2="1848" y2="467" stroke="#1E293B" stroke-width="2" stroke-dasharray="12 10"/>
+  <line x1="960" y1="132" x2="960" y2="802" stroke="#1E293B" stroke-width="2" stroke-dasharray="12 10"/>
+  <circle cx="960" cy="467" r="190" fill="none" stroke="#0EA5E9" stroke-width="3" stroke-dasharray="18 10" opacity="0.5"/>
+  <text x="960" y="458" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="44" font-weight="700">Synchronized Powertrain Energy Flow &amp; EV Regen</text>
+  <text x="960" y="514" text-anchor="middle" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="24">Live 4-stroke firing 1-3-4-2 &amp; reverse emerald regenerative energy loop.</text>
+  <rect x="72" y="838" width="1776" height="176" rx="14" fill="#131D2E" stroke="#26354D" stroke-width="2"/>
+  <text x="112" y="892" fill="#0EA5E9" font-family="ui-monospace,monospace" font-size="20" font-weight="700">CAMERA &amp; VOICEOVER DIRECTION</text>
+  <text x="112" y="944" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="26">Live 4-stroke firing 1-3-4-2 &amp; reverse emerald regenerative energy loop. (60 fps smooth cubic-bezier rail · Strict SI HUD overlay)</text>
+</svg>

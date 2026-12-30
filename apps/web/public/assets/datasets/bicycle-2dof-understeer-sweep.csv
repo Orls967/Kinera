@@ -1,0 +1,12 @@
+front_weight_pct,rear_weight_pct,K_us_rad_per_mps2,K_us_deg_per_g,regime,v_char_or_crit_m_s
+40,60,-0.003590,-2.02,oversteer,27.5
+42,58,-0.002872,-1.61,oversteer,30.8
+44,56,-0.002154,-1.21,oversteer,35.5
+46,54,-0.001436,-0.81,oversteer,43.5
+48,52,-0.000718,-0.40,oversteer,61.6
+50,50,0.000000,0.00,neutral,999.0
+52,48,0.000718,0.40,understeer,61.6
+54,46,0.001436,0.81,understeer,43.5
+56,44,0.002154,1.21,understeer,35.5
+58,42,0.002872,1.61,understeer,30.8
+60,40,0.003590,2.02,understeer,27.5

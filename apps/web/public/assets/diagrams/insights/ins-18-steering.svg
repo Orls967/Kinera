@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" fill="none">
+  <defs>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#00E5FF"/></marker>
+    <marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#F59E0B"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#10B981"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#3B82F6"/></marker>
+  </defs>
+  <rect width="880" height="360" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.8"/>
+  <rect width="880" height="58" rx="10" fill="#121720"/>
+  <line x1="0" y1="58" x2="880" y2="58" stroke="#262F3D"/>
+  <line x1="40" y1="62" x2="40" y2="322" stroke="#141B25" stroke-width="1"/><line x1="80" y1="62" x2="80" y2="322" stroke="#141B25" stroke-width="1"/><line x1="120" y1="62" x2="120" y2="322" stroke="#141B25" stroke-width="1"/><line x1="160" y1="62" x2="160" y2="322" stroke="#141B25" stroke-width="1"/><line x1="200" y1="62" x2="200" y2="322" stroke="#141B25" stroke-width="1"/><line x1="240" y1="62" x2="240" y2="322" stroke="#141B25" stroke-width="1"/><line x1="280" y1="62" x2="280" y2="322" stroke="#141B25" stroke-width="1"/><line x1="320" y1="62" x2="320" y2="322" stroke="#141B25" stroke-width="1"/><line x1="360" y1="62" x2="360" y2="322" stroke="#141B25" stroke-width="1"/><line x1="400" y1="62" x2="400" y2="322" stroke="#141B25" stroke-width="1"/><line x1="440" y1="62" x2="440" y2="322" stroke="#141B25" stroke-width="1"/><line x1="480" y1="62" x2="480" y2="322" stroke="#141B25" stroke-width="1"/><line x1="520" y1="62" x2="520" y2="322" stroke="#141B25" stroke-width="1"/><line x1="560" y1="62" x2="560" y2="322" stroke="#141B25" stroke-width="1"/><line x1="600" y1="62" x2="600" y2="322" stroke="#141B25" stroke-width="1"/><line x1="640" y1="62" x2="640" y2="322" stroke="#141B25" stroke-width="1"/><line x1="680" y1="62" x2="680" y2="322" stroke="#141B25" stroke-width="1"/><line x1="720" y1="62" x2="720" y2="322" stroke="#141B25" stroke-width="1"/><line x1="760" y1="62" x2="760" y2="322" stroke="#141B25" stroke-width="1"/><line x1="800" y1="62" x2="800" y2="322" stroke="#141B25" stroke-width="1"/><line x1="840" y1="62" x2="840" y2="322" stroke="#141B25" stroke-width="1"/><line x1="20" y1="80" x2="860" y2="80" stroke="#141B25" stroke-width="1"/><line x1="20" y1="120" x2="860" y2="120" stroke="#141B25" stroke-width="1"/><line x1="20" y1="160" x2="860" y2="160" stroke="#141B25" stroke-width="1"/><line x1="20" y1="200" x2="860" y2="200" stroke="#141B25" stroke-width="1"/><line x1="20" y1="240" x2="860" y2="240" stroke="#141B25" stroke-width="1"/><line x1="20" y1="280" x2="860" y2="280" stroke="#141B25" stroke-width="1"/><line x1="20" y1="320" x2="860" y2="320" stroke="#141B25" stroke-width="1"/>
+  <rect x="18" y="14" width="4" height="30" rx="2" fill="#00E5FF"/>
+  <text x="30" y="31" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="16" font-weight="700">Rack-and-Pinion Steering &amp; Ackermann Geometry</text>
+  <text x="30" y="48" fill="#7B879B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">insight.architecture.steering · VEHICLE ARCHITECTURE</text>
+  <rect x="605" y="13" width="257" height="32" rx="6" fill="#0E1116" stroke="#00E5FF" stroke-opacity="0.5"/>
+  <text x="733" y="33" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="700">δ = δ_sw / 15</text>
+  
+        <!-- Steering wheel -> rack -> steered wheels -->
+        <circle cx="135" cy="192" r="46" stroke="#C8D0DC" stroke-width="6" fill="none"/>
+        <text x="135" y="264" text-anchor="middle" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">Handwheel (25°)</text>
+        <line x1="185" y1="192" x2="262" y2="192" stroke="#00E5FF" stroke-width="3" marker-end="url(#aC)"/>
+        <rect x="274" y="176" width="210" height="32" rx="5" fill="#1C232E" stroke="#00E5FF" stroke-width="2.2"/>
+        <circle cx="379" cy="158" r="16" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="5 3" fill="#0E1116"/>
+        <text x="379" y="232" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Rack &amp; Pinion (15:1)</text>
+        <line x1="484" y1="192" x2="564" y2="192" stroke="#10B981" stroke-width="3" marker-end="url(#aE)"/>
+        <!-- Ackermann front wheels -->
+        <g transform="translate(635, 192) rotate(-24)"><rect x="-14" y="-34" width="28" height="68" rx="6" fill="#181C22" stroke="#00E5FF" stroke-width="2.5"/></g>
+        <g transform="translate(765, 192) rotate(-18)"><rect x="-14" y="-34" width="28" height="68" rx="6" fill="#181C22" stroke="#3B82F6" stroke-width="2.5"/></g>
+        <line x1="635" y1="192" x2="765" y2="192" stroke="#94A3B8" stroke-width="3"/>
+        <text x="700" y="264" text-anchor="middle" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">Ackermann: δ_in &gt; δ_out</text>
+        
+  <line x1="18" y1="326" x2="862" y2="326" stroke="#262F3D"/>
+  <text x="24" y="346" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.8">Example: 25° steering wheel input ÷ 15:1 ratio => road-wheel steer angle δ = 1.67° (0.0291 rad).</text>
+</svg>

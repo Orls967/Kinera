@@ -1,0 +1,7 @@
+{
+  "cameraEase": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "uiFastMs": 150,
+  "uiMediumMs": 280,
+  "cameraTransitionMs": 650,
+  "respectReducedMotion": true
+}

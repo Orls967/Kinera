@@ -1,0 +1,100 @@
+{
+  "source": "docs/10-testing-and-validation/SIMULATION_TEST_CASES.md",
+  "edgeCases": [
+    {
+      "id": "EDGE-01",
+      "scenario": "Zero velocity division guard",
+      "expectedCode": "OK_CLAMPED"
+    },
+    {
+      "id": "EDGE-02",
+      "scenario": "Negative mass rejection",
+      "expectedCode": "ERR_SIM_INVALID_MASS"
+    },
+    {
+      "id": "EDGE-03",
+      "scenario": "Zero wheelbase rejection",
+      "expectedCode": "ERR_SIM_INVALID_GEOMETRY"
+    },
+    {
+      "id": "EDGE-04",
+      "scenario": "ICE RPM > 6800 fuel cut",
+      "expectedCode": "WARN_ICE_REDLINE_CUT"
+    },
+    {
+      "id": "EDGE-05",
+      "scenario": "EV motor overspeed > 14000 RPM",
+      "expectedCode": "WARN_EV_OVERSPEED_CLAMP"
+    },
+    {
+      "id": "EDGE-06",
+      "scenario": "Battery SOC = 0% power limit",
+      "expectedCode": "WARN_BATTERY_DEPLETED"
+    },
+    {
+      "id": "EDGE-07",
+      "scenario": "Battery SOC = 100% regen disable",
+      "expectedCode": "WARN_REGEN_FULL_SOC"
+    },
+    {
+      "id": "EDGE-08",
+      "scenario": "4WD locked on dry mu=0.90 turn",
+      "expectedCode": "WARN_4WD_WINDUP_RISK"
+    },
+    {
+      "id": "EDGE-09",
+      "scenario": "Extreme pitch wheel lift Fz->0",
+      "expectedCode": "WARN_WHEEL_LIFT"
+    },
+    {
+      "id": "EDGE-10",
+      "scenario": "Friction circle > 100% demand",
+      "expectedCode": "WARN_TIRE_SATURATION"
+    },
+    {
+      "id": "EDGE-11",
+      "scenario": "Bicycle slip angle > 8 deg",
+      "expectedCode": "WARN_LINEAR_MODEL_LIMIT"
+    },
+    {
+      "id": "EDGE-12",
+      "scenario": "Oversteer v >= v_crit",
+      "expectedCode": "WARN_CRITICAL_OVERSTEER"
+    },
+    {
+      "id": "EDGE-13",
+      "scenario": "Zero road mu=0.0 rejection",
+      "expectedCode": "ERR_SIM_INVALID_MU"
+    },
+    {
+      "id": "EDGE-14",
+      "scenario": "Steep grade > 45 deg",
+      "expectedCode": "WARN_EXTREME_GRADE"
+    },
+    {
+      "id": "EDGE-15",
+      "scenario": "NaN input sanitization",
+      "expectedCode": "ERR_SIM_NON_FINITE"
+    },
+    {
+      "id": "EDGE-16",
+      "scenario": "Brake bias out of [0,1]",
+      "expectedCode": "ERR_SIM_INVALID_BIAS"
+    },
+    {
+      "id": "EDGE-17",
+      "scenario": "Disconnected topology graph",
+      "expectedCode": "ERR_TOPO_DISCONNECTED_PATH"
+    },
+    {
+      "id": "EDGE-18",
+      "scenario": "Split-mu zero left grip",
+      "expectedCode": "WARN_OPEN_DIFF_STALL"
+    },
+    {
+      "id": "EDGE-19",
+      "scenario": "Negative dt rejection",
+      "expectedCode": "ERR_SIM_INVALID_DT"
+    }
+  ]
+}

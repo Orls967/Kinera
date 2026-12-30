@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" fill="none">
+  <rect x="1" y="1" width="178" height="42" rx="7" fill="#0E131B" stroke="#3B82F6" stroke-width="1.5"/>
+  <rect x="1" y="1" width="6" height="42" rx="3" fill="#3B82F6"/>
+  <text x="16" y="19" fill="#3B82F6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="700">EMPIRICAL MAP</text>
+  <text x="16" y="33" fill="#94A3B8" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="8.2">Calibrated Reference Curve</text>
+</svg>

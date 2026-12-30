@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" width="480" height="160" role="img" aria-label="Prerequisites: Single-Speed EV Reduction Gearbox">
+  <rect width="480" height="160" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="480" height="4" fill="#06B6D4"/>
+  <text x="16" y="23" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="8.8" font-weight="700">PREREQUISITES → OBJECTIVES // #35/37</text>
+  <text x="16" y="44" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Single-Speed EV Reduction Gearbox</text>
+  <rect x="16" y="54" width="448" height="28" rx="5" fill="#131D2E" stroke="#334155"/>
+  <text x="26" y="72" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9">PREREQ: <tspan fill="#F59E0B" font-weight="700">Pmsm · Gear Ratios</tspan></text>
+  <rect x="16" y="90" width="448" height="52" rx="6" fill="#0F172A" stroke="#06B6D4" stroke-opacity="0.6"/>
+  <text x="26" y="102" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="8.2" font-weight="700">LEARNING OBJECTIVES</text>
+  <text x="26" y="114" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="9.8">Verify top wheel speed at 14,000 motor RPM with G_red</text>
+  <text x="26" y="128" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="9.8">= 8.65 and r_eff = 0.315 m. • Quantify efficiency…</text>
+</svg>

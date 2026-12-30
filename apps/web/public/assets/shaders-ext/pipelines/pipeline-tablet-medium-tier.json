@@ -1,0 +1,14 @@
+{
+  "tier": "medium",
+  "lod": 1,
+  "dpr": [
+    1,
+    1.5
+  ],
+  "antialias": "FXAA",
+  "toneMapping": "ACESFilmic",
+  "bloom": {
+    "enabled": false
+  },
+  "ssao": false
+}
