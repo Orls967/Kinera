@@ -1,15 +1,13 @@
 import { Download, Info, Layers, Scale, Sliders } from 'lucide-react';
-import { useState } from 'react';
 import { CONFIG_BY_ID } from '../../data/configs';
 import { useKineraStore } from '../../store/useKineraStore';
 import { ComparisonSimTab } from './ComparisonSimTab';
 import { DynamicsSimTab } from './DynamicsSimTab';
 import { PowertrainSimTab } from './PowertrainSimTab';
 
-type SimModuleTab = 'powertrain' | 'dynamics' | 'comparison';
-
 export function SimulatorPage() {
-  const [activeTab, setActiveTab] = useState<SimModuleTab>('powertrain');
+  const activeTab = useKineraStore((s) => s.simActiveTab);
+  const setActiveTab = useKineraStore((s) => s.setSimActiveTab);
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
   const wasmStatus = useKineraStore((s) => s.wasmStatus);
   const powertrainOutput = useKineraStore((s) => s.powertrainOutput);

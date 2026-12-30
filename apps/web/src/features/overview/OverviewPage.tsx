@@ -180,10 +180,15 @@ export function OverviewPage() {
                     </span>
                   </div>
                   <div style={{ fontWeight: 600, fontSize: '0.86rem', marginBottom: '0.3rem' }}>{cfg.name}</div>
-                  <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', lineHeight: 1.4 }}>
+                  <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', lineHeight: 1.4, marginBottom: '0.25rem' }}>
                     Mass: <span className="mono">{cfg.specification.massKg} kg</span> · CG h:{' '}
                     <span className="mono">{cfg.specification.cgHeightM} m</span>
                   </div>
+                  {cfg.learningFocus && (
+                    <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)', lineHeight: 1.38 }}>
+                      {cfg.learningFocus}
+                    </div>
+                  )}
                 </div>
 
                 <div style={{ display: 'flex', gap: '0.4rem', marginTop: '0.25rem' }}>
@@ -233,9 +238,14 @@ export function OverviewPage() {
             Compare transverse transaxles, longitudinal driveshafts, center differentials, 2H/4H/4L transfer cases, and
             single/dual e-axles inside a shared interactive CAD cutaway.
           </p>
-          <button type="button" className="kin-btn kin-btn-sm" onClick={() => navigate('/anatomy')}>
-            Explore Vehicle Anatomy
-          </button>
+          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
+            <button type="button" className="kin-btn kin-btn-sm" onClick={() => navigate('/anatomy')}>
+              Explore Vehicle Anatomy
+            </button>
+            <button type="button" className="kin-btn kin-btn-sm" onClick={() => navigate('/library')}>
+              Technical Library
+            </button>
+          </div>
         </div>
 
         <div className="kin-panel" style={{ padding: '1rem 1.1rem' }}>
@@ -247,9 +257,14 @@ export function OverviewPage() {
             Trace energy conversion from combustion or battery chemistry through gearboxes, stage efficiency losses,
             Open/LSD/Locked differentials, and bidirectional EV regeneration.
           </p>
-          <button type="button" className="kin-btn kin-btn-sm" onClick={() => navigate('/journey')}>
-            Launch Powertrain Journey
-          </button>
+          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
+            <button type="button" className="kin-btn kin-btn-sm" onClick={() => navigate('/journey')}>
+              Launch Powertrain Journey
+            </button>
+            <button type="button" className="kin-btn kin-btn-sm" onClick={() => navigate('/insights')}>
+              37 Engineering Insights
+            </button>
+          </div>
         </div>
 
         <div className="kin-panel" style={{ padding: '1rem 1.1rem' }}>

@@ -1,15 +1,20 @@
-import { AlertTriangle, CheckCircle2 } from 'lucide-react';
-import { useEffect, useMemo } from 'react';
+import { AlertTriangle, BookOpen, CheckCircle2 } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
 import { VEHICLE_CONFIGURATIONS } from '../../data/configs';
+import { SIMULATOR_GUIDES } from '../../data/simulatorGuides';
 import { simulationClient } from '../../simulation/SimulationClient';
 import { formatSpeed } from '../../simulation/units';
 import { EngineeringChart } from '../../shared/EngineeringChart';
+import { EquationDrawer } from '../../shared/EquationDrawer';
+import { InputParamHelp, OutputMetricHelp } from '../../shared/ParamHelp';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { ConfigId, ErrorEnvelope, SimulationInput } from '../../types/kinera';
+import { SimModelGuidePanel } from './SimModelGuidePanel';
 
 const SERIES_COLORS = ['#00E5FF', '#3B82F6', '#F59E0B', '#10B981', '#A855F7', '#FB7185', '#CBD5E1'];
 
 export function ComparisonSimTab() {
+  const [showEq, setShowEq] = useState(false);
   const unitMode = useKineraStore((s) => s.unitMode);
   const comparisonConfigIds = useKineraStore((s) => s.comparisonConfigIds);
   const setComparisonConfigIds = useKineraStore((s) => s.setComparisonConfigIds);
@@ -110,8 +115,19 @@ export function ComparisonSimTab() {
     [entries],
   );
 
+  const guide = SIMULATOR_GUIDES.comparison;
+  const inGuide = Object.fromEntries(guide.inputs.map((i) => [i.id, i]));
+  const outGuide = Object.fromEntries(guide.outputs.map((o) => [o.id, o]));
+
+  const applySnowComparisonExample = () => {
+    setComparisonConfigIds(VEHICLE_CONFIGURATIONS.map((c) => c.id));
+    updateSimParams({ simWheelMu: [0.3, 0.3, 0.3, 0.3] });
+  };
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
+      <SimModelGuidePanel guide={guide} onApplyExample={applySnowComparisonExample} />
+
       {/* Comparison Configuration Bar */}
       <div className="kin-panel" style={{ padding: '0.85rem 1rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.6rem', marginBottom: '0.7rem' }}>
@@ -140,29 +156,40 @@ export function ComparisonSimTab() {
           </div>
 
           <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
-            <button
-              type="button"
-              className={`kin-btn kin-btn-sm ${matchedBaselineLock ? 'kin-btn-primary' : ''}`}
-              onClick={() => setMatchedBaselineLock(!matchedBaselineLock)}
-              data-testid="matched-baseline-toggle"
-            >
-              {matchedBaselineLock ? 'Matched Baseline: ON' : 'Matched Baseline: OFF (Native Specs)'}
-            </button>
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.15rem' }}>
+              <button
+                type="button"
+                className={`kin-btn kin-btn-sm ${matchedBaselineLock ? 'kin-btn-primary' : ''}`}
+                onClick={() => setMatchedBaselineLock(!matchedBaselineLock)}
+                data-testid="matched-baseline-toggle"
+              >
+                {matchedBaselineLock ? 'Matched Baseline: ON' : 'Matched Baseline: OFF (Native Specs)'}
+              </button>
+              {inGuide.matched_baseline && <InputParamHelp guide={inGuide.matched_baseline} />}
+            </span>
 
-            <select
-              aria-label="Comparison surface mu"
-              className="kin-select mono"
-              value={simWheelMu[0]}
-              onChange={(e) => {
-                const m = Number(e.target.value);
-                updateSimParams({ simWheelMu: [m, m, m, m] });
-              }}
-            >
-              <option value={0.9}>Dry Asphalt (mu=0.90)</option>
-              <option value={0.55}>Wet Asphalt (mu=0.55)</option>
-              <option value={0.3}>Snow (mu=0.30)</option>
-              <option value={0.15}>Ice (mu=0.15)</option>
-            </select>
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.15rem' }}>
+              <select
+                aria-label="Comparison surface mu"
+                className="kin-select mono"
+                value={simWheelMu[0]}
+                onChange={(e) => {
+                  const m = Number(e.target.value);
+                  updateSimParams({ simWheelMu: [m, m, m, m] });
+                }}
+              >
+                <option value={0.9}>Dry Asphalt (mu=0.90)</option>
+                <option value={0.55}>Wet Asphalt (mu=0.55)</option>
+                <option value={0.3}>Snow (mu=0.30)</option>
+                <option value={0.15}>Ice (mu=0.15)</option>
+              </select>
+              {inGuide.comp_mu && <InputParamHelp guide={inGuide.comp_mu} />}
+            </span>
+
+            <button type="button" className="kin-btn kin-btn-sm" onClick={() => setShowEq(true)}>
+              <BookOpen size={13} />
+              Equations
+            </button>
 
             {lastComputeMs !== null && (
               <span className="kin-badge kin-badge-emerald mono">WASM {lastComputeMs.toFixed(1)} ms</span>
@@ -216,8 +243,8 @@ export function ComparisonSimTab() {
                 <th>Top Speed ({speedUnit})</th>
                 <th>100–0 Brake (m)</th>
                 <th>Drivetrain η</th>
-                <th>Cruise Wh/km</th>
-                <th>Power/Weight</th>
+                <th>Cruise Wh/km {outGuide.cruise_wh_km && <OutputMetricHelp guide={outGuide.cruise_wh_km} />}</th>
+                <th>Power/Weight {outGuide.power_to_weight && <OutputMetricHelp guide={outGuide.power_to_weight} />}</th>
               </tr>
             </thead>
             <tbody className="mono">
@@ -275,6 +302,14 @@ export function ComparisonSimTab() {
             </tbody>
           </table>
         </div>
+      )}
+
+      {showEq && (
+        <EquationDrawer
+          equationIds={guide.governingEquationIds}
+          title="Multi-Configuration Comparison — Governing Equations"
+          onClose={() => setShowEq(false)}
+        />
       )}
     </div>
   );

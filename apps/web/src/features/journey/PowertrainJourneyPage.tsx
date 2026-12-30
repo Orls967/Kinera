@@ -1,16 +1,56 @@
-import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw, Zap } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ExternalLink, Gauge, Pause, Play, RotateCcw, Zap } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { buildJourneyStagesForConfig } from '../../data/animations';
 import { COMPONENT_BY_ID } from '../../data/components';
 import { CONFIG_BY_ID } from '../../data/configs';
+import { EQUATIONS } from '../../data/equations';
 import { KineraViewport } from '../../scene3d/KineraViewport';
+import { KatexMath } from '../../shared/KatexMath';
 import { simulationClient } from '../../simulation/SimulationClient';
 import { formatAngularSpeed, formatPower, formatTorque } from '../../simulation/units';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { FourWdMode, PowertrainSnapshot, SimulationInput } from '../../types/kinera';
 
+function getStageEquationId(telemetryKey: string, isEv: boolean): string {
+  if (isEv) {
+    switch (telemetryKey) {
+      case 'source':
+        return 'eq.ev.electrical-power';
+      case 'coupling':
+        return 'eq.ev.energy-consumption';
+      case 'prime_mover':
+        return 'eq.ev.motor-envelope';
+      case 'gearbox':
+        return 'eq.powertrain.gearbox-torque';
+      case 'differential':
+        return 'eq.powertrain.open-diff';
+      default:
+        return 'eq.powertrain.tractive-force';
+    }
+  }
+  switch (telemetryKey) {
+    case 'source':
+      return 'eq.powertrain.ice-displacement';
+    case 'prime_mover':
+      return 'eq.powertrain.ice-torque-output';
+    case 'coupling':
+      return 'eq.powertrain.mechanical-power';
+    case 'gearbox':
+    case 'transfer':
+      return 'eq.powertrain.gearbox-torque';
+    case 'differential':
+      return 'eq.powertrain.open-diff';
+    default:
+      return 'eq.powertrain.tractive-force';
+  }
+}
+
 export function PowertrainJourneyPage() {
+  const navigate = useNavigate();
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
+  const selectComponent = useKineraStore((s) => s.selectComponent);
+  const setSimActiveTab = useKineraStore((s) => s.setSimActiveTab);
   const unitMode = useKineraStore((s) => s.unitMode);
   const fourWdMode = useKineraStore((s) => s.fourWdMode);
   const setFourWdMode = useKineraStore((s) => s.setFourWdMode);
@@ -315,16 +355,57 @@ export function PowertrainJourneyPage() {
 
               <div>
                 <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)', marginBottom: '0.3rem' }}>
-                  Active Stage Components
+                  Active Stage Components (Click to inspect in 3D Anatomy)
                 </div>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
                   {currentStage.componentIds.map((cid) => (
-                    <span key={cid} className="kin-badge mono" style={{ fontSize: '0.7rem' }}>
+                    <button
+                      key={cid}
+                      type="button"
+                      className="kin-btn kin-btn-sm mono"
+                      style={{ fontSize: '0.7rem', padding: '0.2rem 0.45rem' }}
+                      onClick={() => {
+                        selectComponent(cid);
+                        navigate('/anatomy');
+                      }}
+                    >
                       {COMPONENT_BY_ID[cid]?.name ?? cid}
-                    </span>
+                      <ExternalLink size={10} />
+                    </button>
                   ))}
                 </div>
               </div>
+
+              {(() => {
+                const eq = EQUATIONS[getStageEquationId(currentStage.telemetryKey, config.powertrainType === 'ev')];
+                if (!eq) return null;
+                return (
+                  <div style={{ background: '#0e1116', border: '1px solid var(--border-hairline)', borderRadius: 6, padding: '0.55rem 0.65rem' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.74rem', marginBottom: '0.25rem' }}>
+                      <strong style={{ color: 'var(--accent-cyan)' }}>{eq.name}</strong>
+                      <span className="kin-badge mono" style={{ fontSize: '0.66rem' }}>{eq.modelClass}</span>
+                    </div>
+                    <div style={{ overflowX: 'auto' }}>
+                      <KatexMath latex={eq.latex} displayMode />
+                    </div>
+                    <div style={{ fontSize: '0.71rem', color: 'var(--text-muted)' }}>
+                      {eq.assumptions} ({eq.validityLimits})
+                    </div>
+                  </div>
+                );
+              })()}
+
+              <button
+                type="button"
+                className="kin-btn kin-btn-sm kin-btn-primary"
+                onClick={() => {
+                  setSimActiveTab('powertrain');
+                  navigate('/simulator');
+                }}
+              >
+                <Gauge size={13} />
+                Open in Powertrain Simulator
+              </button>
             </>
           )}
 

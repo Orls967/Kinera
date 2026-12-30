@@ -110,6 +110,14 @@ export interface KineraState {
   setJourneyEvFrontSplit: (s: number) => void;
 
   // Engineering Simulator
+  simActiveTab: 'powertrain' | 'dynamics' | 'comparison';
+  dynamicsSubTab: 'longitudinal' | 'lateral' | 'braking' | 'traction';
+  setSimActiveTab: (tab: 'powertrain' | 'dynamics' | 'comparison') => void;
+  setDynamicsSubTab: (subTab: 'longitudinal' | 'lateral' | 'braking' | 'traction') => void;
+  selectedInsightId: string | null;
+  setSelectedInsightId: (id: string | null) => void;
+  selectedLibraryModuleId: string | null;
+  setSelectedLibraryModuleId: (id: string | null) => void;
   simThrottle: number;
   simBrakeDemand: number;
   simGearIndex: number;
@@ -324,6 +332,15 @@ export const useKineraStore = create<KineraState>((set, get) => ({
   setJourneyEvRegen: (journeyEvRegen) => set({ journeyEvRegen, journeyStepIndex: 0 }),
   setJourneyEvFrontSplit: (journeyEvFrontSplit) => set({ journeyEvFrontSplit }),
 
+  // Engineering Simulator
+  simActiveTab: 'powertrain',
+  dynamicsSubTab: 'longitudinal',
+  setSimActiveTab: (simActiveTab) => set({ simActiveTab }),
+  setDynamicsSubTab: (dynamicsSubTab) => set({ dynamicsSubTab }),
+  selectedInsightId: null,
+  setSelectedInsightId: (selectedInsightId) => set({ selectedInsightId }),
+  selectedLibraryModuleId: null,
+  setSelectedLibraryModuleId: (selectedLibraryModuleId) => set({ selectedLibraryModuleId }),
   simThrottle: 1.0,
   simBrakeDemand: 0.0,
   simGearIndex: 3,
@@ -368,7 +385,16 @@ export const useKineraStore = create<KineraState>((set, get) => ({
   resetSimToConfigDefaults: () => {
     const cfg = CONFIG_BY_ID[get().activeConfigId];
     set({
-      simThrottle: 1.0,
+      // Engineering Simulator
+  simActiveTab: 'powertrain',
+  dynamicsSubTab: 'longitudinal',
+  setSimActiveTab: (simActiveTab) => set({ simActiveTab }),
+  setDynamicsSubTab: (dynamicsSubTab) => set({ dynamicsSubTab }),
+  selectedInsightId: null,
+  setSelectedInsightId: (selectedInsightId) => set({ selectedInsightId }),
+  selectedLibraryModuleId: null,
+  setSelectedLibraryModuleId: (selectedLibraryModuleId) => set({ selectedLibraryModuleId }),
+  simThrottle: 1.0,
       simBrakeDemand: 0.0,
       simGearIndex: cfg.powertrainType === 'ev' ? 1 : 3,
       simPrimeMoverRpm: cfg.powertrainType === 'ev' ? 3000 : 3500,

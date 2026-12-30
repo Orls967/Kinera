@@ -1,20 +1,27 @@
-import { ArrowRight, BookOpen, Search } from 'lucide-react';
+import { AlertTriangle, ArrowRight, BookOpen, CheckCircle2, Cpu, Link2, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { DYNAMICS_MODEL_INFO } from '../../data/componentKnowledge';
 import { COMPONENT_BY_ID } from '../../data/components';
 import { EQUATIONS } from '../../data/equations';
+import { ENGINEERING_INSIGHTS } from '../../data/insights';
 import { TECHNICAL_LIBRARY_MODULES } from '../../data/library';
 import { REFERENCES } from '../../data/references';
 import { KatexMath } from '../../shared/KatexMath';
 import { useKineraStore } from '../../store/useKineraStore';
+import { LibraryDiagram } from './LibraryDiagrams';
 
 export function LibraryPage() {
   const navigate = useNavigate();
   const setActiveConfigId = useKineraStore((s) => s.setActiveConfigId);
   const selectComponent = useKineraStore((s) => s.selectComponent);
+  const setSimActiveTab = useKineraStore((s) => s.setSimActiveTab);
+  const setDynamicsSubTab = useKineraStore((s) => s.setDynamicsSubTab);
+  const setSelectedInsightId = useKineraStore((s) => s.setSelectedInsightId);
+  const selectedLibraryModuleId = useKineraStore((s) => s.selectedLibraryModuleId);
+  const setSelectedLibraryModuleId = useKineraStore((s) => s.setSelectedLibraryModuleId);
 
   const [search, setSearch] = useState('');
-  const [selectedId, setSelectedId] = useState(TECHNICAL_LIBRARY_MODULES[0].id);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -28,7 +35,7 @@ export function LibraryPage() {
   }, [search]);
 
   const mod =
-    TECHNICAL_LIBRARY_MODULES.find((m) => m.id === selectedId) ??
+    TECHNICAL_LIBRARY_MODULES.find((m) => m.id === selectedLibraryModuleId) ??
     filtered[0] ??
     TECHNICAL_LIBRARY_MODULES[0];
 
@@ -67,7 +74,7 @@ export function LibraryPage() {
                 <button
                   key={m.id}
                   type="button"
-                  onClick={() => setSelectedId(m.id)}
+                  onClick={() => setSelectedLibraryModuleId(m.id)}
                   style={{
                     textAlign: 'left',
                     padding: '0.6rem 0.7rem',
@@ -102,21 +109,42 @@ export function LibraryPage() {
           <section>
             <h3 className="kin-panel-title" style={{ marginBottom: '0.4rem' }}>1. Overview</h3>
             <p style={{ margin: '0 0 0.5rem', fontSize: '0.88rem', lineHeight: 1.55 }}>{mod.overview.scope}</p>
-            <ul style={{ margin: 0, paddingLeft: '1.2rem', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
+            <ul style={{ margin: '0 0 0.5rem', paddingLeft: '1.2rem', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
               {mod.overview.learningObjectives.map((obj, idx) => (
                 <li key={idx}>{obj}</li>
               ))}
             </ul>
+            {mod.overview.prerequisites.length > 0 && (
+              <div style={{ display: 'flex', gap: '0.35rem', alignItems: 'center', flexWrap: 'wrap', marginTop: '0.35rem' }}>
+                <span style={{ fontSize: '0.74rem', color: 'var(--text-muted)', fontWeight: 600 }}>Prerequisites:</span>
+                {mod.overview.prerequisites.map((preId) => {
+                  const preMod = TECHNICAL_LIBRARY_MODULES.find((m) => m.id === preId);
+                  return (
+                    <button
+                      key={preId}
+                      type="button"
+                      className="kin-btn kin-btn-sm"
+                      style={{ fontSize: '0.72rem', padding: '0.18rem 0.5rem' }}
+                      onClick={() => setSelectedLibraryModuleId(preId)}
+                    >
+                      <Link2 size={11} />
+                      {preMod ? `Module ${preMod.number}: ${preMod.title}` : preId}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
           </section>
 
-          {/* 2. Fundamentals */}
+          {/* 2. Fundamentals + Technical Diagram */}
           <section>
-            <h3 className="kin-panel-title" style={{ marginBottom: '0.4rem' }}>2. Fundamentals</h3>
+            <h3 className="kin-panel-title" style={{ marginBottom: '0.4rem' }}>2. Fundamentals & Reference Diagram</h3>
             {mod.fundamentals.map((f, i) => (
               <p key={i} style={{ margin: '0 0 0.45rem', fontSize: '0.88rem', lineHeight: 1.6, color: 'var(--text-secondary)' }}>
                 {f}
               </p>
             ))}
+            <LibraryDiagram diagramId={mod.diagramId} />
           </section>
 
           {/* 3. Component Breakdown */}
@@ -124,6 +152,28 @@ export function LibraryPage() {
             <h3 className="kin-panel-title" style={{ marginBottom: '0.45rem' }}>3. Component Breakdown</h3>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '0.55rem' }}>
               {mod.componentIds.map((cid) => {
+                const dyn = DYNAMICS_MODEL_INFO[cid];
+                if (dyn) {
+                  return (
+                    <button
+                      key={cid}
+                      type="button"
+                      className="kin-panel"
+                      style={{ padding: '0.65rem', textAlign: 'left', cursor: 'pointer', background: '#0e1116' }}
+                      onClick={() => {
+                        setActiveConfigId(dyn.defaultConfigId);
+                        setSimActiveTab('dynamics');
+                        setDynamicsSubTab(dyn.subTab);
+                        navigate('/simulator');
+                      }}
+                    >
+                      <div className="mono" style={{ fontSize: '0.68rem', color: 'var(--accent-amber)' }}>{cid}</div>
+                      <div style={{ fontWeight: 600, fontSize: '0.83rem', color: 'var(--text-primary)' }}>{dyn.name}</div>
+                      <div style={{ fontSize: '0.73rem', color: 'var(--text-muted)', marginTop: '0.2rem' }}>{dyn.summary}</div>
+                    </button>
+                  );
+                }
+
                 const c = COMPONENT_BY_ID[cid];
                 return (
                   <button
@@ -146,71 +196,190 @@ export function LibraryPage() {
             </div>
           </section>
 
-          {/* 4. Operating Principles */}
+          {/* 4. Operating Principles & Mechanisms */}
           <section>
-            <h3 className="kin-panel-title" style={{ marginBottom: '0.4rem' }}>4. Operating Principles</h3>
-            <ul style={{ margin: 0, paddingLeft: '1.2rem', fontSize: '0.87rem', lineHeight: 1.6 }}>
+            <h3 className="kin-panel-title" style={{ marginBottom: '0.4rem' }}>4. Operating Principles & Mechanisms</h3>
+            <ul style={{ margin: '0 0 0.5rem', paddingLeft: '1.2rem', fontSize: '0.87rem', lineHeight: 1.6 }}>
               {mod.operatingPrinciples.map((op, i) => (
                 <li key={i}>{op}</li>
               ))}
             </ul>
+            {mod.mechanismsAndAnatomy && mod.mechanismsAndAnatomy.length > 0 && (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem', marginTop: '0.45rem' }}>
+                {mod.mechanismsAndAnatomy.map((mech, i) => (
+                  <div
+                    key={i}
+                    style={{
+                      background: 'rgba(14,17,22,0.6)',
+                      border: '1px solid var(--border-hairline)',
+                      borderRadius: 6,
+                      padding: '0.55rem 0.7rem',
+                      fontSize: '0.82rem',
+                      color: 'var(--text-secondary)',
+                      lineHeight: 1.5,
+                    }}
+                  >
+                    {mech}
+                  </div>
+                ))}
+              </div>
+            )}
           </section>
 
-          {/* 5. Equations & Mathematical Models */}
+          {/* 5. Equations, Mathematical Models & Worked Examples */}
           <section>
-            <h3 className="kin-panel-title" style={{ marginBottom: '0.45rem' }}>5. Equations & Mathematical Models</h3>
+            <h3 className="kin-panel-title" style={{ marginBottom: '0.45rem' }}>5. Equations, Mathematical Models & Worked Examples</h3>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
               {mod.equationIds.map((eqId) => {
                 const eq = EQUATIONS[eqId];
                 if (!eq) return null;
                 return (
                   <div key={eq.id} style={{ border: '1px solid var(--border-hairline)', borderRadius: 6, padding: '0.75rem', background: '#0e1116' }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.3rem' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.3rem', flexWrap: 'wrap', gap: '0.3rem' }}>
                       <strong>{eq.name}</strong>
                       <span className="kin-badge mono">{eq.modelClass}</span>
                     </div>
                     <div style={{ margin: '0.4rem 0', overflowX: 'auto' }}>
                       <KatexMath latex={eq.latex} displayMode />
                     </div>
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.3rem', marginBottom: '0.4rem' }}>
+                      {eq.variables.map((v) => (
+                        <span key={v.symbol} className="kin-badge" style={{ fontSize: '0.71rem' }}>
+                          <KatexMath latex={v.symbol} /> : {v.meaning} [{v.unit}]
+                        </span>
+                      ))}
+                    </div>
                     <div style={{ fontSize: '0.76rem', color: 'var(--text-secondary)' }}>
-                      {eq.assumptions} ({eq.validityLimits})
+                      <strong>Assumptions:</strong> {eq.assumptions} · <strong>Validity:</strong> {eq.validityLimits}
                     </div>
                   </div>
                 );
               })}
+
+              {mod.workedExamples &&
+                mod.workedExamples.map((ex, idx) => (
+                  <div
+                    key={idx}
+                    style={{
+                      background: 'rgba(16,185,129,0.08)',
+                      border: '1px solid rgba(16,185,129,0.3)',
+                      borderRadius: 8,
+                      padding: '0.85rem 1rem',
+                    }}
+                  >
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: '#6ee7b7', fontSize: '0.82rem', fontWeight: 600, marginBottom: '0.3rem' }}>
+                      <CheckCircle2 size={15} />
+                      Worked Example: {ex.title}
+                    </div>
+                    <div style={{ fontSize: '0.83rem', marginBottom: '0.3rem' }}>
+                      <strong>Given:</strong> {ex.given}
+                    </div>
+                    <ol style={{ margin: '0 0 0.35rem', paddingLeft: '1.2rem', fontSize: '0.81rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
+                      {ex.steps.map((s, sIdx) => (
+                        <li key={sIdx}>{s}</li>
+                      ))}
+                    </ol>
+                    <div className="mono" style={{ fontSize: '0.81rem', color: 'var(--text-primary)', marginBottom: '0.2rem' }}>
+                      Result: {ex.result}
+                    </div>
+                    <div style={{ fontSize: '0.79rem', color: '#a7f3d0' }}>
+                      <strong>Engineering Interpretation:</strong> {ex.interpretation}
+                    </div>
+                  </div>
+                ))}
             </div>
           </section>
 
-          {/* 6. Engineering Applications */}
+          {/* 6. Engineering Applications & Model Limitations */}
           <section>
-            <h3 className="kin-panel-title" style={{ marginBottom: '0.4rem' }}>6. Engineering Applications</h3>
-            <ul style={{ margin: 0, paddingLeft: '1.2rem', fontSize: '0.87rem', color: 'var(--text-secondary)' }}>
+            <h3 className="kin-panel-title" style={{ marginBottom: '0.4rem' }}>6. Engineering Applications & Model Limitations</h3>
+            <ul style={{ margin: '0 0 0.6rem', paddingLeft: '1.2rem', fontSize: '0.87rem', color: 'var(--text-secondary)', lineHeight: 1.55 }}>
               {mod.engineeringApplications.map((app, i) => (
                 <li key={i}>{app}</li>
               ))}
             </ul>
+            {mod.assumptionsAndLimitations && mod.assumptionsAndLimitations.length > 0 && (
+              <div style={{ background: 'rgba(245,158,11,0.08)', border: '1px solid rgba(245,158,11,0.28)', borderRadius: 6, padding: '0.65rem 0.85rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', color: 'var(--accent-amber)', fontSize: '0.76rem', fontWeight: 600, marginBottom: '0.25rem' }}>
+                  <AlertTriangle size={13} />
+                  Model Assumptions & Limitations
+                </div>
+                <ul style={{ margin: 0, paddingLeft: '1.15rem', fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.45 }}>
+                  {mod.assumptionsAndLimitations.map((lim, i) => (
+                    <li key={i}>{lim}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </section>
 
-          {/* 7. Related Simulations */}
+          {/* 7. Related Simulations & Linked Engineering Insights */}
           <section>
-            <h3 className="kin-panel-title" style={{ marginBottom: '0.45rem' }}>7. Related Simulations</h3>
-            <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
+            <h3 className="kin-panel-title" style={{ marginBottom: '0.45rem' }}>7. Related Simulations & Concept Deep-Links</h3>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.6rem', marginBottom: '0.65rem' }}>
               {mod.relatedSimulations.map((sim, idx) => (
-                <button
+                <div
                   key={idx}
-                  type="button"
-                  className="kin-btn kin-btn-primary"
-                  onClick={() => {
-                    setActiveConfigId(sim.configId);
-                    navigate(sim.route);
+                  style={{
+                    background: '#0e1116',
+                    border: '1px solid var(--border-hairline)',
+                    borderRadius: 6,
+                    padding: '0.65rem 0.8rem',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    justifyContent: 'space-between',
+                    gap: '0.45rem',
                   }}
                 >
-                  <BookOpen size={14} />
-                  {sim.title}
-                  <ArrowRight size={14} />
-                </button>
+                  <div>
+                    <div style={{ fontWeight: 600, fontSize: '0.84rem', marginBottom: '0.2rem' }}>{sim.title}</div>
+                    <div style={{ fontSize: '0.76rem', color: 'var(--text-secondary)', lineHeight: 1.45 }}>{sim.description}</div>
+                  </div>
+                  <button
+                    type="button"
+                    className="kin-btn kin-btn-sm kin-btn-primary"
+                    style={{ alignSelf: 'flex-start' }}
+                    onClick={() => {
+                      setActiveConfigId(sim.configId);
+                      if (sim.tab) setSimActiveTab(sim.tab);
+                      if (sim.subTab) setDynamicsSubTab(sim.subTab);
+                      navigate(sim.route);
+                    }}
+                  >
+                    <BookOpen size={13} />
+                    Launch Simulation
+                    <ArrowRight size={13} />
+                  </button>
+                </div>
               ))}
             </div>
+
+            {mod.linkedInsightIds.length > 0 && (
+              <div>
+                <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 600, marginBottom: '0.3rem' }}>
+                  Linked Engineering Insights Topics
+                </div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
+                  {mod.linkedInsightIds.map((insId) => {
+                    const ins = ENGINEERING_INSIGHTS.find((t) => t.id === insId);
+                    return (
+                      <button
+                        key={insId}
+                        type="button"
+                        className="kin-btn kin-btn-sm"
+                        onClick={() => {
+                          setSelectedInsightId(insId);
+                          navigate('/insights');
+                        }}
+                      >
+                        <Cpu size={12} />
+                        {ins?.title ?? insId}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
           </section>
 
           {/* 8. Glossary */}
@@ -219,10 +388,16 @@ export function LibraryPage() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: '0.5rem' }}>
               {mod.glossaryTerms.map((g) => (
                 <div key={g.term} style={{ background: '#0e1116', padding: '0.55rem 0.7rem', borderRadius: 6, border: '1px solid var(--border-hairline)' }}>
-                  <div style={{ fontWeight: 600, fontSize: '0.82rem' }}>
-                    {g.term} {g.unit ? <span className="mono" style={{ color: 'var(--accent-cyan)', fontSize: '0.74rem' }}>[{g.unit}]</span> : null}
+                  <div style={{ fontWeight: 600, fontSize: '0.82rem', display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
+                    <span>{g.term}</span>
+                    {g.symbol ? (
+                      <span style={{ color: 'var(--accent-amber)', fontSize: '0.78rem' }}>
+                        (<KatexMath latex={g.symbol} />)
+                      </span>
+                    ) : null}
+                    {g.unit ? <span className="mono" style={{ color: 'var(--accent-cyan)', fontSize: '0.74rem' }}>[{g.unit}]</span> : null}
                   </div>
-                  <div style={{ fontSize: '0.76rem', color: 'var(--text-secondary)' }}>{g.definition}</div>
+                  <div style={{ fontSize: '0.76rem', color: 'var(--text-secondary)', marginTop: '0.15rem' }}>{g.definition}</div>
                 </div>
               ))}
             </div>

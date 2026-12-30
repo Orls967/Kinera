@@ -575,7 +575,33 @@ export function VehicleAssembly({
           >
             <mesh>
               <cylinderGeometry args={[0.14, 0.14, 0.035, 20]} />
-              <meshStandardMaterial color="#94A3B8" metalness={0.85} roughness={0.25} />
+              <meshStandardMaterial
+                color="#94A3B8"
+                metalness={0.85}
+                roughness={0.25}
+                emissive={getHighlightEmissive('ice.clutch.flywheel', highlightState).color}
+                emissiveIntensity={getHighlightEmissive('ice.clutch.flywheel', highlightState).intensity}
+              />
+            </mesh>
+          </CadPart>
+
+          <CadPart
+            canonicalId="ice.clutch.disc-pressure-plate"
+            layer="drivetrain"
+            position={isFwdIce ? [0.19, 0.46, halfL + 0.04] : [0, 0.46, halfL - 0.38]}
+            rotation={isFwdIce ? [0, Math.PI / 2, 0] : [Math.PI / 2, 0, 0]}
+            explodeVec={[isFwdIce ? 0.12 : 0, 0, -0.22]}
+            highlightState={highlightState}
+          >
+            <mesh>
+              <cylinderGeometry args={[0.125, 0.125, 0.028, 20]} />
+              <meshStandardMaterial
+                color="#D97706"
+                metalness={0.6}
+                roughness={0.38}
+                emissive={getHighlightEmissive('ice.clutch.disc-pressure-plate', highlightState).color}
+                emissiveIntensity={getHighlightEmissive('ice.clutch.disc-pressure-plate', highlightState).intensity}
+              />
             </mesh>
           </CadPart>
 
@@ -685,7 +711,25 @@ export function VehicleAssembly({
                 </CadPart>
               )}
 
-              {/* Rear Driveshaft */}
+              {/* Rear Driveshaft & Universal Joint */}
+              <CadPart
+                canonicalId="drivetrain.common.universal-joint"
+                layer="drivetrain"
+                position={[0, 0.41, halfL - 0.85]}
+                explodeVec={[0, -0.2, 0]}
+                highlightState={highlightState}
+              >
+                <mesh>
+                  <sphereGeometry args={[0.048, 12, 12]} />
+                  <meshStandardMaterial
+                    color="#F59E0B"
+                    metalness={0.78}
+                    roughness={0.28}
+                    emissive={getHighlightEmissive('drivetrain.common.universal-joint', highlightState).color}
+                    emissiveIntensity={getHighlightEmissive('drivetrain.common.universal-joint', highlightState).intensity}
+                  />
+                </mesh>
+              </CadPart>
               <CadPart
                 canonicalId={
                   config.id === 'vehicle.config.ice-rwd'
@@ -699,7 +743,27 @@ export function VehicleAssembly({
               >
                 <mesh ref={mainShaftRef} rotation={[Math.PI / 2, 0, 0]}>
                   <cylinderGeometry args={[0.036, 0.036, halfL * 1.15, 14]} />
-                  <meshStandardMaterial color="#CBD5E1" metalness={0.88} roughness={0.2} />
+                  <meshStandardMaterial
+                    color="#CBD5E1"
+                    metalness={0.88}
+                    roughness={0.2}
+                    emissive={
+                      getHighlightEmissive(
+                        config.id === 'vehicle.config.ice-rwd'
+                          ? 'drivetrain.common.driveshaft-main'
+                          : 'drivetrain.common.driveshaft-rear',
+                        highlightState,
+                      ).color
+                    }
+                    emissiveIntensity={
+                      getHighlightEmissive(
+                        config.id === 'vehicle.config.ice-rwd'
+                          ? 'drivetrain.common.driveshaft-main'
+                          : 'drivetrain.common.driveshaft-rear',
+                        highlightState,
+                      ).intensity
+                    }
+                  />
                 </mesh>
               </CadPart>
 
@@ -1002,16 +1066,129 @@ export function VehicleAssembly({
         <group>
           <mesh rotation={[Math.PI / 2, 0, 0]}>
             <cylinderGeometry args={[0.018, 0.018, 0.72, 10]} />
-            <meshStandardMaterial color="#CBD5E1" metalness={0.8} roughness={0.3} />
+            <meshStandardMaterial
+              color="#CBD5E1"
+              metalness={0.8}
+              roughness={0.3}
+              emissive={getHighlightEmissive('vehicle.steering.column-wheel', highlightState).color}
+              emissiveIntensity={getHighlightEmissive('vehicle.steering.column-wheel', highlightState).intensity}
+            />
           </mesh>
           <mesh position={[0, 0, -0.36]}>
             <torusGeometry args={[0.16, 0.018, 10, 24]} />
-            <meshStandardMaterial color="#1E293B" roughness={0.6} />
+            <meshStandardMaterial
+              color="#1E293B"
+              roughness={0.6}
+              emissive={getHighlightEmissive('vehicle.steering.column-wheel', highlightState).color}
+              emissiveIntensity={getHighlightEmissive('vehicle.steering.column-wheel', highlightState).intensity}
+            />
           </mesh>
         </group>
       </CadPart>
 
-      {/* Braking Hydraulic Unit */}
+      {/* Steering Tie Rods */}
+      <CadPart
+        canonicalId="vehicle.steering.tie-rod"
+        layer="suspension"
+        position={[0, rEff + 0.03, halfL - 0.14]}
+        explodeVec={[0, 0.12, 0.25]}
+        highlightState={highlightState}
+      >
+        <group>
+          <mesh position={[halfT * 0.78, 0, 0]} rotation={[0, 0, Math.PI / 2]}>
+            <cylinderGeometry args={[0.012, 0.012, halfT * 0.34, 8]} />
+            <meshStandardMaterial
+              color="#CBD5E1"
+              metalness={0.85}
+              roughness={0.25}
+              emissive={getHighlightEmissive('vehicle.steering.tie-rod', highlightState).color}
+              emissiveIntensity={getHighlightEmissive('vehicle.steering.tie-rod', highlightState).intensity}
+            />
+          </mesh>
+          <mesh position={[-halfT * 0.78, 0, 0]} rotation={[0, 0, Math.PI / 2]}>
+            <cylinderGeometry args={[0.012, 0.012, halfT * 0.34, 8]} />
+            <meshStandardMaterial
+              color="#CBD5E1"
+              metalness={0.85}
+              roughness={0.25}
+              emissive={getHighlightEmissive('vehicle.steering.tie-rod', highlightState).color}
+              emissiveIntensity={getHighlightEmissive('vehicle.steering.tie-rod', highlightState).intensity}
+            />
+          </mesh>
+        </group>
+      </CadPart>
+
+      {/* Anti-Roll Stabilizer Bars */}
+      <CadPart
+        canonicalId="vehicle.suspension.anti-roll-bar"
+        layer="suspension"
+        position={[0, rEff + 0.07, halfL - 0.08]}
+        explodeVec={[0, -0.12, 0.2]}
+        highlightState={highlightState}
+      >
+        <mesh rotation={[0, 0, Math.PI / 2]}>
+          <cylinderGeometry args={[0.014, 0.014, halfT * 1.5, 10]} />
+          <meshStandardMaterial
+            color="#38BDF8"
+            metalness={0.7}
+            roughness={0.3}
+            emissive={getHighlightEmissive('vehicle.suspension.anti-roll-bar', highlightState).color}
+            emissiveIntensity={getHighlightEmissive('vehicle.suspension.anti-roll-bar', highlightState).intensity}
+          />
+        </mesh>
+      </CadPart>
+
+      {/* Brake Pedal & Booster, Master Cylinder, ABS Modulator, and Hydraulic Lines */}
+      <CadPart
+        canonicalId="vehicle.braking.pedal-booster"
+        layer="braking"
+        position={[0.24, 0.62, 0.62]}
+        explodeVec={[0.15, 0.25, 0]}
+        highlightState={highlightState}
+      >
+        <group>
+          <mesh rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[0.11, 0.11, 0.08, 16]} />
+            <meshStandardMaterial
+              color="#334155"
+              metalness={0.65}
+              roughness={0.35}
+              emissive={getHighlightEmissive('vehicle.braking.pedal-booster', highlightState).color}
+              emissiveIntensity={getHighlightEmissive('vehicle.braking.pedal-booster', highlightState).intensity}
+            />
+          </mesh>
+          <mesh position={[0, -0.14, -0.06]} rotation={[0.35, 0, 0]}>
+            <boxGeometry args={[0.04, 0.22, 0.03]} />
+            <meshStandardMaterial
+              color="#94A3B8"
+              metalness={0.8}
+              roughness={0.3}
+              emissive={getHighlightEmissive('vehicle.braking.pedal-booster', highlightState).color}
+              emissiveIntensity={getHighlightEmissive('vehicle.braking.pedal-booster', highlightState).intensity}
+            />
+          </mesh>
+        </group>
+      </CadPart>
+
+      <CadPart
+        canonicalId="vehicle.braking.master-cylinder"
+        layer="braking"
+        position={[0.24, 0.62, 0.74]}
+        explodeVec={[0.15, 0.25, 0.12]}
+        highlightState={highlightState}
+      >
+        <mesh rotation={[Math.PI / 2, 0, 0]}>
+          <cylinderGeometry args={[0.032, 0.032, 0.16, 12]} />
+          <meshStandardMaterial
+            color="#CBD5E1"
+            metalness={0.85}
+            roughness={0.22}
+            emissive={getHighlightEmissive('vehicle.braking.master-cylinder', highlightState).color}
+            emissiveIntensity={getHighlightEmissive('vehicle.braking.master-cylinder', highlightState).intensity}
+          />
+        </mesh>
+      </CadPart>
+
       <CadPart
         canonicalId="vehicle.braking.abs-modulator"
         layer="braking"
@@ -1021,8 +1198,55 @@ export function VehicleAssembly({
       >
         <mesh>
           <boxGeometry args={[0.14, 0.12, 0.14]} />
-          <meshStandardMaterial color="#EF4444" metalness={0.6} roughness={0.35} />
+          <meshStandardMaterial
+            color="#EF4444"
+            metalness={0.6}
+            roughness={0.35}
+            emissive={getHighlightEmissive('vehicle.braking.abs-modulator', highlightState).color}
+            emissiveIntensity={getHighlightEmissive('vehicle.braking.abs-modulator', highlightState).intensity}
+          />
         </mesh>
+      </CadPart>
+
+      <CadPart
+        canonicalId="vehicle.braking.hydraulic-lines"
+        layer="braking"
+        position={[0, 0.3, 0]}
+        explodeVec={[0, -0.15, 0]}
+        highlightState={highlightState}
+      >
+        <group>
+          <mesh position={[-0.36, 0.0, 0]} rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[0.008, 0.008, halfL * 1.9, 6]} />
+            <meshStandardMaterial
+              color="#DC2626"
+              metalness={0.5}
+              roughness={0.4}
+              emissive={getHighlightEmissive('vehicle.braking.hydraulic-lines', highlightState).color}
+              emissiveIntensity={getHighlightEmissive('vehicle.braking.hydraulic-lines', highlightState).intensity}
+            />
+          </mesh>
+          <mesh position={[0, 0.0, halfL - 0.12]} rotation={[0, 0, Math.PI / 2]}>
+            <cylinderGeometry args={[0.008, 0.008, halfT * 1.65, 6]} />
+            <meshStandardMaterial
+              color="#DC2626"
+              metalness={0.5}
+              roughness={0.4}
+              emissive={getHighlightEmissive('vehicle.braking.hydraulic-lines', highlightState).color}
+              emissiveIntensity={getHighlightEmissive('vehicle.braking.hydraulic-lines', highlightState).intensity}
+            />
+          </mesh>
+          <mesh position={[0, 0.0, -halfL + 0.12]} rotation={[0, 0, Math.PI / 2]}>
+            <cylinderGeometry args={[0.008, 0.008, halfT * 1.65, 6]} />
+            <meshStandardMaterial
+              color="#DC2626"
+              metalness={0.5}
+              roughness={0.4}
+              emissive={getHighlightEmissive('vehicle.braking.hydraulic-lines', highlightState).color}
+              emissiveIntensity={getHighlightEmissive('vehicle.braking.hydraulic-lines', highlightState).intensity}
+            />
+          </mesh>
+        </group>
       </CadPart>
 
       {/* 4 Corners: Driven Half-Shafts, Suspension, Brakes, Wheels & Tires */}
@@ -1040,18 +1264,44 @@ export function VehicleAssembly({
         return (
           <group key={c.key}>
             {driven && (
-              <CadPart
-                canonicalId={axleId}
-                layer="drivetrain"
-                position={[signX * halfT * 0.48, rEff, c.z]}
-                explodeVec={[signX * 0.28, -0.1, 0]}
-                highlightState={highlightState}
-              >
-                <mesh rotation={[0, 0, Math.PI / 2]}>
-                  <cylinderGeometry args={[0.022, 0.022, halfT * 0.85, 10]} />
-                  <meshStandardMaterial color="#E2E8F0" metalness={0.88} roughness={0.22} />
-                </mesh>
-              </CadPart>
+              <>
+                <CadPart
+                  canonicalId={axleId}
+                  layer="drivetrain"
+                  position={[signX * halfT * 0.48, rEff, c.z]}
+                  explodeVec={[signX * 0.28, -0.1, 0]}
+                  highlightState={highlightState}
+                >
+                  <mesh rotation={[0, 0, Math.PI / 2]}>
+                    <cylinderGeometry args={[0.022, 0.022, halfT * 0.85, 10]} />
+                    <meshStandardMaterial
+                      color="#E2E8F0"
+                      metalness={0.88}
+                      roughness={0.22}
+                      emissive={getHighlightEmissive(axleId, highlightState).color}
+                      emissiveIntensity={getHighlightEmissive(axleId, highlightState).intensity}
+                    />
+                  </mesh>
+                </CadPart>
+                <CadPart
+                  canonicalId="drivetrain.common.cv-joint"
+                  layer="drivetrain"
+                  position={[signX * (halfT - 0.16), rEff, c.z]}
+                  explodeVec={[signX * 0.34, -0.1, 0]}
+                  highlightState={highlightState}
+                >
+                  <mesh>
+                    <sphereGeometry args={[0.042, 10, 10]} />
+                    <meshStandardMaterial
+                      color="#334155"
+                      metalness={0.4}
+                      roughness={0.6}
+                      emissive={getHighlightEmissive('drivetrain.common.cv-joint', highlightState).color}
+                      emissiveIntensity={getHighlightEmissive('drivetrain.common.cv-joint', highlightState).intensity}
+                    />
+                  </mesh>
+                </CadPart>
+              </>
             )}
 
             {/* Control Arm */}
@@ -1078,7 +1328,7 @@ export function VehicleAssembly({
               </mesh>
             </CadPart>
 
-            {/* Coil Spring + Damper */}
+            {/* Coil Spring & Telescopic Damper (separate selectable CadParts) */}
             <CadPart
               canonicalId="vehicle.suspension.coil-spring"
               layer="suspension"
@@ -1095,13 +1345,28 @@ export function VehicleAssembly({
                   emissiveIntensity={coilHi.intensity}
                 />
               </mesh>
+            </CadPart>
+
+            <CadPart
+              canonicalId="vehicle.suspension.damper"
+              layer="suspension"
+              position={[signX * (halfT - 0.18), rEff + 0.22, c.z]}
+              explodeVec={[signX * 0.18, 0.26, 0]}
+              highlightState={highlightState}
+            >
               <mesh>
                 <cylinderGeometry args={[0.022, 0.022, 0.3, 10]} />
-                <meshStandardMaterial color="#CBD5E1" metalness={0.85} roughness={0.25} />
+                <meshStandardMaterial
+                  color="#CBD5E1"
+                  metalness={0.85}
+                  roughness={0.25}
+                  emissive={getHighlightEmissive('vehicle.suspension.damper', highlightState).color}
+                  emissiveIntensity={getHighlightEmissive('vehicle.suspension.damper', highlightState).intensity}
+                />
               </mesh>
             </CadPart>
 
-            {/* Brake Rotor & Caliper */}
+            {/* Brake Rotor, Caliper & Friction Pads */}
             <CadPart
               canonicalId="vehicle.braking.disc-rotor"
               layer="braking"
@@ -1140,7 +1405,84 @@ export function VehicleAssembly({
               </mesh>
             </CadPart>
 
-            {/* Wheel Rim + Radial Tire */}
+            <CadPart
+              canonicalId="vehicle.braking.pads"
+              layer="braking"
+              position={[signX * (halfT - 0.08), rEff + 0.07, c.z + 0.08]}
+              explodeVec={[signX * 0.44, 0.04, 0]}
+              highlightState={highlightState}
+            >
+              <mesh>
+                <boxGeometry args={[0.045, 0.07, 0.06]} />
+                <meshStandardMaterial
+                  color="#F59E0B"
+                  metalness={0.35}
+                  roughness={0.55}
+                  emissive={getHighlightEmissive('vehicle.braking.pads', highlightState).color}
+                  emissiveIntensity={getHighlightEmissive('vehicle.braking.pads', highlightState).intensity}
+                />
+              </mesh>
+            </CadPart>
+
+            {/* Hub Bearing Unit */}
+            <CadPart
+              canonicalId="vehicle.wheel.hub-bearing"
+              layer="wheels"
+              position={[signX * (halfT - 0.05), rEff, c.z]}
+              explodeVec={[signX * 0.5, 0, 0]}
+              highlightState={highlightState}
+            >
+              <mesh rotation={[0, 0, Math.PI / 2]}>
+                <cylinderGeometry args={[0.068, 0.068, 0.05, 16]} />
+                <meshStandardMaterial
+                  color="#CBD5E1"
+                  metalness={0.85}
+                  roughness={0.25}
+                  emissive={getHighlightEmissive('vehicle.wheel.hub-bearing', highlightState).color}
+                  emissiveIntensity={getHighlightEmissive('vehicle.wheel.hub-bearing', highlightState).intensity}
+                />
+              </mesh>
+            </CadPart>
+
+            {/* Alloy Wheel Rim (separate selectable CadPart) */}
+            <CadPart
+              canonicalId="vehicle.wheel.rim"
+              layer="wheels"
+              position={[c.x, rEff, c.z]}
+              explodeVec={[signX * 0.56, 0, 0]}
+              highlightState={highlightState}
+            >
+              <group>
+                <mesh rotation={[0, 0, Math.PI / 2]}>
+                  <cylinderGeometry args={[rEff - 0.11, rEff - 0.11, 0.16, 20]} />
+                  <meshStandardMaterial
+                    color="#94A3B8"
+                    metalness={0.88}
+                    roughness={0.22}
+                    emissive={rimHi.color}
+                    emissiveIntensity={rimHi.intensity}
+                  />
+                </mesh>
+                {[0, 1, 2, 3, 4].map((spoke) => (
+                  <mesh
+                    key={`sp-${spoke}`}
+                    position={[signX * 0.06, 0, 0]}
+                    rotation={[(spoke * Math.PI * 2) / 5, 0, 0]}
+                  >
+                    <boxGeometry args={[0.025, (rEff - 0.11) * 1.9, 0.032]} />
+                    <meshStandardMaterial
+                      color="#E2E8F0"
+                      metalness={0.9}
+                      roughness={0.2}
+                      emissive={rimHi.color}
+                      emissiveIntensity={rimHi.intensity}
+                    />
+                  </mesh>
+                ))}
+              </group>
+            </CadPart>
+
+            {/* Radial Tire */}
             <CadPart
               canonicalId="vehicle.wheel.tire"
               layer="wheels"
@@ -1169,27 +1511,6 @@ export function VehicleAssembly({
                   <cylinderGeometry args={[rEff - 0.015, rEff - 0.015, 0.215, 24, 1, true]} />
                   <meshStandardMaterial color="#181C22" roughness={0.88} side={THREE.DoubleSide} />
                 </mesh>
-                {/* Alloy Rim Barrel & 5 Spokes */}
-                <mesh rotation={[0, 0, Math.PI / 2]}>
-                  <cylinderGeometry args={[rEff - 0.11, rEff - 0.11, 0.16, 20]} />
-                  <meshStandardMaterial
-                    color="#94A3B8"
-                    metalness={0.88}
-                    roughness={0.22}
-                    emissive={rimHi.color}
-                    emissiveIntensity={rimHi.intensity}
-                  />
-                </mesh>
-                {[0, 1, 2, 3, 4].map((spoke) => (
-                  <mesh
-                    key={`sp-${spoke}`}
-                    position={[signX * 0.06, 0, 0]}
-                    rotation={[(spoke * Math.PI * 2) / 5, 0, 0]}
-                  >
-                    <boxGeometry args={[0.025, (rEff - 0.11) * 1.9, 0.032]} />
-                    <meshStandardMaterial color="#E2E8F0" metalness={0.9} roughness={0.2} />
-                  </mesh>
-                ))}
               </group>
             </CadPart>
 

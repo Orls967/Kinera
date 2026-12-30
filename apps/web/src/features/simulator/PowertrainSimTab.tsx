@@ -1,12 +1,15 @@
 import { AlertCircle, BookOpen, RotateCcw } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { CONFIG_BY_ID } from '../../data/configs';
+import { SIMULATOR_GUIDES } from '../../data/simulatorGuides';
 import { simulationClient } from '../../simulation/SimulationClient';
 import { formatAngularSpeed, formatPower, formatTorque } from '../../simulation/units';
 import { EngineeringChart } from '../../shared/EngineeringChart';
 import { EquationDrawer } from '../../shared/EquationDrawer';
+import { InputParamHelp, OutputMetricHelp } from '../../shared/ParamHelp';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { DiffMode, ErrorEnvelope, FourWdMode, SimulationInput } from '../../types/kinera';
+import { SimModelGuidePanel } from './SimModelGuidePanel';
 
 const SURFACE_PRESETS = [
   { label: 'Dry Asphalt (0.90)', mu: 0.9 },
@@ -163,8 +166,25 @@ export function PowertrainSimTab() {
   const lossFmt = formatPower(snap?.powerLossesW ?? 0, unitMode);
   const torqueFmt = formatTorque(snap?.primeMoverTorqueNm ?? 0);
 
+  const guide = SIMULATOR_GUIDES.powertrain;
+  const inGuide = Object.fromEntries(guide.inputs.map((i) => [i.id, i]));
+  const outGuide = Object.fromEntries(guide.outputs.map((o) => [o.id, o]));
+
+  const applySplitMuExample = () => {
+    updateSimParams({
+      simGearIndex: 1,
+      simPrimeMoverRpm: isEv ? 2000 : 3500,
+      simThrottle: 1.0,
+      simWheelMu: [0.15, 0.9, 0.15, 0.9],
+      simDiffMode: 'open',
+    });
+  };
+
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '0.9rem' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+      <SimModelGuidePanel guide={guide} onApplyExample={applySplitMuExample} />
+
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '0.9rem' }}>
       {/* Controls Panel */}
       <div className="kin-panel">
         <div className="kin-panel-header">
@@ -192,7 +212,10 @@ export function PowertrainSimTab() {
         <div className="kin-panel-body">
           <div className="kin-slider-row">
             <div className="kin-slider-label">
-              <span>{isEv ? 'Motor Speed' : 'Engine Speed'}</span>
+              <span style={{ display: 'inline-flex', alignItems: 'center' }}>
+                {isEv ? 'Motor Speed' : 'Engine Speed'}
+                {inGuide.rpm && <InputParamHelp guide={inGuide.rpm} />}
+              </span>
               <span className="mono">{simPrimeMoverRpm} RPM</span>
             </div>
             <input
@@ -210,7 +233,10 @@ export function PowertrainSimTab() {
 
           <div className="kin-slider-row">
             <div className="kin-slider-label">
-              <span>Throttle Demand (u_th)</span>
+              <span style={{ display: 'inline-flex', alignItems: 'center' }}>
+                Throttle Demand (u_th)
+                {inGuide.throttle && <InputParamHelp guide={inGuide.throttle} />}
+              </span>
               <span className="mono">{Math.round(simThrottle * 100)}%</span>
             </div>
             <input
@@ -228,8 +254,9 @@ export function PowertrainSimTab() {
 
           {!isEv ? (
             <div style={{ marginBottom: '0.7rem' }}>
-              <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', marginBottom: '0.3rem' }}>
+              <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', marginBottom: '0.3rem', display: 'inline-flex', alignItems: 'center' }}>
                 6-Speed Manual Gear Selection
+                {inGuide.gear && <InputParamHelp guide={inGuide.gear} />}
               </div>
               <div style={{ display: 'flex', gap: '0.28rem', flexWrap: 'wrap' }}>
                 {[-1, 0, 1, 2, 3, 4, 5, 6].map((g) => (
@@ -247,7 +274,10 @@ export function PowertrainSimTab() {
           ) : (
             <div className="kin-slider-row">
               <div className="kin-slider-label">
-                <span>Battery State of Charge (SOC)</span>
+                <span style={{ display: 'inline-flex', alignItems: 'center' }}>
+                  Battery State of Charge (SOC)
+                  {inGuide.soc && <InputParamHelp guide={inGuide.soc} />}
+                </span>
                 <span className="mono">{Math.round(simInitialSoc * 100)}%</span>
               </div>
               <input
@@ -306,7 +336,10 @@ export function PowertrainSimTab() {
 
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem', marginBottom: '0.7rem' }}>
             <label style={{ fontSize: '0.76rem', color: 'var(--text-secondary)' }}>
-              Differential Mode
+              <span style={{ display: 'inline-flex', alignItems: 'center' }}>
+                Differential Mode
+                {inGuide.diff_mode && <InputParamHelp guide={inGuide.diff_mode} />}
+              </span>
               <select
                 className="kin-select"
                 style={{ width: '100%', marginTop: '0.25rem' }}
@@ -344,7 +377,10 @@ export function PowertrainSimTab() {
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem', marginBottom: '0.7rem' }}>
             <div className="kin-slider-row" style={{ marginBottom: 0 }}>
               <div className="kin-slider-label">
-                <span>Left Side mu (Split-mu)</span>
+                <span style={{ display: 'inline-flex', alignItems: 'center' }}>
+                  Left Side mu (Split-mu)
+                  {inGuide.split_mu && <InputParamHelp guide={inGuide.split_mu} />}
+                </span>
                 <span className="mono">{simWheelMu[0].toFixed(2)}</span>
               </div>
               <input
@@ -381,7 +417,10 @@ export function PowertrainSimTab() {
           </div>
 
           <label style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem', fontSize: '0.76rem', color: 'var(--text-secondary)' }}>
-            <span>Custom Aggregate Efficiency Override (optional, 0.06–1.00)</span>
+            <span style={{ display: 'inline-flex', alignItems: 'center' }}>
+              Custom Aggregate Efficiency Override (optional, 0.06–1.00)
+              {inGuide.eff_override && <InputParamHelp guide={inGuide.eff_override} />}
+            </span>
             <input
               type="number"
               step="0.01"
@@ -436,28 +475,40 @@ export function PowertrainSimTab() {
             <div className="kin-panel-body">
               <div className="kin-metric-grid" data-testid="powertrain-metrics">
                 <div className="kin-metric-card">
-                  <div className="kin-metric-label">Angular Speed</div>
+                  <div className="kin-metric-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span>Angular Speed</span>
+                    {outGuide.omega && <OutputMetricHelp guide={outGuide.omega} />}
+                  </div>
                   <div className="kin-metric-value">
                     {omegaFmt.value}
                     <span className="kin-metric-unit">{omegaFmt.unit}</span>
                   </div>
                 </div>
                 <div className="kin-metric-card">
-                  <div className="kin-metric-label">Prime Mover Torque</div>
+                  <div className="kin-metric-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span>Prime Mover Torque</span>
+                    {outGuide.pm_torque && <OutputMetricHelp guide={outGuide.pm_torque} />}
+                  </div>
                   <div className="kin-metric-value">
                     {torqueFmt.value}
                     <span className="kin-metric-unit">{torqueFmt.unit}</span>
                   </div>
                 </div>
                 <div className="kin-metric-card">
-                  <div className="kin-metric-label">Shaft Power</div>
+                  <div className="kin-metric-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span>Shaft Power</span>
+                    {outGuide.shaft_power && <OutputMetricHelp guide={outGuide.shaft_power} />}
+                  </div>
                   <div className="kin-metric-value">
                     {powerFmt.value}
                     <span className="kin-metric-unit">{powerFmt.unit}</span>
                   </div>
                 </div>
                 <div className="kin-metric-card">
-                  <div className="kin-metric-label">Total Tractive Force</div>
+                  <div className="kin-metric-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span>Total Tractive Force</span>
+                    {outGuide.tractive_force && <OutputMetricHelp guide={outGuide.tractive_force} />}
+                  </div>
                   <div className="kin-metric-value" data-testid="metric-tractive-force">
                     {snap.tractiveForceTotalN.toFixed(1)}
                     <span className="kin-metric-unit">N</span>
@@ -478,14 +529,20 @@ export function PowertrainSimTab() {
                   </div>
                 </div>
                 <div className="kin-metric-card">
-                  <div className="kin-metric-label">Stage Losses</div>
+                  <div className="kin-metric-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span>Stage Losses</span>
+                    {outGuide.stage_losses && <OutputMetricHelp guide={outGuide.stage_losses} />}
+                  </div>
                   <div className="kin-metric-value">
                     {lossFmt.value}
                     <span className="kin-metric-unit">{lossFmt.unit}</span>
                   </div>
                 </div>
                 <div className="kin-metric-card">
-                  <div className="kin-metric-label">Overall Efficiency</div>
+                  <div className="kin-metric-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span>Overall Efficiency</span>
+                    {outGuide.overall_eff && <OutputMetricHelp guide={outGuide.overall_eff} />}
+                  </div>
                   <div className="kin-metric-value">
                     {(snap.overallEfficiency * 100).toFixed(1)}
                     <span className="kin-metric-unit">%</span>
@@ -539,6 +596,7 @@ export function PowertrainSimTab() {
           series={curveSeries}
           height={230}
         />
+      </div>
       </div>
 
       {showEq && (

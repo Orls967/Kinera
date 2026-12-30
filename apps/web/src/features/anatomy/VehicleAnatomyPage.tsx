@@ -1,6 +1,4 @@
 import {
-  Activity,
-  BookOpen,
   Eye,
   EyeOff,
   Filter,
@@ -12,13 +10,13 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { useMemo, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { COMPONENT_BY_ID, COMPONENTS } from '../../data/components';
 import { CONFIG_BY_ID } from '../../data/configs';
 import { KineraViewport } from '../../scene3d/KineraViewport';
 import { EquationDrawer } from '../../shared/EquationDrawer';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { CameraPresetId, FourWdMode, SystemLayerId } from '../../types/kinera';
+import { ComponentInspectorPanel } from './ComponentInspectorPanel';
 
 const LAYER_LABELS: { id: SystemLayerId; label: string }[] = [
   { id: 'exterior', label: 'Exterior Shell' },
@@ -41,9 +39,8 @@ const CAMERA_PRESETS: { id: CameraPresetId; label: string }[] = [
 ];
 
 export function VehicleAnatomyPage() {
-  const navigate = useNavigate();
   const [searchTerm, setSearchTerm] = useState('');
-  const [showEqDrawer, setShowEqDrawer] = useState(false);
+  const [drawerEqIds, setDrawerEqIds] = useState<string[] | null>(null);
 
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
   const selectedComponentId = useKineraStore((s) => s.selectedComponentId);
@@ -99,24 +96,6 @@ export function VehicleAnatomyPage() {
   }, [activeComponents]);
 
   const selectedComp = selectedComponentId ? COMPONENT_BY_ID[selectedComponentId] : null;
-  const upstreamRels = useMemo(
-    () =>
-      selectedComp
-        ? selectedComp.relationships.filter(
-            (r) => r.targetId === selectedComp.id && r.vehicleConfigurations.includes(activeConfigId),
-          )
-        : [],
-    [selectedComp, activeConfigId],
-  );
-  const downstreamRels = useMemo(
-    () =>
-      selectedComp
-        ? selectedComp.relationships.filter(
-            (r) => r.sourceId === selectedComp.id && r.vehicleConfigurations.includes(activeConfigId),
-          )
-        : [],
-    [selectedComp, activeConfigId],
-  );
 
   return (
     <div className="kin-lab-workspace">
@@ -451,126 +430,38 @@ export function VehicleAnatomyPage() {
 
           {/* Component Metadata Panel */}
           {selectedComp ? (
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem' }} data-testid="component-inspector">
-              <div>
-                <span className="kin-badge kin-badge-cyan mono" style={{ marginBottom: '0.35rem' }}>
-                  {selectedComp.id}
-                </span>
-                <h3 style={{ margin: '0.2rem 0', fontSize: '1.02rem' }}>{selectedComp.name}</h3>
-                <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
-                  {selectedComp.category} · {selectedComp.subsystemId}
-                </div>
-              </div>
-
-              <p style={{ margin: 0, fontSize: '0.82rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
-                {selectedComp.description}
-              </p>
-
-              <div style={{ background: 'rgba(14,17,22,0.65)', padding: '0.65rem', borderRadius: 6, border: '1px solid var(--border-hairline)' }}>
-                <div style={{ fontSize: '0.72rem', textTransform: 'uppercase', color: 'var(--accent-cyan)', marginBottom: '0.2rem' }}>
-                  Engineering Function
-                </div>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-primary)' }}>{selectedComp.primaryFunction}</div>
-                <div style={{ fontSize: '0.72rem', textTransform: 'uppercase', color: 'var(--accent-amber)', marginTop: '0.5rem', marginBottom: '0.2rem' }}>
-                  Operating Principle
-                </div>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>{selectedComp.operatingPrinciple}</div>
-              </div>
-
-              {Object.keys(selectedComp.technicalSpecifications).length > 0 && (
-                <div>
-                  <div style={{ fontSize: '0.74rem', fontWeight: 600, marginBottom: '0.3rem' }}>Specifications</div>
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
-                    {Object.entries(selectedComp.technicalSpecifications).map(([k, val]) => (
-                      <div
-                        key={k}
-                        style={{
-                          display: 'flex',
-                          justifyContent: 'space-between',
-                          fontSize: '0.76rem',
-                          borderBottom: '1px solid var(--border-hairline)',
-                          paddingBottom: '0.18rem',
-                        }}
-                      >
-                        <span style={{ color: 'var(--text-muted)' }}>{k}</span>
-                        <span className="mono">
-                          {val && typeof val === 'object' ? `${val.value} ${val.unit}` : String(val ?? '—')}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {(upstreamRels.length > 0 || downstreamRels.length > 0) && (
-                <div>
-                  <div style={{ fontSize: '0.74rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                    Upstream / Downstream Connections
-                  </div>
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.28rem' }}>
-                    {upstreamRels.map((r) => (
-                      <button
-                        key={r.id}
-                        type="button"
-                        className="kin-btn kin-btn-sm"
-                        style={{ justifyContent: 'space-between', borderColor: 'rgba(59,130,246,0.4)' }}
-                        onClick={() => selectComponent(r.sourceId)}
-                      >
-                        <span>← {COMPONENT_BY_ID[r.sourceId]?.name ?? r.sourceId}</span>
-                        <span className="mono" style={{ fontSize: '0.68rem', color: '#93c5fd' }}>
-                          {r.relationshipType}
-                        </span>
-                      </button>
-                    ))}
-                    {downstreamRels.map((r) => (
-                      <button
-                        key={r.id}
-                        type="button"
-                        className="kin-btn kin-btn-sm"
-                        style={{ justifyContent: 'space-between', borderColor: 'rgba(245,158,11,0.4)' }}
-                        onClick={() => selectComponent(r.targetId)}
-                      >
-                        <span>→ {COMPONENT_BY_ID[r.targetId]?.name ?? r.targetId}</span>
-                        <span className="mono" style={{ fontSize: '0.68rem', color: '#fcd34d' }}>
-                          {r.relationshipType}
-                        </span>
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
-                <button type="button" className="kin-btn kin-btn-sm kin-btn-primary" onClick={() => navigate('/journey')}>
-                  <Activity size={13} />
-                  Powertrain Journey
-                </button>
-                <button type="button" className="kin-btn kin-btn-sm" onClick={() => setShowEqDrawer(true)}>
-                  <BookOpen size={13} />
-                  Equations
-                </button>
-              </div>
-            </div>
+            <ComponentInspectorPanel
+              key={selectedComp.id}
+              selectedComp={selectedComp}
+              activeConfigId={activeConfigId}
+              onOpenEquations={(ids) =>
+                setDrawerEqIds(
+                  ids.length > 0
+                    ? ids
+                    : config.powertrainType === 'ev'
+                      ? ['eq.ev.motor-envelope', 'eq.ev.electrical-power', 'eq.powertrain.tractive-force']
+                      : ['eq.powertrain.ice-torque-output', 'eq.powertrain.gearbox-torque', 'eq.powertrain.open-diff'],
+                )
+              }
+            />
           ) : (
             <div style={{ color: 'var(--text-muted)', fontSize: '0.82rem', lineHeight: 1.5 }}>
               <Layers size={18} style={{ marginBottom: '0.35rem', color: 'var(--accent-cyan)' }} />
               <div>
                 Click any 3D component in the viewport or select an item from the left Assembly Hierarchy to inspect its
-                engineering specifications, inputs/outputs, and mechanical/electrical relationships.
+                engineering overview, internal anatomy, operating principles, governing equations, parameters, and
+                system limitations.
               </div>
             </div>
           )}
         </div>
       </aside>
 
-      {showEqDrawer && (
+      {drawerEqIds && (
         <EquationDrawer
-          equationIds={
-            config.powertrainType === 'ev'
-              ? ['eq.ev.motor-envelope', 'eq.ev.electrical-power', 'eq.powertrain.tractive-force']
-              : ['eq.powertrain.ice-torque-output', 'eq.powertrain.gearbox-torque', 'eq.powertrain.open-diff']
-          }
-          onClose={() => setShowEqDrawer(false)}
+          equationIds={drawerEqIds}
+          title={selectedComp ? `${selectedComp.name} — Governing Equations` : 'Governing Engineering Equations'}
+          onClose={() => setDrawerEqIds(null)}
         />
       )}
     </div>

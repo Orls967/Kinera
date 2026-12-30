@@ -1,9 +1,11 @@
-import { ArrowRight, BookOpen, CheckCircle2, Search } from 'lucide-react';
+import { AlertTriangle, ArrowRight, BookOpen, CheckCircle2, Layers, Link2, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { DYNAMICS_MODEL_INFO } from '../../data/componentKnowledge';
 import { COMPONENT_BY_ID } from '../../data/components';
 import { EQUATIONS } from '../../data/equations';
 import { ENGINEERING_INSIGHTS } from '../../data/insights';
+import { TECHNICAL_LIBRARY_MODULES } from '../../data/library';
 import { REFERENCES } from '../../data/references';
 import { KatexMath } from '../../shared/KatexMath';
 import { useKineraStore } from '../../store/useKineraStore';
@@ -21,10 +23,14 @@ export function InsightsPage() {
   const navigate = useNavigate();
   const setActiveConfigId = useKineraStore((s) => s.setActiveConfigId);
   const selectComponent = useKineraStore((s) => s.selectComponent);
+  const setSimActiveTab = useKineraStore((s) => s.setSimActiveTab);
+  const setDynamicsSubTab = useKineraStore((s) => s.setDynamicsSubTab);
+  const selectedInsightId = useKineraStore((s) => s.selectedInsightId);
+  const setSelectedInsightId = useKineraStore((s) => s.setSelectedInsightId);
+  const setSelectedLibraryModuleId = useKineraStore((s) => s.setSelectedLibraryModuleId);
 
   const [domain, setDomain] = useState<'all' | InsightDomain>('all');
   const [search, setSearch] = useState('');
-  const [selectedId, setSelectedId] = useState<string>(ENGINEERING_INSIGHTS[0].id);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -36,7 +42,27 @@ export function InsightsPage() {
   }, [domain, search]);
 
   const activeTopic =
-    ENGINEERING_INSIGHTS.find((t) => t.id === selectedId) ?? filtered[0] ?? ENGINEERING_INSIGHTS[0];
+    ENGINEERING_INSIGHTS.find((t) => t.id === selectedInsightId) ?? filtered[0] ?? ENGINEERING_INSIGHTS[0];
+
+  const handleOpenSimLink = () => {
+    if (activeTopic.simLink.configId) {
+      setActiveConfigId(activeTopic.simLink.configId);
+    }
+    if (activeTopic.simLink.route === '/simulator') {
+      if (activeTopic.simLink.tab === 'powertrain' || activeTopic.simLink.tab === 'dynamics' || activeTopic.simLink.tab === 'comparison') {
+        setSimActiveTab(activeTopic.simLink.tab);
+      }
+      if (
+        activeTopic.simLink.subTab === 'longitudinal' ||
+        activeTopic.simLink.subTab === 'lateral' ||
+        activeTopic.simLink.subTab === 'braking' ||
+        activeTopic.simLink.subTab === 'traction'
+      ) {
+        setDynamicsSubTab(activeTopic.simLink.subTab);
+      }
+    }
+    navigate(activeTopic.simLink.route);
+  };
 
   return (
     <div style={{ maxWidth: 1600, margin: '0 auto', padding: '1rem 1.25rem 2.5rem', width: '100%' }}>
@@ -46,7 +72,7 @@ export function InsightsPage() {
             Engineering Insights
           </h1>
           <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)' }}>
-            37 structured automotive engineering concepts linked directly to 3D components and Rust/WASM simulations
+            37 structured automotive engineering concepts linked directly to 3D components, Technical Library modules, and Rust/WASM simulations
           </div>
         </div>
         <div style={{ position: 'relative', minWidth: 260 }}>
@@ -87,7 +113,7 @@ export function InsightsPage() {
                 <button
                   key={t.id}
                   type="button"
-                  onClick={() => setSelectedId(t.id)}
+                  onClick={() => setSelectedInsightId(t.id)}
                   style={{
                     textAlign: 'left',
                     padding: '0.6rem 0.7rem',
@@ -116,9 +142,34 @@ export function InsightsPage() {
           <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.35rem', margin: '0 0 0.45rem' }}>
             {activeTopic.title}
           </h2>
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.92rem', lineHeight: 1.55, margin: '0 0 1rem' }}>
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.92rem', lineHeight: 1.55, margin: '0 0 0.85rem' }}>
             {activeTopic.summary}
           </p>
+
+          {/* Prerequisites Navigation */}
+          {activeTopic.prerequisites.length > 0 && (
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap', marginBottom: '0.9rem' }}>
+              <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 600 }}>Prerequisites:</span>
+              {activeTopic.prerequisites.map((preId) => {
+                const pre = ENGINEERING_INSIGHTS.find((t) => t.id === preId);
+                return (
+                  <button
+                    key={preId}
+                    type="button"
+                    className="kin-btn kin-btn-sm"
+                    style={{ fontSize: '0.72rem', padding: '0.18rem 0.5rem' }}
+                    onClick={() => {
+                      setDomain('all');
+                      setSelectedInsightId(preId);
+                    }}
+                  >
+                    <Link2 size={11} />
+                    {pre?.title ?? preId}
+                  </button>
+                );
+              })}
+            </div>
+          )}
 
           {/* Learning Objectives */}
           <div style={{ background: 'rgba(14,17,22,0.65)', border: '1px solid var(--border-hairline)', borderRadius: 8, padding: '0.85rem 1rem', marginBottom: '1rem' }}>
@@ -132,20 +183,46 @@ export function InsightsPage() {
             </ul>
           </div>
 
-          {/* Technical Explanation */}
+          {/* Physical Background & Core Operating Principle */}
+          {(activeTopic.background || activeTopic.corePrinciple) && (
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.75rem', marginBottom: '1rem' }}>
+              {activeTopic.background && (
+                <div style={{ background: 'rgba(14,17,22,0.5)', border: '1px solid var(--border-hairline)', borderRadius: 8, padding: '0.8rem 0.95rem' }}>
+                  <div style={{ fontSize: '0.73rem', textTransform: 'uppercase', color: 'var(--metal-silver)', fontWeight: 600, marginBottom: '0.3rem' }}>
+                    Engineering Background
+                  </div>
+                  <div style={{ fontSize: '0.84rem', lineHeight: 1.55, color: 'var(--text-secondary)' }}>
+                    {activeTopic.background}
+                  </div>
+                </div>
+              )}
+              {activeTopic.corePrinciple && (
+                <div style={{ background: 'rgba(0,229,255,0.05)', border: '1px solid rgba(0,229,255,0.25)', borderRadius: 8, padding: '0.8rem 0.95rem' }}>
+                  <div style={{ fontSize: '0.73rem', textTransform: 'uppercase', color: 'var(--accent-cyan)', fontWeight: 600, marginBottom: '0.3rem' }}>
+                    Core Operating Principle
+                  </div>
+                  <div style={{ fontSize: '0.84rem', lineHeight: 1.55, color: 'var(--text-primary)' }}>
+                    {activeTopic.corePrinciple}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* Detailed Technical Explanation */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', marginBottom: '1rem' }}>
             {activeTopic.explanation.map((p, i) => (
-              <p key={i} style={{ margin: 0, fontSize: '0.9rem', lineHeight: 1.6, color: 'var(--text-primary)' }}>
+              <p key={i} style={{ margin: 0, fontSize: '0.89rem', lineHeight: 1.6, color: 'var(--text-primary)' }}>
                 {p}
               </p>
             ))}
           </div>
 
-          {/* Equations */}
+          {/* Equations with Variables & SI Units */}
           {activeTopic.equationIds.length > 0 && (
             <div style={{ marginBottom: '1rem' }}>
               <h3 style={{ fontSize: '0.85rem', textTransform: 'uppercase', color: 'var(--metal-silver)', margin: '0 0 0.5rem' }}>
-                Governing Equations & Assumptions
+                Governing Equations, Variables & Assumptions
               </h3>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
                 {activeTopic.equationIds.map((eqId) => {
@@ -153,12 +230,19 @@ export function InsightsPage() {
                   if (!eq) return null;
                   return (
                     <div key={eq.id} style={{ border: '1px solid var(--border-hairline)', borderRadius: 6, padding: '0.75rem', background: '#0e1116' }}>
-                      <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.35rem' }}>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.35rem', flexWrap: 'wrap', gap: '0.3rem' }}>
                         <strong style={{ fontSize: '0.85rem' }}>{eq.name}</strong>
                         <span className="kin-badge mono">{eq.modelClass}</span>
                       </div>
                       <div style={{ margin: '0.45rem 0', overflowX: 'auto' }}>
                         <KatexMath latex={eq.latex} displayMode />
+                      </div>
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.3rem', marginBottom: '0.45rem' }}>
+                        {eq.variables.map((v) => (
+                          <span key={v.symbol} className="kin-badge" style={{ fontSize: '0.72rem' }}>
+                            <KatexMath latex={v.symbol} /> : {v.meaning} [{v.unit}]
+                          </span>
+                        ))}
                       </div>
                       <div style={{ fontSize: '0.76rem', color: 'var(--text-secondary)' }}>
                         <strong>Assumptions:</strong> {eq.assumptions} · <strong>Bounds:</strong> {eq.validityLimits}
@@ -170,44 +254,134 @@ export function InsightsPage() {
             </div>
           )}
 
-          {/* Worked Example */}
+          {/* Worked Numerical Example */}
           <div style={{ background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.3)', borderRadius: 8, padding: '0.85rem 1rem', marginBottom: '1rem' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: '#6ee7b7', fontSize: '0.8rem', fontWeight: 600, marginBottom: '0.3rem' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: '#6ee7b7', fontSize: '0.8rem', fontWeight: 600, marginBottom: '0.35rem' }}>
               <CheckCircle2 size={15} />
               Worked Numerical Example
             </div>
-            <div style={{ fontSize: '0.84rem', marginBottom: '0.25rem' }}>{activeTopic.workedExample.prompt}</div>
-            <div className="mono" style={{ fontSize: '0.82rem', color: 'var(--text-primary)' }}>
-              {activeTopic.workedExample.resultSummary}
+            <div style={{ fontSize: '0.85rem', marginBottom: '0.35rem', fontWeight: 500 }}>{activeTopic.workedExample.prompt}</div>
+            {activeTopic.workedExample.steps && activeTopic.workedExample.steps.length > 0 && (
+              <ol style={{ margin: '0 0 0.45rem', paddingLeft: '1.2rem', fontSize: '0.82rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
+                {activeTopic.workedExample.steps.map((st, idx) => (
+                  <li key={idx}>{st}</li>
+                ))}
+              </ol>
+            )}
+            <div className="mono" style={{ fontSize: '0.82rem', color: 'var(--text-primary)', marginBottom: activeTopic.workedExample.interpretation ? '0.3rem' : 0 }}>
+              Result: {activeTopic.workedExample.resultSummary}
             </div>
+            {activeTopic.workedExample.interpretation && (
+              <div style={{ fontSize: '0.8rem', color: '#a7f3d0', lineHeight: 1.45 }}>
+                <strong>Interpretation:</strong> {activeTopic.workedExample.interpretation}
+              </div>
+            )}
           </div>
 
-          {/* Linked Components + Sim Deep Link */}
+          {/* Practical Application & System Relationships */}
+          {(activeTopic.practicalApplication || activeTopic.systemRelationships) && (
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.75rem', marginBottom: '1rem' }}>
+              {activeTopic.practicalApplication && (
+                <div style={{ background: 'rgba(14,17,22,0.55)', border: '1px solid var(--border-hairline)', borderRadius: 8, padding: '0.75rem 0.9rem' }}>
+                  <div style={{ fontSize: '0.72rem', textTransform: 'uppercase', color: 'var(--accent-cyan)', fontWeight: 600, marginBottom: '0.25rem' }}>
+                    Practical Automotive Application
+                  </div>
+                  <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
+                    {activeTopic.practicalApplication}
+                  </div>
+                </div>
+              )}
+              {activeTopic.systemRelationships && (
+                <div style={{ background: 'rgba(14,17,22,0.55)', border: '1px solid var(--border-hairline)', borderRadius: 8, padding: '0.75rem 0.9rem' }}>
+                  <div style={{ fontSize: '0.72rem', textTransform: 'uppercase', color: 'var(--accent-amber)', fontWeight: 600, marginBottom: '0.25rem' }}>
+                    Relationship With Other Systems
+                  </div>
+                  <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
+                    {activeTopic.systemRelationships}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* Assumptions & Limitations */}
+          {activeTopic.assumptionsAndLimitations && activeTopic.assumptionsAndLimitations.length > 0 && (
+            <div style={{ background: 'rgba(245,158,11,0.08)', border: '1px solid rgba(245,158,11,0.28)', borderRadius: 8, padding: '0.75rem 0.95rem', marginBottom: '1rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', color: 'var(--accent-amber)', fontSize: '0.76rem', fontWeight: 600, marginBottom: '0.25rem' }}>
+                <AlertTriangle size={14} />
+                Model Assumptions & Limitations
+              </div>
+              <ul style={{ margin: 0, paddingLeft: '1.15rem', fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.45 }}>
+                {activeTopic.assumptionsAndLimitations.map((lim, i) => (
+                  <li key={i}>{lim}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {/* Linked Components, Library Modules & Sim Deep Link */}
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', borderTop: '1px solid var(--border-hairline)', paddingTop: '0.85rem' }}>
             <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap' }}>
-              {activeTopic.componentIds.map((cid) => (
-                <button
-                  key={cid}
-                  type="button"
-                  className="kin-btn kin-btn-sm mono"
-                  onClick={() => {
-                    if (activeTopic.simLink.configId) setActiveConfigId(activeTopic.simLink.configId);
-                    selectComponent(cid);
-                    navigate('/anatomy');
-                  }}
-                >
-                  {COMPONENT_BY_ID[cid]?.name ?? cid}
-                </button>
-              ))}
+              {activeTopic.componentIds.map((cid) => {
+                const dyn = DYNAMICS_MODEL_INFO[cid];
+                if (dyn) {
+                  return (
+                    <button
+                      key={cid}
+                      type="button"
+                      className="kin-btn kin-btn-sm mono"
+                      onClick={() => {
+                        setActiveConfigId(activeTopic.simLink.configId ?? dyn.defaultConfigId);
+                        setSimActiveTab('dynamics');
+                        setDynamicsSubTab(dyn.subTab);
+                        navigate('/simulator');
+                      }}
+                    >
+                      {dyn.name}
+                    </button>
+                  );
+                }
+                return (
+                  <button
+                    key={cid}
+                    type="button"
+                    className="kin-btn kin-btn-sm mono"
+                    onClick={() => {
+                      if (activeTopic.simLink.configId) setActiveConfigId(activeTopic.simLink.configId);
+                      selectComponent(cid);
+                      navigate('/anatomy');
+                    }}
+                  >
+                    {COMPONENT_BY_ID[cid]?.name ?? cid}
+                  </button>
+                );
+              })}
+
+              {(activeTopic.relatedLibraryIds ?? []).map((modId) => {
+                const mod = TECHNICAL_LIBRARY_MODULES.find((m) => m.id === modId);
+                if (!mod) return null;
+                return (
+                  <button
+                    key={mod.id}
+                    type="button"
+                    className="kin-btn kin-btn-sm"
+                    style={{ borderColor: 'rgba(0,229,255,0.4)' }}
+                    onClick={() => {
+                      setSelectedLibraryModuleId(mod.id);
+                      navigate('/library');
+                    }}
+                  >
+                    <Layers size={12} />
+                    Module {mod.number}: {mod.title}
+                  </button>
+                );
+              })}
             </div>
 
             <button
               type="button"
               className="kin-btn kin-btn-sm kin-btn-primary"
-              onClick={() => {
-                if (activeTopic.simLink.configId) setActiveConfigId(activeTopic.simLink.configId);
-                navigate(activeTopic.simLink.route);
-              }}
+              onClick={handleOpenSimLink}
             >
               <BookOpen size={13} />
               {activeTopic.simLink.label}
