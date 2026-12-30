@@ -18,12 +18,13 @@ import { ENGINEERING_INSIGHTS } from '../../data/insights';
 import { TECHNICAL_LIBRARY_MODULES } from '../../data/library';
 import { REFERENCES } from '../../data/references';
 import { AssetImage } from '../../shared/AssetImage';
+import { Icon } from '../../shared/Icon';
 import { KatexMath } from '../../shared/KatexMath';
 import { ComponentDiagrams, componentThumb, ComponentStills } from './ComponentDiagrams';
 import { ComponentModels } from './ComponentModels';
 import { ReportButton } from '../../shared/ReportButton';
 import { useKineraStore } from '../../store/useKineraStore';
-import type { ComponentMetadata, ConfigId } from '../../types/kinera';
+import type { ComponentMetadata, ConfigId, RelationshipType } from '../../types/kinera';
 
 type InspectorTab = 'overview' | 'anatomy' | 'physics' | 'limits';
 
@@ -32,6 +33,25 @@ interface Props {
   activeConfigId: ConfigId;
   onOpenEquations: (equationIds: string[]) => void;
 }
+
+const RELATION_NAMES: Record<RelationshipType, string> = {
+  mechanical_drive: 'turns',
+  structural_mount: 'holds',
+  electrical_hv_dc: 'high voltage DC',
+  electrical_ac_phase: 'three-phase AC',
+  control_signal: 'signal',
+  hydraulic_pressure: 'brake fluid',
+  tire_road_contact: 'road contact',
+};
+const RELATION_ICONS: Record<RelationshipType, string> = {
+  mechanical_drive: 'flow/ico-rel-mechanical-drive',
+  structural_mount: 'flow/ico-rel-structural-mount',
+  electrical_hv_dc: 'flow/ico-rel-electrical-hv-dc',
+  electrical_ac_phase: 'flow/ico-rel-electrical-ac-phase',
+  control_signal: 'flow/ico-rel-control-signal',
+  hydraulic_pressure: 'flow/ico-rel-hydraulic-pressure',
+  tire_road_contact: 'flow/ico-rel-tire-road-contact',
+};
 
 export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEquations }: Props) {
   const navigate = useNavigate();
@@ -355,9 +375,9 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
                     style={{ justifyContent: 'space-between', borderColor: 'rgba(59,130,246,0.4)' }}
                     onClick={() => selectComponent(r.sourceId)}
                   >
-                    <span>← {COMPONENT_BY_ID[r.sourceId]?.name ?? r.sourceId}</span>
+                    <span><Icon name={RELATION_ICONS[r.relationshipType]} /> ← {COMPONENT_BY_ID[r.sourceId]?.name ?? r.sourceId}</span>
                     <span className="mono" style={{ fontSize: '0.68rem', color: '#93c5fd' }}>
-                      {r.relationshipType}
+                      {RELATION_NAMES[r.relationshipType]}
                     </span>
                   </button>
                 ))}
@@ -369,9 +389,9 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
                     style={{ justifyContent: 'space-between', borderColor: 'rgba(245,158,11,0.4)' }}
                     onClick={() => selectComponent(r.targetId)}
                   >
-                    <span>→ {COMPONENT_BY_ID[r.targetId]?.name ?? r.targetId}</span>
+                    <span><Icon name={RELATION_ICONS[r.relationshipType]} /> → {COMPONENT_BY_ID[r.targetId]?.name ?? r.targetId}</span>
                     <span className="mono" style={{ fontSize: '0.68rem', color: '#fcd34d' }}>
-                      {r.relationshipType}
+                      {RELATION_NAMES[r.relationshipType]}
                     </span>
                   </button>
                 ))}

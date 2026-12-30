@@ -1,4 +1,4 @@
-import { BookOpen, RotateCcw } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { CONFIG_BY_ID } from '../../data/configs';
 import { SIMULATOR_GUIDES } from '../../data/simulatorGuides';
@@ -7,6 +7,8 @@ import { formatAngle, formatSpeed, radToDeg } from '../../simulation/units';
 import { EngineeringChart } from '../../shared/EngineeringChart';
 import { LutBar } from '../../shared/LutBar';
 import { EquationDrawer } from '../../shared/EquationDrawer';
+import { Icon } from '../../shared/Icon';
+import { SurfacePicker } from './SurfacePicker';
 import { InputParamHelp, OutputMetricHelp } from '../../shared/ParamHelp';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { ErrorEnvelope } from '../../types/kinera';
@@ -209,11 +211,11 @@ export function DynamicsSimTab() {
         <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
           {(
             [
-              { id: 'longitudinal', label: '1. Longitudinal & Grade' },
-              { id: 'lateral', label: '2. Lateral Bicycle Model' },
-              { id: 'braking', label: '3. Braking & Weight Transfer' },
-              { id: 'traction', label: '4. Friction Circle & Performance' },
-            ] as { id: DynamicsSubTab; label: string }[]
+              { id: 'longitudinal', label: '1. Longitudinal & Grade', icon: 'longitudinal' },
+              { id: 'lateral', label: '2. Lateral Bicycle Model', icon: 'lateral' },
+              { id: 'braking', label: '3. Braking & Weight Transfer', icon: 'braking' },
+              { id: 'traction', label: '4. Friction Circle & Performance', icon: 'tire-traction' },
+            ] as { id: DynamicsSubTab; label: string; icon: string }[]
           ).map((t) => (
             <button
               key={t.id}
@@ -222,6 +224,7 @@ export function DynamicsSimTab() {
               onClick={() => setSubTab(t.id)}
               data-testid={`dynamics-subtab-${t.id}`}
             >
+              <Icon name={`domain/ico-dyn-${t.icon}`} size={18} />
               {t.label}
             </button>
           ))}
@@ -242,7 +245,7 @@ export function DynamicsSimTab() {
             Equations
           </button>
           <button type="button" className="kin-btn kin-btn-sm" onClick={resetSimToConfigDefaults}>
-            <RotateCcw size={13} />
+            <Icon name="controls/ctrl-sim-reset-defaults" />
             Reset
           </button>
         </div>
@@ -328,6 +331,8 @@ export function DynamicsSimTab() {
                 }}
                 className="kin-range"
               />
+              <span className="kin-sr" id="dyn-surface">Road surface</span>
+              <SurfacePicker labelledBy="dyn-surface" mu={simWheelMu} onPick={(m) => updateSimParams({ simWheelMu: [m, m, m, m] })} />
             </div>
 
             {(subTab === 'longitudinal' || subTab === 'braking') && (

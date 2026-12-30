@@ -10,12 +10,15 @@ import { InputParamHelp, OutputMetricHelp } from '../../shared/ParamHelp';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { ConfigId, ErrorEnvelope } from '../../types/kinera';
 import { ReportButton } from '../../shared/ReportButton';
+import { Icon } from '../../shared/Icon';
 import { ConceptSketches } from './ConceptSketches';
 import { SimErrorPanel } from './Diagnostics';
 import { HeadToHead } from './HeadToHead';
 import { HudWidget } from './HudWidget';
 import { SimModelGuidePanel } from './SimModelGuidePanel';
 import { buildComparisonInput } from './simInputs';
+import { LaunchBars } from './LaunchBars';
+import { SurfacePicker } from './SurfacePicker';
 import { comparisonReport } from './simReports';
 
 const SERIES_COLORS = ['#00E5FF', '#3B82F6', '#F59E0B', '#10B981', '#A855F7', '#FB7185', '#CBD5E1'];
@@ -123,6 +126,7 @@ export function ComparisonSimTab() {
                   onClick={() => toggleConfig(cfg.id)}
                   data-testid={`compare-toggle-${cfg.code}`}
                 >
+                  <Icon name={`layouts/ico-layout-${cfg.id.replace('vehicle.config.', '')}`} size={20} />
                   {cfg.code}
                 </button>
               );
@@ -150,20 +154,8 @@ export function ComparisonSimTab() {
             </span>
 
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.15rem' }}>
-              <select
-                aria-label="Comparison surface mu"
-                className="kin-select mono"
-                value={simWheelMu[0]}
-                onChange={(e) => {
-                  const m = Number(e.target.value);
-                  updateSimParams({ simWheelMu: [m, m, m, m] });
-                }}
-              >
-                <option value={0.9}>Dry Asphalt (mu=0.90)</option>
-                <option value={0.55}>Wet Asphalt (mu=0.55)</option>
-                <option value={0.3}>Snow (mu=0.30)</option>
-                <option value={0.15}>Ice (mu=0.15)</option>
-              </select>
+              <span className="kin-sr" id="compare-surface">Road surface</span>
+              <SurfacePicker labelledBy="compare-surface" mu={simWheelMu} onPick={(m) => updateSimParams({ simWheelMu: [m, m, m, m] })} />
               {inGuide.comp_mu && <InputParamHelp guide={inGuide.comp_mu} />}
             </span>
 
@@ -209,6 +201,14 @@ export function ComparisonSimTab() {
           height={235}
         />
       </div>
+
+      <LaunchBars
+        rows={entries.flatMap((e) =>
+          e.summaryMetrics.zeroTo100KmhSec
+            ? [{ id: e.configurationId, code: e.code, sec: e.summaryMetrics.zeroTo100KmhSec.value }]
+            : [],
+        )}
+      />
 
       {/* Quantitative Comparison Matrix */}
       {entries.length > 0 && (

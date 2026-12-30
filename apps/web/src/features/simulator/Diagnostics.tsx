@@ -1,7 +1,8 @@
-import { AlertCircle, AlertTriangle, ChevronDown, ChevronRight, Info } from 'lucide-react';
+import { AlertCircle, ChevronDown, ChevronRight, Info } from 'lucide-react';
 import { useState } from 'react';
 import { listAssets } from '../../assets/assets';
 import { AssetGallery, AssetImage } from '../../shared/AssetImage';
+import { Icon } from '../../shared/Icon';
 import type { ErrorEnvelope } from '../../types/kinera';
 
 const CARDS = 'assets/diagrams/warnings';
@@ -19,6 +20,21 @@ const WARN_CARD: Record<string, string> = {
   WARN_WHEEL_LOCK_FRONT: 'wheel-lock-front',
   WARN_WHEEL_LOCK_REAR: 'wheel-lock-rear',
 };
+
+const ERR_ICON: Record<string, string> = {
+  ERR_SCHEMA_VERSION_MISMATCH: 'schema-mismatch',
+  ERR_TOPO_DISCONNECTED_PATH: 'topo-disconnected',
+  ERR_TOPO_UNSUPPORTED_CONFIG: 'topo-unsupported',
+};
+
+/** Icon of a warning or error code, or null for codes without one. */
+function diagnosticIcon(code: string): string | null {
+  const warn = WARN_CARD[code];
+  if (warn) return `diagnostics/ico-warn-${warn}`;
+  const err = ERR_ICON[code] ?? code.replace(/^ERR_(SIM_)?/, '').toLowerCase().replace(/_/g, '-');
+  const path = `assets/ui/icons/diagnostics/ico-err-${err}.svg`;
+  return listAssets('assets/ui/icons/diagnostics').includes(path) ? `diagnostics/ico-err-${err}` : null;
+}
 
 const playbook = (code: string) => {
   const path = `${PLAYBOOKS}/playbook-${code.toLowerCase().replace(/_/g, '-')}.svg`;
@@ -44,11 +60,10 @@ export function SimWarnings({ warnings }: { warnings: { code: string; message: s
         const images = diagnosticImages(w.code);
         const info = w.code.startsWith('INFO');
         const isOpen = open === w.code;
-        const Icon = info ? Info : AlertTriangle;
         return (
           <div key={w.code} className="kin-disclaimer" style={{ flexDirection: 'column', alignItems: 'stretch', gap: '0.5rem' }}>
             <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
-              <Icon size={15} />
+              {info || !diagnosticIcon(w.code) ? <Info size={15} /> : <Icon name={diagnosticIcon(w.code)!} size={26} />}
               <span className="mono" style={{ fontWeight: 700 }}>{w.code}</span>
               <span style={{ flex: '1 1 220px' }}>{w.message}</span>
               {images.length > 0 && (
@@ -83,7 +98,7 @@ export function SimErrorPanel({ error }: { error: ErrorEnvelope }) {
   return (
     <div className="kin-panel" style={{ borderColor: 'var(--accent-red)', padding: '0.75rem' }} role="alert">
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', color: '#fca5a5', fontWeight: 600 }}>
-        <AlertCircle size={16} />
+        {diagnosticIcon(error.error.code) ? <Icon name={diagnosticIcon(error.error.code)!} size={26} /> : <AlertCircle size={16} />}
         <span className="mono">{error.error.code}</span>
       </div>
       <div style={{ fontSize: '0.82rem', marginTop: '0.25rem' }}>{error.error.message}</div>
@@ -114,6 +129,19 @@ export function DiagnosticsGuide() {
       {groups.map(([title, paths]) => (
         <div key={title} className="kin-stack">
           <h3 className="kin-panel-title">{title}</h3>
+          <ul className="kin-code-list">
+            {paths.flatMap((p) => {
+              const icon = diagnosticIcon(codeOf(p));
+              return icon ? (
+                <li key={p}>
+                  <Icon name={icon} size={24} />
+                  <span className="mono">{codeOf(p)}</span>
+                </li>
+              ) : (
+                []
+              );
+            })}
+          </ul>
           <AssetGallery paths={paths} titleOf={codeOf} minWidth={300} />
         </div>
       ))}

@@ -1,8 +1,17 @@
 import { REFERENCES } from '../data/references';
 import { EQUATIONS } from '../data/equations';
 import { equationPictures } from '../assets/learningAssets';
+import { assetUrl } from '../assets/assets';
+import type { EquationClass } from '../types/kinera';
 import { AssetImage } from './AssetImage';
 import { KatexMath } from './KatexMath';
+
+const MODEL_CLASS: Record<EquationClass, { file: string; alt: string }> = {
+  exact_identity: { file: 'exact-identity', alt: 'Exact identity: exact by definition' },
+  idealized_model: { file: 'idealized-model', alt: 'Idealized model: physics law, ideal parts' },
+  educational_approximation: { file: 'educational-approx', alt: 'Educational approximation: simplified for learning' },
+  empirical_map: { file: 'empirical-map', alt: 'Empirical map: curve read from a table' },
+};
 
 /** One equation with its symbols, limits and pictures. */
 export function EquationCard({ id, showSource = false }: { id: string; showSource?: boolean }) {
@@ -14,7 +23,12 @@ export function EquationCard({ id, showSource = false }: { id: string; showSourc
     <div className="kin-equation">
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: '0.5rem', flexWrap: 'wrap' }}>
         <strong style={{ fontSize: '0.88rem' }}>{eq.name}</strong>
-        <span className="kin-badge mono">{eq.modelClass}</span>
+        <img
+          src={assetUrl(`assets/ui/badges/badge-${MODEL_CLASS[eq.modelClass].file}.svg`)}
+          alt={MODEL_CLASS[eq.modelClass].alt}
+          width={164}
+          height={40}
+        />
       </div>
       <div style={{ margin: '0.5rem 0', overflowX: 'auto' }}>
         <KatexMath latex={eq.latex} displayMode />

@@ -1,7 +1,8 @@
 import { Bounds, Center, OrbitControls } from '@react-three/drei';
 import { Canvas, useThree } from '@react-three/fiber';
-import { Suspense, useEffect, useMemo } from 'react';
+import { Suspense, useEffect, useMemo, useState } from 'react';
 import * as THREE from 'three';
+import { Icon } from '../shared/Icon';
 import { MATERIAL_PACKS } from './look/catalog';
 import { loadEnvironment } from './look/environment';
 import { applyPack, loadPack, loadTexture } from './look/textures';
@@ -104,6 +105,16 @@ export function PartViewer({
   finish?: Finish;
   height?: number;
 }) {
+  const [failed, setFailed] = useState<string | null>(null);
+  if (failed === path) {
+    return (
+      <div className="kin-part-viewer kin-state-art" style={{ height, alignContent: 'center' }} role="note">
+        <Icon name="diagnostics/ico-err-asset-glb-failed" size={44} />
+        <span>This 3D model could not be loaded. Check the connection and open it again.</span>
+      </div>
+    );
+  }
+
   return (
     <div
       className="kin-part-viewer"
@@ -115,7 +126,7 @@ export function PartViewer({
       <Canvas dpr={[1, 2]} camera={{ position: [1.2, 0.8, 1.4], fov: 32, near: 0.001, far: 60 }}>
         <StudioLight />
         <directionalLight position={[3, 5, 4]} intensity={1.6} />
-        <ModelBoundary resetKey={path} fallback={null}>
+        <ModelBoundary resetKey={path} fallback={null} onFail={() => setFailed(path)}>
           <Suspense fallback={null}>
             <Bounds key={path} fit clip observe margin={1.15} maxDuration={0.01}>
               <Center>

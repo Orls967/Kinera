@@ -3,6 +3,7 @@ import { Pause, Play } from 'lucide-react';
 import { Gauge } from '../../shared/Gauge';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { TimeSeriesFrame } from '../../types/kinera';
+import { Icon } from '../../shared/Icon';
 import { HudWidget } from './HudWidget';
 import type { DynamicsSubTab } from './simInputs';
 
@@ -87,7 +88,10 @@ export function DynamicsInstruments({
             height={78}
           />
         )}
-        <HudWidget id="loads" value={{ n: frame.wheelNormalLoadsN, max: maxLoad }} />
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem' }}>
+          <Icon name="domain/ico-dyn-weight-transfer" size={30} />
+          <HudWidget id="loads" value={{ n: frame.wheelNormalLoadsN, max: maxLoad }} />
+        </span>
         <HudWidget
           id="friction"
           value={{

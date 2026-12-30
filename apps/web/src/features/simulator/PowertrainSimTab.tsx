@@ -1,4 +1,4 @@
-import { BookOpen, RotateCcw } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { CONFIG_BY_ID } from '../../data/configs';
 import { SIMULATOR_GUIDES } from '../../data/simulatorGuides';
@@ -7,6 +7,8 @@ import { formatAngularSpeed, formatPower, formatTorque } from '../../simulation/
 import { EngineeringChart } from '../../shared/EngineeringChart';
 import { Gauge } from '../../shared/Gauge';
 import { EquationDrawer } from '../../shared/EquationDrawer';
+import { Icon } from '../../shared/Icon';
+import { SurfacePicker } from './SurfacePicker';
 import { InputParamHelp, OutputMetricHelp } from '../../shared/ParamHelp';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { DiffMode, ErrorEnvelope, FourWdMode } from '../../types/kinera';
@@ -19,13 +21,13 @@ import { SimModelGuidePanel } from './SimModelGuidePanel';
 import { buildPowertrainInput } from './simInputs';
 import { powertrainReport } from './simReports';
 
-const SURFACE_PRESETS = [
-  { label: 'Dry Asphalt (0.90)', mu: 0.9 },
-  { label: 'Wet Asphalt (0.55)', mu: 0.55 },
-  { label: 'Gravel (0.45)', mu: 0.45 },
-  { label: 'Packed Snow (0.30)', mu: 0.3 },
-  { label: 'Ice (0.15)', mu: 0.15 },
-];
+const DIFF_MODES: Record<DiffMode, { label: string; icon: string }> = {
+  open: { label: 'Open', icon: 'open' },
+  lsd: { label: 'LSD', icon: 'lsd' },
+  locked: { label: 'Locked', icon: 'locked' },
+  center_diff: { label: 'Center', icon: 'center' },
+  ev_electronic: { label: 'Electronic', icon: 'ev-electronic' },
+};
 
 export function PowertrainSimTab() {
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
@@ -181,7 +183,7 @@ export function PowertrainSimTab() {
               }}
               data-testid="powertrain-reset-btn"
             >
-              <RotateCcw size={13} />
+              <Icon name="controls/ctrl-sim-reset-defaults" />
               Reset
             </button>
           </div>
@@ -285,6 +287,7 @@ export function PowertrainSimTab() {
                     style={{ flex: 1 }}
                     onClick={() => setFourWdMode(m)}
                   >
+                    <Icon name={`sim/ico-4wd-${m.toLowerCase()}`} size={18} />
                     {m}
                   </button>
                 ))}
@@ -328,44 +331,32 @@ export function PowertrainSimTab() {
             </div>
           )}
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem', marginBottom: '0.7rem' }}>
-            <label style={{ fontSize: '0.76rem', color: 'var(--text-secondary)' }}>
-              <span style={{ display: 'inline-flex', alignItems: 'center' }}>
-                Differential Mode
-                {inGuide.diff_mode && <InputParamHelp guide={inGuide.diff_mode} />}
-              </span>
-              <select
-                className="kin-select"
-                style={{ width: '100%', marginTop: '0.25rem' }}
-                value={simDiffMode}
-                onChange={(e) => updateSimParams({ simDiffMode: e.target.value as DiffMode })}
-              >
-                {config.supportedDiffModes.map((dm) => (
-                  <option key={dm} value={dm}>
-                    {dm.toUpperCase()}
-                  </option>
-                ))}
-              </select>
-            </label>
+          <div style={{ marginBottom: '0.7rem' }}>
+            <div className="kin-choice-label" id="diff-mode-label">
+              Differential Mode
+              {inGuide.diff_mode && <InputParamHelp guide={inGuide.diff_mode} />}
+            </div>
+            <div className="kin-choice" role="group" aria-labelledby="diff-mode-label">
+              {config.supportedDiffModes.map((dm) => (
+                <button
+                  key={dm}
+                  type="button"
+                  aria-pressed={simDiffMode === dm}
+                  className={`kin-btn kin-btn-sm ${simDiffMode === dm ? 'kin-btn-primary' : ''}`}
+                  onClick={() => updateSimParams({ simDiffMode: dm })}
+                >
+                  <Icon name={`sim/ico-diff-${DIFF_MODES[dm].icon}`} size={18} />
+                  {DIFF_MODES[dm].label}
+                </button>
+              ))}
+            </div>
+          </div>
 
-            <label style={{ fontSize: '0.76rem', color: 'var(--text-secondary)' }}>
-              Surface Preset (All Wheels)
-              <select
-                className="kin-select"
-                style={{ width: '100%', marginTop: '0.25rem' }}
-                value={simWheelMu[0]}
-                onChange={(e) => {
-                  const m = Number(e.target.value);
-                  updateSimParams({ simWheelMu: [m, m, m, m] });
-                }}
-              >
-                {SURFACE_PRESETS.map((sp) => (
-                  <option key={sp.label} value={sp.mu}>
-                    {sp.label}
-                  </option>
-                ))}
-              </select>
-            </label>
+          <div style={{ marginBottom: '0.7rem' }}>
+            <div className="kin-choice-label" id="surface-label">
+              Road surface, all wheels
+            </div>
+            <SurfacePicker labelledBy="surface-label" mu={simWheelMu} onPick={(m) => updateSimParams({ simWheelMu: [m, m, m, m] })} />
           </div>
 
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem', marginBottom: '0.7rem' }}>

@@ -4,151 +4,188 @@
   "terms": [
     {
       "en": "Angular Velocity",
-      "id": "Angular Velocity (Istilah Teknik SI)"
+      "id": "Kecepatan sudut",
+      "definition": "Laju putaran, sama dengan 2π·RPM/60."
     },
     {
       "en": "Mechanical Power",
-      "id": "Mechanical Power (Istilah Teknik SI)"
+      "id": "Daya mekanis",
+      "definition": "Laju kerja mekanis, yaitu torsi poros dikali kecepatan sudut."
     },
     {
       "en": "ISO 8855",
-      "id": "ISO 8855 (Istilah Teknik SI)"
+      "id": "ISO 8855",
+      "definition": "Standar sumbu koordinat kendaraan: +X ke depan, +Y ke kiri, +Z ke atas."
     },
     {
       "en": "Unibody Monocoque",
-      "id": "Unibody Monocoque (Istilah Teknik SI)"
+      "id": "Bodi monokok",
+      "definition": "Bodi dari pelat baja yang sekaligus menjadi rangka penahan beban."
     },
     {
       "en": "Swept Displacement",
-      "id": "Swept Displacement (Istilah Teknik SI)"
+      "id": "Kapasitas mesin",
+      "definition": "Volume total yang disapu semua piston dari titik mati bawah ke titik mati atas."
     },
     {
       "en": "Compression Ratio",
-      "id": "Compression Ratio (Istilah Teknik SI)"
+      "id": "Rasio kompresi",
+      "definition": "Volume silinder terbesar dibagi volume ruang bakar saat piston di titik mati atas (acuan 10,5:1)."
     },
     {
       "en": "WOT",
-      "id": "WOT (Istilah Teknik SI)"
+      "id": "Gas penuh",
+      "definition": "Katup gas terbuka penuh, beban maksimum mesin."
     },
     {
       "en": "Volumetric Efficiency",
-      "id": "Volumetric Efficiency (Istilah Teknik SI)"
+      "id": "Efisiensi volumetrik",
+      "definition": "Massa udara yang benar-benar masuk dibagi massa udara ideal untuk volume silinder itu."
     },
     {
       "en": "Overdrive",
-      "id": "Overdrive (Istilah Teknik SI)"
+      "id": "Overdrive",
+      "definition": "Rasio gigi di bawah 1, sehingga poros keluar berputar lebih cepat daripada poros masuk."
     },
     {
       "en": "Transaxle",
-      "id": "Transaxle (Istilah Teknik SI)"
+      "id": "Transaxle",
+      "definition": "Girboks dan diferensial dalam satu rumah, umum pada mobil penggerak roda depan."
     },
     {
       "en": "Synchromesh",
-      "id": "Synchromesh (Istilah Teknik SI)"
+      "id": "Sinkromes",
+      "definition": "Cincin gesek yang menyamakan putaran poros dan gigi sebelum gigi terkunci."
     },
     {
       "en": "Torque Converter",
-      "id": "Torque Converter (Istilah Teknik SI)"
+      "id": "Konverter torsi",
+      "definition": "Kopling fluida pada transmisi otomatis yang melipatgandakan torsi saat mulai jalan."
     },
     {
       "en": "Torque Bias Ratio",
-      "id": "Torque Bias Ratio (Istilah Teknik SI)"
+      "id": "Rasio bias torsi",
+      "definition": "Batas perbandingan torsi roda yang mencengkeram terhadap roda yang selip pada LSD."
     },
     {
       "en": "Hypoid Gearset",
-      "id": "Hypoid Gearset (Istilah Teknik SI)"
+      "id": "Gigi hipoid",
+      "definition": "Pasangan gigi akhir bersudut 90° dengan sumbu bergeser, dipakai pada gardan."
     },
     {
       "en": "Driveline Wind-Up",
-      "id": "Driveline Wind-Up (Istilah Teknik SI)"
+      "id": "Puntiran penggerak",
+      "definition": "Tegangan puntir yang menumpuk saat 4WD terkunci berbelok di jalan yang mencengkeram kuat."
     },
     {
       "en": "Matched Baseline",
-      "id": "Matched Baseline (Istilah Teknik SI)"
+      "id": "Baseline setara",
+      "definition": "Pembandingan yang menyamakan massa, ban, aerodinamika, dan gesekan jalan semua mobil."
     },
     {
       "en": "Drivetrain Topology",
-      "id": "Drivetrain Topology (Istilah Teknik SI)"
+      "id": "Topologi penggerak",
+      "definition": "Peta jalur daya dari mesin atau motor sampai ke roda penggerak."
     },
     {
       "en": "Parameter Baseline Audit",
-      "id": "Parameter Baseline Audit (Istilah Teknik SI)"
+      "id": "Audit parameter",
+      "definition": "Tabel yang menandai spesifikasi mana yang disamakan dan mana yang memang berbeda."
     },
     {
       "en": "State of Charge",
-      "id": "State of Charge (Istilah Teknik SI)"
+      "id": "Isi baterai",
+      "definition": "Bagian energi baterai yang masih bisa dipakai, dari 0 sampai 1."
     },
     {
       "en": "BMS",
-      "id": "BMS (Istilah Teknik SI)"
+      "id": "Sistem manajemen baterai",
+      "definition": "Pengawas tegangan, arus, isi, suhu, dan batas daya baterai."
     },
     {
       "en": "Open-Circuit Voltage",
-      "id": "Open-Circuit Voltage (Istilah Teknik SI)"
+      "id": "Tegangan tanpa beban",
+      "definition": "Tegangan baterai saat tidak ada arus yang mengalir."
     },
     {
       "en": "Joule Heating",
-      "id": "Joule Heating (Istilah Teknik SI)"
+      "id": "Panas Joule",
+      "definition": "Panas akibat hambatan di dalam sel baterai dan batang penghantar."
     },
     {
       "en": "Field Weakening",
-      "id": "Field Weakening (Istilah Teknik SI)"
+      "id": "Pelemahan medan",
+      "definition": "Arus stator negatif pada sumbu d yang mengurangi fluks agar motor bisa berputar di atas kecepatan dasar."
     },
     {
       "en": "Base Speed",
-      "id": "Base Speed (Istilah Teknik SI)"
+      "id": "Kecepatan dasar",
+      "definition": "Putaran P_puncak / T_puncak, tempat motor beralih dari torsi tetap ke daya tetap."
     },
     {
       "en": "PMSM",
-      "id": "PMSM (Istilah Teknik SI)"
+      "id": "Motor sinkron magnet permanen",
+      "definition": "Motor dengan magnet permanen yang tertanam di rotor."
     },
     {
       "en": "FOC",
-      "id": "FOC (Istilah Teknik SI)"
+      "id": "Kendali berorientasi medan",
+      "definition": "Cara mengatur arus fluks dan arus torsi stator secara terpisah."
     },
     {
       "en": "Understeer Gradient",
-      "id": "Understeer Gradient (Istilah Teknik SI)"
+      "id": "Gradien understeer",
+      "definition": "Kepekaan kemudi pada kondisi tetap: understeer (>0), netral (=0), atau oversteer (<0)."
     },
     {
       "en": "Slip Angle",
-      "id": "Slip Angle (Istilah Teknik SI)"
+      "id": "Sudut slip",
+      "definition": "Sudut antara arah ban dan arah gerak roda yang sebenarnya."
     },
     {
       "en": "Cornering Stiffness",
-      "id": "Cornering Stiffness (Istilah Teknik SI)"
+      "id": "Kekakuan menikung",
+      "definition": "Kemiringan awal kurva gaya samping ban terhadap sudut slip."
     },
     {
       "en": "Yaw Rate",
-      "id": "Yaw Rate (Istilah Teknik SI)"
+      "id": "Laju yaw",
+      "definition": "Kecepatan putar mobil terhadap sumbu tegak +Z."
     },
     {
       "en": "Friction Circle",
-      "id": "Friction Circle (Istilah Teknik SI)"
+      "id": "Lingkaran gesek",
+      "definition": "Batas gabungan gaya ban: (Fx / μ·Fz)² + (Fy / μ·Fz)² ≤ 1."
     },
     {
       "en": "Friction Utilization",
-      "id": "Friction Utilization (Istilah Teknik SI)"
+      "id": "Pemakaian cengkeraman",
+      "definition": "Gabungan Fx dan Fy dibagi cengkeraman puncak ban μ·Fz."
     },
     {
       "en": "Effective Rolling Radius",
-      "id": "Effective Rolling Radius (Istilah Teknik SI)"
+      "id": "Jari-jari gelinding efektif",
+      "definition": "Lengan gaya yang mengubah torsi roda menjadi gaya dorong di jalan."
     },
     {
       "en": "Brake Bias",
-      "id": "Brake Bias (Istilah Teknik SI)"
+      "id": "Pembagian gaya rem",
+      "definition": "Bagian gaya rem hidrolik untuk poros depan (bawaan 70%)."
     },
     {
       "en": "Conceptual ABS",
-      "id": "Conceptual ABS (Istilah Teknik SI)"
+      "id": "ABS konseptual",
+      "definition": "Pembatas slip yang menahan gaya rem di sekitar 0,95·μ·Fz, bukan 0,80·μ·Fz saat roda terkunci."
     },
     {
       "en": "Regenerative Blending",
-      "id": "Regenerative Blending (Istilah Teknik SI)"
+      "id": "Rem campuran",
+      "definition": "Pengaturan bersama antara rem motor listrik dan rem gesek hidrolik."
     },
     {
       "en": "Stopping Distance",
-      "id": "Stopping Distance (Istilah Teknik SI)"
+      "id": "Jarak berhenti",
+      "definition": "Jarak dari rem mulai bekerja sampai mobil diam, naik dengan kuadrat kecepatan awal."
     }
   ]
 }

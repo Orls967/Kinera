@@ -11,7 +11,7 @@ export function useModel(path: string) {
 
 /** Renders `fallback` when a model cannot be loaded, e.g. offline before it was cached. */
 export class ModelBoundary extends Component<
-  { fallback: ReactNode; children: ReactNode; resetKey: string },
+  { fallback: ReactNode; children: ReactNode; resetKey: string; onFail?: () => void },
   { failedKey: string | null }
 > {
   state = { failedKey: null as string | null };
@@ -22,6 +22,7 @@ export class ModelBoundary extends Component<
 
   componentDidCatch() {
     this.setState({ failedKey: this.props.resetKey });
+    this.props.onFail?.();
   }
 
   componentDidUpdate(prev: { resetKey: string }) {

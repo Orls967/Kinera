@@ -1,10 +1,12 @@
-import { Database, Download, FlaskConical, Info, Layers, LifeBuoy, PlayCircle, Scale, Sliders } from 'lucide-react';
+import { Database, FlaskConical, Info, Layers, LifeBuoy, PlayCircle, Scale, Sliders } from 'lucide-react';
 import { useState } from 'react';
 import { AssetImage } from '../../shared/AssetImage';
+import { Icon } from '../../shared/Icon';
 import { ReportButton } from '../../shared/ReportButton';
-import { printHtml } from '../../shared/saveFile';
+import { printHtml, saveBlob } from '../../shared/saveFile';
 import { assetUrl } from '../../assets/assets';
 import { CONFIG_BY_ID } from '../../data/configs';
+import { useT } from '../../i18n/useT';
 import { useKineraStore } from '../../store/useKineraStore';
 import { ComparisonSimTab } from './ComparisonSimTab';
 import { DynamicsSimTab } from './DynamicsSimTab';
@@ -62,6 +64,7 @@ export function SimulatorPage() {
   const dynamicsOutput = useKineraStore((s) => s.dynamicsOutput);
   const comparisonOutput = useKineraStore((s) => s.comparisonOutput);
   const config = CONFIG_BY_ID[activeConfigId];
+  const t = useT();
   const [tool, setTool] = useState<ToolId | null>(null);
 
   const handleExportJson = () => {
@@ -72,13 +75,10 @@ export function SimulatorPage() {
           ? dynamicsOutput
           : comparisonOutput;
     if (!payload) return;
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `kinera-${config.code.toLowerCase()}-${activeTab}.kinera.json`;
-    a.click();
-    URL.revokeObjectURL(url);
+    saveBlob(
+      new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }),
+      `kinera-${config.code.toLowerCase()}-${activeTab}.kinera.json`,
+    );
   };
 
   return (
@@ -95,7 +95,7 @@ export function SimulatorPage() {
       >
         <div>
           <h1 style={{ fontFamily: 'var(--font-display)', fontSize: '1.35rem', margin: '0 0 0.2rem' }}>
-            Engineering Simulator
+            {t('Engineering Simulator')}
           </h1>
           <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)' }}>
             Active Platform: <strong style={{ color: 'var(--accent-cyan)' }}>{config.code}</strong> — {config.name}
@@ -112,7 +112,7 @@ export function SimulatorPage() {
             onClick={handleExportJson}
             disabled={!powertrainOutput && !dynamicsOutput && !comparisonOutput}
           >
-            <Download size={13} />
+            <Icon name="controls/ctrl-export-csv-data" size={14} />
             Export .kinera.json
           </button>
         </div>
@@ -137,7 +137,7 @@ export function SimulatorPage() {
           data-testid="sim-tab-powertrain"
         >
           <Sliders size={15} />
-          Powertrain Simulation
+          {t('Powertrain Simulation')}
         </button>
         <button
           type="button"
@@ -146,7 +146,7 @@ export function SimulatorPage() {
           data-testid="sim-tab-dynamics"
         >
           <Layers size={15} />
-          Vehicle Dynamics Simulation
+          {t('Vehicle Dynamics Simulation')}
         </button>
         <button
           type="button"
@@ -155,12 +155,12 @@ export function SimulatorPage() {
           data-testid="sim-tab-comparison"
         >
           <Scale size={15} />
-          Configuration Comparison
+          {t('Configuration Comparison')}
         </button>
       </div>
 
       <div style={{ display: 'flex', gap: '0.35rem', marginBottom: '0.9rem', flexWrap: 'wrap' }} role="group" aria-label="Simulator tools">
-        {TOOLS.map(({ id, label, icon: Icon }) => (
+        {TOOLS.map(({ id, label, icon: ToolIcon }) => (
           <button
             key={id}
             type="button"
@@ -169,13 +169,13 @@ export function SimulatorPage() {
             data-testid={`sim-tool-${id}`}
             onClick={() => setTool(tool === id ? null : id)}
           >
-            <Icon size={13} />
-            {label}
+            <ToolIcon size={13} />
+            {t(label)}
           </button>
         ))}
       </div>
       {tool && (
-        <section className="kin-panel" style={{ marginBottom: '1rem' }} aria-label={TOOLS.find((t) => t.id === tool)?.label}>
+        <section className="kin-panel" style={{ marginBottom: '1rem' }} aria-label={TOOLS.find((item) => item.id === tool)?.label}>
           <div className="kin-panel-body">
             {tool === 'scenarios' && <ScenarioLibrary />}
             {tool === 'data' && <DatasetBrowser />}

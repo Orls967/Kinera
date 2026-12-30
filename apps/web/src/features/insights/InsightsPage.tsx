@@ -1,7 +1,7 @@
 import { AlertTriangle, ArrowRight, BookOpen, CheckCircle2, Layers, Link2, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { assetTitle } from '../../assets/assets';
+import { assetTitle, idToDashes } from '../../assets/assets';
 import { DOMAIN_LEARNING, insightAssets } from '../../assets/learningAssets';
 import { DYNAMICS_MODEL_INFO } from '../../data/componentKnowledge';
 import { COMPONENT_BY_ID } from '../../data/components';
@@ -10,17 +10,23 @@ import { TECHNICAL_LIBRARY_MODULES } from '../../data/library';
 import { AssetImage } from '../../shared/AssetImage';
 import { EquationCard } from '../../shared/EquationCard';
 import { ReferenceList } from '../../shared/ReferenceList';
+import { Icon, StateArt } from '../../shared/Icon';
+import { TOPICS_ID } from '../../i18n/indonesian';
+import { useT } from '../../i18n/useT';
+import { useUiStore } from '../../store/useUiStore';
 import { useKineraStore } from '../../store/useKineraStore';
 import { Problems, Quiz } from '../learning/Quiz';
 import type { InsightDomain } from '../../types/kinera';
 
-const DOMAINS: { id: 'all' | InsightDomain; label: string }[] = [
+const DOMAINS: { id: 'all' | InsightDomain; label: string; icon?: string }[] = [
   { id: 'all', label: 'All Topics (37)' },
-  { id: 'powertrain-fundamentals', label: 'Powertrain Fundamentals (10)' },
-  { id: 'vehicle-architecture', label: 'Vehicle Architecture (9)' },
-  { id: 'vehicle-dynamics', label: 'Vehicle Dynamics (10)' },
-  { id: 'ev-engineering', label: 'EV Engineering (8)' },
+  { id: 'powertrain-fundamentals', label: 'Powertrain Fundamentals (10)', icon: 'domain/ico-domain-powertrain' },
+  { id: 'vehicle-architecture', label: 'Vehicle Architecture (9)', icon: 'domain/ico-domain-architecture' },
+  { id: 'vehicle-dynamics', label: 'Vehicle Dynamics (10)', icon: 'domain/ico-domain-dynamics' },
+  { id: 'ev-engineering', label: 'EV Engineering (8)', icon: 'domain/ico-domain-ev' },
 ];
+
+const TOPICS = ENGINEERING_INSIGHTS.map((topic, i) => ({ ...topic, indonesian: TOPICS_ID[i] }));
 
 export function InsightsPage() {
   const navigate = useNavigate();
@@ -32,20 +38,23 @@ export function InsightsPage() {
   const setSelectedInsightId = useKineraStore((s) => s.setSelectedInsightId);
   const setSelectedLibraryModuleId = useKineraStore((s) => s.setSelectedLibraryModuleId);
 
+  const t = useT();
+  const lang = useUiStore((s) => s.lang);
   const [domain, setDomain] = useState<'all' | InsightDomain>('all');
   const [search, setSearch] = useState('');
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
-    return ENGINEERING_INSIGHTS.filter(
-      (t) =>
-        (domain === 'all' || t.group === domain) &&
-        (!q || t.title.toLowerCase().includes(q) || t.summary.toLowerCase().includes(q)),
+    return TOPICS.filter(
+      (topic) =>
+        (domain === 'all' || topic.group === domain) &&
+        (!q ||
+          [topic.title, topic.summary, topic.indonesian.title, topic.indonesian.summary].some((s) => s.toLowerCase().includes(q))),
     );
   }, [domain, search]);
 
-  const activeTopic =
-    ENGINEERING_INSIGHTS.find((t) => t.id === selectedInsightId) ?? filtered[0] ?? ENGINEERING_INSIGHTS[0];
+  const activeId = selectedInsightId ?? filtered[0]?.id;
+  const activeTopic = ENGINEERING_INSIGHTS.find((topic) => topic.id === activeId) ?? ENGINEERING_INSIGHTS[0];
 
   const pictures = insightAssets(activeTopic.id);
   const practice = DOMAIN_LEARNING[activeTopic.group];
@@ -75,7 +84,7 @@ export function InsightsPage() {
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '0.9rem' }}>
         <div>
           <h1 style={{ fontFamily: 'var(--font-display)', fontSize: '1.35rem', margin: '0 0 0.2rem' }}>
-            Engineering Insights
+            {t('Engineering Insights')}
           </h1>
           <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)' }}>
             37 structured automotive engineering concepts linked directly to 3D components, Technical Library modules, and Rust/WASM simulations
@@ -86,7 +95,7 @@ export function InsightsPage() {
           <input
             type="search"
             className="kin-input"
-            placeholder="Search insights..."
+            placeholder={t('Search insights...')}
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             style={{ width: '100%', paddingLeft: '1.9rem' }}
@@ -104,22 +113,32 @@ export function InsightsPage() {
             className={`kin-btn kin-btn-sm ${domain === d.id ? 'kin-btn-primary' : ''}`}
             onClick={() => setDomain(d.id)}
           >
-            {d.label}
+            {d.icon && <Icon name={d.icon} />}
+            {t(d.label)}
           </button>
         ))}
       </div>
+
+      {filtered.length === 0 && (
+        <StateArt name="state-no-search-results" alt="No results. Try another word or clear the filter.">
+          <button type="button" className="kin-btn" onClick={() => { setSearch(''); setDomain('all'); }}>
+            {t('Clear the filter')}
+          </button>
+        </StateArt>
+      )}
 
       <div className="kin-reader">
         {/* Topic List */}
         <aside className="kin-panel" style={{ maxHeight: '72vh', overflowY: 'auto', padding: '0.6rem' }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }} data-testid="insights-topic-list">
-            {filtered.map((t) => {
-              const active = t.id === activeTopic.id;
+            {filtered.map((topic) => {
+              const active = topic.id === activeTopic.id;
+              const shown = lang === 'id' ? topic.indonesian : topic;
               return (
                 <button
-                  key={t.id}
+                  key={topic.id}
                   type="button"
-                  onClick={() => setSelectedInsightId(t.id)}
+                  onClick={() => setSelectedInsightId(topic.id)}
                   style={{
                     textAlign: 'left',
                     padding: '0.6rem 0.7rem',
@@ -130,8 +149,8 @@ export function InsightsPage() {
                     cursor: 'pointer',
                   }}
                 >
-                  <div style={{ fontWeight: 600, fontSize: '0.84rem', marginBottom: '0.18rem' }}>{t.title}</div>
-                  <div style={{ fontSize: '0.73rem', color: 'var(--text-muted)' }}>{t.summary}</div>
+                  <div style={{ fontWeight: 600, fontSize: '0.84rem', marginBottom: '0.18rem' }}>{shown.title}</div>
+                  <div style={{ fontSize: '0.73rem', color: 'var(--text-muted)' }}>{shown.summary}</div>
                 </button>
               );
             })}
@@ -157,7 +176,7 @@ export function InsightsPage() {
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap', marginBottom: '0.9rem' }}>
               <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 600 }}>Prerequisites:</span>
               {activeTopic.prerequisites.map((preId) => {
-                const pre = ENGINEERING_INSIGHTS.find((t) => t.id === preId);
+                const pre = ENGINEERING_INSIGHTS.find((topic) => topic.id === preId);
                 return (
                   <button
                     key={preId}
@@ -174,6 +193,16 @@ export function InsightsPage() {
                   </button>
                 );
               })}
+            </div>
+          )}
+
+          {lang === 'id' && (
+            <div lang="id">
+              <AssetImage
+                path={`assets/i18n/id/insights/id-${idToDashes(activeTopic.id)}.svg`}
+                title={`Ringkasan: ${TOPICS_ID[ENGINEERING_INSIGHTS.indexOf(activeTopic)].title}`}
+                style={{ marginBottom: '1rem', maxWidth: 620 }}
+              />
             </div>
           )}
 

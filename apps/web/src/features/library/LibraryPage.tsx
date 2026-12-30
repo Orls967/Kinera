@@ -1,7 +1,7 @@
 import { AlertTriangle, ArrowRight, BookOpen, CheckCircle2, Cpu, Link2, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { assetTitle, assetUrl } from '../../assets/assets';
+import { assetTitle, assetUrl, listAssets } from '../../assets/assets';
 import { diagramPicture, moduleAssets, moduleCover, termCard } from '../../assets/learningAssets';
 import { DYNAMICS_MODEL_INFO } from '../../data/componentKnowledge';
 import { COMPONENT_BY_ID } from '../../data/components';
@@ -11,6 +11,11 @@ import { AssetGallery, AssetImage } from '../../shared/AssetImage';
 import { EquationCard } from '../../shared/EquationCard';
 import { KatexMath } from '../../shared/KatexMath';
 import { ReferenceList } from '../../shared/ReferenceList';
+import { StateArt } from '../../shared/Icon';
+import { printHtml } from '../../shared/saveFile';
+import { MODULES_ID } from '../../i18n/indonesian';
+import { useGlossaryId, useT } from '../../i18n/useT';
+import { useUiStore } from '../../store/useUiStore';
 import { useKineraStore } from '../../store/useKineraStore';
 import { Quiz } from '../learning/Quiz';
 import { LibraryDiagram } from './LibraryDiagrams';
@@ -22,6 +27,9 @@ function cardTitle(path: string): string {
   return assetTitle(path, /^eq-supp-\d\d-/);
 }
 
+const summaryId = (n: number) => listAssets('assets/i18n/id').filter((p) => p.includes('/id-mod-'))[n - 1];
+const labId = (n: number) => listAssets('assets/i18n/id/labs')[n - 1];
+
 export function LibraryPage() {
   const navigate = useNavigate();
   const setActiveConfigId = useKineraStore((s) => s.setActiveConfigId);
@@ -32,6 +40,9 @@ export function LibraryPage() {
   const selectedLibraryModuleId = useKineraStore((s) => s.selectedLibraryModuleId);
   const setSelectedLibraryModuleId = useKineraStore((s) => s.setSelectedLibraryModuleId);
 
+  const t = useT();
+  const lang = useUiStore((s) => s.lang);
+  const glossaryId = useGlossaryId();
   const [search, setSearch] = useState('');
 
   const filtered = useMemo(() => {
@@ -39,6 +50,7 @@ export function LibraryPage() {
     return TECHNICAL_LIBRARY_MODULES.filter(
       (m) =>
         !q ||
+        MODULES_ID[m.number - 1].title.toLowerCase().includes(q) ||
         m.title.toLowerCase().includes(q) ||
         m.subtitle.toLowerCase().includes(q) ||
         m.overview.scope.toLowerCase().includes(q),
@@ -57,7 +69,7 @@ export function LibraryPage() {
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '0.9rem' }}>
         <div>
           <h1 style={{ fontFamily: 'var(--font-display)', fontSize: '1.35rem', margin: '0 0 0.2rem' }}>
-            Technical Library
+            {t('Technical Library')}
           </h1>
           <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)' }}>
             10 structured automotive engineering modules built on the 9-part academic reference specification
@@ -68,7 +80,7 @@ export function LibraryPage() {
           <input
             type="search"
             className="kin-input"
-            placeholder="Search library modules..."
+            placeholder={t('Search library modules...')}
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             style={{ width: '100%', paddingLeft: '1.9rem' }}
@@ -76,6 +88,14 @@ export function LibraryPage() {
           />
         </div>
       </div>
+
+      {filtered.length === 0 && (
+        <StateArt name="state-no-search-results" alt="No results. Try another word or clear the filter.">
+          <button type="button" className="kin-btn" onClick={() => setSearch('')}>
+            {t('Clear the filter')}
+          </button>
+        </StateArt>
+      )}
 
       <div className="kin-reader">
         {/* Module Navigation */}
@@ -104,7 +124,7 @@ export function LibraryPage() {
                       <div className="mono" style={{ fontSize: '0.7rem', color: 'var(--accent-cyan)' }}>
                         MODULE {m.number.toString().padStart(2, '0')}
                       </div>
-                      <div style={{ fontWeight: 600, fontSize: '0.85rem' }}>{m.title}</div>
+                      <div style={{ fontWeight: 600, fontSize: '0.85rem' }}>{lang === 'id' ? MODULES_ID[m.number - 1].title : m.title}</div>
                     </div>
                   </div>
                 </button>
@@ -122,6 +142,33 @@ export function LibraryPage() {
             <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.45rem', margin: '0.2rem 0' }}>{mod.title}</h2>
             <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>{mod.subtitle}</div>
           </div>
+
+          {lang === 'id' && (
+            <div className="kin-pair" lang="id">
+              <AssetImage path={summaryId(mod.number)} title={`Ringkasan modul ${mod.number}`} />
+              <div>
+                <AssetImage path={labId(mod.number)} title={`Lembar praktikum ${mod.number}`} style={{ maxWidth: 220 }} />
+                <button
+                  type="button"
+                  className="kin-btn kin-btn-sm"
+                  style={{ marginTop: '0.5rem' }}
+                  onClick={() => {
+                    fetch(assetUrl(labId(mod.number)))
+                      .then((r) => r.text())
+                      .then((svg) =>
+                        printHtml(
+                          `<!doctype html><title>KINERA praktikum ${mod.number}</title><style>@page{size:A4;margin:0}body{margin:0}svg{display:block;width:100%;height:auto}</style>${svg}`,
+                        ),
+                      )
+                      .catch(() => undefined);
+                  }}
+                >
+                  Cetak lembar praktikum
+                </button>
+              </div>
+              {mod.number === 1 && <AssetImage path="assets/i18n/id/id-guide-iso8855-si.svg" title="Sumbu ISO 8855 dan satuan SI" />}
+            </div>
+          )}
 
           {/* 1. Overview */}
           <section>
@@ -406,10 +453,13 @@ export function LibraryPage() {
           <section>
             <h3 className="kin-panel-title" style={{ marginBottom: '0.4rem' }}>8. Glossary</h3>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: '0.5rem' }}>
-              {mod.glossaryTerms.map((g) => (
+              {mod.glossaryTerms.map((g) => {
+                const id = glossaryId(g.term);
+                return (
                 <div key={g.term} style={{ background: '#0e1116', padding: '0.55rem 0.7rem', borderRadius: 6, border: '1px solid var(--border-hairline)' }}>
                   <div style={{ fontWeight: 600, fontSize: '0.82rem', display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
                     <span>{g.term}</span>
+                    {id && id.name !== g.term && <span lang="id" style={{ color: 'var(--text-secondary)' }}>· {id.name}</span>}
                     {g.symbol ? (
                       <span style={{ color: 'var(--accent-amber)', fontSize: '0.78rem' }}>
                         (<KatexMath latex={g.symbol} />)
@@ -417,9 +467,12 @@ export function LibraryPage() {
                     ) : null}
                     {g.unit ? <span className="mono" style={{ color: 'var(--accent-cyan)', fontSize: '0.74rem' }}>[{g.unit}]</span> : null}
                   </div>
-                  <div style={{ fontSize: '0.76rem', color: 'var(--text-secondary)', marginTop: '0.15rem' }}>{g.definition}</div>
+                  <div style={{ fontSize: '0.76rem', color: 'var(--text-secondary)', marginTop: '0.15rem' }} lang={id ? 'id' : undefined}>
+                    {id?.definition ?? g.definition}
+                  </div>
                 </div>
-              ))}
+                );
+              })}
             </div>
             <details className="kin-details" style={{ marginTop: '0.75rem' }}>
               <summary>Glossary cards{pictures.lookalikes.length > 0 ? ' and symbols that look alike' : ''}</summary>

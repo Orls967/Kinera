@@ -1,4 +1,5 @@
 import { X } from 'lucide-react';
+import { useEffect } from 'react';
 import { EquationCard } from './EquationCard';
 
 interface EquationDrawerProps {
@@ -8,6 +9,15 @@ interface EquationDrawerProps {
 }
 
 export function EquationDrawer({ equationIds, onClose, title = 'Governing Engineering Equations' }: EquationDrawerProps) {
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      // A picture opened from the drawer closes first.
+      if (e.key === 'Escape' && !document.querySelector('dialog[open]')) onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
   return (
     <div
       role="dialog"

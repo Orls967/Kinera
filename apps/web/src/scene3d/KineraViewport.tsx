@@ -3,6 +3,7 @@ import { Suspense, useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { assetUrl } from '../assets/assets';
 import { CONFIG_BY_ID } from '../data/configs';
+import { StateArt } from '../shared/Icon';
 import { useKineraStore } from '../store/useKineraStore';
 import { useLookStore } from '../store/useLookStore';
 import { useStudioStore } from '../store/useStudioStore';
@@ -13,6 +14,7 @@ import { Lighting } from './look/Lighting';
 import { CalibrationCard, LookDriver, useBackground } from './look/LookDriver';
 import { PostFx } from './look/PostFx';
 import { LabProp, TrajectoryDemo } from './studio/Stage';
+import { useCadCursor } from './useCadCursor';
 import { VehicleAssembly } from './VehicleAssembly';
 
 function RendererTelemetryAndClipping() {
@@ -111,6 +113,9 @@ export function KineraViewport({
   const dpr: [number, number] =
     qualityTier === 'high' ? [1, 2] : qualityTier === 'medium' ? [1, 1.5] : [1, 1];
 
+  const stageRef = useRef<HTMLDivElement>(null);
+  useCadCursor(stageRef);
+
   if (webglError) {
     return (
       <div
@@ -129,9 +134,7 @@ export function KineraViewport({
             alt={`${config.code} still view`}
             style={{ width: '100%', maxWidth: 720, borderRadius: 'var(--radius-md)', marginBottom: '0.9rem' }}
           />
-          <h4 style={{ margin: '0 0 0.5rem', color: 'var(--accent-amber)' }}>
-            Showing a still picture
-          </h4>
+          <StateArt name="state-webgl-fallback" alt="3D is not available. Showing a still picture instead." width={220} />
           <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', maxWidth: 420, margin: '0 auto 0.8rem' }}>
             {webglError}. This is <strong>{config.code}</strong> from the selected camera angle.
           </p>
@@ -149,6 +152,7 @@ export function KineraViewport({
 
   return (
     <div
+      ref={stageRef}
       className="kin-viewport-stage"
       style={{ height }}
       data-testid="kinera-3d-viewport"

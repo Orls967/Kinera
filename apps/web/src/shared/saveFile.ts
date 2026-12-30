@@ -1,3 +1,5 @@
+import { useUiStore } from '../store/useUiStore';
+
 export function saveBlob(blob: Blob, name: string) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
@@ -5,6 +7,7 @@ export function saveBlob(blob: Blob, name: string) {
   a.download = name;
   a.click();
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  useUiStore.getState().toast('export-ready');
 }
 
 /** Draws an SVG document to PNG. The markup must not point to outside files. */

@@ -1,10 +1,18 @@
 import { assetUrl } from '../assets/assets';
+import { useUiStore } from '../store/useUiStore';
 
 const LUTS = {
   efficiency: 'lut-ev-efficiency-contour',
   friction: 'lut-friction-utilization',
   heat: 'lut-thermal-braking',
   torque: 'lut-torque-intensity',
+} as const;
+
+const SAFE_LUTS = {
+  efficiency: 'lut-a11y-efficiency-plasma',
+  friction: 'lut-a11y-friction-okabe',
+  heat: 'lut-a11y-thermal-cividis',
+  torque: 'lut-a11y-torque-viridis',
 } as const;
 
 /** Color scale with a marker at the current value. */
@@ -25,6 +33,8 @@ export function LutBar({
   unit: string;
   digits?: number;
 }) {
+  const colorSafe = useUiStore((s) => s.colorSafe);
+  const file = colorSafe ? `assets/ui/a11y/${SAFE_LUTS[lut]}.png` : `assets/animations/${LUTS[lut]}.png`;
   const at = Math.max(0, Math.min(1, (value - min) / (max - min || 1)));
   return (
     <div className="kin-lut">
@@ -34,7 +44,7 @@ export function LutBar({
           {value.toFixed(digits)} {unit}
         </span>
       </div>
-      <div className="kin-lut-track" style={{ backgroundImage: `url(${assetUrl(`assets/animations/${LUTS[lut]}.png`)})` }}>
+      <div className="kin-lut-track" style={{ backgroundImage: `url(${assetUrl(file)})` }}>
         <span style={{ left: `${at * 100}%` }} />
       </div>
       <div className="kin-lut-label" style={{ color: 'var(--text-muted)' }}>

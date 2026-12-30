@@ -1,15 +1,32 @@
-import { useEffect } from 'react';
-import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { lazy, Suspense, useEffect } from 'react';
+import { HashRouter, Link, Route, Routes } from 'react-router-dom';
 import { AppShell } from './app/AppShell';
-import { VehicleAnatomyPage } from './features/anatomy/VehicleAnatomyPage';
-import { InsightsPage } from './features/insights/InsightsPage';
-import { PowertrainJourneyPage } from './features/journey/PowertrainJourneyPage';
-import { LibraryPage } from './features/library/LibraryPage';
-import { OverviewPage } from './features/overview/OverviewPage';
-import { SimulatorPage } from './features/simulator/SimulatorPage';
+import { PageSkeleton } from './app/PageSkeleton';
 import { ErrorBoundary } from './shared/ErrorBoundary';
+import { StateArt } from './shared/Icon';
 import { simulationClient } from './simulation/SimulationClient';
 import { useKineraStore } from './store/useKineraStore';
+
+const OverviewPage = lazy(() => import('./features/overview/OverviewPage').then((m) => ({ default: m.OverviewPage })));
+const VehicleAnatomyPage = lazy(() =>
+  import('./features/anatomy/VehicleAnatomyPage').then((m) => ({ default: m.VehicleAnatomyPage })),
+);
+const PowertrainJourneyPage = lazy(() =>
+  import('./features/journey/PowertrainJourneyPage').then((m) => ({ default: m.PowertrainJourneyPage })),
+);
+const SimulatorPage = lazy(() => import('./features/simulator/SimulatorPage').then((m) => ({ default: m.SimulatorPage })));
+const InsightsPage = lazy(() => import('./features/insights/InsightsPage').then((m) => ({ default: m.InsightsPage })));
+const LibraryPage = lazy(() => import('./features/library/LibraryPage').then((m) => ({ default: m.LibraryPage })));
+
+function NotFound() {
+  return (
+    <StateArt name="state-404-redirect" alt="Page not found. The link may be old or mistyped.">
+      <Link className="kin-btn kin-btn-primary" to="/">
+        Go to the overview
+      </Link>
+    </StateArt>
+  );
+}
 
 export function App() {
   const setIsOnline = useKineraStore((s) => s.setIsOnline);
@@ -41,6 +58,7 @@ export function App() {
       <HashRouter>
         <AppShell>
           <ErrorBoundary scopeName="Section Workspace">
+            <Suspense fallback={<PageSkeleton />}>
             <Routes>
               <Route path="/" element={<OverviewPage />} />
               <Route path="/anatomy" element={<VehicleAnatomyPage />} />
@@ -48,8 +66,9 @@ export function App() {
               <Route path="/simulator/*" element={<SimulatorPage />} />
               <Route path="/insights" element={<InsightsPage />} />
               <Route path="/library" element={<LibraryPage />} />
-              <Route path="*" element={<Navigate to="/" replace />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
+            </Suspense>
           </ErrorBoundary>
         </AppShell>
       </HashRouter>

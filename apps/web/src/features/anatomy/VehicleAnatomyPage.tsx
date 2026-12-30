@@ -1,11 +1,8 @@
 import {
   Eye,
   EyeOff,
-  Filter,
   GitBranch,
-  Layers,
   RotateCcw,
-  Scissors,
   Search,
   Sparkles,
 } from 'lucide-react';
@@ -15,6 +12,8 @@ import { COMPONENT_BY_ID, COMPONENTS } from '../../data/components';
 import { CONFIG_BY_ID } from '../../data/configs';
 import { KineraViewport } from '../../scene3d/KineraViewport';
 import { EquationDrawer } from '../../shared/EquationDrawer';
+import { Icon, StateArt } from '../../shared/Icon';
+import { useT } from '../../i18n/useT';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { CameraPresetId, FourWdMode, SystemLayerId } from '../../types/kinera';
 import { componentThumb } from './ComponentDiagrams';
@@ -42,6 +41,7 @@ const CAMERA_PRESETS: { id: CameraPresetId; label: string }[] = [
 ];
 
 export function VehicleAnatomyPage() {
+  const t = useT();
   const [searchTerm, setSearchTerm] = useState('');
   const [drawerEqIds, setDrawerEqIds] = useState<string[] | null>(null);
 
@@ -105,7 +105,7 @@ export function VehicleAnatomyPage() {
       {/* Left Rail: Hierarchy Tree & View Modes */}
       <aside className="kin-panel" style={{ display: 'flex', flexDirection: 'column', maxHeight: 'calc(100vh - 92px)' }}>
         <div className="kin-panel-header">
-          <h2 className="kin-panel-title">Assembly Hierarchy</h2>
+          <h2 className="kin-panel-title">{t('Assembly Hierarchy')}</h2>
           <span className="kin-badge mono">{config.code}</span>
         </div>
 
@@ -137,6 +137,7 @@ export function VehicleAnatomyPage() {
                     style={{ flex: 1 }}
                     onClick={() => setFourWdMode(m)}
                   >
+                    <Icon name={`sim/ico-4wd-${m.toLowerCase()}`} size={18} />
                     {m}
                   </button>
                 ))}
@@ -157,6 +158,10 @@ export function VehicleAnatomyPage() {
             />
           </div>
 
+          {searchTerm.trim() && activeComponents.length === 0 && (
+            <StateArt name="state-no-search-results" alt="No results. Try another word or clear the filter." width={260} />
+          )}
+
           {/* Layer Visibility + Component Tree */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
             {LAYER_LABELS.map((layer) => {
@@ -173,8 +178,9 @@ export function VehicleAnatomyPage() {
                   }}
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: items.length > 0 ? '0.3rem' : 0 }}>
-                    <span style={{ fontSize: '0.76rem', fontWeight: 600, color: layerOn ? 'var(--text-primary)' : 'var(--text-muted)' }}>
-                      {layer.label} ({items.length})
+                    <span style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.76rem', fontWeight: 600, color: layerOn ? 'var(--text-primary)' : 'var(--text-muted)' }}>
+                      <Icon name={`layers/ico-layer-${layer.id}`} size={18} />
+                      {t(layer.label)} ({items.length})
                     </span>
                     <button
                       type="button"
@@ -280,7 +286,8 @@ export function VehicleAnatomyPage() {
                 className={`kin-btn kin-btn-sm ${cameraPreset === p.id ? 'kin-btn-primary' : ''}`}
                 onClick={() => setCameraPreset(p.id)}
               >
-                {p.label}
+                <Icon name={`camera/ico-cam-${p.id.replace('-drivetrain', '')}`} />
+                {t(p.label)}
               </button>
             ))}
           </div>
@@ -291,7 +298,7 @@ export function VehicleAnatomyPage() {
               onClick={() => setCameraPreset('isometric-front')}
               data-testid="reset-camera-btn"
             >
-              Reset Camera
+              {t('Reset Camera')}
             </button>
             <button
               type="button"
@@ -300,7 +307,7 @@ export function VehicleAnatomyPage() {
               data-testid="reset-assembly-btn"
             >
               <RotateCcw size={13} />
-              Reset Assembly
+              {t('Reset Assembly')}
             </button>
           </div>
         </div>
@@ -311,7 +318,7 @@ export function VehicleAnatomyPage() {
       {/* Right Rail: Spatial Inspection Tools + Component Metadata Inspector */}
       <aside className="kin-panel" style={{ display: 'flex', flexDirection: 'column', maxHeight: 'calc(100vh - 92px)' }}>
         <div className="kin-panel-header">
-          <h2 className="kin-panel-title">Inspection & Metadata</h2>
+          <h2 className="kin-panel-title">{t('Inspection & Metadata')}</h2>
           {selectedComp && (
             <button type="button" className="kin-btn kin-btn-sm" onClick={() => selectComponent(null)}>
               Clear
@@ -324,7 +331,9 @@ export function VehicleAnatomyPage() {
           <div style={{ borderBottom: '1px solid var(--border-hairline)', paddingBottom: '0.75rem' }}>
             <div className="kin-slider-row">
               <div className="kin-slider-label">
-                <span>Exploded View</span>
+                <span>
+                  <Icon name="domain/ico-tool-explode" /> {t('Exploded View')}
+                </span>
                 <span className="mono">{Math.round(explodeFactor * 100)}%</span>
               </div>
               <input
@@ -342,7 +351,7 @@ export function VehicleAnatomyPage() {
 
             <div className="kin-slider-row">
               <div className="kin-slider-label">
-                <span>Shell Transparency</span>
+                <span>{t('Shell Transparency')}</span>
                 <span className="mono">{Math.round(shellTransparency * 100)}%</span>
               </div>
               <input
@@ -366,8 +375,7 @@ export function VehicleAnatomyPage() {
                 onClick={() => setSectionCutEnabled(!sectionCutEnabled)}
                 data-testid="section-cut-toggle"
               >
-                <Scissors size={13} />
-                Section Cut: {sectionCutEnabled ? 'ON' : 'OFF'}
+                {t('Section Cut')}: {sectionCutEnabled ? 'ON' : 'OFF'}
               </button>
               <div style={{ display: 'flex', gap: '0.25rem' }}>
                 {(['x', 'y', 'z'] as const).map((ax) => (
@@ -377,6 +385,7 @@ export function VehicleAnatomyPage() {
                     className={`kin-btn kin-btn-sm mono ${sectionCutAxis === ax ? 'kin-btn-primary' : ''}`}
                     onClick={() => setSectionCutAxis(ax)}
                   >
+                    <Icon name={`domain/ico-tool-section-${ax}`} size={18} />
                     {ax.toUpperCase()}
                   </button>
                 ))}
@@ -428,7 +437,7 @@ export function VehicleAnatomyPage() {
                   }
                   data-testid="isolate-component-btn"
                 >
-                  <Filter size={13} />
+                  <Icon name="domain/ico-tool-isolate-solo-ghost" />
                   {isolatedComponentId === selectedComp.id ? 'Un-isolate' : 'Isolate'}
                 </button>
               )}
@@ -461,14 +470,10 @@ export function VehicleAnatomyPage() {
               }
             />
           ) : (
-            <div style={{ color: 'var(--text-muted)', fontSize: '0.82rem', lineHeight: 1.5 }}>
-              <Layers size={18} style={{ marginBottom: '0.35rem', color: 'var(--accent-cyan)' }} />
-              <div>
-                Click any 3D component in the viewport or select an item from the left Assembly Hierarchy to inspect its
-                engineering overview, internal anatomy, operating principles, governing equations, parameters, and
-                system limitations.
-              </div>
-            </div>
+            <StateArt
+              name="state-select-component"
+              alt="Select a part. Click it in 3D or in the parts list to see what it does, how it works and its limits."
+            />
           )}
         </div>
       </aside>

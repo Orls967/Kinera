@@ -1,8 +1,11 @@
-import { ArrowRight, Compass, Cpu, Eye, Gauge, Layers, RotateCw } from 'lucide-react';
+import { ArrowRight, Gauge, Layers, RotateCw } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { CONFIG_BY_ID, VEHICLE_CONFIGURATIONS } from '../../data/configs';
 import { KineraViewport } from '../../scene3d/KineraViewport';
 import { AssetImage } from '../../shared/AssetImage';
+import { useT } from '../../i18n/useT';
+import { Icon } from '../../shared/Icon';
+import { useUiStore } from '../../store/useUiStore';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { CameraPresetId, ConfigId } from '../../types/kinera';
 import { ConfigDossier, configSlug } from './ConfigDossier';
@@ -18,12 +21,29 @@ export function OverviewPage() {
   const setCameraPreset = useKineraStore((s) => s.setCameraPreset);
   const activeCfg = CONFIG_BY_ID[activeConfigId];
 
+  const t = useT();
+  const tourSeen = useUiStore((s) => s.tourSeen);
+
   const handleSelectConfig = (id: ConfigId) => {
     setActiveConfigId(id);
   };
 
   return (
     <div style={{ maxWidth: 1600, margin: '0 auto', padding: '1rem 1.25rem 2.5rem', width: '100%' }}>
+      {!tourSeen && (
+        <div className="kin-panel kin-tour-offer" data-testid="tour-offer">
+          <span>{t('New here? Eight short steps show what you can do.')}</span>
+          <div style={{ display: 'flex', gap: '0.4rem' }}>
+            <button type="button" className="kin-btn kin-btn-sm kin-btn-primary" onClick={() => useUiStore.getState().openHelp('tour')}>
+              {t('Start the tour')}
+            </button>
+            <button type="button" className="kin-btn kin-btn-sm" onClick={() => useUiStore.getState().setPreference({ tourSeen: true })}>
+              {t('No thanks')}
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* Hero Showcase */}
       <section
         className="kin-panel"
@@ -81,15 +101,15 @@ export function OverviewPage() {
               onClick={() => navigate('/anatomy')}
             >
               <Layers size={15} />
-              Open Vehicle Anatomy
+              {t('Open Vehicle Anatomy')}
               <ArrowRight size={14} />
             </button>
             <button type="button" className="kin-btn" onClick={() => navigate('/journey')}>
-              Powertrain Journey
+              {t('Powertrain Journey')}
             </button>
             <button type="button" className="kin-btn" onClick={() => navigate('/simulator')}>
               <Gauge size={15} />
-              Engineering Simulator
+              {t('Engineering Simulator')}
             </button>
           </div>
         </div>
@@ -118,8 +138,8 @@ export function OverviewPage() {
                   className={`kin-btn kin-btn-sm ${overviewRevealMode === mode ? 'kin-btn-primary' : ''}`}
                   onClick={() => setOverviewRevealMode(mode)}
                 >
-                  <Eye size={13} />
-                  {mode === 'exterior' ? 'Exterior' : mode === 'chassis' ? 'Chassis Reveal' : 'Powertrain Reveal'}
+                  <Icon name={`domain/ico-tool-reveal-${mode}`} size={18} />
+                  {t(mode === 'exterior' ? 'Exterior' : mode === 'chassis' ? 'Chassis Reveal' : 'Powertrain Reveal')}
                 </button>
               ))}
             </div>
@@ -130,14 +150,14 @@ export function OverviewPage() {
                 onClick={() => setTurntableEnabled(!turntableEnabled)}
               >
                 <RotateCw size={13} />
-                360° Turntable
+                {t('360° Turntable')}
               </button>
               <button
                 type="button"
                 className="kin-btn kin-btn-sm"
                 onClick={() => setCameraPreset('isometric-front' as CameraPresetId)}
               >
-                Reset Cam
+                {t('Reset Camera')}
               </button>
             </div>
           </div>
@@ -148,7 +168,7 @@ export function OverviewPage() {
       <section style={{ marginBottom: '1.25rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.7rem', flexWrap: 'wrap', gap: '0.5rem' }}>
           <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.1rem', margin: 0 }}>
-            Seven Canonical Vehicle Configurations
+            {t('Seven Canonical Vehicle Configurations')}
           </h2>
           <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
             Unified configuration-driven topology across ICE and EV platforms
@@ -182,7 +202,8 @@ export function OverviewPage() {
                     <span className={`kin-badge mono ${cfg.powertrainType === 'ev' ? 'kin-badge-cyan' : 'kin-badge-amber'}`}>
                       {cfg.code}
                     </span>
-                    <span className="mono" style={{ fontSize: '0.72rem', color: 'var(--text-muted)' }}>
+                    <span className="mono" style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', fontSize: '0.72rem', color: 'var(--text-muted)' }}>
+                      <Icon name={`layouts/ico-layout-${configSlug(cfg.id)}`} size={26} />
                       {cfg.topology.drivenAxles.join('+').toUpperCase()}
                     </span>
                   </div>
@@ -205,7 +226,7 @@ export function OverviewPage() {
                     style={{ flex: 1 }}
                     onClick={() => handleSelectConfig(cfg.id)}
                   >
-                    {isSelected ? 'Active' : 'Activate'}
+                    {t(isSelected ? 'Active' : 'Activate')}
                   </button>
                   <button
                     type="button"
@@ -240,7 +261,7 @@ export function OverviewPage() {
       <section style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '0.85rem' }}>
         <div className="kin-panel" style={{ padding: '1rem 1.1rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--accent-cyan)', marginBottom: '0.4rem' }}>
-            <Compass size={17} />
+            <Icon name="domain/emblem-pillar-1-architecture" size={44} />
             <strong>Pillar 1 · Vehicle Architecture</strong>
           </div>
           <p style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', margin: '0 0 0.7rem', lineHeight: 1.5 }}>
@@ -259,7 +280,7 @@ export function OverviewPage() {
 
         <div className="kin-panel" style={{ padding: '1rem 1.1rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--accent-amber)', marginBottom: '0.4rem' }}>
-            <Cpu size={17} />
+            <Icon name="domain/emblem-pillar-2-powertrain" size={44} />
             <strong>Pillar 2 · Powertrain Engineering</strong>
           </div>
           <p style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', margin: '0 0 0.7rem', lineHeight: 1.5 }}>
@@ -278,7 +299,7 @@ export function OverviewPage() {
 
         <div className="kin-panel" style={{ padding: '1rem 1.1rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#60a5fa', marginBottom: '0.4rem' }}>
-            <Gauge size={17} />
+            <Icon name="domain/emblem-pillar-3-dynamics" size={44} />
             <strong>Pillar 3 · Vehicle Dynamics</strong>
           </div>
           <p style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', margin: '0 0 0.7rem', lineHeight: 1.5 }}>

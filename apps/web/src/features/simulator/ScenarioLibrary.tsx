@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { assetUrl, listAssets } from '../../assets/assets';
 import { loadAssetJson } from '../../assets/useAssetJson';
 import { AssetImage } from '../../shared/AssetImage';
+import { useUiStore } from '../../store/useUiStore';
 import { useKineraStore } from '../../store/useKineraStore';
 import { parseScenario, type LoadedScenario, type ScenarioFile } from './scenarios';
 
@@ -127,6 +128,7 @@ export function ScenarioLibrary({ onLoaded }: { onLoaded?: () => void }) {
                 onClick={() => {
                   applyScenario(i.load);
                   setActive(i.json);
+                  useUiStore.getState().toast('scenario-loaded');
                   onLoaded?.();
                 }}
               >

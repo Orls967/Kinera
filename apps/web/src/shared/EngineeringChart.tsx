@@ -1,6 +1,8 @@
 import { Download } from 'lucide-react';
 import { useMemo, useRef, useState } from 'react';
 import { assetUrl } from '../assets/assets';
+import { useUiStore } from '../store/useUiStore';
+import { safeStyle } from './colorSafe';
 import { saveBlob, svgToPng } from './saveFile';
 
 export interface ChartSeries {
@@ -56,11 +58,22 @@ export function EngineeringChart({
   title,
   xLabel,
   yLabel,
-  series,
+  series: input,
   height = 240,
   equalAspect = false,
   markers = NO_MARKERS,
 }: EngineeringChartProps) {
+  const colorSafe = useUiStore((s) => s.colorSafe);
+  const series = useMemo(
+    () =>
+      colorSafe
+        ? input.map((s, i) => {
+            const safe = safeStyle(s.label, i);
+            return { ...s, color: safe.color, dashed: safe.dash };
+          })
+        : input,
+    [input, colorSafe],
+  );
   const [hoverX, setHoverX] = useState<number | null>(null);
   const svgRef = useRef<SVGSVGElement>(null);
   const width = 560;
@@ -135,15 +148,9 @@ export function EngineeringChart({
                 color: 'var(--text-secondary)',
               }}
             >
-              <span
-                style={{
-                  width: 12,
-                  height: 3,
-                  background: s.color,
-                  display: 'inline-block',
-                  borderRadius: 2,
-                }}
-              />
+              <svg width="22" height="4" aria-hidden="true">
+                <line x1="0" x2="22" y1="2" y2="2" stroke={s.color} strokeWidth="3" strokeDasharray={s.dashed} />
+              </svg>
               {s.label}
             </span>
           ))}

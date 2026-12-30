@@ -1,6 +1,9 @@
 import { useState } from 'react';
 import { listAssets } from '../../assets/assets';
 import { AssetGallery, AssetImage } from '../../shared/AssetImage';
+import { useT } from '../../i18n/useT';
+import { Icon } from '../../shared/Icon';
+import { useUiStore } from '../../store/useUiStore';
 import type { ConfigId, VehicleConfiguration } from '../../types/kinera';
 
 const D = 'assets/diagrams';
@@ -58,6 +61,8 @@ const NOTES: Record<TabId, string> = {
 export function ConfigDossier({ config }: { config: VehicleConfiguration }) {
   const [tab, setTab] = useState<TabId>('layout');
   const slug = configSlug(config.id);
+  const lang = useUiStore((s) => s.lang);
+  const t = useT();
   const single: Partial<Record<TabId, { path: string; title: string }>> = {
     layout: { path: `${D}/configs/blueprint-${slug}.svg`, title: `${config.code} layout` },
     views: { path: `${D}/blueprints-3view/bp3v-${slug}.svg`, title: `${config.code} three views` },
@@ -75,24 +80,30 @@ export function ConfigDossier({ config }: { config: VehicleConfiguration }) {
   return (
     <section className="kin-panel" style={{ marginBottom: '1.25rem' }} data-testid="config-dossier">
       <div className="kin-panel-header" style={{ flexWrap: 'wrap', gap: '0.5rem' }}>
-        <h2 className="kin-panel-title">{config.code} drawings</h2>
+        <h2 className="kin-panel-title" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+          <Icon name={`layouts/ico-layout-${slug}`} size={28} />
+          {config.code} {t('drawings')}
+        </h2>
         <div role="tablist" aria-label="Configuration drawings" style={{ display: 'flex', gap: '0.3rem', flexWrap: 'wrap' }}>
-          {TABS.map((t) => (
+          {TABS.map((item) => (
             <button
-              key={t.id}
+              key={item.id}
               type="button"
               role="tab"
-              aria-selected={tab === t.id}
-              className={`kin-btn kin-btn-sm ${tab === t.id ? 'kin-btn-primary' : ''}`}
-              onClick={() => setTab(t.id)}
+              aria-selected={tab === item.id}
+              className={`kin-btn kin-btn-sm ${tab === item.id ? 'kin-btn-primary' : ''}`}
+              onClick={() => setTab(item.id)}
             >
-              {t.label}
+              {t(item.label)}
             </button>
           ))}
         </div>
       </div>
       <div className="kin-panel-body">
         <p style={{ margin: '0 0 0.8rem', fontSize: '0.82rem', color: 'var(--text-secondary)' }}>{NOTES[tab]}</p>
+        {lang === 'id' && tab === 'layout' && (
+          <AssetImage path={`assets/i18n/id/id-cfg-${slug}.svg`} title={`Ringkasan ${config.code}`} style={{ maxWidth: 560, margin: '0 auto 0.8rem' }} />
+        )}
         {image && (
           <AssetImage key={image.path} path={image.path} title={image.title} style={{ maxWidth: 980, margin: '0 auto' }} />
         )}

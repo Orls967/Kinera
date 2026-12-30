@@ -1,11 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Accessibility Guide Board: ARIA &amp; SCREEN READER FOCUS FLOW">
-  <rect width="720" height="400" rx="14" fill="#0B111C" stroke="#26354D" stroke-width="2"/>
-  <rect x="0" y="0" width="720" height="5" fill="#38BDF8"/>
-  <text x="28" y="38" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">KINERA WCAG 2.1 AA/AAA ACCESSIBILITY BOARD</text>
-  <text x="28" y="70" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="22" font-weight="800">ARIA &amp; SCREEN READER FOCUS FLOW</text>
-  <rect x="28" y="96" width="664" height="196" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4"/>
-  <text x="360" y="186" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="15.5" font-weight="700">Logical Tab Order → Skip-to-Main → aria-live Polite/Assertive Diagnostic Ann</text>
-  <text x="360" y="220" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11.5">ouncements</text>
-  <rect x="28" y="314" width="664" height="58" rx="10" fill="#111827" stroke="#1E3A5F"/>
-  <text x="48" y="348" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="11.5">Compliant with NON_FUNCTIONAL_REQUIREMENTS.md (KIN-NFR-014) · Muted Audio by Default</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" width="640" height="356" role="img" aria-label="Order for keyboards and screen readers">
+  <rect x="0.75" y="0.75" width="638.5" height="354.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="622" height="3.5" fill="#06B6D4"/>
+  <text x="28" y="42" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="21" font-weight="700">Order for keyboards and screen readers</text>
+  <text x="28" y="66" fill="#A8B3C5" font-family="Inter,system-ui,sans-serif" font-size="13">Tab moves through every page in this order.</text>
+  <rect x="28" y="88" width="176" height="32" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="116" y="109" fill="#67E8F9" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12.5" font-weight="700" text-anchor="middle">1  Skip link</text>
+  <text x="222" y="109" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="13.5">Jumps past the menu to the page</text>
+  <rect x="28" y="130" width="176" height="32" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="116" y="151" fill="#67E8F9" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12.5" font-weight="700" text-anchor="middle">2  Menu</text>
+  <text x="222" y="151" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="13.5">Six sections, the open one is marked</text>
+  <rect x="28" y="172" width="176" height="32" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="116" y="193" fill="#67E8F9" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12.5" font-weight="700" text-anchor="middle">3  Tools</text>
+  <text x="222" y="193" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="13.5">Car, units, language, sound and help</text>
+  <rect x="28" y="214" width="176" height="32" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="116" y="235" fill="#67E8F9" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12.5" font-weight="700" text-anchor="middle">4  Page</text>
+  <text x="222" y="235" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="13.5">Controls, results and pictures</text>
+  <rect x="28" y="256" width="176" height="32" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="116" y="277" fill="#67E8F9" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12.5" font-weight="700" text-anchor="middle">Notices</text>
+  <text x="222" y="277" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="13.5">Read when you pause: saved, loaded, offline</text>
+  <rect x="28" y="298" width="176" height="32" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="116" y="319" fill="#67E8F9" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12.5" font-weight="700" text-anchor="middle">Errors</text>
+  <text x="222" y="319" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="13.5">Read at once, with what to do next</text>
 </svg>

@@ -1,16 +1,11 @@
-/** Draws the Indonesian insight, module and lab cards from indonesian.txt. */
+/** Draws the Indonesian insight, module and lab cards from src/i18n/indonesian.txt. */
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { ENGINEERING_INSIGHTS } from '../src/data/insights';
+import { indonesianRows } from '../src/i18n/indonesian';
 import { box, card, esc, lines, text, wrap } from './svg-card';
 
 const OUT = 'public/assets/i18n/id';
-const sections: Record<string, string[][]> = {};
-let current = '';
-for (const line of readFileSync('scripts/indonesian.txt', 'utf8').split('\n')) {
-  if (!line.trim() || line.startsWith('#')) continue;
-  if (line.startsWith('@')) sections[(current = line.slice(1).trim())] = [];
-  else sections[current].push(line.split(' | ').map((s) => s.trim()));
-}
+const sections = { topik: indonesianRows('topik'), modul: indonesianRows('modul'), lab: indonesianRows('lab') };
 const list = (s: string) => s.split(';').map((p) => p.trim());
 
 const DOMAIN: Record<string, [string, string]> = {

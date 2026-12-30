@@ -404,13 +404,6 @@ export function VehicleAssembly({
   const onRamp = useStudioStore((s) => studio && s.labProp === 'grade-test-ramp-15pct');
   const demoHighlight = useStudioStore((s) => s.highlightIds);
 
-  useEffect(() => {
-    document.body.style.cursor = hoveredId ? 'pointer' : 'auto';
-    return () => {
-      document.body.style.cursor = 'auto';
-    };
-  }, [hoveredId]);
-
   const highlightState = useMemo<HighlightState>(() => {
     const upstreamIds = new Set<string>();
     const downstreamIds = new Set<string>();

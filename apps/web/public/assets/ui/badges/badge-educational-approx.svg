@@ -2,5 +2,5 @@
   <rect x="1" y="1" width="178" height="42" rx="7" fill="#0E131B" stroke="#F59E0B" stroke-width="1.5"/>
   <rect x="1" y="1" width="6" height="42" rx="3" fill="#F59E0B"/>
   <text x="16" y="19" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="700">EDUCATIONAL APPROX</text>
-  <text x="16" y="33" fill="#94A3B8" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="8.2">Simulated V1 Estimate</text>
+  <text x="16" y="33" fill="#94A3B8" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="8.2">Simplified for learning</text>
 </svg>

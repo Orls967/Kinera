@@ -1,4 +1,4 @@
-import { ChevronLeft, ChevronRight, ExternalLink, Gauge, Pause, Play, RotateCcw, Zap } from 'lucide-react';
+import { ExternalLink, Gauge, RotateCcw } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { buildJourneyStagesForConfig } from '../../data/animations';
@@ -8,6 +8,8 @@ import { EQUATIONS } from '../../data/equations';
 import { KineraViewport } from '../../scene3d/KineraViewport';
 import { AssetImage } from '../../shared/AssetImage';
 import { Gauge as Dial } from '../../shared/Gauge';
+import { Icon } from '../../shared/Icon';
+import { useT } from '../../i18n/useT';
 import { KatexMath } from '../../shared/KatexMath';
 import { simulationClient } from '../../simulation/SimulationClient';
 import { formatAngularSpeed, formatPower, formatTorque } from '../../simulation/units';
@@ -49,8 +51,17 @@ function getStageEquationId(telemetryKey: string, isEv: boolean): string {
   }
 }
 
+const FLOW_ICONS = {
+  chemical: 'chemical',
+  mechanical: 'mechanical',
+  electrical_dc: 'electrical-dc',
+  electrical_ac: 'electrical-ac',
+  regen: 'regen',
+} as const;
+
 export function PowertrainJourneyPage() {
   const navigate = useNavigate();
+  const t = useT();
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
   const selectComponent = useKineraStore((s) => s.selectComponent);
   const setSimActiveTab = useKineraStore((s) => s.setSimActiveTab);
@@ -174,7 +185,7 @@ export function PowertrainJourneyPage() {
       {/* Left Rail: Ordered Journey Sequence */}
       <aside className="kin-panel" style={{ display: 'flex', flexDirection: 'column' }}>
         <div className="kin-panel-header">
-          <h2 className="kin-panel-title">Powertrain Sequence</h2>
+          <h2 className="kin-panel-title">{t('Powertrain Sequence')}</h2>
           <span className="kin-badge mono">{config.code}</span>
         </div>
 
@@ -187,7 +198,7 @@ export function PowertrainJourneyPage() {
                 onClick={() => setJourneyEvRegen(!journeyEvRegen)}
                 data-testid="journey-regen-toggle"
               >
-                <Zap size={13} />
+                <Icon name={`flow/ico-flow-${journeyEvRegen ? 'regen' : 'mechanical'}`} />
                 Mode: {journeyEvRegen ? 'Regenerative Braking' : 'Propulsion'}
               </button>
               {config.id === 'vehicle.config.ev-dual-awd' && (
@@ -222,6 +233,7 @@ export function PowertrainJourneyPage() {
                   style={{ flex: 1 }}
                   onClick={() => setFourWdMode(m)}
                 >
+                  <Icon name={`sim/ico-4wd-${m.toLowerCase()}`} size={18} />
                   {m}
                 </button>
               ))}
@@ -268,7 +280,12 @@ export function PowertrainJourneyPage() {
             <span className="kin-badge kin-badge-cyan">
               Step {safeIdx + 1} / {stages.length}
             </span>
-            <span className="kin-badge mono">{currentStage?.flowMode?.toUpperCase()}</span>
+            {currentStage && (
+              <span className="kin-badge mono">
+                <Icon name={`flow/ico-flow-${FLOW_ICONS[currentStage.flowMode]}`} />
+                {currentStage.flowMode.replace('_', ' ').toUpperCase()}
+              </span>
+            )}
           </div>
         </div>
 
@@ -293,8 +310,8 @@ export function PowertrainJourneyPage() {
               }}
               aria-label="Previous stage"
             >
-              <ChevronLeft size={15} />
-              Prev
+              <Icon name="controls/ctrl-playback-step-back" />
+              {t('Prev')}
             </button>
             <button
               type="button"
@@ -302,8 +319,8 @@ export function PowertrainJourneyPage() {
               onClick={() => setJourneyPlaying(!journeyPlaying)}
               data-testid="journey-play-pause"
             >
-              {journeyPlaying ? <Pause size={14} /> : <Play size={14} />}
-              {journeyPlaying ? 'Pause' : 'Play'}
+              <Icon name={`controls/ctrl-playback-${journeyPlaying ? 'pause' : 'play'}`} />
+              {t(journeyPlaying ? 'Pause' : 'Play')}
             </button>
             <button
               type="button"
@@ -315,8 +332,8 @@ export function PowertrainJourneyPage() {
               aria-label="Next stage"
               data-testid="journey-next-btn"
             >
-              Next
-              <ChevronRight size={15} />
+              {t('Next')}
+              <Icon name="controls/ctrl-playback-step-forward" />
             </button>
             <button
               type="button"
@@ -328,7 +345,7 @@ export function PowertrainJourneyPage() {
               data-testid="journey-restart-btn"
             >
               <RotateCcw size={13} />
-              Restart
+              {t('Restart')}
             </button>
           </div>
 

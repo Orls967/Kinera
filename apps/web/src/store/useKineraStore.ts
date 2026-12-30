@@ -209,7 +209,7 @@ export const useKineraStore = create<KineraState>((set, get) => ({
   setSwUpdateAvailable: (swUpdateAvailable) => set({ swUpdateAvailable }),
 
   overviewRevealMode: 'chassis',
-  turntableEnabled: true,
+  turntableEnabled: !(typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches),
   setOverviewRevealMode: (overviewRevealMode) => {
     const shellTransparency =
       overviewRevealMode === 'exterior' ? 0.12 : overviewRevealMode === 'chassis' ? 0.72 : 0.9;

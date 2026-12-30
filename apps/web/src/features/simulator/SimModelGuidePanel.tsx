@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { EQUATIONS } from '../../data/equations';
 import { AssetGallery } from '../../shared/AssetImage';
 import { KatexMath } from '../../shared/KatexMath';
+import { useUiStore } from '../../store/useUiStore';
 import type { SimulatorTabGuide } from '../../types/kinera';
 
 const PICTURES: Record<string, { fbd?: string; scenario: string }> = {
@@ -32,7 +33,13 @@ interface Props {
 
 export function SimModelGuidePanel({ guide, onApplyExample, defaultOpen = false }: Props) {
   const [open, setOpen] = useState(defaultOpen);
-  const pictures = guidePictures(guide.id);
+  const lang = useUiStore((s) => s.lang);
+  const pictures = [
+    ...(lang === 'id'
+      ? [{ path: `assets/i18n/id/id-guide-sim-${guide.id.replace('dynamics-', '')}.svg`, title: 'Panduan bahasa Indonesia' }]
+      : []),
+    ...guidePictures(guide.id),
+  ];
   const eqs = guide.governingEquationIds.map((id) => EQUATIONS[id]).filter(Boolean);
 
   return (
