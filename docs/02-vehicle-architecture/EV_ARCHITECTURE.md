@@ -6,6 +6,8 @@
 
 ---
 
+![How a floor battery is protected](../../apps/web/public/assets/docs/engineering/doc-02-ev-skateboard-crash-zones.svg)
+
 ## 1. Purpose
 
 Defines the electrical, mechanical, structural, and control architectures of KINERA's three V1 Electric Vehicle configurations (`EV-FWD`, `EV-RWD`, `EV-DUAL-AWD`), contrasting e-axle packaging, floor-mounted battery integration, and software-defined dual-motor torque allocation against ICE drivetrains.

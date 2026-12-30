@@ -6,6 +6,8 @@
 
 ---
 
+![Adding a new kind of car](../../apps/web/public/assets/docs/product-ops/doc-11-v1-v2-expansion-arch.svg)
+
 ## 1. Purpose
 
 Defines operational maintenance procedures, data/schema evolution rules, and architectural extension seams allowing post-V1 expansions (`V1.1`–`V2+`) without breaking the canonical multi-configuration V1 core.

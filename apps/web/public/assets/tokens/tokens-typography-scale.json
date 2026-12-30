@@ -1,0 +1,13 @@
+{
+  "sans": "Inter, system-ui, sans-serif",
+  "mono": "JetBrains Mono, ui-monospace, monospace",
+  "scalePx": {
+    "xs": 11,
+    "sm": 12.5,
+    "base": 14,
+    "lg": 18,
+    "xl": 24,
+    "2xl": 32
+  },
+  "numericFeatures": "tabular-nums lining-nums"
+}

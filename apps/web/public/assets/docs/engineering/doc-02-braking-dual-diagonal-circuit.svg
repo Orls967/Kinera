@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Two brake circuits, split diagonally">
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="942" height="3.5" fill="#60A5FA"/>
+  <text x="32" y="48" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Two brake circuits, split diagonally</text>
+  <text x="32" y="74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">docs/02-vehicle-architecture/BRAKING_SYSTEM_SPECIFICATION.md</text>
+  <rect x="32" y="98" width="276" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="60" cy="129" r="14" fill="none" stroke="#60A5FA" stroke-width="2"/><text x="60" y="134" fill="#60A5FA" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">1</text>
+  <text x="86" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Pedal and booster</text>
+  <text x="50" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">The booster multiplies the</text>
+  <text x="50" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">driver's force.</text>
+  <path d="M 313 174.5 h 20 m -7 -6 l 7 6 l -7 6" fill="none" stroke="#60A5FA" stroke-width="2.5"/>
+  <rect x="342" y="98" width="276" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="370" cy="129" r="14" fill="none" stroke="#60A5FA" stroke-width="2"/><text x="370" y="134" fill="#60A5FA" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">2</text>
+  <text x="396" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Tandem master</text>
+  <text x="396" y="158" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">cylinder</text>
+  <text x="360" y="184" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Two pistons feed two separate</text>
+  <text x="360" y="205" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">circuits.</text>
+  <path d="M 623 174.5 h 20 m -7 -6 l 7 6 l -7 6" fill="none" stroke="#60A5FA" stroke-width="2.5"/>
+  <rect x="652" y="98" width="276" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="680" cy="129" r="14" fill="none" stroke="#60A5FA" stroke-width="2"/><text x="680" y="134" fill="#60A5FA" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">3</text>
+  <text x="706" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">ABS unit</text>
+  <text x="670" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Holds or releases pressure</text>
+  <text x="670" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">for each wheel.</text>
+  <path d="M 790 251 v 12 H 170 v 12 m -5 -6 l 5 6 l 5 -6" fill="none" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="32" y="275" width="276" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="60" cy="306" r="14" fill="none" stroke="#60A5FA" stroke-width="2"/><text x="60" y="311" fill="#60A5FA" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">4</text>
+  <text x="86" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Circuit A</text>
+  <text x="50" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Front left and rear right.</text>
+  <path d="M 313 351.5 h 20 m -7 -6 l 7 6 l -7 6" fill="none" stroke="#60A5FA" stroke-width="2.5"/>
+  <rect x="342" y="275" width="276" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="370" cy="306" r="14" fill="none" stroke="#60A5FA" stroke-width="2"/><text x="370" y="311" fill="#60A5FA" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">5</text>
+  <text x="396" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Circuit B</text>
+  <text x="360" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Front right and rear left.</text>
+  
+  <rect x="32" y="448" width="896" height="68" rx="6" fill="#111C2E" stroke="#26354D"/>
+  <text x="50" y="487" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">If one circuit leaks, one front and one rear brake still work.</text>
+</svg>

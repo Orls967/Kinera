@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Three connected pillars">
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="942" height="3.5" fill="#34D399"/>
+  <text x="32" y="48" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Three connected pillars</text>
+  <text x="32" y="74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">docs/00-project-foundation/PRODUCT_VISION.md</text>
+  <rect x="32" y="98" width="276" height="330" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="60" cy="129" r="14" fill="none" stroke="#34D399" stroke-width="2"/><text x="60" y="134" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">1</text>
+  <text x="86" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Vehicle architecture</text>
+  <text x="50" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Where the parts sit. Seven</text>
+  <text x="50" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">layouts, chassis, suspension,</text>
+  <text x="50" y="203" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">brakes, wheels.</text>
+  <path d="M 313 263 h 20 m -7 -6 l 7 6 l -7 6" fill="none" stroke="#34D399" stroke-width="2.5"/>
+  <rect x="342" y="98" width="276" height="330" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="370" cy="129" r="14" fill="none" stroke="#34D399" stroke-width="2"/><text x="370" y="134" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">2</text>
+  <text x="396" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Powertrain</text>
+  <text x="396" y="158" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">engineering</text>
+  <text x="360" y="184" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">How torque is made,</text>
+  <text x="360" y="205" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">multiplied and split on its</text>
+  <text x="360" y="226" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">way to the wheels.</text>
+  <path d="M 623 263 h 20 m -7 -6 l 7 6 l -7 6" fill="none" stroke="#34D399" stroke-width="2.5"/>
+  <rect x="652" y="98" width="276" height="330" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="680" cy="129" r="14" fill="none" stroke="#34D399" stroke-width="2"/><text x="680" y="134" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">3</text>
+  <text x="706" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Vehicle dynamics</text>
+  <text x="670" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">How wheel forces move the</text>
+  <text x="670" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">car, shift its load and reach</text>
+  <text x="670" y="203" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">the grip limit.</text>
+  
+  <rect x="32" y="448" width="896" height="68" rx="6" fill="#111C2E" stroke="#26354D"/>
+  <text x="50" y="487" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">The loop closes: load transfer changes how much drive torque each tire can use.</text>
+</svg>

@@ -1,0 +1,66 @@
+{
+  "id": "anim.inspection.differential-action",
+  "schemaVersion": "1.0.0",
+  "title": "Differential Spider Gear Action (Cornering vs Split-\u03bc Lock)",
+  "category": "inspection",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-fwd",
+    "vehicle.config.ice-rwd",
+    "vehicle.config.ice-awd",
+    "vehicle.config.ice-4wd",
+    "vehicle.config.ev-fwd",
+    "vehicle.config.ev-rwd",
+    "vehicle.config.ev-dual-awd"
+  ],
+  "durationSec": 6.0,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "straight-equal",
+      "label": "Straight Line: \u03c9_L = \u03c9_R (Spider Gears Stationary)",
+      "startTimeSec": 0.0,
+      "endTimeSec": 2.0,
+      "targetComponentIds": [
+        "drivetrain.rwd.rear-differential",
+        "drivetrain.common.axle-shaft-rear-left",
+        "drivetrain.common.axle-shaft-rear-right"
+      ],
+      "cameraPresetId": "rear-axle",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Shows carrier rotating both side gears identically with zero spider spin."
+    },
+    {
+      "stepIndex": 1,
+      "id": "corner-diff",
+      "label": "Cornering: \u03c9_outer > \u03c9_inner (Spider Gears Orbit)",
+      "startTimeSec": 2.0,
+      "endTimeSec": 4.0,
+      "targetComponentIds": [
+        "drivetrain.rwd.rear-differential"
+      ],
+      "cameraPresetId": "rear-axle",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Demonstrates spider gear rotation eliminating tire scrub in turns.",
+      "dependsOnStepIds": [
+        "straight-equal"
+      ]
+    },
+    {
+      "stepIndex": 2,
+      "id": "split-mu-lock",
+      "label": "Split-\u03bc Ice/Asphalt: Open Collapse vs LSD/Locked",
+      "startTimeSec": 4.0,
+      "endTimeSec": 6.0,
+      "targetComponentIds": [
+        "drivetrain.rwd.rear-differential",
+        "vehicle.wheel.contact-patch"
+      ],
+      "cameraPresetId": "rear-axle",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Contrasts equal-torque open diff collapse against LSD bias and rigid spool lock.",
+      "dependsOnStepIds": [
+        "corner-diff"
+      ]
+    }
+  ]
+}

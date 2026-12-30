@@ -1,0 +1,9 @@
+{
+  "mode": "thermal",
+  "lut3d": "lut3d-thermal-inspection-flir.cube",
+  "shaderOverrides": [
+    "shader-brake-rotor-thermal",
+    "shader-exhaust-gas-pulse",
+    "shader-battery-soc-glow"
+  ]
+}

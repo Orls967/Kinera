@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" width="480" height="212" role="img" aria-label="Assumptions: Internal Combustion Engines">
+  <rect x="0.75" y="0.75" width="478.5" height="210.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="18" y="26" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 2 · WHAT THE MODEL LEAVES OUT</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Internal Combustion Engines</text>
+  <rect x="18" y="71" width="444" height="125" rx="6" fill="#0F172A" stroke="#F59E0B"/>
+  <text x="30" y="87" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">ASSUMPTIONS</text>
+  <text x="30" y="105" fill="#F59E0B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">!</text>
+  <text x="47" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Uses steady-state WOT lookup table at sea-level standard</text>
+  <text x="47" y="122.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">atmosphere (101.325 kPa, 298 K) rather than 1D unsteady</text>
+  <text x="47" y="140.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">gas-dynamic CFD or in-cylinder P(θ) knock combustion.</text>
+  <text x="30" y="162.25" fill="#F59E0B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">!</text>
+  <text x="47" y="162.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Cold-start oil viscosity and transient manifold-filling</text>
+  <text x="47" y="180" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">lag are excluded.</text>
+</svg>

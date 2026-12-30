@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 276" width="480" height="276" role="img" aria-label="Learning path: Regenerative Braking &amp; Blending">
+  <rect x="0.75" y="0.75" width="478.5" height="274.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#34D399"/>
+  <text x="18" y="26" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">LEARNING PATH · TOPIC 36 OF 37</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Regenerative Braking &amp; Blending</text>
+  <rect x="18" y="71" width="444" height="71.75" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="87" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">KNOW THIS FIRST</text>
+  <text x="30" y="105" fill="#64748B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">←</text>
+  <text x="47" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Battery Management System (BMS)</text>
+  <text x="30" y="126.75" fill="#64748B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">←</text>
+  <text x="47" y="126.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Braking Dynamics &amp; Stopping Distance</text>
+  <rect x="18" y="152.75" width="444" height="107.25" rx="6" fill="#0F172A" stroke="#34D399"/>
+  <text x="30" y="168.75" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">AFTER THIS TOPIC YOU CAN</text>
+  <text x="30" y="186.75" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">✓</text>
+  <text x="47" y="186.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Trace reverse energy flow from road contact patches back</text>
+  <text x="47" y="204.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">to the HV battery.</text>
+  <text x="30" y="226.25" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">✓</text>
+  <text x="47" y="226.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Explain why friction brakes must supplement regen under</text>
+  <text x="47" y="244" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">emergency stops or full battery SOC.</text>
+</svg>

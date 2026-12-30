@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "quiz-architecture",
+  "title": "Vehicle Architecture Quiz",
+  "domain": "vehicle-architecture",
+  "questions": [
+    {
+      "index": 1,
+      "prompt": "Why does ICE-FWD lose front traction during hard acceleration from rest?",
+      "choices": [
+        "Engine stalls",
+        "Pitch weight transfer (-\u0394F_z) unloads the front axle",
+        "Rear tires steer",
+        "Driveshaft binds"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.dynamics.weight-transfer-longitudinal",
+      "explanation": "Acceleration shifts vertical load rearward onto non-driven rear tires."
+    },
+    {
+      "index": 2,
+      "prompt": "What distinguishes KINERA's ICE-4WD from ICE-AWD?",
+      "choices": [
+        "Electric motor",
+        "Selectable 2H/4H/4L transfer case (2.48:1 low-range) & ladder frame",
+        "Transverse transaxle",
+        "Front-only drive"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.powertrain.gearbox-torque",
+      "explanation": "Part-time 4WD uses a mechanical transfer case with low-range reduction."
+    },
+    {
+      "index": 3,
+      "prompt": "Why does EV-DUAL-AWD have no center driveshaft tunnel?",
+      "choices": [
+        "It only drives rear wheels",
+        "Independent front and rear e-axles connect via 400V HV cabling",
+        "It uses a chain",
+        "It lacks a battery"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.ev.electrical-power",
+      "explanation": "Electrical busbars replace mechanical propeller shafts."
+    },
+    {
+      "index": 4,
+      "prompt": "Why should part-time 4WD (4H/4L) NOT be driven in tight turns on dry asphalt?",
+      "choices": [
+        "Overheats battery",
+        "Rigidly locked front/rear shafts cause driveline wind-up scrub",
+        "Disables brakes",
+        "Lowers gear ratio"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.powertrain.locked-diff",
+      "explanation": "Front wheels travel a larger turning arc than rear wheels."
+    },
+    {
+      "index": 5,
+      "prompt": "Which KINERA configuration has the lowest CG height h = 0.48 m?",
+      "choices": [
+        "ICE-4WD",
+        "ICE-FWD",
+        "All 3 EV skateboard platforms",
+        "ICE-AWD"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.dynamics.weight-transfer-lateral",
+      "explanation": "Heavy battery pack sits flat beneath the cabin floor."
+    },
+    {
+      "index": 6,
+      "prompt": "What is the role of the hydraulic damper (shock absorber)?",
+      "choices": [
+        "Support static vehicle weight",
+        "Dissipate oscillation energy proportional to suspension velocity",
+        "Steer front tires",
+        "Multiply torque"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.dynamics.longitudinal-net-force",
+      "explanation": "Springs carry static weight; dampers convert oscillation into heat."
+    },
+    {
+      "index": 7,
+      "prompt": "Why do dual-diagonal brake lines pair FL+RR and FR+RL?",
+      "choices": [
+        "Lower fluid cost",
+        "Failure of one circuit still preserves 50% balanced stopping",
+        "Increase top speed",
+        "Eliminate rotors"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.dynamics.braking-force",
+      "explanation": "Diagonal split prevents severe pull if one hydraulic circuit leaks."
+    },
+    {
+      "index": 8,
+      "prompt": "What is the total 4L crawl ratio of ICE-4WD in 1st gear (3.62 \u00d7 2.48 \u00d7 4.10)?",
+      "choices": [
+        "14.8:1",
+        "22.4:1",
+        "36.81:1",
+        "8.65:1"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.powertrain.gearbox-torque",
+      "explanation": "3.62 \u00d7 2.48 \u00d7 4.10 = 36.81:1."
+    },
+    {
+      "index": 9,
+      "prompt": "Why does Ackermann steering turn the inner front wheel more sharply than the outer wheel?",
+      "choices": [
+        "Match tighter inner turn radius without scrub",
+        "Increase drag",
+        "Reduce brake bias",
+        "Lock differential"
+      ],
+      "correctIndex": 0,
+      "equationId": "eq.dynamics.bicycle-lateral",
+      "explanation": "Inner tire orbits a smaller radius around the turn center."
+    },
+    {
+      "index": 10,
+      "prompt": "What advantage does a transaxle provide in transverse FWD packaging?",
+      "choices": [
+        "Adds driveshaft",
+        "Integrates gearbox and parallel final drive in one compact casting",
+        "Requires ladder frame",
+        "Forces 4L range"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.powertrain.gearbox-torque",
+      "explanation": "Compact front-end packaging eliminates longitudinal tunnel."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Environment variables">
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="942" height="3.5" fill="#34D399"/>
+  <text x="32" y="48" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Environment variables</text>
+  <text x="32" y="74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">docs/11-delivery-and-operations/ENVIRONMENT_CONFIGURATION.md</text>
+  <rect x="32" y="98" width="438" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="50" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Base path</text>
+  <text x="50" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">VITE_BASE_PATH sets the address prefix. It is</text>
+  <text x="50" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">/Kinera/ on GitHub Pages.</text>
+  
+  <rect x="490" y="98" width="438" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="490" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="508" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Specified for later</text>
+  <text x="508" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">VITE_APP_VERSION, VITE_API_BASE_URL and</text>
+  <text x="508" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">the performance display.</text>
+  
+  <rect x="32" y="275" width="438" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="50" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Optional server</text>
+  <text x="50" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">KINERA_API_HOST, KINERA_API_PORT and</text>
+  <text x="50" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">KINERA_ALLOWED_ORIGINS.</text>
+  
+  <rect x="490" y="275" width="438" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="490" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="508" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Secrets</text>
+  <text x="508" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">None. The site is static and ships no keys.</text>
+  
+  <rect x="32" y="448" width="896" height="68" rx="6" fill="#111C2E" stroke="#26354D"/>
+  <text x="50" y="487" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">The app reads only VITE_BASE_PATH today. The others are defined in the document for later use.</text>
+</svg>

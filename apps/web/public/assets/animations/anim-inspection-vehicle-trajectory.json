@@ -1,0 +1,33 @@
+{
+  "id": "anim.inspection.vehicle-trajectory",
+  "schemaVersion": "1.0.0",
+  "title": "2-DOF Bicycle Model World Path Trajectory Playback",
+  "category": "inspection",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-fwd",
+    "vehicle.config.ice-rwd",
+    "vehicle.config.ice-awd",
+    "vehicle.config.ice-4wd",
+    "vehicle.config.ev-fwd",
+    "vehicle.config.ev-rwd",
+    "vehicle.config.ev-dual-awd"
+  ],
+  "durationSec": 6.0,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "path-trace",
+      "label": "Step-Steer Heading \u03c8(t), Sideslip \u03b2(t) & World (X, Y)",
+      "startTimeSec": 0.0,
+      "endTimeSec": 6.0,
+      "targetComponentIds": [
+        "vehicle.steering.rack-pinion",
+        "vehicle.wheel.tire",
+        "vehicle.wheel.contact-patch"
+      ],
+      "cameraPresetId": "top-plan",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Animates vehicle CG position and heading along RK4 bicycle trajectory comparing understeer vs oversteer."
+    }
+  ]
+}

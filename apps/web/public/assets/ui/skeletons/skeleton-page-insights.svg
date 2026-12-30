@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270" role="img" aria-label="Insights Skeleton">
+  <rect width="480" height="270" rx="10" fill="#0B111C" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="480" height="32" rx="8" fill="#111827"/>
+  <rect x="16" y="10" width="84" height="12" rx="3" fill="#1E293B"/>
+  <rect x="344" y="10" width="120" height="12" rx="3" fill="#1E293B"/>
+  <rect x="16" y="44" width="448" height="24" rx="6" fill="#131D2E"/><rect x="16" y="78" width="142" height="78" rx="6" fill="#131D2E"/><rect x="168" y="78" width="142" height="78" rx="6" fill="#131D2E"/><rect x="320" y="78" width="142" height="78" rx="6" fill="#131D2E"/><rect x="16" y="166" width="142" height="78" rx="6" fill="#131D2E"/><rect x="168" y="166" width="142" height="78" rx="6" fill="#131D2E"/><rect x="320" y="166" width="142" height="78" rx="6" fill="#131D2E"/>
+</svg>

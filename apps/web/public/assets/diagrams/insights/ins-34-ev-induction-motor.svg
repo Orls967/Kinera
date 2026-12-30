@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" fill="none">
+  <defs>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#00E5FF"/></marker>
+    <marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#F59E0B"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#10B981"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#3B82F6"/></marker>
+  </defs>
+  <rect width="880" height="360" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.8"/>
+  <rect width="880" height="58" rx="10" fill="#121720"/>
+  <line x1="0" y1="58" x2="880" y2="58" stroke="#262F3D"/>
+  <line x1="40" y1="62" x2="40" y2="322" stroke="#141B25" stroke-width="1"/><line x1="80" y1="62" x2="80" y2="322" stroke="#141B25" stroke-width="1"/><line x1="120" y1="62" x2="120" y2="322" stroke="#141B25" stroke-width="1"/><line x1="160" y1="62" x2="160" y2="322" stroke="#141B25" stroke-width="1"/><line x1="200" y1="62" x2="200" y2="322" stroke="#141B25" stroke-width="1"/><line x1="240" y1="62" x2="240" y2="322" stroke="#141B25" stroke-width="1"/><line x1="280" y1="62" x2="280" y2="322" stroke="#141B25" stroke-width="1"/><line x1="320" y1="62" x2="320" y2="322" stroke="#141B25" stroke-width="1"/><line x1="360" y1="62" x2="360" y2="322" stroke="#141B25" stroke-width="1"/><line x1="400" y1="62" x2="400" y2="322" stroke="#141B25" stroke-width="1"/><line x1="440" y1="62" x2="440" y2="322" stroke="#141B25" stroke-width="1"/><line x1="480" y1="62" x2="480" y2="322" stroke="#141B25" stroke-width="1"/><line x1="520" y1="62" x2="520" y2="322" stroke="#141B25" stroke-width="1"/><line x1="560" y1="62" x2="560" y2="322" stroke="#141B25" stroke-width="1"/><line x1="600" y1="62" x2="600" y2="322" stroke="#141B25" stroke-width="1"/><line x1="640" y1="62" x2="640" y2="322" stroke="#141B25" stroke-width="1"/><line x1="680" y1="62" x2="680" y2="322" stroke="#141B25" stroke-width="1"/><line x1="720" y1="62" x2="720" y2="322" stroke="#141B25" stroke-width="1"/><line x1="760" y1="62" x2="760" y2="322" stroke="#141B25" stroke-width="1"/><line x1="800" y1="62" x2="800" y2="322" stroke="#141B25" stroke-width="1"/><line x1="840" y1="62" x2="840" y2="322" stroke="#141B25" stroke-width="1"/><line x1="20" y1="80" x2="860" y2="80" stroke="#141B25" stroke-width="1"/><line x1="20" y1="120" x2="860" y2="120" stroke="#141B25" stroke-width="1"/><line x1="20" y1="160" x2="860" y2="160" stroke="#141B25" stroke-width="1"/><line x1="20" y1="200" x2="860" y2="200" stroke="#141B25" stroke-width="1"/><line x1="20" y1="240" x2="860" y2="240" stroke="#141B25" stroke-width="1"/><line x1="20" y1="280" x2="860" y2="280" stroke="#141B25" stroke-width="1"/><line x1="20" y1="320" x2="860" y2="320" stroke="#141B25" stroke-width="1"/>
+  <rect x="18" y="14" width="4" height="30" rx="2" fill="#38BDF8"/>
+  <text x="30" y="31" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="16" font-weight="700">AC Induction Motor vs PMSM Coasting Drag</text>
+  <text x="30" y="48" fill="#7B879B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">insight.ev.induction-motor · EV ENGINEERING</text>
+  <rect x="605" y="13" width="257" height="32" rx="6" fill="#0E1116" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="733" y="33" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="700">ω_rotor = (1 − s)·ω_sync</text>
+  
+        <rect x="44" y="94" width="380" height="204" rx="8" fill="#121720" stroke="#00E5FF"/>
+        <text x="64" y="124" fill="#00E5FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700">PMSM (Permanent Magnets)</text>
+        <circle cx="144" cy="208" r="52" fill="#0E1116" stroke="#00E5FF" stroke-width="2.5"/>
+        <rect x="128" y="176" width="32" height="10" fill="#EF4444"/><rect x="128" y="230" width="32" height="10" fill="#3B82F6"/>
+        <text x="214" y="182" fill="#6EE7B7" font-family="Inter, system-ui, sans-serif" font-size="12">+ Peak efficiency 95–96%</text>
+        <text x="214" y="208" fill="#6EE7B7" font-family="Inter, system-ui, sans-serif" font-size="12">+ High torque density</text>
+        <text x="214" y="234" fill="#FCD34D" font-family="Inter, system-ui, sans-serif" font-size="12">− Back-EMF drag when OFF</text>
+        <rect x="456" y="94" width="384" height="204" rx="8" fill="#121720" stroke="#A855F7"/>
+        <text x="476" y="124" fill="#C084FC" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700">AC Induction (Squirrel Cage)</text>
+        <circle cx="556" cy="208" r="52" fill="#0E1116" stroke="#A855F7" stroke-width="2.5"/>
+        <circle cx="590.0" cy="208.0" r="4" fill="#F59E0B"/><circle cx="583.5" cy="228.0" r="4" fill="#F59E0B"/><circle cx="566.5" cy="240.3" r="4" fill="#F59E0B"/><circle cx="545.5" cy="240.3" r="4" fill="#F59E0B"/><circle cx="528.5" cy="228.0" r="4" fill="#F59E0B"/><circle cx="522.0" cy="208.0" r="4" fill="#F59E0B"/><circle cx="528.5" cy="188.0" r="4" fill="#F59E0B"/><circle cx="545.5" cy="175.7" r="4" fill="#F59E0B"/><circle cx="566.5" cy="175.7" r="4" fill="#F59E0B"/><circle cx="583.5" cy="188.0" r="4" fill="#F59E0B"/>
+        <text x="626" y="182" fill="#6EE7B7" font-family="Inter, system-ui, sans-serif" font-size="12">+ ZERO magnet coast drag</text>
+        <text x="626" y="208" fill="#00E5FF" font-family="Inter, system-ui, sans-serif" font-size="12">+ Instant electrical decouple</text>
+        <text x="626" y="234" fill="#A8B3C5" font-family="Inter, system-ui, sans-serif" font-size="12">− Slight rotor slip I²R loss</text>
+        
+  <line x1="18" y1="326" x2="862" y2="326" stroke="#262F3D"/>
+  <text x="24" y="346" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.8">Dual-motor EVs often pair rear PMSM + front AC Induction for zero-drag highway cruising efficiency.</text>
+</svg>

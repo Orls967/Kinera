@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 154" width="560" height="154" role="img" aria-label="Working principle: Rear Single-Speed Reduction Gearbox">
+  <rect x="0.75" y="0.75" width="558.5" height="152.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#00E5FF"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Rear Single-Speed Reduction Gearbox</text>
+  <text x="546" y="24" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">ev.transmission.reduction-gearbox-rear</text>
+  <rect x="14" y="52" width="168" height="88" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#00E5FF" fill-opacity="0.22"/><text x="30" y="70.2" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Rear motor torque enters the</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">first helical mesh.</text>
+  <rect x="196" y="52" width="168" height="88" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="212" cy="67" r="8" fill="#00E5FF" fill-opacity="0.22"/><text x="212" y="70.2" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="204" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Second mesh drives the</text>
+  <text x="204" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">differential carrier at 1 /</text>
+  <text x="204" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">8.65th of motor RPM.</text>
+  <path d="M 185 92 l 7 4 l -7 4 z" fill="#00E5FF"/>
+  <rect x="378" y="52" width="168" height="88" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="394" cy="67" r="8" fill="#00E5FF" fill-opacity="0.22"/><text x="394" y="70.2" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="386" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">During deceleration, rear</text>
+  <text x="386" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">wheel torque spins the</text>
+  <text x="386" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">reducer backward to drive the</text>
+  <text x="386" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">motor as a generator.</text>
+  <path d="M 367 92 l 7 4 l -7 4 z" fill="#00E5FF"/>
+</svg>

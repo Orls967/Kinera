@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" fill="none">
+  <defs>
+    <linearGradient id="sCyan" x1="56" y1="18" x2="144" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect x="46" y="8" width="108" height="108" rx="22" fill="#151A22" stroke="#262F3D" stroke-width="2"/>
+  <path d="M 136.00 62.00 L 135.82 65.55 L 141.62 67.64 L 139.94 74.98 L 133.82 74.35 L 132.43 77.62 L 130.74 80.74 L 135.05 85.14 L 130.36 91.02 L 125.11 87.80 L 122.45 90.15 L 119.56 92.22 L 121.54 98.05 L 114.76 101.32 L 111.43 96.14 L 108.01 97.10 L 104.51 97.72 L 103.76 103.83 L 96.24 103.83 L 95.49 97.72 L 91.99 97.10 L 88.57 96.14 L 85.24 101.32 L 78.46 98.05 L 80.44 92.22 L 77.55 90.15 L 74.89 87.80 L 69.64 91.02 L 64.95 85.14 L 69.26 80.74 L 67.57 77.62 L 66.18 74.35 L 60.06 74.98 L 58.38 67.64 L 64.18 65.55 L 64.00 62.00 L 64.18 58.45 L 58.38 56.36 L 60.06 49.02 L 66.18 49.65 L 67.57 46.38 L 69.26 43.26 L 64.95 38.86 L 69.64 32.98 L 74.89 36.20 L 77.55 33.85 L 80.44 31.78 L 78.46 25.95 L 85.24 22.68 L 88.57 27.86 L 91.99 26.90 L 95.49 26.28 L 96.24 20.17 L 103.76 20.17 L 104.51 26.28 L 108.01 26.90 L 111.43 27.86 L 114.76 22.68 L 121.54 25.95 L 119.56 31.78 L 122.45 33.85 L 125.11 36.20 L 130.36 32.98 L 135.05 38.86 L 130.74 43.26 L 132.43 46.38 L 133.82 49.65 L 139.94 49.02 L 141.62 56.36 L 135.82 58.45 Z" stroke="#374357" stroke-width="1.6"/>
+  <circle cx="100" cy="62" r="29" stroke="url(#sCyan)" stroke-width="3.6"/>
+  <path d="M 100 24 V 35 M 100 89 V 100 M 62 62 H 73 M 127 62 H 138" stroke="#F59E0B" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 88 46 V 78 M 88 62 L 110 46 M 96 56 L 112 78" stroke="#F1F5F9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="100" y="146" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="26" font-weight="700" letter-spacing="6">KINERA</text>
+  <text textLength="192" lengthAdjust="spacingAndGlyphs" x="100" y="166" text-anchor="middle" fill="#7B879B" font-family="Inter, system-ui, sans-serif" font-size="9.5" letter-spacing="0.4">Explore the Mechanics. Understand the Motion.</text>
+</svg>

@@ -6,6 +6,8 @@
 
 ---
 
+![Triangle budget of the standard scene](../../apps/web/public/assets/docs/product-ops/doc-08-3d-performance-budget.svg)
+
 ## 1. Purpose
 
 Defines measurable triangle, draw-call, VRAM, and asset-loading performance targets (`KIN-3D-024`–`KIN-3D-025`), adaptive quality tiers for desktop/mobile GPUs, lazy-loading policies, and runtime profiling acceptance criteria.

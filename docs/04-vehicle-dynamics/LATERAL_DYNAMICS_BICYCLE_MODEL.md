@@ -6,6 +6,8 @@
 
 ---
 
+![The two-wheel cornering model](../../apps/web/public/assets/docs/engineering/doc-04-bicycle-2dof-statespace.svg)
+
 ## 1. Purpose
 
 Specifies the 2-DOF linear bicycle model (`KIN-VDY-010`–`KIN-VDY-014`) used in KINERA V1 to teach steering response, yaw rate dynamics, lateral acceleration, sideslip, vehicle trajectory, and understeer/oversteer behavior—with strict enforcement of linear validity boundaries.

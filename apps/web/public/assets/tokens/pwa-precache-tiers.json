@@ -1,0 +1,32 @@
+{
+  "tier0CriticalPrecache": [
+    "fonts/*",
+    "icons/*",
+    "assets/tokens/*",
+    "assets/ui/icons/**",
+    "assets/ui/states/*",
+    "assets/ui/cursors/*",
+    "assets/models/lod2/assemblies/*.low.glb",
+    "assets/models/lod2/shells/*.low.glb",
+    "assets/models/lod2/components/**"
+  ],
+  "tier1OnDemandCacheFirst": [
+    "assets/**",
+    "og/*"
+  ],
+  "tier2OptionalDownload": [
+    "assets/education/posters-a3",
+    "assets/education/slides",
+    "assets/education/lab-sheets",
+    "assets/education/flashcards-a4",
+    "assets/education/journeys",
+    "assets/education/personas",
+    "assets/marketing/covers",
+    "assets/marketing/cheatsheets",
+    "assets/marketing/spec-sheets",
+    "assets/roadmap",
+    "assets/models/lod1/roadmap",
+    "assets/renders/roadmap-3d",
+    "assets/audio"
+  ]
+}

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-label="Lab 11: Sharing grip between turning and driving">
+  <rect width="794" height="1123" fill="#FFFFFF"/>
+  <rect width="794" height="6" fill="#1D4ED8"/>
+  <text x="46" y="44" fill="#1D4ED8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">KINERA LAB 11</text>
+  <text x="748" y="44" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12" text-anchor="end">About 40 minutes</text>
+  <text x="46" y="76" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Sharing grip between turning and driving</text>
+  <text x="46" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Name</text><text x="426" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Class</text><text x="591" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Date</text>
+  <path d="M 88 114 H 406 M 464 114 H 576 M 626 114 H 748" stroke="#94A3B8"/>
+  <text x="46" y="150" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Goal</text>
+  <text x="46" y="171" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Find how much throttle a tire can take while it is cornering.</text>
+  <text x="46" y="203" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Setup</text>
+  <text x="46" y="224" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Vehicle Dynamics, Friction circle. Car ICE-RWD. Gear 2, start at 15 m/s, run for 2 s. Dry</text>
+  <text x="46" y="243" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">asphalt. Set steering and throttle as listed.</text>
+  <text x="46" y="275" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Equations</text>
+  <rect x="46" y="281" width="702" height="34" rx="5" fill="#F1F5F9"/>
+  <text x="60" y="303" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Use = √(Fx² + Fy²) / (μ · Fz) ≤ 1</text>
+  <text x="46" y="343" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Predict first</text>
+  <text x="46" y="364" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">If a tire uses 80% of its grip for turning, what share is left for driving? It is more than 20%.</text>
+  <line x1="46" x2="748" y1="397" y2="397" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="425" y2="425" stroke="#94A3B8"/>
+  <text x="46" y="455" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Measure</text>
+  <rect x="46" y="468" width="702" height="56" fill="#E2E8F0"/>
+  <text x="53" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Steering and throttle</text>
+  <text x="221" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Highest tire</text>
+  <text x="221" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">use (%)</text>
+  <text x="327.8" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Which wheel</text>
+  <text x="434.6" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Lateral</text>
+  <text x="434.6" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">acceleration</text>
+  <text x="434.6" y="514" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(m/s²)</text>
+  <text x="541.4" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Final speed</text>
+  <text x="541.4" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(m/s)</text>
+  <text x="648.2" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Warning shown</text>
+  <text x="53" y="544" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">0.02 rad, 0%</text>
+  <text x="53" y="575" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">0.02 rad, 50%</text>
+  <text x="53" y="606" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">0.02 rad, 100%</text>
+  <text x="53" y="637" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">0.06 rad, 0%</text>
+  <text x="53" y="668" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">0.06 rad, 50%</text>
+  <text x="53" y="699" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">0.06 rad, 100%</text>
+  <line x1="46" x2="748" y1="524" y2="524" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="555" y2="555" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="586" y2="586" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="617" y2="617" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="648" y2="648" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="679" y2="679" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="710" y2="710" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="468" y2="468" stroke="#94A3B8"/>
+  <line x1="46" x2="46" y1="468" y2="710" stroke="#94A3B8"/>
+  <line x1="214" x2="214" y1="468" y2="710" stroke="#94A3B8"/>
+  <line x1="320.8" x2="320.8" y1="468" y2="710" stroke="#94A3B8"/>
+  <line x1="427.6" x2="427.6" y1="468" y2="710" stroke="#94A3B8"/>
+  <line x1="534.4" x2="534.4" y1="468" y2="710" stroke="#94A3B8"/>
+  <line x1="641.2" x2="641.2" y1="468" y2="710" stroke="#94A3B8"/>
+  <line x1="748" x2="748" y1="468" y2="710" stroke="#94A3B8"/>
+  <text x="46" y="744" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Explain</text>
+  <text x="46" y="765" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">1.</text>
+  <text x="70" y="765" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Which wheel reaches its limit first, and why that one?</text>
+  <line x1="70" x2="748" y1="795" y2="795" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="820" y2="820" stroke="#CBD5E1"/>
+  <text x="46" y="864.6666666666666" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">2.</text>
+  <text x="70" y="864.7" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">What would you feel in a rear-driven car when the rear tires pass their limit?</text>
+  <line x1="70" x2="748" y1="894.6666666666666" y2="894.6666666666666" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="919.6666666666666" y2="919.6666666666666" stroke="#CBD5E1"/>
+  <text x="46" y="964.3333333333333" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">3.</text>
+  <text x="70" y="964.3" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Repeat the last row on wet asphalt. What changes?</text>
+  <line x1="70" x2="748" y1="994.3333333333333" y2="994.3333333333333" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="1019.3333333333333" y2="1019.3333333333333" stroke="#CBD5E1"/>
+  <line x1="46" x2="748" y1="1078" y2="1078" stroke="#94A3B8"/>
+  <text x="46" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11">Marks: prediction 20, measurements 40, explanation 40</text>
+  <text x="748" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11" text-anchor="end">All values in SI units unless a column says otherwise</text>
+</svg>

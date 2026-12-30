@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "lighting.cutaway-macro",
+  "hdri": "./assets/env/studio-cutaway-highcontrast-1k.hdr",
+  "exposure": 1.18,
+  "lights": [
+    {
+      "type": "directional",
+      "name": "macroKey",
+      "position": [
+        2.2,
+        3.5,
+        2.8
+      ],
+      "intensity": 2.6,
+      "color": "#FFFFFF"
+    },
+    {
+      "type": "point",
+      "name": "internalFill",
+      "position": [
+        0.0,
+        0.8,
+        0.6
+      ],
+      "intensity": 1.4,
+      "color": "#FDE68A"
+    }
+  ]
+}

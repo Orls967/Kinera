@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Camera presets">
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="942" height="3.5" fill="#34D399"/>
+  <text x="32" y="48" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Camera presets</text>
+  <text x="32" y="74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">docs/08-3d-and-visualization/CAMERA_AND_VIEWPORT_SPECIFICATION.md</text>
+  <rect x="32" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="50" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Isometric front</text>
+  <text x="50" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">The default three-quarter</text>
+  <text x="50" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">view.</text>
+  
+  <rect x="337.3333333333333" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="337.3333333333333" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="355.3333333333333" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Side profile</text>
+  <text x="355.3333333333333" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Wheelbase, center of gravity</text>
+  <text x="355.3333333333333" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">and driveshaft slope.</text>
+  
+  <rect x="642.6666666666666" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="642.6666666666666" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="660.6666666666666" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Top plan</text>
+  <text x="660.6666666666666" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Front to rear layout of each</text>
+  <text x="660.6666666666666" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">drivetrain.</text>
+  
+  <rect x="32" y="275" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="50" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Front and rear axle</text>
+  <text x="50" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Close views of the driven</text>
+  <text x="50" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">hardware.</text>
+  
+  <rect x="337.3333333333333" y="275" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="337.3333333333333" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="355.3333333333333" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Underbody</text>
+  <text x="355.3333333333333" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Driveshaft tunnel, floor</text>
+  <text x="355.3333333333333" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">battery and transfer case.</text>
+  
+  <rect x="642.6666666666666" y="275" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="642.6666666666666" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="660.6666666666666" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Powertrain focus</text>
+  <text x="660.6666666666666" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Frames the engine or motor of</text>
+  <text x="660.6666666666666" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">the current car.</text>
+  
+  <rect x="32" y="448" width="896" height="68" rx="6" fill="#111C2E" stroke="#26354D"/>
+  <text x="50" y="487" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Zoom runs from 0.6 to 12 m, and the camera stays above the floor except in the underbody view.</text>
+</svg>

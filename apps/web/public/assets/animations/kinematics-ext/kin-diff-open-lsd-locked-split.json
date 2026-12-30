@@ -1,0 +1,20 @@
+{
+  "mechanism": "Differential Split-mu (0.15 / 0.85)",
+  "modes": {
+    "open": {
+      "leftTorqueNm": 318.0,
+      "rightTorqueNm": 318.0,
+      "totalTorqueNm": 636.0
+    },
+    "lsd_tbr25": {
+      "leftTorqueNm": 318.0,
+      "rightTorqueNm": 795.0,
+      "totalTorqueNm": 1113.0
+    },
+    "locked": {
+      "leftTorqueNm": 318.0,
+      "rightTorqueNm": 1802.0,
+      "totalTorqueNm": 2120.0
+    }
+  }
+}

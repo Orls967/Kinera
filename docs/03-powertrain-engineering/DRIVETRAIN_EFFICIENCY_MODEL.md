@@ -6,6 +6,8 @@
 
 ---
 
+![Efficiency in fourth gear](../../apps/web/public/assets/docs/engineering/doc-03-drivetrain-cascaded-efficiency.svg)
+
 ## 1. Purpose
 
 Defines stage-by-stage mechanical and electrical efficiency loss accounting across all seven vehicle topologies (`KIN-PWT-022`–`KIN-PWT-024`), explicitly preventing efficiency double-counting and guaranteeing strict power balance $P_{in} = P_{out} + P_{loss}$.

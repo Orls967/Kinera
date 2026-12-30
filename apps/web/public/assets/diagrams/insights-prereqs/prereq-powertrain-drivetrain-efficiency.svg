@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 254" width="480" height="254" role="img" aria-label="Learning path: Drivetrain Efficiency &amp; Stage Losses">
+  <rect x="0.75" y="0.75" width="478.5" height="252.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="18" y="26" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">LEARNING PATH · TOPIC 10 OF 37</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Drivetrain Efficiency &amp; Stage Losses</text>
+  <rect x="18" y="71" width="444" height="50" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="87" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">KNOW THIS FIRST</text>
+  <text x="30" y="105" fill="#64748B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">←</text>
+  <text x="47" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Manual Transmission Operation</text>
+  <rect x="18" y="131" width="444" height="107.25" rx="6" fill="#0F172A" stroke="#F59E0B"/>
+  <text x="30" y="147" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">AFTER THIS TOPIC YOU CAN</text>
+  <text x="30" y="165" fill="#F59E0B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">✓</text>
+  <text x="47" y="165" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Explain why transverse FWD (~91.7%) has lower driveline</text>
+  <text x="47" y="182.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">loss than longitudinal RWD (~88.5%) and AWD (~84.9%).</text>
+  <text x="30" y="204.5" fill="#F59E0B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">✓</text>
+  <text x="47" y="204.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Apply power conservation P_in = P_out + P_loss across</text>
+  <text x="47" y="222.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">active stages.</text>
+</svg>

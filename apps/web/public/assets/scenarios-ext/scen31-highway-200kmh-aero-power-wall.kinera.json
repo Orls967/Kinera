@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "scenarioId": "scenario.ext.scen31-highway-200kmh-aero-power-wall",
+  "title": "200 km/h Aerodynamic Drag Power Wall",
+  "unitSystem": "Strict SI",
+  "configId": "vehicle.config.ice-rwd",
+  "simulationMode": "dynamics_longitudinal",
+  "parameters": {
+    "throttle": 1,
+    "initialSpeedMps": 55.56,
+    "gradePct": 0,
+    "mu": 0.9
+  },
+  "solver": {
+    "method": "RK4",
+    "dtSec": 0.01,
+    "durationSec": 12
+  },
+  "expectedWarnings": []
+}

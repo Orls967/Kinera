@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1123 1587" width="1123" height="1587" role="img" aria-label="Complete 29 Canonical Automotive Equations (Strict SI)">
+  <rect width="1123" height="1587" fill="#0B111C"/>
+  <rect x="0" y="0" width="1123" height="14" fill="#06B6D4"/>
+  <text x="44" y="76" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA ENGINEERING LAB WALL POSTER · A3 (03 / 10)</text>
+  <text x="44" y="142" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="40" font-weight="700">Complete 29 Canonical Automotive Equations (Strict SI)</text>
+  <line x1="44" y1="184" x2="1079" y2="184" stroke="#26354D" stroke-width="2"/>
+  <rect x="44" y="250" width="1035" height="142" rx="14" fill="#0F172A" stroke="#06B6D4" stroke-width="2"/>
+  <circle cx="96" cy="321" r="24" fill="#06B6D4" fill-opacity="0.22" stroke="#06B6D4" stroke-width="2"/>
+  <text x="96" y="329" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="22" font-weight="700">01</text>
+  <text x="148" y="308" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Power &amp; Rotation: ω = 2π·RPM/60   |   P = T·ω [W]   |</text>
+  <text x="148" y="340" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">F_tractive = T_wheel / r_eff</text>
+  <rect x="44" y="420" width="1035" height="142" rx="14" fill="#0F172A" stroke="#06B6D4" stroke-width="2"/>
+  <circle cx="96" cy="491" r="24" fill="#06B6D4" fill-opacity="0.22" stroke="#06B6D4" stroke-width="2"/>
+  <text x="96" y="499" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="22" font-weight="700">02</text>
+  <text x="148" y="478" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">ICE Geometry: V_d = (π/4)·B²·S·N_cyl = 1,998 cc   |</text>
+  <text x="148" y="510" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">T_eng = u_th·T_wot − (1−u_th)·T_fric</text>
+  <rect x="44" y="590" width="1035" height="142" rx="14" fill="#0F172A" stroke="#06B6D4" stroke-width="2"/>
+  <circle cx="96" cy="661" r="24" fill="#06B6D4" fill-opacity="0.22" stroke="#06B6D4" stroke-width="2"/>
+  <text x="96" y="669" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="22" font-weight="700">03</text>
+  <text x="148" y="648" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Drivetrain: T_wheel = T_prime · i_g · i_f · η   |   Open</text>
+  <text x="148" y="680" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Split-μ: T_tot = 2·min(T_L, T_R)</text>
+  <rect x="44" y="760" width="1035" height="142" rx="14" fill="#0F172A" stroke="#06B6D4" stroke-width="2"/>
+  <circle cx="96" cy="831" r="24" fill="#06B6D4" fill-opacity="0.22" stroke="#06B6D4" stroke-width="2"/>
+  <text x="96" y="839" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="22" font-weight="700">04</text>
+  <text x="148" y="818" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">EV System: V_term = V_OC − I·R_int   |   P_loss = I²·R_int</text>
+  <text x="148" y="850" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">|   ω_base = P_max / T_max</text>
+  <rect x="44" y="930" width="1035" height="142" rx="14" fill="#0F172A" stroke="#06B6D4" stroke-width="2"/>
+  <circle cx="96" cy="1001" r="24" fill="#06B6D4" fill-opacity="0.22" stroke="#06B6D4" stroke-width="2"/>
+  <text x="96" y="1009" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="22" font-weight="700">05</text>
+  <text x="148" y="988" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Longitudinal: m·a_x = F_tr − ½ρCdAv² − Crr·mg·cosθ −</text>
+  <text x="148" y="1020" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">mg·sinθ   |   ΔFz = m·a_x·h/L</text>
+  <rect x="44" y="1100" width="1035" height="142" rx="14" fill="#0F172A" stroke="#06B6D4" stroke-width="2"/>
+  <circle cx="96" cy="1171" r="24" fill="#06B6D4" fill-opacity="0.22" stroke="#06B6D4" stroke-width="2"/>
+  <text x="96" y="1179" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="22" font-weight="700">06</text>
+  <text x="148" y="1158" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Lateral 2-DOF: K_us = (Wf/Cαf − Wr/Cαr)/g   |   δ = L/R +</text>
+  <text x="148" y="1190" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">K_us·a_y   |   r = v_x / R</text>
+  <rect x="44" y="1270" width="1035" height="142" rx="14" fill="#0F172A" stroke="#06B6D4" stroke-width="2"/>
+  <circle cx="96" cy="1341" r="24" fill="#06B6D4" fill-opacity="0.22" stroke="#06B6D4" stroke-width="2"/>
+  <text x="96" y="1349" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="22" font-weight="700">07</text>
+  <text x="148" y="1328" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Tire &amp; Braking: √(Fx² + Fy²) ≤ μ·Fz   |   d_stop = v₀² /</text>
+  <text x="148" y="1360" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">(2·μ·g)   |   RK4 dt = 0.01 s</text>
+  <line x1="44" y1="1496" x2="1079" y2="1496" stroke="#26354D" stroke-width="2"/>
+  <text x="44" y="1542" fill="#64748B" font-family="ui-monospace,monospace" font-size="15">KINERA — Explore the Mechanics. Understand the Motion.  |  Printable A3 Vector Edition</text>
+</svg>

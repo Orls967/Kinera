@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 219" width="560" height="219" role="img" aria-label="Working principle: Unibody Monocoque Shell">
+  <rect x="0.75" y="0.75" width="558.5" height="217.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#3B82F6"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Unibody Monocoque Shell</text>
+  <text x="546" y="24" fill="#3B82F6" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">vehicle.structure.unibody</text>
+  <rect x="14" y="52" width="122.5" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#3B82F6" fill-opacity="0.22"/><text x="30" y="70.2" fill="#3B82F6" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Vertical tire</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">forces entering</text>
+  <text x="22" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">through suspension</text>
+  <text x="22" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">springs and dampers</text>
+  <text x="22" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">flow into the front</text>
+  <text x="22" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">and rear shock</text>
+  <text x="22" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">towers and subframe</text>
+  <text x="22" y="181" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">attachment points.</text>
+  <rect x="150.5" y="52" width="122.5" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="166.5" cy="67" r="8" fill="#3B82F6" fill-opacity="0.22"/><text x="166.5" y="70.2" fill="#3B82F6" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="158.5" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Closed-section</text>
+  <text x="158.5" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">rocker sills, roof</text>
+  <text x="158.5" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">rails, and floorpan</text>
+  <text x="158.5" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">panels distribute</text>
+  <text x="158.5" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">bending moments</text>
+  <text x="158.5" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">across the wheelbase</text>
+  <text x="158.5" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">and resist</text>
+  <text x="158.5" y="181" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">asymmetric cornering</text>
+  <text x="158.5" y="194" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">twist (torsion).</text>
+  <path d="M 139.5 124.5 l 7 4 l -7 4 z" fill="#3B82F6"/>
+  <rect x="287" y="52" width="122.5" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="303" cy="67" r="8" fill="#3B82F6" fill-opacity="0.22"/><text x="303" y="70.2" fill="#3B82F6" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="295" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Front and rear</text>
+  <text x="295" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">crumple zones deform</text>
+  <text x="295" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">progressively during</text>
+  <text x="295" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">impacts while</text>
+  <text x="295" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">high-strength</text>
+  <text x="295" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">B-pillars and roof</text>
+  <text x="295" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">headers preserve</text>
+  <text x="295" y="181" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">cabin survival</text>
+  <text x="295" y="194" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">space.</text>
+  <path d="M 276 124.5 l 7 4 l -7 4 z" fill="#3B82F6"/>
+  <rect x="423.5" y="52" width="122.5" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="439.5" cy="67" r="8" fill="#3B82F6" fill-opacity="0.22"/><text x="439.5" y="70.2" fill="#3B82F6" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">4</text>
+  <text x="431.5" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Aerodynamic</text>
+  <text x="431.5" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">exterior surfaces</text>
+  <text x="431.5" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">govern drag force</text>
+  <text x="431.5" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">F_drag = 0.5 * rho</text>
+  <text x="431.5" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">* C_d * A * v^2</text>
+  <text x="431.5" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">during longitudinal</text>
+  <text x="431.5" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">motion.</text>
+  <path d="M 412.5 124.5 l 7 4 l -7 4 z" fill="#3B82F6"/>
+</svg>

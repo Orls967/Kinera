@@ -1,0 +1,49 @@
+{
+  "id": "anim.cinematic.exterior-chassis-reveal",
+  "schemaVersion": "1.0.0",
+  "title": "Exterior Shell to Chassis & Powertrain Reveal",
+  "category": "cinematic",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-fwd",
+    "vehicle.config.ice-rwd",
+    "vehicle.config.ice-awd",
+    "vehicle.config.ice-4wd",
+    "vehicle.config.ev-fwd",
+    "vehicle.config.ev-rwd",
+    "vehicle.config.ev-dual-awd"
+  ],
+  "durationSec": 4.5,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "exterior-fade",
+      "label": "Fade Exterior Body Shell (100% -> 18%)",
+      "startTimeSec": 0.0,
+      "endTimeSec": 2.2,
+      "targetComponentIds": [
+        "vehicle.structure.unibody",
+        "vehicle.structure.ladder-frame"
+      ],
+      "cameraPresetId": "isometric-front",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Exposes structural safety cell and subframes underneath the aerodynamic body silhouette."
+    },
+    {
+      "stepIndex": 1,
+      "id": "powertrain-highlight",
+      "label": "Illuminate Prime Mover & Active Driveline",
+      "startTimeSec": 2.2,
+      "endTimeSec": 4.5,
+      "targetComponentIds": [
+        "vehicle.axle.front",
+        "vehicle.axle.rear"
+      ],
+      "cameraPresetId": "powertrain-focus",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Draws focus onto active ICE or EV propulsion layout and torque paths.",
+      "dependsOnStepIds": [
+        "exterior-fade"
+      ]
+    }
+  ]
+}

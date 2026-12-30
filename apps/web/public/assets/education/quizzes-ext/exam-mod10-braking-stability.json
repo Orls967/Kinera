@@ -1,0 +1,170 @@
+{
+ "examId": "exam.mod10-braking-stability",
+ "moduleId": "library.module.braking-stability",
+ "title": "Module 10 exam: Braking Systems and Vehicle Stability",
+ "passThresholdPct": 80,
+ "questionCount": 10,
+ "stimulusAsset": "assets/education/quizzes-ext/exam-stim-mod10-braking-stability.svg",
+ "questions": [
+  {
+   "id": "Q-10-01",
+   "module": "mod10-braking-stability",
+   "topic": "Reading a chart",
+   "prompt": "The chart shows stopping distance at constant deceleration. How does B (100 km/h) compare with A (50 km/h)?",
+   "usesStimulus": true,
+   "options": [
+    "Four times as long",
+    "Twice as long",
+    "Eight times as long",
+    "The same"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.dynamics.stopping-distance",
+   "explanation": "d = v₀² / (2·|a|), so twice the speed needs four times the distance."
+  },
+  {
+   "id": "Q-10-02",
+   "module": "mod10-braking-stability",
+   "topic": "Stopping distance",
+   "prompt": "How far does a car travel from 100 km/h (27.8 m/s) at a constant 8 m/s²?",
+   "usesStimulus": false,
+   "options": [
+    "24 m",
+    "3.5 m",
+    "48 m",
+    "96 m"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.dynamics.stopping-distance",
+   "explanation": "27.8² / (2 × 8) = 48 m."
+  },
+  {
+   "id": "Q-10-03",
+   "module": "mod10-braking-stability",
+   "topic": "Load in braking",
+   "prompt": "Where does load move during braking?",
+   "usesStimulus": false,
+   "options": [
+    "From the front axle to the rear axle",
+    "It does not move",
+    "From the left to the right side",
+    "From the rear axle to the front axle"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.weight-transfer-longitudinal",
+   "explanation": "The inertia acts above the road and presses the front down. The total stays m·g."
+  },
+  {
+   "id": "Q-10-04",
+   "module": "mod10-braking-stability",
+   "topic": "Amount of transfer",
+   "prompt": "A 1,380 kg car brakes at 7.5 m/s² with h = 0.54 m and L = 2.70 m. How much load moves forward?",
+   "usesStimulus": false,
+   "options": [
+    "276 N",
+    "2,070 N",
+    "10,350 N",
+    "5,589 N"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.dynamics.weight-transfer-longitudinal",
+   "explanation": "1,380 × 7.5 × 0.54 / 2.70 = 2,070 N."
+  },
+  {
+   "id": "Q-10-05",
+   "module": "mod10-braking-stability",
+   "topic": "Rear lock",
+   "prompt": "Why is a locked rear axle more dangerous than a locked front axle?",
+   "usesStimulus": false,
+   "options": [
+    "The engine stalls",
+    "The front tires wear faster",
+    "The rear loses side grip and the car can spin",
+    "The stopping distance becomes zero"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.dynamics.friction-circle",
+   "explanation": "A sliding tire cannot hold the rear in line, so a small yaw grows."
+  },
+  {
+   "id": "Q-10-06",
+   "module": "mod10-braking-stability",
+   "topic": "Front lock",
+   "prompt": "What does the driver lose when the front wheels lock?",
+   "usesStimulus": false,
+   "options": [
+    "Steering",
+    "The battery charge",
+    "The rear brakes",
+    "The engine"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.dynamics.friction-circle",
+   "explanation": "Sliding front tires have no lateral force left to turn the car."
+  },
+  {
+   "id": "Q-10-07",
+   "module": "mod10-braking-stability",
+   "topic": "ABS model",
+   "prompt": "How does the simulator treat ABS?",
+   "usesStimulus": false,
+   "options": [
+    "It doubles the friction of the road",
+    "It holds brake force near 95% of the grip limit instead of 80% with locked wheels",
+    "It switches the brakes off",
+    "It brakes the rear axle only"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.dynamics.friction-limit",
+   "explanation": "This simple model keeps the main effect of ABS without its valve cycles."
+  },
+  {
+   "id": "Q-10-08",
+   "module": "mod10-braking-stability",
+   "topic": "Brake heat",
+   "prompt": "How much energy must a 1,680 kg car lose to stop from 100 km/h (27.8 m/s)?",
+   "usesStimulus": false,
+   "options": [
+    "1,296 kJ",
+    "23 kJ",
+    "6.5 MJ",
+    "648 kJ"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.braking-force",
+   "explanation": "½ × 1,680 × 27.8² = 648 kJ."
+  },
+  {
+   "id": "Q-10-09",
+   "module": "mod10-braking-stability",
+   "topic": "Blended braking",
+   "prompt": "How do an electric car's brakes share a hard stop?",
+   "usesStimulus": false,
+   "options": [
+    "The motor brakes as far as its limits allow and the friction brakes add the rest",
+    "The battery is disconnected first",
+    "Only the motor brakes",
+    "Only the friction brakes work at any speed"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.ev.motor-efficiency",
+   "explanation": "Motor torque, battery limits and tire grip cap the regeneration."
+  },
+  {
+   "id": "Q-10-10",
+   "module": "mod10-braking-stability",
+   "topic": "Diagonal circuits",
+   "prompt": "Why do many cars connect the brakes diagonally in two circuits?",
+   "usesStimulus": false,
+   "options": [
+    "It makes ABS unnecessary",
+    "Both circuits then share the same fluid",
+    "It raises the top speed",
+    "If one circuit fails, one front and one rear wheel still brake"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.braking-force",
+   "explanation": "About half of the braking stays available, on both sides of the car."
+  }
+ ]
+}

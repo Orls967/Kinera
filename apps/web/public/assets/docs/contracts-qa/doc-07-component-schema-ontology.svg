@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="What the app knows about a part">
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="942" height="3.5" fill="#F59E0B"/>
+  <text x="32" y="48" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">What the app knows about a part</text>
+  <text x="32" y="74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">docs/07-data-and-contracts/COMPONENT_SCHEMA.md</text>
+  <rect x="32" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="112" width="4" height="125" rx="2" fill="#F59E0B"/>
+  <text x="50" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Identity</text>
+  <text x="50" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">One canonical ID for each of</text>
+  <text x="50" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">the 76 components.</text>
+  
+  <rect x="337.3333333333333" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="337.3333333333333" y="112" width="4" height="125" rx="2" fill="#F59E0B"/>
+  <text x="355.3333333333333" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Role</text>
+  <text x="355.3333333333333" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Name, system, function and the</text>
+  <text x="355.3333333333333" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">cars that use it.</text>
+  
+  <rect x="642.6666666666666" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="642.6666666666666" y="112" width="4" height="125" rx="2" fill="#F59E0B"/>
+  <text x="660.6666666666666" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Neighbors</text>
+  <text x="660.6666666666666" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">What feeds it and what it</text>
+  <text x="660.6666666666666" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">drives.</text>
+  
+  <rect x="32" y="275" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="289" width="4" height="125" rx="2" fill="#F59E0B"/>
+  <text x="50" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Learning links</text>
+  <text x="50" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Related equations, insights</text>
+  <text x="50" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">and library modules.</text>
+  
+  <rect x="337.3333333333333" y="275" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="337.3333333333333" y="289" width="4" height="125" rx="2" fill="#F59E0B"/>
+  <text x="355.3333333333333" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Pictures and model</text>
+  <text x="355.3333333333333" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Diagram, render and 3D file</text>
+  <text x="355.3333333333333" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">under the same ID.</text>
+  
+  <rect x="32" y="448" width="896" height="68" rx="6" fill="#111C2E" stroke="#26354D"/>
+  <text x="50" y="487" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">29 equations, 37 insights and 10 modules refer to the same IDs.</text>
+</svg>

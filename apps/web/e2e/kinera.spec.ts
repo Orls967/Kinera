@@ -17,7 +17,12 @@ test.describe('KINERA Production E2E, 3D WebGL, Simulation & Offline Verificatio
       consoleErrors.push(err.message);
     });
     page.on('requestfailed', (req) => {
+      // The browser cancels pictures that are still loading when the page changes.
+      if (req.failure()?.errorText === 'net::ERR_ABORTED') return;
       failedRequests.push(`${req.method()} ${req.url()} (${req.failure()?.errorText})`);
+    });
+    page.on('response', (r) => {
+      if (r.status() >= 400) failedRequests.push(`${r.status()} ${r.url()}`);
     });
 
     // 1. Open Homepage (Overview)
@@ -154,5 +159,47 @@ test.describe('KINERA Production E2E, 3D WebGL, Simulation & Offline Verificatio
 
     expect(consoleErrors).toEqual([]);
     expect(failedRequests).toEqual([]);
+  });
+
+  test('Resources page shows every section, labels planned models and stores files for offline use', async ({ page, context }) => {
+    test.setTimeout(180_000);
+    const errors: string[] = [];
+    page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+    page.on('pageerror', (e) => errors.push(e.message));
+    page.on('response', (r) => r.status() >= 400 && errors.push(`${r.status()} ${r.url()}`));
+
+    await page.goto('./#/library');
+    await page.getByTestId('open-resources').click();
+    await expect(page.getByRole('heading', { name: 'Slides' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Lab sheets' })).toBeVisible();
+
+    await page.getByTestId('resources-roadmap').click();
+    await expect(page.getByTestId('roadmap-notice')).toContainText('Nothing in this section is part of the simulator');
+    const models = page.getByTestId('roadmap-models').getByRole('button');
+    await expect(models).toHaveCount(15);
+    await models.last().click();
+    await expect(page.getByRole('button', { name: 'Listen' })).toBeVisible();
+    await page.getByLabel('Full detail').check();
+    await expect(page.getByTestId('part-viewer').locator('canvas')).toBeVisible();
+
+    await page.getByTestId('resources-media').click();
+    await expect(page.getByRole('heading', { name: 'Logos' })).toBeVisible();
+    await page.getByTestId('resources-architecture').click();
+    await expect(page.getByRole('heading', { name: 'System architecture' })).toBeVisible();
+
+    // After a reload the service worker controls the page and can keep the optional files.
+    await page.evaluate(() => navigator.serviceWorker.ready);
+    await page.goto('./#/resources?part=data');
+    await page.reload();
+    await page.getByTestId('save-offline').click();
+    await expect(page.getByRole('status').filter({ hasText: /(\d+) \/ \1$/ })).toBeVisible({ timeout: 120_000 });
+    await context.setOffline(true);
+    await page.goto('./#/resources?part=teaching');
+    const poster = page.locator('img[data-asset="poster-a3-01-periodic-table-76-components"]');
+    await poster.scrollIntoViewIfNeeded();
+    await expect.poll(() => poster.evaluate((e: HTMLImageElement) => e.naturalWidth)).toBeGreaterThan(0);
+    await context.setOffline(false);
+
+    expect(errors).toEqual([]);
   });
 });

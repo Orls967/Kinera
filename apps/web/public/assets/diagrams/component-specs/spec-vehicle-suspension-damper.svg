@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 166" width="440" height="166" role="img" aria-label="Specification: Hydraulic Telescopic Dampers">
+  <rect x="0.75" y="0.75" width="438.5" height="164.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="422" height="3.5" fill="#10B981"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Hydraulic Telescopic Dampers</text>
+  <text x="426" y="24" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">SUSPENSION</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">vehicle.suspension.damper</text>
+  <rect x="14" y="52" width="412" height="35" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="23" y="67" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Damping Coefficient</text>
+  <text x="417" y="67" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="end">1,500–3,500 N·s/m (illustrative</text>
+  <text x="417" y="80" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="end">passenger car)</text>
+  <text x="14" y="103" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5">EQUATIONS</text>
+  <text x="96" y="103" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="9.5">No simulator equation uses this part directly</text>
+  <text x="14" y="124" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5">FITTED TO</text>
+  <rect x="14" y="132" width="54.6" height="20" rx="4" fill="#10B981" fill-opacity="0.24" stroke="#10B981"/><text x="41.3" y="145.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-FWD</text>
+  <rect x="73.6" y="132" width="54.6" height="20" rx="4" fill="#10B981" fill-opacity="0.24" stroke="#10B981"/><text x="100.9" y="145.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-RWD</text>
+  <rect x="133.1" y="132" width="54.6" height="20" rx="4" fill="#10B981" fill-opacity="0.24" stroke="#10B981"/><text x="160.4" y="145.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-AWD</text>
+  <rect x="192.7" y="132" width="54.6" height="20" rx="4" fill="#10B981" fill-opacity="0.24" stroke="#10B981"/><text x="220" y="145.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-4WD</text>
+  <rect x="252.3" y="132" width="54.6" height="20" rx="4" fill="#10B981" fill-opacity="0.24" stroke="#10B981"/><text x="279.6" y="145.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">EV-FWD</text>
+  <rect x="311.9" y="132" width="54.6" height="20" rx="4" fill="#10B981" fill-opacity="0.24" stroke="#10B981"/><text x="339.2" y="145.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">EV-RWD</text>
+  <rect x="371.4" y="132" width="54.6" height="20" rx="4" fill="#10B981" fill-opacity="0.24" stroke="#10B981"/><text x="398.7" y="145.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">EV-AWD</text>
+</svg>

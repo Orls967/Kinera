@@ -1,0 +1,136 @@
+{
+  "mechanism": "I4 DOHC 4-Stroke Firing 1-3-4-2",
+  "firingOrder": [
+    1,
+    3,
+    4,
+    2
+  ],
+  "samples": [
+    {
+      "crankDeg": 0,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 30,
+      "intakeLiftMm": 4.9,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 60,
+      "intakeLiftMm": 8.49,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 90,
+      "intakeLiftMm": 9.8,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 120,
+      "intakeLiftMm": 8.49,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 150,
+      "intakeLiftMm": 4.9,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 180,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 210,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 240,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 270,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 300,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 330,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 360,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 390,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 420,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 450,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 480,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 510,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 540,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    },
+    {
+      "crankDeg": 570,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 4.6
+    },
+    {
+      "crankDeg": 600,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 7.97
+    },
+    {
+      "crankDeg": 630,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 9.2
+    },
+    {
+      "crankDeg": 660,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 7.97
+    },
+    {
+      "crankDeg": 690,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 4.6
+    },
+    {
+      "crankDeg": 720,
+      "intakeLiftMm": 0.0,
+      "exhaustLiftMm": 0.0
+    }
+  ]
+}

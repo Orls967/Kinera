@@ -1,0 +1,67 @@
+{
+  "id": "anim.inspection.weight-transfer-cues",
+  "schemaVersion": "1.0.0",
+  "title": "Dynamic Weight Transfer Pitch, Roll & Normal Load Bars",
+  "category": "inspection",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-fwd",
+    "vehicle.config.ice-rwd",
+    "vehicle.config.ice-awd",
+    "vehicle.config.ice-4wd",
+    "vehicle.config.ev-fwd",
+    "vehicle.config.ev-rwd",
+    "vehicle.config.ev-dual-awd"
+  ],
+  "durationSec": 5.0,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "accel-squat",
+      "label": "Launch Acceleration (+a_x): Rear F_z Increases",
+      "startTimeSec": 0.0,
+      "endTimeSec": 1.7,
+      "targetComponentIds": [
+        "vehicle.suspension.coil-spring",
+        "vehicle.wheel.contact-patch"
+      ],
+      "cameraPresetId": "side-profile",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Visualizes rearward \u0394F_z = m*a_x*h/L aiding RWD and unloading FWD."
+    },
+    {
+      "stepIndex": 1,
+      "id": "brake-dive",
+      "label": "Hard Braking (-a_x): Front F_z Surges (~70%+)",
+      "startTimeSec": 1.7,
+      "endTimeSec": 3.4,
+      "targetComponentIds": [
+        "vehicle.braking.disc-rotor",
+        "vehicle.braking.caliper",
+        "vehicle.wheel.contact-patch"
+      ],
+      "cameraPresetId": "side-profile",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Explains why front brake bias (~70%) matches dynamic forward load shift.",
+      "dependsOnStepIds": [
+        "accel-squat"
+      ]
+    },
+    {
+      "stepIndex": 2,
+      "id": "corner-roll",
+      "label": "Cornering (a_y): Outer Tire Load Expands",
+      "startTimeSec": 3.4,
+      "endTimeSec": 5.0,
+      "targetComponentIds": [
+        "vehicle.suspension.anti-roll-bar",
+        "vehicle.wheel.contact-patch"
+      ],
+      "cameraPresetId": "front-axle",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Shows lateral load shift \u0394F_z = m*a_y*h/t and Static Stability Factor margin.",
+      "dependsOnStepIds": [
+        "brake-dive"
+      ]
+    }
+  ]
+}

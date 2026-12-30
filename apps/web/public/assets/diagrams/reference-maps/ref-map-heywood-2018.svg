@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 296" width="480" height="296" role="img" aria-label="Reference: ref.book.heywood-2018">
+  <rect x="0.75" y="0.75" width="478.5" height="294.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#22D3EE"/>
+  <text x="18" y="26" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">REFERENCE</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Heywood, J. B. Internal Combustion Engine</text>
+  <text x="18" y="71" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Fundamentals (2nd Edition)</text>
+  <rect x="18" y="92" width="444" height="67.75" rx="6" fill="#0F172A" stroke="#22D3EE"/>
+  <text x="30" y="108" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">USED FOR</text>
+  <text x="30" y="126" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">4-stroke cycle, displacement, volumetric efficiency, ICE</text>
+  <text x="30" y="143.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">torque</text>
+  <rect x="18" y="169.75" width="444" height="49.999999999999986" rx="6" fill="#0F172A" stroke="#F59E0B"/>
+  <text x="30" y="185.75" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">EQUATIONS</text>
+  <text x="30" y="203.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">ICE Swept Displacement · Throttle-Modulated ICE Torque</text>
+  <rect x="18" y="229.75" width="444" height="49.999999999999986" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="245.75" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">LIBRARY MODULES</text>
+  <text x="30" y="263.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">2. Internal Combustion Engines</text>
+</svg>

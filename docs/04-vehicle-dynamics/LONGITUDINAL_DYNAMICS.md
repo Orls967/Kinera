@@ -6,6 +6,8 @@
 
 ---
 
+![Forces along the road](../../apps/web/public/assets/docs/engineering/doc-04-longitudinal-ode-fbd.svg)
+
 ## 1. Purpose
 
 Specifies the mathematical equations, parameters, numerical integration behavior, boundary edge cases, and required engineering experiments for **Longitudinal Dynamics** (`KIN-VDY-005`–`KIN-VDY-009`).

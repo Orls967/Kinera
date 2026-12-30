@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "palette.xray-blueprint",
+  "name": "Orthographic CAD Blueprint X-Ray",
+  "canvasBg": "#07111F",
+  "materials": {
+    "bodyShell": {
+      "color": "#0B2948",
+      "wireframe": true,
+      "opacity": 0.24
+    },
+    "structure": {
+      "color": "#3B82F6",
+      "metalness": 0.2,
+      "roughness": 0.55
+    },
+    "powertrain": {
+      "color": "#00E5FF",
+      "metalness": 0.3,
+      "roughness": 0.35,
+      "emissiveIntensity": 0.65
+    },
+    "drivetrain": {
+      "color": "#F59E0B",
+      "metalness": 0.35,
+      "roughness": 0.35,
+      "emissiveIntensity": 0.55
+    }
+  }
+}

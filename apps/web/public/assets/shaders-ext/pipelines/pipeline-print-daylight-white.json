@@ -1,0 +1,6 @@
+{
+  "mode": "print",
+  "hdri": "studio-daylight-windtunnel-1k.hdr",
+  "lut3d": "lut3d-daylight-print-clean.cube",
+  "bgHex": "#FFFFFF"
+}

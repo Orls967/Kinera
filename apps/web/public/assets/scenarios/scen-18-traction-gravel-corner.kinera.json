@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0.0",
+  "mode": "time_series_dynamics",
+  "configurationIds": [
+    "vehicle.config.ice-fwd"
+  ],
+  "driverInputs": {
+    "throttle": 1.0,
+    "brakeDemand": 0,
+    "steeringAngleRad": 0.06,
+    "gearIndex": 2,
+    "primeMoverRpm": null,
+    "fourWdMode": null,
+    "diffMode": "open",
+    "evFrontSplit": null
+  },
+  "environment": {
+    "roadGradeRad": 0.0,
+    "airDensityKgM3": 1.225,
+    "wheelMu": [
+      0.45,
+      0.45,
+      0.45,
+      0.45
+    ],
+    "gravityMps2": 9.80665
+  },
+  "solverConfig": {
+    "dtSec": 0.01,
+    "durationSec": 5.0,
+    "initialSpeedMps": 15.0,
+    "initialSoc": 0.8,
+    "absConceptualEnabled": true,
+    "matchedBaselineLock": false
+  }
+}

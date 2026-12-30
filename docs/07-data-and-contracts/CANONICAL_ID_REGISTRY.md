@@ -6,6 +6,8 @@
 
 ---
 
+![One name for each thing](../../apps/web/public/assets/docs/architecture/arch-canonical-id-ontology.svg)
+
 ## 1. Purpose
 
 Defines the formal grammar, lifecycle, immutability, deprecation rules, and authoritative registry of all canonical identifiers across **KINERA** (`KIN-DATA-006`–`KIN-DATA-009`).

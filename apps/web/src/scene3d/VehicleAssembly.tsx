@@ -1,333 +1,393 @@
-import { useFrame, type ThreeEvent } from '@react-three/fiber';
-import { type ReactNode, useMemo, useRef } from 'react';
+import { useFrame } from '@react-three/fiber';
+import { Suspense, useEffect, useMemo, useRef, type ReactNode } from 'react';
 import * as THREE from 'three';
+import { COMPONENT_ASSETS } from '../assets/assets';
 import { COMPONENT_BY_ID } from '../data/components';
 import { useKineraStore } from '../store/useKineraStore';
-import type { SystemLayerId, VehicleConfiguration } from '../types/kinera';
-import { createHelixCoilGeometry, getHighlightEmissive, type HighlightState } from './materials';
+import { useLookStore } from '../store/useLookStore';
+import { useStudioStore } from '../store/useStudioStore';
+import type { QualityTier, VehicleConfiguration } from '../types/kinera';
+import { Decals } from './look/Decals';
+import { Effects } from './look/Effects';
+import { paintMaterial } from './look/materials';
+import { shaderMaterial } from './look/shaders';
+import type { HighlightState } from './materials';
 import { PowerFlowOverlay } from './PowerFlowOverlay';
+import { rimModel, VARIANT_MODELS } from './studio/catalog';
+import { DemoDriver } from './studio/DemoDriver';
+import { InspectionAids, Overlays } from './studio/Overlays';
+import { partRoot } from './studio/partRegistry';
+import { Hardware } from './studio/Stage';
+import { StudioModel, useModelFile } from './studio/StudioModel';
+import {
+  assembliesFor,
+  componentModelPath,
+  modelPath,
+  REFERENCE_PARTS,
+  shellFor,
+  type AssemblySpec,
+  type LodLevel,
+} from './vehicle/assemblies';
+import { GlbPart, type PartMotion } from './vehicle/GlbPart';
+import { extractParts, type VehiclePart } from './vehicle/parts';
+import { pose } from './vehicle/pose';
+import { ModelBoundary, useCameraLod, useModel } from './vehicle/useModel';
 
-interface CadPartProps {
-  canonicalId: string;
-  layer: SystemLayerId;
-  explodeVec?: [number, number, number];
-  position?: [number, number, number];
-  rotation?: [number, number, number];
-  clipPlane?: THREE.Plane | null;
-  clippable?: boolean;
+const SHADOW_CASTERS = new Set([
+  'vehicle.wheel.tire',
+  'vehicle.structure.unibody',
+  'vehicle.structure.ladder-frame',
+  'ev.battery.enclosure',
+]);
+
+/** Front driveline parts that stop turning when the transfer case is in 2H. */
+const FRONT_DRIVELINE_2H = new Set([
+  'drivetrain.common.driveshaft-front',
+  'drivetrain.4wd.front-differential',
+  'drivetrain.common.axle-shaft-front-left',
+  'drivetrain.common.axle-shaft-front-right',
+]);
+
+/** Motions of parts that stay with the wheels when the body pitches or rolls. */
+const UNSPRUNG: PartMotion[] = ['wheel', 'corner', 'axle'];
+
+const FASCIA_POSITION: [number, number, number] = [0, 0.46, 1.99];
+
+interface SceneProps {
+  tier: QualityTier;
+  lod: LodLevel;
   highlightState: HighlightState;
-  children: ReactNode;
+  clipPlanes: THREE.Plane[];
 }
 
-function CadPart({
-  canonicalId,
-  layer,
-  explodeVec = [0, 0, 0],
-  position = [0, 0, 0],
-  rotation = [0, 0, 0],
-  highlightState,
-  children,
-}: CadPartProps) {
-  const groupRef = useRef<THREE.Group>(null);
-  const visibleLayers = useKineraStore((s) => s.visibleLayers);
-  const selectComponent = useKineraStore((s) => s.selectComponent);
-  const hoverComponent = useKineraStore((s) => s.hoverComponent);
+/** Tilts its children with the sprung mass, about the roll centre near axle height. */
+function SprungGroup({ children }: { children: ReactNode }) {
+  const ref = useRef<THREE.Group>(null);
+  useFrame(() => ref.current?.rotation.set(pose.pitch, 0, pose.roll));
+  return (
+    <group position={[0, 0.35, 0]} ref={ref}>
+      <group position={[0, -0.35, 0]}>{children}</group>
+    </group>
+  );
+}
 
-  useFrame((_, delta) => {
-    if (!groupRef.current) return;
-    const ef = useKineraStore.getState().explodeFactor;
-    const tx = position[0] + explodeVec[0] * ef;
-    const ty = position[1] + explodeVec[1] * ef;
-    const tz = position[2] + explodeVec[2] * ef;
-    const alpha = Math.min(1, delta * 10);
-    groupRef.current.position.x += (tx - groupRef.current.position.x) * alpha;
-    groupRef.current.position.y += (ty - groupRef.current.position.y) * alpha;
-    groupRef.current.position.z += (tz - groupRef.current.position.z) * alpha;
+/** A fitted part drawn with the mesh of an accessory, e.g. a different rim design. */
+function SwappedPart({
+  model,
+  part,
+  tier,
+  ...props
+}: { model: string; part: VehiclePart; tier: QualityTier } & Omit<Parameters<typeof GlbPart>[0], 'part'>) {
+  const { scene } = useModel(useModelFile(model));
+  const swapped = useMemo(() => {
+    const surfaces = extractParts(scene, tier === 'low').flatMap((p) => p.surfaces);
+    return { ...part, key: `${part.key}-${model}`, surfaces };
+  }, [scene, part, tier, model]);
+  return <GlbPart part={swapped} {...props} />;
+}
+
+function AssemblyModel({
+  spec,
+  hiddenIds,
+  idleIds,
+  tier,
+  lod,
+  highlightState,
+  clipPlanes,
+}: SceneProps & { spec: AssemblySpec; hiddenIds: Set<string>; idleIds: Set<string> }) {
+  const { scene } = useModel(modelPath('assemblies', spec.name, tier, lod));
+  const parts = useMemo(() => extractParts(scene, tier === 'low'), [scene, tier]);
+  const placements = useMemo(
+    () => new Map(parts.map((p) => [p.key, spec.placement?.(p.canonicalId) ?? {}])),
+    [parts, spec],
+  );
+
+  const rimStyle = useStudioStore((s) => s.rimStyle);
+  const slottedRotors = useStudioStore((s) => s.slottedRotors);
+  const swapFor = (id: string) => {
+    if (id === 'vehicle.wheel.rim' && rimStyle !== 'standard') return rimModel(rimStyle);
+    if (id === 'vehicle.braking.disc-rotor' && slottedRotors) return VARIANT_MODELS.rotor;
+    return null;
+  };
+
+  const shown = parts.filter((p) => !spec.skip?.(p.canonicalId) && !hiddenIds.has(p.canonicalId));
+  const render = (list: typeof shown) =>
+    list.map((part) => {
+      const idle = idleIds.has(part.canonicalId);
+      const props = {
+        highlightState,
+        clipPlanes,
+        castShadow: SHADOW_CASTERS.has(part.canonicalId),
+        opacity: idle ? 0.3 : 1,
+        ...placements.get(part.key),
+        ...(idle ? { motion: 'static' as const } : {}),
+      };
+      const swap = swapFor(part.canonicalId);
+      return swap ? (
+        <Suspense key={part.key} fallback={<GlbPart part={part} {...props} />}>
+          <SwappedPart model={swap} part={part} tier={tier} {...props} />
+        </Suspense>
+      ) : (
+        <GlbPart key={part.key} part={part} {...props} />
+      );
+    });
+
+  const placed = (list: typeof shown) =>
+    list.length > 0 && (
+      <group position={spec.position}>
+        <group rotation={spec.rotation}>
+          {render(list.filter((p) => !spec.unrotated?.has(p.canonicalId)))}
+        </group>
+        {spec.unrotated && render(list.filter((p) => spec.unrotated?.has(p.canonicalId)))}
+      </group>
+    );
+  const sprung = (p: VehiclePart) => !UNSPRUNG.includes(placements.get(p.key)?.motion ?? 'static');
+
+  return (
+    <>
+      <SprungGroup>{placed(shown.filter(sprung))}</SprungGroup>
+      {placed(shown.filter((p) => !sprung(p)))}
+    </>
+  );
+}
+
+/** Bolt-on body panels: fascias, roof rack and the EV floor cover. */
+function BodyAccessories({ config }: { config: VehicleConfiguration }) {
+  const visible = useKineraStore((s) => s.visibleLayers.exterior);
+  const isolated = useKineraStore((s) => s.isolatedComponentId !== null);
+  const seeThrough = useKineraStore((s) => s.shellTransparency > 0.5);
+  const { fascia, roofRack, aeroUnderbody } = useStudioStore();
+  const ref = useRef<THREE.Group>(null);
+  useFrame(() => {
+    if (ref.current) ref.current.position.y = pose.explode * 0.95;
+  });
+  if (!visible || isolated) return null;
+  const ev = config.powertrainType === 'ev';
+  const offroad = config.id === 'vehicle.config.ice-4wd';
+  return (
+    <Suspense fallback={null}>
+      <group ref={ref}>
+        {fascia && !offroad && !seeThrough && (
+          <StudioModel
+            name={ev ? VARIANT_MODELS.fasciaEv : VARIANT_MODELS.fasciaIce}
+            position={FASCIA_POSITION}
+          />
+        )}
+        {roofRack && offroad && !seeThrough && <StudioModel name={VARIANT_MODELS.roofRack} position={[0, -0.06, -0.16]} />}
+      </group>
+      {aeroUnderbody && ev && <StudioModel name={VARIANT_MODELS.underbody} />}
+    </Suspense>
+  );
+}
+
+function shellXrayMaterial() {
+  return shaderMaterial(
+    'xray-fresnel-shell',
+    {
+      uBaseColor: { value: new THREE.Color('#0B2948') },
+      uRimColor: { value: new THREE.Color('#00E5FF') },
+      uFresnelPower: { value: 2.6 },
+      uOpacity: { value: 0.35 },
+    },
+    { transparent: true, depthWrite: false, side: THREE.DoubleSide },
+  );
+}
+
+/** Paint shaders come with a see-through alpha of their own; the transparency slider replaces it. */
+function fadeShader(mat: THREE.ShaderMaterial, opacity: number) {
+  const op = mat.name === 'shader:xray-fresnel-shell' ? '*=' : '=';
+  if (!mat.uniforms.uFade) {
+    mat.uniforms.uFade = { value: 1 };
+    mat.fragmentShader = `uniform float uFade;\n${mat.fragmentShader.replace(/\}\s*$/, `  gl_FragColor.a ${op} uFade;\n}`)}`;
+    mat.needsUpdate = true;
+  }
+  mat.uniforms.uFade.value = opacity;
+}
+
+function BodyShell({
+  config,
+  tier,
+  lod,
+  highlightState,
+  clipPlanes,
+}: SceneProps & { config: VehicleConfiguration }) {
+  const { scene } = useModel(modelPath('shells', shellFor(config.id), tier, lod));
+  const visible = useKineraStore((s) => s.visibleLayers.exterior);
+  const shellTransparency = useKineraStore((s) => s.shellTransparency);
+  const selectComponent = useKineraStore((s) => s.selectComponent);
+  const groupRef = useRef<THREE.Group>(null);
+  const structureId =
+    config.id === 'vehicle.config.ice-4wd'
+      ? 'vehicle.structure.ladder-frame'
+      : 'vehicle.structure.unibody';
+
+  const model = useMemo(() => {
+    const clone = scene.clone(true);
+    clone.traverse((o) => {
+      const mesh = o as THREE.Mesh;
+      if (mesh.isMesh) mesh.material = (mesh.material as THREE.Material).clone();
+    });
+    return clone;
+  }, [scene]);
+
+  const { view, paint, shadersReady } = useLookStore();
+  useEffect(() => {
+    model.traverse((o) => {
+      const mesh = o as THREE.Mesh;
+      if (!mesh.isMesh) return;
+      mesh.userData.glb ??= mesh.material;
+      const glb = mesh.userData.glb as THREE.MeshStandardMaterial;
+      let mat: THREE.Material | null = null;
+      if (shadersReady && glb.name.startsWith('body_') && (view === 'studio' || view === 'print')) {
+        mat = paintMaterial(paint, glb.color);
+      } else if (shadersReady && (view === 'xray' || view === 'blueprint') && !glb.name.startsWith('led_')) {
+        mat = shellXrayMaterial();
+      } else if (view === 'analysis' && shadersReady && glb.name.startsWith('body_')) {
+        mat = paintMaterial('aero', glb.color);
+      }
+      if (mesh.material !== glb) (mesh.material as THREE.Material).dispose();
+      mesh.material = mat ?? glb;
+    });
+  }, [model, view, paint, shadersReady]);
+
+  const isolated = highlightState.isolatedId !== null && highlightState.isolatedId !== structureId;
+  const hidden = isolated && highlightState.soloIsolation;
+
+  useEffect(() => {
+    const opacity = Math.max(0.05, 1 - shellTransparency) * (isolated ? 0.25 : 1);
+    model.traverse((o) => {
+      const mesh = o as THREE.Mesh;
+      if (!mesh.isMesh) return;
+      const mat = mesh.material as THREE.Material;
+      const name = (mesh.userData.glb as THREE.Material).name;
+      const glass = name === 'cabin_glass';
+      const light = name.startsWith('led_');
+      if (mat instanceof THREE.ShaderMaterial) {
+        // The shader files write their own alpha, so scale it at the end of the program.
+        fadeShader(mat, opacity);
+      }
+      mat.transparent = light ? isolated : true;
+      mat.opacity = light ? (isolated ? 0.25 : 1) : glass ? Math.min(0.55, opacity * 0.8) : opacity;
+      mat.depthWrite = !glass && opacity > 0.75;
+      // A half-transparent paint shader draws both sides in one pass, so it shows its front only.
+      mat.side =
+        mat.depthWrite || mat.name === 'shader:xray-fresnel-shell' || !(mat instanceof THREE.ShaderMaterial)
+          ? THREE.DoubleSide
+          : THREE.FrontSide;
+      mat.clippingPlanes = clipPlanes;
+      mat.needsUpdate = true;
+      mesh.renderOrder = light ? 0 : 5;
+    });
+  }, [model, shellTransparency, isolated, clipPlanes, view, paint, shadersReady]);
+
+  useFrame(() => {
+    if (groupRef.current) groupRef.current.position.y = pose.explode * 0.95;
   });
 
-  const hi = getHighlightEmissive(canonicalId, highlightState);
-  if (!visibleLayers[layer] || hi.hidden) return null;
-
-  const handleClick = (e: ThreeEvent<MouseEvent>) => {
-    e.stopPropagation();
-    selectComponent(canonicalId);
-  };
-  const handleOver = (e: ThreeEvent<PointerEvent>) => {
-    e.stopPropagation();
-    hoverComponent(canonicalId);
-    document.body.style.cursor = 'pointer';
-  };
-  const handleOut = () => {
-    hoverComponent(null);
-    document.body.style.cursor = 'auto';
-  };
-
+  if (!visible || hidden) return null;
   return (
     <group
       ref={groupRef}
-      position={position}
-      rotation={rotation}
-      userData={{ canonicalId }}
-      onClick={handleClick}
-      onPointerOver={handleOver}
-      onPointerOut={handleOut}
+      onClick={(e) => {
+        // A see-through shell must not block picking the parts behind it.
+        if (shellTransparency > 0.4) return;
+        e.stopPropagation();
+        selectComponent(structureId);
+      }}
     >
-      {children}
+      <primitive object={model} />
     </group>
   );
 }
 
-function createBodyShellGeometry(is4wd: boolean, wheelbase: number): THREE.ExtrudeGeometry {
-  const halfL = wheelbase * 0.5;
-  const frontOverhang = halfL + 0.78;
-  const rearOverhang = -halfL - 0.72;
-  const shape = new THREE.Shape();
-  const roofH = is4wd ? 1.72 : 1.42;
-  const hoodH = is4wd ? 1.06 : 0.84;
-  const beltH = is4wd ? 1.08 : 0.92;
-  const rockerY = is4wd ? 0.34 : 0.22;
-
-  shape.moveTo(rearOverhang, rockerY + 0.08);
-  shape.lineTo(frontOverhang - 0.08, rockerY);
-  shape.quadraticCurveTo(frontOverhang + 0.04, rockerY + 0.25, frontOverhang - 0.02, hoodH * 0.78);
-  shape.quadraticCurveTo(frontOverhang - 0.15, hoodH, halfL - 0.35, hoodH + 0.05);
-  shape.lineTo(halfL - 0.72, roofH - 0.04);
-  shape.quadraticCurveTo(0, roofH + 0.05, -halfL + 0.38, roofH - 0.05);
-  shape.lineTo(rearOverhang + 0.14, beltH + 0.12);
-  shape.quadraticCurveTo(rearOverhang - 0.04, beltH - 0.1, rearOverhang, rockerY + 0.08);
-
-  const geo = new THREE.ExtrudeGeometry(shape, {
-    depth: 1.54,
-    bevelEnabled: true,
-    bevelSegments: 2,
-    steps: 1,
-    bevelSize: 0.06,
-    bevelThickness: 0.06,
-  });
-  // Rotate so X-profile (length) lies along +Z forward and depth lies centered on X
-  geo.rotateY(-Math.PI / 2);
-  geo.translate(0.77, 0, 0);
-  geo.computeVertexNormals();
-  return geo;
-}
-
-interface Inline4Props {
-  transverse: boolean;
-  highlightState: HighlightState;
-  clipPlanes: THREE.Plane[];
-  spinRate: number;
-  basePos: [number, number, number];
-}
-
-function Inline4CutawayEngine({
-  transverse,
+function ReferencePart({
+  id,
+  position,
+  lod,
+  tier,
   highlightState,
   clipPlanes,
-  spinRate,
-  basePos,
-}: Inline4Props) {
-  const crankRef = useRef<THREE.Group>(null);
-  const pistonRefs = useRef<(THREE.Mesh | null)[]>([null, null, null, null]);
-  const rodRefs = useRef<(THREE.Mesh | null)[]>([null, null, null, null]);
-  const camRef = useRef<THREE.Mesh>(null);
-
-  const phaseOffsets = [0, Math.PI, Math.PI, 0];
-
-  useFrame(({ clock }) => {
-    const theta = clock.getElapsedTime() * spinRate;
-    if (crankRef.current) crankRef.current.rotation.z = theta;
-    if (camRef.current) camRef.current.rotation.z = theta * 0.5;
-    const crankR = 0.042;
-    for (let i = 0; i < 4; i++) {
-      const ang = theta + phaseOffsets[i];
-      const py = Math.cos(ang) * crankR;
-      const px = Math.sin(ang) * crankR * 0.35;
-      const pMesh = pistonRefs.current[i];
-      const rMesh = rodRefs.current[i];
-      if (pMesh) pMesh.position.y = 0.06 + py;
-      if (rMesh) {
-        rMesh.position.y = -0.02 + py * 0.5;
-        rMesh.rotation.z = -px * 3.5;
-      }
-    }
-  });
-
-  const rot: [number, number, number] = transverse ? [0, Math.PI / 2, 0] : [0, 0, 0];
-  const blockHi = getHighlightEmissive('ice.engine.block', highlightState);
-  const headHi = getHighlightEmissive('ice.engine.cylinder-head', highlightState);
-  const pistonHi = getHighlightEmissive('ice.engine.piston', highlightState);
-  const rodHi = getHighlightEmissive('ice.engine.connecting-rod', highlightState);
-  const crankHi = getHighlightEmissive('ice.engine.crankshaft', highlightState);
-  const valveHi = getHighlightEmissive('ice.engine.valvetrain', highlightState);
-  const intakeHi = getHighlightEmissive('ice.intake.manifold', highlightState);
-  const exhaustHi = getHighlightEmissive('ice.exhaust.manifold-system', highlightState);
-  const coolHi = getHighlightEmissive('ice.cooling.radiator-loop', highlightState);
-
+}: SceneProps & { id: string; position: [number, number, number] }) {
+  const { scene } = useModel(componentModelPath(COMPONENT_ASSETS[id].glb, lod));
+  const parts = useMemo(() => extractParts(scene, tier === 'low'), [scene, tier]);
   return (
-    <group position={basePos} rotation={rot}>
-      {/* Cylinder Block Cutaway */}
-      <CadPart canonicalId="ice.engine.block" layer="powerplant" explodeVec={[0, 0.25, 0]} highlightState={highlightState}>
-        <mesh position={[0, 0.02, 0]} castShadow>
-          <boxGeometry args={[0.24, 0.24, 0.48]} />
-          <meshStandardMaterial
-            color="#64748B"
-            metalness={0.7}
-            roughness={0.35}
-            transparent
-            opacity={0.42 * blockHi.opacityMul}
-            emissive={blockHi.color}
-            emissiveIntensity={blockHi.intensity}
-            clippingPlanes={clipPlanes}
-          />
-        </mesh>
-      </CadPart>
-
-      {/* Cylinder Head */}
-      <CadPart canonicalId="ice.engine.cylinder-head" layer="powerplant" explodeVec={[0, 0.52, 0]} highlightState={highlightState}>
-        <mesh position={[0, 0.19, 0]} castShadow>
-          <boxGeometry args={[0.26, 0.1, 0.49]} />
-          <meshStandardMaterial
-            color="#94A3B8"
-            metalness={0.75}
-            roughness={0.28}
-            transparent
-            opacity={0.62 * headHi.opacityMul}
-            emissive={headHi.color}
-            emissiveIntensity={headHi.intensity}
-            clippingPlanes={clipPlanes}
-          />
-        </mesh>
-      </CadPart>
-
-      {/* 4 Pistons & Connecting Rods */}
-      {[-0.165, -0.055, 0.055, 0.165].map((zOff, idx) => (
-        <group key={`cyl-${idx}`} position={[0, 0, zOff]}>
-          <CadPart canonicalId="ice.engine.piston" layer="powerplant" explodeVec={[0, 0.36, 0]} highlightState={highlightState}>
-            <mesh
-              ref={(el) => {
-                pistonRefs.current[idx] = el;
-              }}
-              position={[0, 0.06, 0]}
-            >
-              <cylinderGeometry args={[0.041, 0.041, 0.055, 16]} />
-              <meshStandardMaterial
-                color="#CBD5E1"
-                metalness={0.85}
-                roughness={0.22}
-                emissive={pistonHi.color}
-                emissiveIntensity={pistonHi.intensity}
-              />
-            </mesh>
-          </CadPart>
-          <CadPart canonicalId="ice.engine.connecting-rod" layer="powerplant" explodeVec={[0, 0.18, 0]} highlightState={highlightState}>
-            <mesh
-              ref={(el) => {
-                rodRefs.current[idx] = el;
-              }}
-              position={[0, -0.02, 0]}
-            >
-              <boxGeometry args={[0.018, 0.12, 0.02]} />
-              <meshStandardMaterial
-                color="#F59E0B"
-                metalness={0.6}
-                roughness={0.32}
-                emissive={rodHi.color}
-                emissiveIntensity={rodHi.intensity}
-              />
-            </mesh>
-          </CadPart>
-        </group>
+    <group position={position}>
+      {parts.map((part) => (
+        <GlbPart key={part.key} part={part} highlightState={highlightState} clipPlanes={clipPlanes} />
       ))}
-
-      {/* Crankshaft */}
-      <CadPart canonicalId="ice.engine.crankshaft" layer="powerplant" explodeVec={[0, -0.18, 0]} highlightState={highlightState}>
-        <group ref={crankRef} position={[0, -0.08, 0]}>
-          <mesh rotation={[Math.PI / 2, 0, 0]}>
-            <cylinderGeometry args={[0.026, 0.026, 0.54, 14]} />
-            <meshStandardMaterial
-              color="#E2E8F0"
-              metalness={0.9}
-              roughness={0.18}
-              emissive={crankHi.color}
-              emissiveIntensity={crankHi.intensity}
-            />
-          </mesh>
-          {[-0.16, -0.05, 0.05, 0.16].map((z, k) => (
-            <mesh key={`cw-${k}`} position={[0, 0, z]}>
-              <boxGeometry args={[0.095, 0.04, 0.022]} />
-              <meshStandardMaterial color="#475569" metalness={0.85} roughness={0.3} />
-            </mesh>
-          ))}
-        </group>
-      </CadPart>
-
-      {/* Camshaft & Valvetrain */}
-      <CadPart canonicalId="ice.engine.valvetrain" layer="powerplant" explodeVec={[0, 0.68, 0]} highlightState={highlightState}>
-        <mesh ref={camRef} position={[0, 0.25, 0]} rotation={[Math.PI / 2, 0, 0]}>
-          <cylinderGeometry args={[0.022, 0.022, 0.46, 12]} />
-          <meshStandardMaterial
-            color="#38BDF8"
-            metalness={0.8}
-            roughness={0.25}
-            emissive={valveHi.color}
-            emissiveIntensity={valveHi.intensity}
-          />
-        </mesh>
-      </CadPart>
-
-      {/* Intake Manifold */}
-      <CadPart canonicalId="ice.intake.manifold" layer="powerplant" explodeVec={[0.35, 0.35, 0]} highlightState={highlightState}>
-        <mesh position={[0.19, 0.19, 0]}>
-          <boxGeometry args={[0.12, 0.1, 0.42]} />
-          <meshStandardMaterial
-            color="#334155"
-            metalness={0.4}
-            roughness={0.55}
-            emissive={intakeHi.color}
-            emissiveIntensity={intakeHi.intensity}
-          />
-        </mesh>
-      </CadPart>
-
-      {/* Exhaust Header */}
-      <CadPart canonicalId="ice.exhaust.manifold-system" layer="powerplant" explodeVec={[-0.35, 0.2, 0]} highlightState={highlightState}>
-        <mesh position={[-0.18, 0.14, 0]}>
-          <boxGeometry args={[0.1, 0.08, 0.42]} />
-          <meshStandardMaterial
-            color="#B45309"
-            metalness={0.75}
-            roughness={0.35}
-            emissive={exhaustHi.color}
-            emissiveIntensity={exhaustHi.intensity}
-          />
-        </mesh>
-      </CadPart>
-
-      {/* Radiator */}
-      <CadPart canonicalId="ice.cooling.radiator-loop" layer="powerplant" explodeVec={[0, 0.15, 0.45]} highlightState={highlightState}>
-        <mesh position={[0, 0.02, 0.38]}>
-          <boxGeometry args={[0.58, 0.34, 0.045]} />
-          <meshStandardMaterial
-            color="#475569"
-            metalness={0.7}
-            roughness={0.4}
-            emissive={coolHi.color}
-            emissiveIntensity={coolHi.intensity}
-          />
-        </mesh>
-      </CadPart>
     </group>
   );
+}
+
+function VehicleModels({
+  config,
+  hiddenIds,
+  idleIds,
+  referenceId,
+  ...scene
+}: SceneProps & {
+  config: VehicleConfiguration;
+  hiddenIds: Set<string>;
+  idleIds: Set<string>;
+  referenceId: string | null;
+}) {
+  const halfL = config.specification.wheelbaseM * 0.5;
+  const specs = useMemo(() => assembliesFor(config.id, halfL), [config.id, halfL]);
+  return (
+    <>
+      {specs.map((spec) => (
+        <AssemblyModel key={spec.name} spec={spec} hiddenIds={hiddenIds} idleIds={idleIds} {...scene} />
+      ))}
+      <SprungGroup>
+        <BodyShell config={config} {...scene} />
+        <BodyAccessories config={config} />
+      </SprungGroup>
+      {referenceId && (
+        <Suspense fallback={null}>
+          <ReferencePart
+            id={referenceId}
+            position={REFERENCE_PARTS[referenceId].position(
+              halfL,
+              config.specification.tireEffectiveRadiusM,
+              config.id,
+            )}
+            {...scene}
+          />
+        </Suspense>
+      )}
+    </>
+  );
+}
+
+const WHEEL_SPEED = 2.6;
+const SHAFT_RATIO = 3.9;
+const CRANK_SPEED = 9.5;
+
+/** Advances the shared pose once per frame, before the parts read it. */
+function VehicleDriver() {
+  useFrame((_, delta) => {
+    const dt = Math.min(delta, 0.1);
+    const target = useKineraStore.getState().explodeFactor;
+    const next = pose.explode + (target - pose.explode) * Math.min(1, dt * 10);
+    pose.explode = Math.abs(target - next) < 0.0005 ? target : next;
+    pose.wheelAngle = (pose.wheelAngle + WHEEL_SPEED * pose.wheelRate * dt) % (Math.PI * 2);
+    pose.shaftAngle = (pose.shaftAngle + WHEEL_SPEED * SHAFT_RATIO * pose.wheelRate * pose.shaftRate * dt) % (Math.PI * 2);
+    pose.crankAngle = (pose.crankAngle + CRANK_SPEED * pose.crankRate * dt) % (Math.PI * 4);
+  });
+  return null;
 }
 
 export function VehicleAssembly({
   config,
   journeyHighlightIds,
   regenMode = false,
+  studio = false,
 }: {
   config: VehicleConfiguration;
   journeyHighlightIds?: Set<string>;
   regenMode?: boolean;
+  /** Shows the overlays, hardware and demos chosen in the studio panel. */
+  studio?: boolean;
 }) {
   const selectedId = useKineraStore((s) => s.selectedComponentId);
   const hoveredId = useKineraStore((s) => s.hoveredComponentId);
@@ -335,39 +395,24 @@ export function VehicleAssembly({
   const soloIsolation = useKineraStore((s) => s.soloIsolation);
   const showRelationships = useKineraStore((s) => s.showRelationships);
   const showPowerFlow = useKineraStore((s) => s.showPowerFlow);
-  const shellTransparency = useKineraStore((s) => s.shellTransparency);
   const sectionCutEnabled = useKineraStore((s) => s.sectionCutEnabled);
   const sectionCutAxis = useKineraStore((s) => s.sectionCutAxis);
   const sectionCutOffset = useKineraStore((s) => s.sectionCutOffset);
   const fourWdMode = useKineraStore((s) => s.fourWdMode);
-
-  const wheelRefs = useRef<(THREE.Group | null)[]>([null, null, null, null]);
-  const mainShaftRef = useRef<THREE.Mesh>(null);
-
-  const isIce = config.powertrainType === 'ice';
-  const is4wd = config.id === 'vehicle.config.ice-4wd';
-  const isFwdIce = config.id === 'vehicle.config.ice-fwd';
-  const isAwdIce = config.id === 'vehicle.config.ice-awd';
-  const isEvDual = config.id === 'vehicle.config.ev-dual-awd';
-  const isEvFront = config.id === 'vehicle.config.ev-fwd' || isEvDual;
-  const isEvRear = config.id === 'vehicle.config.ev-rwd' || isEvDual;
-
-  const halfL = config.specification.wheelbaseM * 0.5;
-  const halfT = config.specification.trackWidthM * 0.5;
-  const rEff = config.specification.tireEffectiveRadiusM;
+  const tier = useKineraStore((s) => s.qualityTier);
+  const lod = useCameraLod();
+  const onRamp = useStudioStore((s) => studio && s.labProp === 'grade-test-ramp-15pct');
+  const demoHighlight = useStudioStore((s) => s.highlightIds);
 
   const highlightState = useMemo<HighlightState>(() => {
     const upstreamIds = new Set<string>();
     const downstreamIds = new Set<string>();
     if (showRelationships && selectedId) {
-      const comp = COMPONENT_BY_ID[selectedId];
-      if (comp) {
-        comp.relationships.forEach((r) => {
-          if (!r.vehicleConfigurations.includes(config.id)) return;
-          if (r.targetId === selectedId) upstreamIds.add(r.sourceId);
-          if (r.sourceId === selectedId) downstreamIds.add(r.targetId);
-        });
-      }
+      COMPONENT_BY_ID[selectedId]?.relationships.forEach((r) => {
+        if (!r.vehicleConfigurations.includes(config.id)) return;
+        if (r.targetId === selectedId) upstreamIds.add(r.sourceId);
+        if (r.sourceId === selectedId) downstreamIds.add(r.targetId);
+      });
     }
     return {
       selectedId,
@@ -376,852 +421,87 @@ export function VehicleAssembly({
       downstreamIds,
       isolatedId,
       soloIsolation,
-      activeJourneyIds: journeyHighlightIds ?? new Set<string>(),
+      activeJourneyIds: new Set([...(journeyHighlightIds ?? []), ...(studio ? demoHighlight : [])]),
     };
-  }, [selectedId, hoveredId, isolatedId, soloIsolation, showRelationships, config.id, journeyHighlightIds]);
+  }, [selectedId, hoveredId, isolatedId, soloIsolation, showRelationships, config.id, journeyHighlightIds, studio, demoHighlight]);
 
   const clipPlanes = useMemo(() => {
     if (!sectionCutEnabled) return [];
-    const normal =
-      sectionCutAxis === 'x'
-        ? new THREE.Vector3(-1, 0, 0)
-        : sectionCutAxis === 'y'
-          ? new THREE.Vector3(0, -1, 0)
-          : new THREE.Vector3(0, 0, -1);
+    const normal = new THREE.Vector3(
+      sectionCutAxis === 'x' ? -1 : 0,
+      sectionCutAxis === 'y' ? -1 : 0,
+      sectionCutAxis === 'z' ? -1 : 0,
+    );
     return [new THREE.Plane(normal, sectionCutOffset)];
   }, [sectionCutEnabled, sectionCutAxis, sectionCutOffset]);
 
-  const bodyShellGeo = useMemo(
-    () => createBodyShellGeometry(is4wd, config.specification.wheelbaseM),
-    [is4wd, config.specification.wheelbaseM],
-  );
-  const springGeo = useMemo(() => createHelixCoilGeometry(0.05, 0.26, 6, 0.009), []);
-
-  useFrame((_, delta) => {
-    const wheelSpeed = 2.6;
-    wheelRefs.current.forEach((wg) => {
-      if (wg) wg.rotation.x += wheelSpeed * delta;
-    });
-    if (mainShaftRef.current) {
-      mainShaftRef.current.rotation.y += wheelSpeed * 3.9 * delta;
+  const referenceId = selectedId && REFERENCE_PARTS[selectedId] ? selectedId : null;
+  const hiddenIds = useMemo(() => {
+    const ids = new Set<string>();
+    if (!referenceId) return ids;
+    const replaces = REFERENCE_PARTS[referenceId].replaces;
+    if (replaces) ids.add(replaces);
+    if (referenceId === 'ice.transmission.automatic-conceptual') ids.add('ice.transmission.transaxle');
+    if (referenceId.startsWith('ev.motor')) {
+      // Single-motor cars have one e-axle, so the reference motor replaces whichever is fitted.
+      if (config.id !== 'vehicle.config.ev-dual-awd') {
+        ids.add('ev.motor.front');
+        ids.add('ev.motor.rear');
+      }
     }
-  });
+    return ids;
+  }, [referenceId, config.id]);
 
-  const shellOpacity = Math.max(0.06, 1 - shellTransparency);
-  const structureId = is4wd ? 'vehicle.structure.ladder-frame' : 'vehicle.structure.unibody';
-  const structureHi = getHighlightEmissive(structureId, highlightState);
-  const fSubHi = getHighlightEmissive('vehicle.structure.front-subframe', highlightState);
-  const rSubHi = getHighlightEmissive('vehicle.structure.rear-subframe', highlightState);
-  const steerHi = getHighlightEmissive('vehicle.steering.rack-pinion', highlightState);
-  const wheelHi = getHighlightEmissive('vehicle.wheel.tire', highlightState);
-  const rimHi = getHighlightEmissive('vehicle.wheel.rim', highlightState);
-  const rotorHi = getHighlightEmissive('vehicle.braking.disc-rotor', highlightState);
-  const calHi = getHighlightEmissive('vehicle.braking.caliper', highlightState);
-  const suspHi = getHighlightEmissive('vehicle.suspension.front-control-arm', highlightState);
-  const coilHi = getHighlightEmissive('vehicle.suspension.coil-spring', highlightState);
+  const idleIds = useMemo(
+    () =>
+      config.id === 'vehicle.config.ice-4wd' && fourWdMode === '2H'
+        ? FRONT_DRIVELINE_2H
+        : new Set<string>(),
+    [config.id, fourWdMode],
+  );
 
-  const corners: { key: string; x: number; z: number; isFront: boolean; isLeft: boolean }[] = [
-    { key: 'FL', x: halfT, z: halfL, isFront: true, isLeft: true },
-    { key: 'FR', x: -halfT, z: halfL, isFront: true, isLeft: false },
-    { key: 'RL', x: halfT, z: -halfL, isFront: false, isLeft: true },
-    { key: 'RR', x: -halfT, z: -halfL, isFront: false, isLeft: false },
-  ];
-
-  const isDrivenWheel = (isFront: boolean) => {
-    if (is4wd && fourWdMode === '2H') return !isFront;
-    return isFront
-      ? config.topology.drivenAxles.includes('front')
-      : config.topology.drivenAxles.includes('rear');
-  };
+  const shared = { config, hiddenIds, idleIds, referenceId, highlightState, clipPlanes };
 
   return (
-    <group name="VehicleAssemblyRoot">
-      {/* Exterior Cutaway Body Shell */}
-      <CadPart
-        canonicalId={structureId}
-        layer="exterior"
-        explodeVec={[0, 0.95, 0]}
-        highlightState={highlightState}
+    <group
+      name="VehicleAssemblyRoot"
+      ref={(g) => {
+        partRoot.current = g;
+      }}
+      // The grade ramp climbs 15% toward +Z and stands 0.61 m tall at its middle.
+      position={onRamp ? [0, 0.615, 0] : [0, 0, 0]}
+      rotation={onRamp ? [-Math.atan(0.15), 0, 0] : [0, 0, 0]}
+    >
+      <VehicleDriver />
+      {studio && <DemoDriver />}
+      <ModelBoundary
+        resetKey={`${config.id}-${tier}-${lod}`}
+        // The lowest LOD is precached, so the car still renders offline.
+        fallback={
+          <Suspense fallback={null}>
+            <VehicleModels {...shared} tier="low" lod={2} />
+          </Suspense>
+        }
       >
-        <mesh geometry={bodyShellGeo} castShadow={false}>
-          <meshPhysicalMaterial
-            color={is4wd ? '#263449' : '#1E293B'}
-            metalness={0.55}
-            roughness={0.28}
-            transparent
-            opacity={shellOpacity * structureHi.opacityMul}
-            depthWrite={shellOpacity > 0.75}
-            side={THREE.DoubleSide}
-            clippingPlanes={clipPlanes}
-          />
-        </mesh>
-        {/* Headlight & Taillight LED signatures */}
-        <mesh position={[0, is4wd ? 0.82 : 0.64, halfL + 0.66]}>
-          <boxGeometry args={[1.24, 0.04, 0.035]} />
-          <meshStandardMaterial color="#E0F2FE" emissive="#00E5FF" emissiveIntensity={1.2} />
-        </mesh>
-        <mesh position={[0, is4wd ? 0.92 : 0.74, -halfL - 0.64]}>
-          <boxGeometry args={[1.24, 0.038, 0.035]} />
-          <meshStandardMaterial color="#EF4444" emissive="#EF4444" emissiveIntensity={1.1} />
-        </mesh>
-      </CadPart>
-
-      {/* Chassis Structure (Ladder Frame for 4WD vs Unibody Rails) */}
-      <CadPart
-        canonicalId={structureId}
-        layer="structure"
-        explodeVec={[0, 0.35, 0]}
-        highlightState={highlightState}
-      >
-        {is4wd ? (
-          <group>
-            {[-0.42, 0.42].map((rx) => (
-              <mesh key={`rail-${rx}`} position={[rx, 0.38, 0]} castShadow>
-                <boxGeometry args={[0.09, 0.12, config.specification.wheelbaseM + 1.1]} />
-                <meshStandardMaterial
-                  color="#64748B"
-                  metalness={0.75}
-                  roughness={0.35}
-                  emissive={structureHi.color}
-                  emissiveIntensity={structureHi.intensity}
-                  clippingPlanes={clipPlanes}
-                />
-              </mesh>
-            ))}
-            {[-1.3, -0.45, 0.35, 1.25].map((cz) => (
-              <mesh key={`cross-${cz}`} position={[0, 0.38, cz]}>
-                <boxGeometry args={[0.84, 0.08, 0.08]} />
-                <meshStandardMaterial color="#475569" metalness={0.75} roughness={0.35} />
-              </mesh>
-            ))}
-          </group>
-        ) : (
-          <group>
-            {[-0.68, 0.68].map((rx) => (
-              <mesh key={`sill-${rx}`} position={[rx, 0.24, 0]}>
-                <boxGeometry args={[0.08, 0.08, config.specification.wheelbaseM + 0.5]} />
-                <meshStandardMaterial
-                  color="#475569"
-                  metalness={0.75}
-                  roughness={0.35}
-                  emissive={structureHi.color}
-                  emissiveIntensity={structureHi.intensity}
-                  clippingPlanes={clipPlanes}
-                />
-              </mesh>
-            ))}
-          </group>
-        )}
-      </CadPart>
-
-      {/* Front & Rear Subframes */}
-      <CadPart
-        canonicalId="vehicle.structure.front-subframe"
-        layer="structure"
-        explodeVec={[0, -0.15, 0.25]}
-        position={[0, 0.28, halfL]}
-        highlightState={highlightState}
-      >
-        <mesh>
-          <boxGeometry args={[0.92, 0.06, 0.52]} />
-          <meshStandardMaterial
-            color="#64748B"
-            metalness={0.72}
-            roughness={0.36}
-            emissive={fSubHi.color}
-            emissiveIntensity={fSubHi.intensity}
-          />
-        </mesh>
-      </CadPart>
-
-      <CadPart
-        canonicalId="vehicle.structure.rear-subframe"
-        layer="structure"
-        explodeVec={[0, -0.15, -0.25]}
-        position={[0, 0.28, -halfL]}
-        highlightState={highlightState}
-      >
-        <mesh>
-          <boxGeometry args={[0.92, 0.06, 0.48]} />
-          <meshStandardMaterial
-            color="#64748B"
-            metalness={0.72}
-            roughness={0.36}
-            emissive={rSubHi.color}
-            emissiveIntensity={rSubHi.intensity}
-          />
-        </mesh>
-      </CadPart>
-
-      {/* ICE Powerplant & Drivetrain */}
-      {isIce && (
-        <group>
-          <Inline4CutawayEngine
-            transverse={isFwdIce}
-            highlightState={highlightState}
-            clipPlanes={clipPlanes}
-            spinRate={9.5}
-            basePos={isFwdIce ? [-0.14, 0.54, halfL + 0.04] : [0, 0.54, halfL - 0.04]}
-          />
-
-          {/* Flywheel & Clutch */}
-          <CadPart
-            canonicalId="ice.clutch.flywheel"
-            layer="drivetrain"
-            position={isFwdIce ? [0.16, 0.46, halfL + 0.04] : [0, 0.46, halfL - 0.34]}
-            rotation={isFwdIce ? [0, Math.PI / 2, 0] : [Math.PI / 2, 0, 0]}
-            explodeVec={[0, 0, -0.18]}
-            highlightState={highlightState}
-          >
-            <mesh>
-              <cylinderGeometry args={[0.14, 0.14, 0.035, 20]} />
-              <meshStandardMaterial color="#94A3B8" metalness={0.85} roughness={0.25} />
-            </mesh>
-          </CadPart>
-
-          {isFwdIce ? (
-            <group>
-              <CadPart
-                canonicalId="ice.transmission.transaxle"
-                layer="drivetrain"
-                position={[0.32, 0.42, halfL]}
-                explodeVec={[0.35, 0, 0]}
-                highlightState={highlightState}
-              >
-                <mesh castShadow>
-                  <boxGeometry args={[0.28, 0.24, 0.3]} />
-                  <meshStandardMaterial
-                    color="#475569"
-                    metalness={0.75}
-                    roughness={0.32}
-                    clippingPlanes={clipPlanes}
-                    emissive={getHighlightEmissive('ice.transmission.transaxle', highlightState).color}
-                    emissiveIntensity={getHighlightEmissive('ice.transmission.transaxle', highlightState).intensity}
-                  />
-                </mesh>
-              </CadPart>
-              <CadPart
-                canonicalId="drivetrain.fwd.front-differential"
-                layer="drivetrain"
-                position={[0, rEff, halfL]}
-                explodeVec={[0, -0.2, 0.15]}
-                highlightState={highlightState}
-              >
-                <mesh rotation={[0, 0, Math.PI / 2]}>
-                  <cylinderGeometry args={[0.11, 0.11, 0.2, 16]} />
-                  <meshStandardMaterial
-                    color="#0284C7"
-                    metalness={0.75}
-                    roughness={0.3}
-                    emissive={getHighlightEmissive('drivetrain.fwd.front-differential', highlightState).color}
-                    emissiveIntensity={getHighlightEmissive('drivetrain.fwd.front-differential', highlightState).intensity}
-                  />
-                </mesh>
-              </CadPart>
-            </group>
-          ) : (
-            <group>
-              {/* Longitudinal 6-speed Manual Gearbox */}
-              <CadPart
-                canonicalId="ice.transmission.manual.gear-set"
-                layer="drivetrain"
-                position={[0, 0.44, halfL - 0.58]}
-                explodeVec={[0, -0.18, 0]}
-                highlightState={highlightState}
-              >
-                <mesh rotation={[Math.PI / 2, 0, 0]} castShadow>
-                  <cylinderGeometry args={[0.12, 0.15, 0.46, 16]} />
-                  <meshStandardMaterial
-                    color="#64748B"
-                    metalness={0.8}
-                    roughness={0.28}
-                    clippingPlanes={clipPlanes}
-                    emissive={getHighlightEmissive('ice.transmission.manual.gear-set', highlightState).color}
-                    emissiveIntensity={getHighlightEmissive('ice.transmission.manual.gear-set', highlightState).intensity}
-                  />
-                </mesh>
-              </CadPart>
-
-              {/* Center Differential (AWD) or Transfer Case (4WD) */}
-              {isAwdIce && (
-                <CadPart
-                  canonicalId="drivetrain.awd.center-differential"
-                  layer="drivetrain"
-                  position={[0, 0.39, 0.18]}
-                  explodeVec={[0, -0.22, 0]}
-                  highlightState={highlightState}
-                >
-                  <mesh>
-                    <boxGeometry args={[0.24, 0.2, 0.24]} />
-                    <meshStandardMaterial
-                      color="#0284C7"
-                      metalness={0.78}
-                      roughness={0.28}
-                      emissive={getHighlightEmissive('drivetrain.awd.center-differential', highlightState).color}
-                      emissiveIntensity={getHighlightEmissive('drivetrain.awd.center-differential', highlightState).intensity}
-                    />
-                  </mesh>
-                </CadPart>
-              )}
-
-              {is4wd && (
-                <CadPart
-                  canonicalId="drivetrain.4wd.transfer-case"
-                  layer="drivetrain"
-                  position={[0.06, 0.39, 0.18]}
-                  explodeVec={[0, -0.25, 0]}
-                  highlightState={highlightState}
-                >
-                  <mesh>
-                    <boxGeometry args={[0.32, 0.24, 0.28]} />
-                    <meshStandardMaterial
-                      color="#D97706"
-                      metalness={0.78}
-                      roughness={0.28}
-                      emissive={getHighlightEmissive('drivetrain.4wd.transfer-case', highlightState).color}
-                      emissiveIntensity={getHighlightEmissive('drivetrain.4wd.transfer-case', highlightState).intensity}
-                    />
-                  </mesh>
-                </CadPart>
-              )}
-
-              {/* Rear Driveshaft */}
-              <CadPart
-                canonicalId={
-                  config.id === 'vehicle.config.ice-rwd'
-                    ? 'drivetrain.common.driveshaft-main'
-                    : 'drivetrain.common.driveshaft-rear'
-                }
-                layer="drivetrain"
-                position={[0, 0.35, -halfL * 0.45]}
-                explodeVec={[0, -0.24, 0]}
-                highlightState={highlightState}
-              >
-                <mesh ref={mainShaftRef} rotation={[Math.PI / 2, 0, 0]}>
-                  <cylinderGeometry args={[0.036, 0.036, halfL * 1.15, 14]} />
-                  <meshStandardMaterial color="#CBD5E1" metalness={0.88} roughness={0.2} />
-                </mesh>
-              </CadPart>
-
-              {/* Front Propeller Shaft for AWD / 4WD */}
-              {(isAwdIce || is4wd) && (
-                <CadPart
-                  canonicalId="drivetrain.common.driveshaft-front"
-                  layer="drivetrain"
-                  position={[0.11, 0.33, halfL * 0.55]}
-                  explodeVec={[0.15, -0.22, 0]}
-                  highlightState={highlightState}
-                >
-                  <mesh rotation={[Math.PI / 2, 0, 0]}>
-                    <cylinderGeometry args={[0.028, 0.028, halfL * 0.72, 12]} />
-                    <meshStandardMaterial
-                      color={is4wd && fourWdMode === '2H' ? '#475569' : '#E2E8F0'}
-                      metalness={0.85}
-                      roughness={0.25}
-                    />
-                  </mesh>
-                </CadPart>
-              )}
-
-              {/* Rear Differential */}
-              <CadPart
-                canonicalId={
-                  is4wd
-                    ? 'drivetrain.4wd.rear-differential'
-                    : isAwdIce
-                      ? 'drivetrain.awd.rear-differential'
-                      : 'drivetrain.rwd.rear-differential'
-                }
-                layer="drivetrain"
-                position={[0, rEff, -halfL]}
-                explodeVec={[0, -0.22, -0.18]}
-                highlightState={highlightState}
-              >
-                <mesh>
-                  <sphereGeometry args={[0.13, 16, 16]} />
-                  <meshStandardMaterial color="#0284C7" metalness={0.78} roughness={0.28} />
-                </mesh>
-              </CadPart>
-
-              {/* Front Differential for AWD / 4WD */}
-              {(isAwdIce || is4wd) && (
-                <CadPart
-                  canonicalId={is4wd ? 'drivetrain.4wd.front-differential' : 'drivetrain.awd.front-differential'}
-                  layer="drivetrain"
-                  position={[0, rEff, halfL]}
-                  explodeVec={[0, -0.22, 0.18]}
-                  highlightState={highlightState}
-                >
-                  <mesh>
-                    <sphereGeometry args={[0.115, 16, 16]} />
-                    <meshStandardMaterial
-                      color={is4wd && fourWdMode === '2H' ? '#475569' : '#0284C7'}
-                      metalness={0.78}
-                      roughness={0.28}
-                    />
-                  </mesh>
-                </CadPart>
-              )}
-            </group>
-          )}
-        </group>
-      )}
-
-      {/* EV Powerplant & E-Axles */}
-      {!isIce && (
-        <group>
-          {/* Underfloor Battery Enclosure + Cell Modules */}
-          <CadPart
-            canonicalId="ev.battery.enclosure"
-            layer="structure"
-            position={[0, 0.21, 0]}
-            explodeVec={[0, -0.35, 0]}
-            highlightState={highlightState}
-          >
-            <mesh>
-              <boxGeometry args={[1.26, 0.12, 1.75]} />
-              <meshStandardMaterial
-                color="#1E293B"
-                metalness={0.7}
-                roughness={0.35}
-                transparent
-                opacity={0.75}
-                clippingPlanes={clipPlanes}
-              />
-            </mesh>
-          </CadPart>
-          <CadPart
-            canonicalId="ev.battery.pack"
-            layer="powerplant"
-            position={[0, 0.22, 0]}
-            explodeVec={[0, -0.22, 0]}
-            highlightState={highlightState}
-          >
-            <group>
-              {[-0.6, -0.3, 0, 0.3, 0.6].map((mz, idx) => (
-                <mesh key={`mod-${idx}`} position={[0, 0, mz]}>
-                  <boxGeometry args={[1.14, 0.085, 0.24]} />
-                  <meshStandardMaterial
-                    color="#0EA5E9"
-                    metalness={0.45}
-                    roughness={0.35}
-                    emissive={getHighlightEmissive('ev.battery.pack', highlightState).color || '#0284C7'}
-                    emissiveIntensity={getHighlightEmissive('ev.battery.pack', highlightState).intensity || 0.25}
-                  />
-                </mesh>
-              ))}
-            </group>
-          </CadPart>
-
-          {/* BMS Controller */}
-          <CadPart
-            canonicalId="ev.bms.controller"
-            layer="powerplant"
-            position={[0, 0.31, 0.72]}
-            explodeVec={[0, 0.15, 0.15]}
-            highlightState={highlightState}
-          >
-            <mesh>
-              <boxGeometry args={[0.32, 0.06, 0.22]} />
-              <meshStandardMaterial color="#00E5FF" metalness={0.6} roughness={0.3} />
-            </mesh>
-          </CadPart>
-
-          {/* HV Orange PDU & Cabling */}
-          <CadPart
-            canonicalId="ev.hv.pdu-cabling"
-            layer="powerplant"
-            position={[0, 0.29, 0]}
-            explodeVec={[0, 0.12, 0]}
-            highlightState={highlightState}
-          >
-            <group>
-              {isEvFront && (
-                <mesh position={[0.18, 0.05, halfL * 0.55]} rotation={[Math.PI / 2, 0, 0]}>
-                  <cylinderGeometry args={[0.018, 0.018, halfL * 0.75, 10]} />
-                  <meshStandardMaterial color="#F97316" metalness={0.3} roughness={0.45} />
-                </mesh>
-              )}
-              {isEvRear && (
-                <mesh position={[-0.18, 0.05, -halfL * 0.55]} rotation={[Math.PI / 2, 0, 0]}>
-                  <cylinderGeometry args={[0.018, 0.018, halfL * 0.75, 10]} />
-                  <meshStandardMaterial color="#F97316" metalness={0.3} roughness={0.45} />
-                </mesh>
-              )}
-            </group>
-          </CadPart>
-
-          {/* Front E-Axle */}
-          {isEvFront && (
-            <group>
-              <CadPart
-                canonicalId="ev.inverter.front"
-                layer="powerplant"
-                position={[0, 0.52, halfL]}
-                explodeVec={[0, 0.35, 0.15]}
-                highlightState={highlightState}
-              >
-                <mesh>
-                  <boxGeometry args={[0.38, 0.1, 0.28]} />
-                  <meshStandardMaterial color="#94A3B8" metalness={0.82} roughness={0.25} />
-                </mesh>
-              </CadPart>
-              <CadPart
-                canonicalId="ev.motor.front"
-                layer="powerplant"
-                position={[-0.12, rEff, halfL]}
-                explodeVec={[-0.25, 0, 0.1]}
-                highlightState={highlightState}
-              >
-                <mesh rotation={[0, 0, Math.PI / 2]}>
-                  <cylinderGeometry args={[0.145, 0.145, 0.28, 20]} />
-                  <meshStandardMaterial
-                    color="#0EA5E9"
-                    metalness={0.75}
-                    roughness={0.28}
-                    clippingPlanes={clipPlanes}
-                  />
-                </mesh>
-              </CadPart>
-              <CadPart
-                canonicalId="ev.transmission.reduction-gearbox-front"
-                layer="drivetrain"
-                position={[0.14, rEff, halfL]}
-                explodeVec={[0.25, 0, 0.1]}
-                highlightState={highlightState}
-              >
-                <mesh rotation={[0, 0, Math.PI / 2]}>
-                  <cylinderGeometry args={[0.12, 0.12, 0.18, 16]} />
-                  <meshStandardMaterial color="#64748B" metalness={0.82} roughness={0.25} />
-                </mesh>
-              </CadPart>
-              <CadPart
-                canonicalId="drivetrain.ev.front-differential"
-                layer="drivetrain"
-                position={[0, rEff, halfL]}
-                explodeVec={[0, -0.2, 0.15]}
-                highlightState={highlightState}
-              >
-                <mesh>
-                  <sphereGeometry args={[0.095, 14, 14]} />
-                  <meshStandardMaterial color="#00E5FF" metalness={0.75} roughness={0.25} />
-                </mesh>
-              </CadPart>
-            </group>
-          )}
-
-          {/* Rear E-Axle */}
-          {isEvRear && (
-            <group>
-              <CadPart
-                canonicalId="ev.inverter.rear"
-                layer="powerplant"
-                position={[0, 0.52, -halfL]}
-                explodeVec={[0, 0.35, -0.15]}
-                highlightState={highlightState}
-              >
-                <mesh>
-                  <boxGeometry args={[0.38, 0.1, 0.28]} />
-                  <meshStandardMaterial color="#94A3B8" metalness={0.82} roughness={0.25} />
-                </mesh>
-              </CadPart>
-              <CadPart
-                canonicalId="ev.motor.rear"
-                layer="powerplant"
-                position={[-0.12, rEff, -halfL]}
-                explodeVec={[-0.25, 0, -0.1]}
-                highlightState={highlightState}
-              >
-                <mesh rotation={[0, 0, Math.PI / 2]}>
-                  <cylinderGeometry args={[0.155, 0.155, 0.3, 20]} />
-                  <meshStandardMaterial
-                    color="#0EA5E9"
-                    metalness={0.75}
-                    roughness={0.28}
-                    clippingPlanes={clipPlanes}
-                  />
-                </mesh>
-              </CadPart>
-              <CadPart
-                canonicalId="ev.transmission.reduction-gearbox-rear"
-                layer="drivetrain"
-                position={[0.14, rEff, -halfL]}
-                explodeVec={[0.25, 0, -0.1]}
-                highlightState={highlightState}
-              >
-                <mesh rotation={[0, 0, Math.PI / 2]}>
-                  <cylinderGeometry args={[0.125, 0.125, 0.18, 16]} />
-                  <meshStandardMaterial color="#64748B" metalness={0.82} roughness={0.25} />
-                </mesh>
-              </CadPart>
-              <CadPart
-                canonicalId="drivetrain.ev.rear-differential"
-                layer="drivetrain"
-                position={[0, rEff, -halfL]}
-                explodeVec={[0, -0.2, -0.15]}
-                highlightState={highlightState}
-              >
-                <mesh>
-                  <sphereGeometry args={[0.1, 14, 14]} />
-                  <meshStandardMaterial color="#00E5FF" metalness={0.75} roughness={0.25} />
-                </mesh>
-              </CadPart>
-            </group>
-          )}
-        </group>
-      )}
-
-      {/* Steering System */}
-      <CadPart
-        canonicalId="vehicle.steering.rack-pinion"
-        layer="suspension"
-        position={[0, rEff + 0.04, halfL - 0.18]}
-        explodeVec={[0, 0.15, 0.2]}
-        highlightState={highlightState}
-      >
-        <mesh rotation={[0, 0, Math.PI / 2]}>
-          <cylinderGeometry args={[0.025, 0.025, halfT * 1.4, 12]} />
-          <meshStandardMaterial
-            color="#94A3B8"
-            metalness={0.82}
-            roughness={0.26}
-            emissive={steerHi.color}
-            emissiveIntensity={steerHi.intensity}
-          />
-        </mesh>
-      </CadPart>
-
-      <CadPart
-        canonicalId="vehicle.steering.column-wheel"
-        layer="suspension"
-        position={[0.34, 0.85, 0.42]}
-        rotation={[0.48, 0, 0]}
-        explodeVec={[0, 0.35, 0]}
-        highlightState={highlightState}
-      >
-        <group>
-          <mesh rotation={[Math.PI / 2, 0, 0]}>
-            <cylinderGeometry args={[0.018, 0.018, 0.72, 10]} />
-            <meshStandardMaterial color="#CBD5E1" metalness={0.8} roughness={0.3} />
-          </mesh>
-          <mesh position={[0, 0, -0.36]}>
-            <torusGeometry args={[0.16, 0.018, 10, 24]} />
-            <meshStandardMaterial color="#1E293B" roughness={0.6} />
-          </mesh>
-        </group>
-      </CadPart>
-
-      {/* Braking Hydraulic Unit */}
-      <CadPart
-        canonicalId="vehicle.braking.abs-modulator"
-        layer="braking"
-        position={[-0.36, 0.62, halfL - 0.38]}
-        explodeVec={[-0.25, 0.25, 0]}
-        highlightState={highlightState}
-      >
-        <mesh>
-          <boxGeometry args={[0.14, 0.12, 0.14]} />
-          <meshStandardMaterial color="#EF4444" metalness={0.6} roughness={0.35} />
-        </mesh>
-      </CadPart>
-
-      {/* 4 Corners: Driven Half-Shafts, Suspension, Brakes, Wheels & Tires */}
-      {corners.map((c, idx) => {
-        const signX = c.isLeft ? 1 : -1;
-        const driven = isDrivenWheel(c.isFront);
-        const axleId = c.isFront
-          ? c.isLeft
-            ? 'drivetrain.common.axle-shaft-front-left'
-            : 'drivetrain.common.axle-shaft-front-right'
-          : c.isLeft
-            ? 'drivetrain.common.axle-shaft-rear-left'
-            : 'drivetrain.common.axle-shaft-rear-right';
-
-        return (
-          <group key={c.key}>
-            {driven && (
-              <CadPart
-                canonicalId={axleId}
-                layer="drivetrain"
-                position={[signX * halfT * 0.48, rEff, c.z]}
-                explodeVec={[signX * 0.28, -0.1, 0]}
-                highlightState={highlightState}
-              >
-                <mesh rotation={[0, 0, Math.PI / 2]}>
-                  <cylinderGeometry args={[0.022, 0.022, halfT * 0.85, 10]} />
-                  <meshStandardMaterial color="#E2E8F0" metalness={0.88} roughness={0.22} />
-                </mesh>
-              </CadPart>
-            )}
-
-            {/* Control Arm */}
-            <CadPart
-              canonicalId={
-                c.isFront
-                  ? 'vehicle.suspension.front-control-arm'
-                  : 'vehicle.suspension.rear-control-arm'
-              }
-              layer="suspension"
-              position={[signX * (halfT * 0.55), rEff - 0.05, c.z]}
-              explodeVec={[signX * 0.25, -0.1, 0]}
-              highlightState={highlightState}
-            >
-              <mesh>
-                <boxGeometry args={[halfT * 0.52, 0.032, 0.12]} />
-                <meshStandardMaterial
-                  color="#64748B"
-                  metalness={0.75}
-                  roughness={0.3}
-                  emissive={suspHi.color}
-                  emissiveIntensity={suspHi.intensity}
-                />
-              </mesh>
-            </CadPart>
-
-            {/* Coil Spring + Damper */}
-            <CadPart
-              canonicalId="vehicle.suspension.coil-spring"
-              layer="suspension"
-              position={[signX * (halfT - 0.18), rEff + 0.22, c.z]}
-              explodeVec={[signX * 0.22, 0.2, 0]}
-              highlightState={highlightState}
-            >
-              <mesh geometry={springGeo}>
-                <meshStandardMaterial
-                  color="#00E5FF"
-                  metalness={0.6}
-                  roughness={0.3}
-                  emissive={coilHi.color}
-                  emissiveIntensity={coilHi.intensity}
-                />
-              </mesh>
-              <mesh>
-                <cylinderGeometry args={[0.022, 0.022, 0.3, 10]} />
-                <meshStandardMaterial color="#CBD5E1" metalness={0.85} roughness={0.25} />
-              </mesh>
-            </CadPart>
-
-            {/* Brake Rotor & Caliper */}
-            <CadPart
-              canonicalId="vehicle.braking.disc-rotor"
-              layer="braking"
-              position={[signX * (halfT - 0.08), rEff, c.z]}
-              explodeVec={[signX * 0.42, 0, 0]}
-              highlightState={highlightState}
-            >
-              <mesh rotation={[0, 0, Math.PI / 2]}>
-                <cylinderGeometry args={[0.165, 0.165, 0.028, 22]} />
-                <meshStandardMaterial
-                  color="#94A3B8"
-                  metalness={0.88}
-                  roughness={0.22}
-                  emissive={rotorHi.color}
-                  emissiveIntensity={rotorHi.intensity}
-                />
-              </mesh>
-            </CadPart>
-
-            <CadPart
-              canonicalId="vehicle.braking.caliper"
-              layer="braking"
-              position={[signX * (halfT - 0.08), rEff + 0.08, c.z + 0.1]}
-              explodeVec={[signX * 0.46, 0.08, 0]}
-              highlightState={highlightState}
-            >
-              <mesh>
-                <boxGeometry args={[0.065, 0.12, 0.09]} />
-                <meshStandardMaterial
-                  color="#EF4444"
-                  metalness={0.5}
-                  roughness={0.35}
-                  emissive={calHi.color}
-                  emissiveIntensity={calHi.intensity}
-                />
-              </mesh>
-            </CadPart>
-
-            {/* Wheel Rim + Radial Tire */}
-            <CadPart
-              canonicalId="vehicle.wheel.tire"
-              layer="wheels"
-              position={[c.x, rEff, c.z]}
-              explodeVec={[signX * 0.65, 0, 0]}
-              highlightState={highlightState}
-            >
-              <group
-                ref={(el) => {
-                  wheelRefs.current[idx] = el;
-                }}
-              >
-                {/* Tire Tread Ring */}
-                <mesh rotation={[0, Math.PI / 2, 0]} castShadow>
-                  <torusGeometry args={[rEff - 0.075, 0.078, 14, 28]} />
-                  <meshStandardMaterial
-                    color="#181C22"
-                    roughness={0.85}
-                    metalness={0.1}
-                    emissive={wheelHi.color}
-                    emissiveIntensity={wheelHi.intensity}
-                  />
-                </mesh>
-                {/* Tire Sidewall Cylinder */}
-                <mesh rotation={[0, 0, Math.PI / 2]}>
-                  <cylinderGeometry args={[rEff - 0.015, rEff - 0.015, 0.215, 24, 1, true]} />
-                  <meshStandardMaterial color="#181C22" roughness={0.88} side={THREE.DoubleSide} />
-                </mesh>
-                {/* Alloy Rim Barrel & 5 Spokes */}
-                <mesh rotation={[0, 0, Math.PI / 2]}>
-                  <cylinderGeometry args={[rEff - 0.11, rEff - 0.11, 0.16, 20]} />
-                  <meshStandardMaterial
-                    color="#94A3B8"
-                    metalness={0.88}
-                    roughness={0.22}
-                    emissive={rimHi.color}
-                    emissiveIntensity={rimHi.intensity}
-                  />
-                </mesh>
-                {[0, 1, 2, 3, 4].map((spoke) => (
-                  <mesh
-                    key={`sp-${spoke}`}
-                    position={[signX * 0.06, 0, 0]}
-                    rotation={[(spoke * Math.PI * 2) / 5, 0, 0]}
-                  >
-                    <boxGeometry args={[0.025, (rEff - 0.11) * 1.9, 0.032]} />
-                    <meshStandardMaterial color="#E2E8F0" metalness={0.9} roughness={0.2} />
-                  </mesh>
-                ))}
-              </group>
-            </CadPart>
-
-            {/* Contact Patch Indicator */}
-            <CadPart
-              canonicalId="vehicle.wheel.contact-patch"
-              layer="wheels"
-              position={[c.x, 0.005, c.z]}
-              highlightState={highlightState}
-            >
-              <mesh rotation={[-Math.PI / 2, 0, 0]}>
-                <planeGeometry args={[0.24, 0.3]} />
-                <meshStandardMaterial
-                  color={driven ? '#00E5FF' : '#475569'}
-                  emissive={driven ? '#00E5FF' : '#000000'}
-                  emissiveIntensity={driven ? 0.55 : 0}
-                  transparent
-                  opacity={0.45}
-                />
-              </mesh>
-            </CadPart>
-          </group>
-        );
-      })}
-
-      {/* Dynamic Power Flow Splines */}
+        <Suspense fallback={null}>
+          <VehicleModels {...shared} tier={tier} lod={lod} />
+        </Suspense>
+      </ModelBoundary>
       <PowerFlowOverlay
         config={config}
         visible={showPowerFlow}
         regenMode={regenMode}
         fourWdMode={fourWdMode}
       />
+      {studio && (
+        <>
+          <InspectionAids config={config} />
+          <Overlays config={config} />
+          <Hardware />
+          <Effects config={config} />
+        </>
+      )}
+      {highlightState.activeJourneyIds.size === 0 && <Decals config={config} />}
     </group>
   );
 }

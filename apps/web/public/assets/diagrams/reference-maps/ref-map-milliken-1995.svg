@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 331" width="480" height="331" role="img" aria-label="Reference: ref.book.milliken-1995">
+  <rect x="0.75" y="0.75" width="478.5" height="329.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#22D3EE"/>
+  <text x="18" y="26" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">REFERENCE</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Milliken, W. F., &amp; Milliken, D. L. Race Car</text>
+  <text x="18" y="71" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Vehicle Dynamics</text>
+  <rect x="18" y="92" width="444" height="50" rx="6" fill="#0F172A" stroke="#22D3EE"/>
+  <text x="30" y="108" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">USED FOR</text>
+  <text x="30" y="126" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Friction circle, differentials, lateral load transfer</text>
+  <rect x="18" y="152" width="444" height="82.66000000000001" rx="6" fill="#0F172A" stroke="#F59E0B"/>
+  <text x="30" y="168" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">EQUATIONS</text>
+  <text x="30" y="186" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Open Differential Split · Simplified LSD Split · Locked</text>
+  <text x="30" y="202.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Differential · Lateral Weight Transfer · Simplified Friction</text>
+  <text x="30" y="218.7" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Circle</text>
+  <rect x="18" y="244.66000000000003" width="444" height="70.32999999999997" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="260.66" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">LIBRARY MODULES</text>
+  <text x="30" y="278.7" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">4. Drivetrain and Differential Systems</text>
+  <text x="30" y="299" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">9. Tire Mechanics and Traction</text>
+</svg>

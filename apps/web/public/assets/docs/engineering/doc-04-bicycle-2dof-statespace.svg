@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="The two-wheel cornering model">
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="942" height="3.5" fill="#60A5FA"/>
+  <text x="32" y="48" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">The two-wheel cornering model</text>
+  <text x="32" y="74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">docs/04-vehicle-dynamics/LATERAL_DYNAMICS_BICYCLE_MODEL.md</text>
+  <rect x="32" y="98" width="431" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="60" cy="129" r="14" fill="none" stroke="#60A5FA" stroke-width="2"/><text x="60" y="134" fill="#60A5FA" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">1</text>
+  <text x="86" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Steering angle δ</text>
+  <text x="50" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">The input at the front axle.</text>
+  <path d="M 468 174.5 h 20 m -7 -6 l 7 6 l -7 6" fill="none" stroke="#60A5FA" stroke-width="2.5"/>
+  <rect x="497" y="98" width="431" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="525" cy="129" r="14" fill="none" stroke="#60A5FA" stroke-width="2"/><text x="525" y="134" fill="#60A5FA" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">2</text>
+  <text x="551" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Slip angles</text>
+  <text x="515" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">How far each axle drifts from where it points.</text>
+  <path d="M 712.5 251 v 12 H 247.5 v 12 m -5 -6 l 5 6 l 5 -6" fill="none" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="32" y="275" width="431" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="60" cy="306" r="14" fill="none" stroke="#60A5FA" stroke-width="2"/><text x="60" y="311" fill="#60A5FA" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">3</text>
+  <text x="86" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Side forces</text>
+  <text x="50" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Slip angle times cornering stiffness.</text>
+  <path d="M 468 351.5 h 20 m -7 -6 l 7 6 l -7 6" fill="none" stroke="#60A5FA" stroke-width="2.5"/>
+  <rect x="497" y="275" width="431" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="525" cy="306" r="14" fill="none" stroke="#60A5FA" stroke-width="2"/><text x="525" y="311" fill="#60A5FA" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">4</text>
+  <text x="551" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Motion</text>
+  <text x="515" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Side speed and yaw rate follow from force and</text>
+  <text x="515" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">moment balance.</text>
+  
+  <rect x="32" y="448" width="896" height="68" rx="6" fill="#111C2E" stroke="#26354D"/>
+  <text x="50" y="487" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Valid up to about 6° of slip and 0.4 g. Beyond that the engine raises a warning.</text>
+</svg>

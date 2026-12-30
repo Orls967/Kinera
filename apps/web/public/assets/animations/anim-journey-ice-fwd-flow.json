@@ -1,0 +1,64 @@
+{
+  "id": "anim.journey.ice-fwd-flow",
+  "schemaVersion": "1.0.0",
+  "title": "ICE-FWD Transverse Transaxle Torque Flow",
+  "category": "journey",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-fwd"
+  ],
+  "durationSec": 16.0,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "engine",
+      "label": "Transverse 2.0L I4 Combustion",
+      "startTimeSec": 0.0,
+      "endTimeSec": 4.0,
+      "targetComponentIds": [
+        "ice.engine.assembly",
+        "ice.engine.crankshaft"
+      ],
+      "cameraPresetId": "powertrain-focus",
+      "flowMode": "chemical",
+      "educationalPurpose": "Generates engine torque transversely across the front bay."
+    },
+    {
+      "stepIndex": 1,
+      "id": "clutch-transaxle",
+      "label": "Clutch & Integrated 6-Speed Transaxle",
+      "startTimeSec": 4.0,
+      "endTimeSec": 9.0,
+      "targetComponentIds": [
+        "ice.clutch.flywheel",
+        "ice.clutch.disc-pressure-plate",
+        "ice.transmission.transaxle"
+      ],
+      "cameraPresetId": "front-axle",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Multiplies torque across parallel helical gears (~91.7% total efficiency).",
+      "dependsOnStepIds": [
+        "engine"
+      ]
+    },
+    {
+      "stepIndex": 2,
+      "id": "fdiff-wheels",
+      "label": "Front Differential, CV Joints & Front Tires",
+      "startTimeSec": 9.0,
+      "endTimeSec": 16.0,
+      "targetComponentIds": [
+        "drivetrain.fwd.front-differential",
+        "drivetrain.common.cv-joint",
+        "drivetrain.common.axle-shaft-front-left",
+        "drivetrain.common.axle-shaft-front-right",
+        "vehicle.wheel.contact-patch"
+      ],
+      "cameraPresetId": "isometric-front",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Delivers multiplied tractive thrust to steered front tires.",
+      "dependsOnStepIds": [
+        "clutch-transaxle"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 226" width="420" height="226" role="img" aria-label="How Power-to-Weight Ratio behaves in the simulator">
+  <rect x="0.75" y="0.75" width="418.5" height="224.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="402" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Power-to-Weight Ratio</text>
+  <text x="406" y="24" fill="#38BDF8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">W/kg</text>
+  <text x="14" y="42" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8">Power to weight (W/kg)</text>
+  <rect x="14" y="56" width="180" height="118" rx="6" fill="#0F172A" stroke="#1E293B"/><polyline points="20.0,62.0 27.0,72.0 34.0,81.0 41.0,89.1 48.0,96.4 55.0,103.0 62.0,109.1 69.0,114.7 76.0,119.8 83.0,124.6 90.0,128.9 97.0,133.0 104.0,136.8 111.0,140.4 118.0,143.7 125.0,146.8 132.0,149.7 139.0,152.5 146.0,155.1 153.0,157.5 160.0,159.8 167.0,162.0 174.0,164.1 181.0,166.1 188.0,168.0" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linejoin="round"/>
+  <text x="188" y="67" fill="#CBD5E1" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8" text-anchor="end">118</text>
+  <text x="20" y="170" fill="#CBD5E1" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8">49.1</text>
+  <text x="14" y="186" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8">1,000</text>
+  <text x="194" y="186" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8" text-anchor="end">2,400</text>
+  <text x="104" y="198" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8" text-anchor="middle">Mass (kg)</text>
+  <rect x="204" y="40" width="202" height="84" rx="6" fill="#0E201C" stroke="#10B981"/>
+  <text x="214" y="56" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">DEPENDS ON</text>
+  <text x="214" y="70" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="8.8">Powerplant peak power and vehicle</text>
+  <text x="214" y="81" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="8.8">mass (native or matched baseline).</text>
+  <rect x="204" y="130" width="202" height="84" rx="6" fill="#111827" stroke="#26354D"/>
+  <text x="214" y="146" fill="#7DD3FC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">HOW TO READ IT</text>
+  <text x="214" y="160" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="8.8">Strong predictor of dry-asphalt</text>
+  <text x="214" y="171" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="8.8">acceleration above traction-limited</text>
+  <text x="214" y="182" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="8.8">launch speed.</text>
+  <text x="406" y="219" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="7.5" text-anchor="end">Computed for ICE-RWD</text>
+</svg>

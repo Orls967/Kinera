@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img" aria-label="OPEN DIFF ON SPLIT-μ (0.15 vs 0.90)">
+  <style>@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}} .fast{transform-origin:130px 145px;animation:spin 0.7s linear infinite} .slow{transform-origin:430px 145px;animation:spin 6s linear infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <rect width="560" height="280" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="560" height="4" fill="#38BDF8"/>
+  <text x="18" y="28" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="11" font-weight="700">OPEN DIFF ON SPLIT-μ (0.15 vs 0.90)</text>
+  <text x="542" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5"></text>
+  <line x1="130" y1="145" x2="430" y2="145" stroke="#64748B" stroke-width="8"/>
+  <rect x="245" y="112" width="70" height="66" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="2"/>
+  <text x="280" y="149" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="10" font-weight="700">OPEN</text>
+  <g class="fast"><circle cx="130" cy="145" r="46" fill="none" stroke="#38BDF8" stroke-width="6" stroke-dasharray="18 10"/><line x1="130" y1="100" x2="130" y2="190" stroke="#38BDF8" stroke-width="3"/></g>
+  <g class="slow"><circle cx="430" cy="145" r="46" fill="none" stroke="#10B981" stroke-width="6" stroke-dasharray="18 10"/><line x1="430" y1="100" x2="430" y2="190" stroke="#10B981" stroke-width="3"/></g>
+  <text x="130" y="218" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="10">ICE μ=0.15 (SPINS FREE)</text>
+  <text x="430" y="218" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="10">DRY μ=0.90 (STALLED)</text>
+</svg>

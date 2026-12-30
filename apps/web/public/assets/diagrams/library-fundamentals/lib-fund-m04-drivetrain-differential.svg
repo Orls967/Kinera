@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 333" width="480" height="333" role="img" aria-label="Symbols and units: Drivetrain and Differential Systems">
+  <rect x="0.75" y="0.75" width="478.5" height="331.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#22D3EE"/>
+  <text x="18" y="26" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 4 · SYMBOLS AND UNITS</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Drivetrain and Differential Systems</text>
+  <rect x="18" y="71" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="86" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_L, T_R</text>
+  <text x="227" y="86" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N·m</text>
+  <text x="28" y="100" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Left / right wheel torque</text>
+  <rect x="243" y="71" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="253" y="86" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_axle</text>
+  <text x="452" y="86" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N·m</text>
+  <text x="253" y="100" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Available axle torque</text>
+  <rect x="18" y="113" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="128" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_cap,i</text>
+  <text x="227" y="128" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N·m</text>
+  <text x="28" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Wheel grip torque cap μ·F_z·r</text>
+  <rect x="243" y="113" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="253" y="128" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">TBR</text>
+  <text x="452" y="128" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">no unit</text>
+  <text x="253" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Torque bias ratio</text>
+  <rect x="18" y="155" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="170" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_preload</text>
+  <text x="227" y="170" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N·m</text>
+  <text x="28" y="184" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Clutch pack preload</text>
+  <rect x="243" y="155" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="253" y="170" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_low</text>
+  <text x="452" y="170" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N·m</text>
+  <text x="253" y="184" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Low-grip side torque</text>
+  <rect x="18" y="197" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="212" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">ω_L, ω_R</text>
+  <text x="227" y="212" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">rad/s</text>
+  <text x="28" y="226" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Left / right wheel angular speed</text>
+  <rect x="243" y="197" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="253" y="212" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_i</text>
+  <text x="452" y="212" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N·m</text>
+  <text x="253" y="226" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Individual wheel torque</text>
+  <rect x="18" y="239" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="254" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_out</text>
+  <text x="227" y="254" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N·m</text>
+  <text x="28" y="268" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Output shaft torque</text>
+  <rect x="243" y="239" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="253" y="254" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_in</text>
+  <text x="452" y="254" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N·m</text>
+  <text x="253" y="268" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Input shaft torque</text>
+  <rect x="18" y="281" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="296" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">G</text>
+  <text x="227" y="296" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">no unit</text>
+  <text x="28" y="310" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Gear ratio</text>
+  <rect x="243" y="281" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="253" y="296" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">η</text>
+  <text x="452" y="296" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">(0, 1]</text>
+  <text x="253" y="310" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Stage mechanical efficiency</text>
+</svg>

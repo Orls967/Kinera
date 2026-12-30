@@ -6,6 +6,8 @@
 
 ---
 
+![What version 1 covers, and what waits](../../apps/web/public/assets/docs/product-ops/doc-00-product-scope-v1-v2.svg)
+
 ## 1. Purpose
 
 This document establishes crisp V1 scope boundaries for **KINERA**: what is mandatory in V1, what is represented only at conceptual/educational fidelity, and what is explicitly excluded from V1 so engineering teams neither under-deliver core dynamics nor over-engineer unsupported CAE complexity.

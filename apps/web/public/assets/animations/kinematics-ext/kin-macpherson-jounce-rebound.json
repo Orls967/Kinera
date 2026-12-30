@@ -1,0 +1,111 @@
+{
+  "mechanism": "MacPherson Strut",
+  "unit": "mm / deg",
+  "samples": [
+    {
+      "jounceMm": -80,
+      "camberDeg": -0.832,
+      "trackDeltaMm": -6.4
+    },
+    {
+      "jounceMm": -72,
+      "camberDeg": -0.725,
+      "trackDeltaMm": -5.76
+    },
+    {
+      "jounceMm": -64,
+      "camberDeg": -0.641,
+      "trackDeltaMm": -5.12
+    },
+    {
+      "jounceMm": -56,
+      "camberDeg": -0.58,
+      "trackDeltaMm": -4.48
+    },
+    {
+      "jounceMm": -48,
+      "camberDeg": -0.543,
+      "trackDeltaMm": -3.84
+    },
+    {
+      "jounceMm": -40,
+      "camberDeg": -0.528,
+      "trackDeltaMm": -3.2
+    },
+    {
+      "jounceMm": -32,
+      "camberDeg": -0.536,
+      "trackDeltaMm": -2.56
+    },
+    {
+      "jounceMm": -24,
+      "camberDeg": -0.568,
+      "trackDeltaMm": -1.92
+    },
+    {
+      "jounceMm": -16,
+      "camberDeg": -0.622,
+      "trackDeltaMm": -1.28
+    },
+    {
+      "jounceMm": -8,
+      "camberDeg": -0.7,
+      "trackDeltaMm": -0.64
+    },
+    {
+      "jounceMm": 0,
+      "camberDeg": -0.8,
+      "trackDeltaMm": 0.0
+    },
+    {
+      "jounceMm": 8,
+      "camberDeg": -0.924,
+      "trackDeltaMm": 0.64
+    },
+    {
+      "jounceMm": 16,
+      "camberDeg": -1.07,
+      "trackDeltaMm": 1.28
+    },
+    {
+      "jounceMm": 24,
+      "camberDeg": -1.24,
+      "trackDeltaMm": 1.92
+    },
+    {
+      "jounceMm": 32,
+      "camberDeg": -1.432,
+      "trackDeltaMm": 2.56
+    },
+    {
+      "jounceMm": 40,
+      "camberDeg": -1.648,
+      "trackDeltaMm": 3.2
+    },
+    {
+      "jounceMm": 48,
+      "camberDeg": -1.887,
+      "trackDeltaMm": 3.84
+    },
+    {
+      "jounceMm": 56,
+      "camberDeg": -2.148,
+      "trackDeltaMm": 4.48
+    },
+    {
+      "jounceMm": 64,
+      "camberDeg": -2.433,
+      "trackDeltaMm": 5.12
+    },
+    {
+      "jounceMm": 72,
+      "camberDeg": -2.741,
+      "trackDeltaMm": 5.76
+    },
+    {
+      "jounceMm": 80,
+      "camberDeg": -3.072,
+      "trackDeltaMm": 6.4
+    }
+  ]
+}

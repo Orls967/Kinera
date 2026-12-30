@@ -1,0 +1,618 @@
+{
+  "nodeCount": 76,
+  "edgeCount": 46,
+  "nodes": [
+    {
+      "id": "vehicle.structure.unibody",
+      "name": "Unibody Monocoque Shell",
+      "category": "Chassis Structure"
+    },
+    {
+      "id": "vehicle.structure.ladder-frame",
+      "name": "Body-on-Frame Ladder Chassis",
+      "category": "Chassis Structure"
+    },
+    {
+      "id": "vehicle.structure.front-subframe",
+      "name": "Front Subframe Cradle",
+      "category": "Chassis Structure"
+    },
+    {
+      "id": "vehicle.structure.rear-subframe",
+      "name": "Rear Subframe Cradle",
+      "category": "Chassis Structure"
+    },
+    {
+      "id": "vehicle.structure.powertrain-mounts",
+      "name": "Engine / E-Axle Elastic Mounts",
+      "category": "Chassis Structure"
+    },
+    {
+      "id": "ice.engine.assembly",
+      "name": "2.0L Inline-4 Gasoline Engine",
+      "category": "ICE Powerplant"
+    },
+    {
+      "id": "ice.engine.block",
+      "name": "Engine Cylinder Block",
+      "category": "ICE Powerplant"
+    },
+    {
+      "id": "ice.engine.cylinder-head",
+      "name": "DOHC Cylinder Head",
+      "category": "ICE Powerplant"
+    },
+    {
+      "id": "ice.engine.piston",
+      "name": "Piston Assembly",
+      "category": "ICE Powerplant"
+    },
+    {
+      "id": "ice.engine.connecting-rod",
+      "name": "Connecting Rod",
+      "category": "ICE Powerplant"
+    },
+    {
+      "id": "ice.engine.crankshaft",
+      "name": "Crankshaft",
+      "category": "ICE Powerplant"
+    },
+    {
+      "id": "ice.engine.valvetrain",
+      "name": "Camshaft & Valvetrain",
+      "category": "ICE Powerplant"
+    },
+    {
+      "id": "ice.intake.manifold",
+      "name": "Intake Manifold & Throttle Body",
+      "category": "ICE Fuel & Air"
+    },
+    {
+      "id": "ice.fuel.delivery-system",
+      "name": "Fuel Tank, Pump & Injectors",
+      "category": "ICE Fuel & Air"
+    },
+    {
+      "id": "ice.exhaust.manifold-system",
+      "name": "Exhaust Manifold & Catalytic Pipe",
+      "category": "ICE Fuel & Air"
+    },
+    {
+      "id": "ice.cooling.radiator-loop",
+      "name": "Liquid Cooling Radiator & Water Pump",
+      "category": "ICE Thermal"
+    },
+    {
+      "id": "ice.lubrication.oil-circuit",
+      "name": "Oil Sump, Pump & Galleries",
+      "category": "ICE Thermal"
+    },
+    {
+      "id": "ev.battery.pack",
+      "name": "High-Voltage Traction Battery Pack",
+      "category": "EV Energy Storage"
+    },
+    {
+      "id": "ev.battery.enclosure",
+      "name": "Structural Battery Tray & Shield",
+      "category": "EV Energy Storage"
+    },
+    {
+      "id": "ev.battery.cell-module",
+      "name": "Battery Cell Modules",
+      "category": "EV Energy Storage"
+    },
+    {
+      "id": "ev.bms.controller",
+      "name": "Battery Management System (BMS)",
+      "category": "EV Control"
+    },
+    {
+      "id": "ev.hv.pdu-cabling",
+      "name": "HV Junction Box & Bus Cabling",
+      "category": "EV Power Electronics"
+    },
+    {
+      "id": "ev.thermal.battery-motor-loop",
+      "name": "EV Liquid Thermal Loop",
+      "category": "EV Thermal"
+    },
+    {
+      "id": "ev.inverter.front",
+      "name": "Front Traction Inverter",
+      "category": "EV Power Electronics"
+    },
+    {
+      "id": "ev.inverter.rear",
+      "name": "Rear Traction Inverter",
+      "category": "EV Power Electronics"
+    },
+    {
+      "id": "ev.motor.front",
+      "name": "Front E-Axle Traction Motor",
+      "category": "EV Electric Drive"
+    },
+    {
+      "id": "ev.motor.rear",
+      "name": "Rear E-Axle Traction Motor",
+      "category": "EV Electric Drive"
+    },
+    {
+      "id": "ev.motor.pmsm",
+      "name": "PMSM Architecture Reference",
+      "category": "EV Electric Drive"
+    },
+    {
+      "id": "ev.motor.induction",
+      "name": "AC Induction Motor (Concept Variant)",
+      "category": "EV Electric Drive"
+    },
+    {
+      "id": "ice.clutch.flywheel",
+      "name": "Engine Flywheel",
+      "category": "Transmission & Clutch"
+    },
+    {
+      "id": "ice.clutch.disc-pressure-plate",
+      "name": "Friction Clutch Disc & Pressure Plate",
+      "category": "Transmission & Clutch"
+    },
+    {
+      "id": "ice.transmission.manual.gear-set",
+      "name": "6-Speed Manual Gearbox",
+      "category": "Transmission & Clutch"
+    },
+    {
+      "id": "ice.transmission.transaxle",
+      "name": "Integrated Front Transaxle",
+      "category": "Transmission & Clutch"
+    },
+    {
+      "id": "ice.transmission.automatic-conceptual",
+      "name": "Automatic Transmission (Conceptual)",
+      "category": "Transmission & Clutch"
+    },
+    {
+      "id": "ev.transmission.reduction-gearbox-front",
+      "name": "Front Single-Speed Reduction Gearbox",
+      "category": "Transmission & Clutch"
+    },
+    {
+      "id": "ev.transmission.reduction-gearbox-rear",
+      "name": "Rear Single-Speed Reduction Gearbox",
+      "category": "Transmission & Clutch"
+    },
+    {
+      "id": "drivetrain.common.universal-joint",
+      "name": "Universal Joint (U-Joint)",
+      "category": "Drivetrain Shafts"
+    },
+    {
+      "id": "drivetrain.common.driveshaft-main",
+      "name": "Main Longitudinal Driveshaft",
+      "category": "Drivetrain Shafts"
+    },
+    {
+      "id": "drivetrain.common.driveshaft-front",
+      "name": "Front Propeller Shaft",
+      "category": "Drivetrain Shafts"
+    },
+    {
+      "id": "drivetrain.common.driveshaft-rear",
+      "name": "Rear Propeller Shaft",
+      "category": "Drivetrain Shafts"
+    },
+    {
+      "id": "drivetrain.fwd.front-differential",
+      "name": "ICE FWD Front Differential",
+      "category": "Differentials"
+    },
+    {
+      "id": "drivetrain.rwd.rear-differential",
+      "name": "ICE RWD Rear Differential",
+      "category": "Differentials"
+    },
+    {
+      "id": "drivetrain.awd.center-differential",
+      "name": "AWD Center Differential",
+      "category": "Differentials"
+    },
+    {
+      "id": "drivetrain.awd.front-differential",
+      "name": "AWD Front Differential",
+      "category": "Differentials"
+    },
+    {
+      "id": "drivetrain.awd.rear-differential",
+      "name": "AWD Rear Differential",
+      "category": "Differentials"
+    },
+    {
+      "id": "drivetrain.4wd.transfer-case",
+      "name": "4WD Transfer Case (2H / 4H / 4L)",
+      "category": "Differentials"
+    },
+    {
+      "id": "drivetrain.4wd.front-differential",
+      "name": "4WD Front Differential",
+      "category": "Differentials"
+    },
+    {
+      "id": "drivetrain.4wd.rear-differential",
+      "name": "4WD Rear Differential",
+      "category": "Differentials"
+    },
+    {
+      "id": "drivetrain.ev.front-differential",
+      "name": "EV Front Differential",
+      "category": "Differentials"
+    },
+    {
+      "id": "drivetrain.ev.rear-differential",
+      "name": "EV Rear Differential",
+      "category": "Differentials"
+    },
+    {
+      "id": "drivetrain.common.cv-joint",
+      "name": "Constant-Velocity (CV) Joint",
+      "category": "Drivetrain Shafts"
+    },
+    {
+      "id": "drivetrain.common.axle-shaft-front-left",
+      "name": "Front-Left Half-Shaft",
+      "category": "Drivetrain Shafts"
+    },
+    {
+      "id": "drivetrain.common.axle-shaft-front-right",
+      "name": "Front-Right Half-Shaft",
+      "category": "Drivetrain Shafts"
+    },
+    {
+      "id": "drivetrain.common.axle-shaft-rear-left",
+      "name": "Rear-Left Axle Shaft",
+      "category": "Drivetrain Shafts"
+    },
+    {
+      "id": "drivetrain.common.axle-shaft-rear-right",
+      "name": "Rear-Right Axle Shaft",
+      "category": "Drivetrain Shafts"
+    },
+    {
+      "id": "vehicle.suspension.front-control-arm",
+      "name": "Front Control Arms",
+      "category": "Suspension"
+    },
+    {
+      "id": "vehicle.suspension.rear-control-arm",
+      "name": "Rear Multi-Link Arms",
+      "category": "Suspension"
+    },
+    {
+      "id": "vehicle.suspension.coil-spring",
+      "name": "Helical Coil Springs",
+      "category": "Suspension"
+    },
+    {
+      "id": "vehicle.suspension.damper",
+      "name": "Hydraulic Telescopic Dampers",
+      "category": "Suspension"
+    },
+    {
+      "id": "vehicle.suspension.anti-roll-bar",
+      "name": "Anti-Roll Stabilizer Bar",
+      "category": "Suspension"
+    },
+    {
+      "id": "vehicle.steering.column-wheel",
+      "name": "Steering Column & Wheel",
+      "category": "Steering"
+    },
+    {
+      "id": "vehicle.steering.rack-pinion",
+      "name": "Rack-and-Pinion Steering Gear",
+      "category": "Steering"
+    },
+    {
+      "id": "vehicle.steering.tie-rod",
+      "name": "Steering Tie Rods",
+      "category": "Steering"
+    },
+    {
+      "id": "vehicle.braking.pedal-booster",
+      "name": "Brake Pedal & Booster",
+      "category": "Braking System"
+    },
+    {
+      "id": "vehicle.braking.master-cylinder",
+      "name": "Tandem Brake Master Cylinder",
+      "category": "Braking System"
+    },
+    {
+      "id": "vehicle.braking.abs-modulator",
+      "name": "ABS Hydraulic Modulator",
+      "category": "Braking System"
+    },
+    {
+      "id": "vehicle.braking.hydraulic-lines",
+      "name": "Brake Hydraulic Circuit & Lines",
+      "category": "Braking System"
+    },
+    {
+      "id": "vehicle.braking.caliper",
+      "name": "Hydraulic Brake Caliper",
+      "category": "Braking System"
+    },
+    {
+      "id": "vehicle.braking.pads",
+      "name": "Friction Brake Pads",
+      "category": "Braking System"
+    },
+    {
+      "id": "vehicle.braking.disc-rotor",
+      "name": "Vented Cast-Iron Disc Rotors",
+      "category": "Braking System"
+    },
+    {
+      "id": "vehicle.wheel.rim",
+      "name": "Alloy Wheel Rim",
+      "category": "Wheels & Tires"
+    },
+    {
+      "id": "vehicle.wheel.hub-bearing",
+      "name": "Wheel Hub & Bearing Unit",
+      "category": "Wheels & Tires"
+    },
+    {
+      "id": "vehicle.wheel.tire",
+      "name": "Pneumatic Radial Tire",
+      "category": "Wheels & Tires"
+    },
+    {
+      "id": "vehicle.wheel.contact-patch",
+      "name": "Tire-Road Contact Patch",
+      "category": "Wheels & Tires"
+    },
+    {
+      "id": "vehicle.axle.front",
+      "name": "Front Axle Assembly",
+      "category": "Vehicle Axles"
+    },
+    {
+      "id": "vehicle.axle.rear",
+      "name": "Rear Axle Assembly",
+      "category": "Vehicle Axles"
+    }
+  ],
+  "edges": [
+    {
+      "from": "ice.engine.piston",
+      "to": "ice.engine.connecting-rod",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.engine.connecting-rod",
+      "to": "ice.engine.crankshaft",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.engine.crankshaft",
+      "to": "ice.clutch.flywheel",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ev.battery.pack",
+      "to": "ev.bms.controller",
+      "type": "control_signal"
+    },
+    {
+      "from": "ev.battery.pack",
+      "to": "ev.hv.pdu-cabling",
+      "type": "electrical_hv_dc"
+    },
+    {
+      "from": "ev.hv.pdu-cabling",
+      "to": "ev.inverter.front",
+      "type": "electrical_hv_dc"
+    },
+    {
+      "from": "ev.hv.pdu-cabling",
+      "to": "ev.inverter.rear",
+      "type": "electrical_hv_dc"
+    },
+    {
+      "from": "ev.inverter.front",
+      "to": "ev.motor.front",
+      "type": "electrical_ac_phase"
+    },
+    {
+      "from": "ev.inverter.rear",
+      "to": "ev.motor.rear",
+      "type": "electrical_ac_phase"
+    },
+    {
+      "from": "ev.motor.front",
+      "to": "ev.transmission.reduction-gearbox-front",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ev.motor.rear",
+      "to": "ev.transmission.reduction-gearbox-rear",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.clutch.flywheel",
+      "to": "ice.clutch.disc-pressure-plate",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.clutch.disc-pressure-plate",
+      "to": "ice.transmission.transaxle",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.clutch.disc-pressure-plate",
+      "to": "ice.transmission.manual.gear-set",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.transmission.manual.gear-set",
+      "to": "drivetrain.common.universal-joint",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.transmission.manual.gear-set",
+      "to": "drivetrain.awd.center-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.transmission.manual.gear-set",
+      "to": "drivetrain.4wd.transfer-case",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ice.transmission.transaxle",
+      "to": "drivetrain.fwd.front-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ev.transmission.reduction-gearbox-front",
+      "to": "drivetrain.ev.front-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "ev.transmission.reduction-gearbox-rear",
+      "to": "drivetrain.ev.rear-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.universal-joint",
+      "to": "drivetrain.common.driveshaft-main",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.driveshaft-main",
+      "to": "drivetrain.rwd.rear-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.awd.center-differential",
+      "to": "drivetrain.common.driveshaft-front",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.driveshaft-front",
+      "to": "drivetrain.awd.front-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.4wd.transfer-case",
+      "to": "drivetrain.common.driveshaft-front",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.driveshaft-front",
+      "to": "drivetrain.4wd.front-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.awd.center-differential",
+      "to": "drivetrain.common.driveshaft-rear",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.driveshaft-rear",
+      "to": "drivetrain.awd.rear-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.4wd.transfer-case",
+      "to": "drivetrain.common.driveshaft-rear",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.common.driveshaft-rear",
+      "to": "drivetrain.4wd.rear-differential",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.fwd.front-differential",
+      "to": "drivetrain.common.axle-shaft-front-left",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.rwd.rear-differential",
+      "to": "drivetrain.common.axle-shaft-rear-left",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.ev.front-differential",
+      "to": "drivetrain.common.axle-shaft-front-left",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "drivetrain.ev.rear-differential",
+      "to": "drivetrain.common.axle-shaft-rear-left",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.steering.column-wheel",
+      "to": "vehicle.steering.rack-pinion",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.steering.rack-pinion",
+      "to": "vehicle.steering.tie-rod",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.steering.tie-rod",
+      "to": "vehicle.wheel.hub-bearing",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.braking.pedal-booster",
+      "to": "vehicle.braking.master-cylinder",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.braking.master-cylinder",
+      "to": "vehicle.braking.abs-modulator",
+      "type": "hydraulic_pressure"
+    },
+    {
+      "from": "vehicle.braking.abs-modulator",
+      "to": "vehicle.braking.hydraulic-lines",
+      "type": "hydraulic_pressure"
+    },
+    {
+      "from": "vehicle.braking.hydraulic-lines",
+      "to": "vehicle.braking.caliper",
+      "type": "hydraulic_pressure"
+    },
+    {
+      "from": "vehicle.braking.caliper",
+      "to": "vehicle.braking.pads",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.braking.pads",
+      "to": "vehicle.braking.disc-rotor",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.braking.disc-rotor",
+      "to": "vehicle.wheel.hub-bearing",
+      "type": "structural_mount"
+    },
+    {
+      "from": "vehicle.wheel.hub-bearing",
+      "to": "vehicle.wheel.tire",
+      "type": "mechanical_drive"
+    },
+    {
+      "from": "vehicle.wheel.tire",
+      "to": "vehicle.wheel.contact-patch",
+      "type": "tire_road_contact"
+    }
+  ]
+}

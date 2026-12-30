@@ -6,6 +6,8 @@
 
 ---
 
+![Environment variables](../../apps/web/public/assets/docs/product-ops/doc-11-env-feature-matrix.svg)
+
 ## 1. Purpose
 
 Defines client and optional backend configuration variables, runtime defaults, and environment parity rules across local development, CI staging, and offline-first production builds.

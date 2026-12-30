@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 428" width="720" height="428" role="img" aria-label="Print sheet: Power for air drag and rolling resistance">
+  <rect x="1" y="1" width="718" height="426" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">ROAD LOAD</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Power for air drag and rolling resistance</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <line x1="84" y1="92" x2="84" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="282" x2="554" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="84" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">0</text>
+  <text x="78" y="286" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">0</text>
+  <line x1="201.5" y1="92" x2="201.5" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="234.5" x2="554" y2="234.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="201.5" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">45</text>
+  <text x="78" y="238.5" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">15</text>
+  <line x1="319" y1="92" x2="319" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="187" x2="554" y2="187" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="319" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">90</text>
+  <text x="78" y="191" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">30</text>
+  <line x1="436.5" y1="92" x2="436.5" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="139.5" x2="554" y2="139.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="436.5" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">135</text>
+  <text x="78" y="143.5" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">45</text>
+  <line x1="554" y1="92" x2="554" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="92" x2="554" y2="92" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="554" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">180</text>
+  <text x="78" y="96" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">60</text>
+  <line x1="84" y1="92" x2="84" y2="282" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="84" y1="282" x2="554" y2="282" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="319" y="313" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12" text-anchor="middle">Speed (km/h)</text>
+  <text transform="translate(38 187) rotate(-90)" text-anchor="middle" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Power (kW)</text>
+  <polyline points="84,282 93.4,282 102.8,282 112.2,282 121.6,281.9 131,281.8 140.4,281.7 149.8,281.6 159.2,281.4 168.6,281.1 178,280.7 187.4,280.3 196.8,279.8 206.2,279.2 215.6,278.5 225,277.7 234.4,276.8 243.8,275.8 253.2,274.6 262.6,273.3 272,271.9 281.4,270.3 290.8,268.5 300.2,266.6 309.6,264.5 319,262.2 328.4,259.8 337.8,257.1 347.2,254.2 356.6,251.1 366,247.8 375.4,244.3 384.8,240.5 394.2,236.5 403.6,232.3 413,227.7 422.4,223 431.8,217.9 441.2,212.6 450.6,206.9 460,201 469.4,194.8 478.8,188.2 488.2,181.4 497.6,174.2 507,166.7 516.4,158.8 525.8,150.6 535.2,142 544.6,133.1 554,123.8" fill="none" stroke="#B91C1C" stroke-width="2.5"/>
+  <polyline points="84,282 93.4,281.5 102.8,280.9 112.2,280.4 121.6,279.9 131,279.4 140.4,278.8 149.8,278.3 159.2,277.8 168.6,277.2 178,276.7 187.4,276.2 196.8,275.6 206.2,275.1 215.6,274.6 225,274.1 234.4,273.5 243.8,273 253.2,272.5 262.6,271.9 272,271.4 281.4,270.9 290.8,270.4 300.2,269.8 309.6,269.3 319,268.8 328.4,268.2 337.8,267.7 347.2,267.2 356.6,266.6 366,266.1 375.4,265.6 384.8,265.1 394.2,264.5 403.6,264 413,263.5 422.4,262.9 431.8,262.4 441.2,261.9 450.6,261.4 460,260.8 469.4,260.3 478.8,259.8 488.2,259.2 497.6,258.7 507,258.2 516.4,257.6 525.8,257.1 535.2,256.6 544.6,256.1 554,255.5" fill="none" stroke="#1D4ED8" stroke-width="2.5" stroke-dasharray="8 4"/>
+  <line x1="568" y1="106" x2="590" y2="106" stroke="#B91C1C" stroke-width="2.5"/><text x="596" y="110" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Air drag</text>
+  <line x1="568" y1="128" x2="590" y2="128" stroke="#1D4ED8" stroke-width="2.5" stroke-dasharray="8 4"/><text x="596" y="132" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Rolling</text>
+  <circle cx="276.3" cy="271.2" r="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="276.3" y="257.2" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="middle">Equal at 74 km/h</text>
+  <rect x="24" y="344" width="672" height="48" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="361" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Matched baseline car: 1,550 kg, C_d 0.29, A 2.25 m², C_rr 0.011. Drag power grows with</text>
+  <text x="36" y="379" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">v³.</text>
+  <text x="24" y="416" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
+</svg>

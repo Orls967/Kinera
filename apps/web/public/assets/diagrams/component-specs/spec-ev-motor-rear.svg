@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 193" width="440" height="193" role="img" aria-label="Specification: Rear E-Axle Traction Motor">
+  <rect x="0.75" y="0.75" width="438.5" height="191.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="422" height="3.5" fill="#00E5FF"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Rear E-Axle Traction Motor</text>
+  <text x="426" y="24" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">EV ELECTRIC DRIVE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">ev.motor.rear</text>
+  <rect x="14" y="52" width="412" height="22" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="23" y="67" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Peak Motor Torque</text>
+  <text x="417" y="67" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="end">310 N·m (KINERA Rear PMSM)</text>
+  <rect x="14" y="79" width="412" height="22" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="23" y="94" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Motor Efficiency</text>
+  <text x="417" y="94" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="end">0.78–0.96 across speed/load map</text>
+  <text x="14" y="117" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5">EQUATIONS</text>
+  <text x="96" y="117" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="9.5">EV Motor Torque-Speed Envelope · Motor Conversion</text>
+  <text x="96" y="130" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="9.5">Efficiency · Mechanical Shaft Power</text>
+  <text x="14" y="151" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5">FITTED TO</text>
+  <rect x="14" y="159" width="54.6" height="20" rx="4" fill="#0F172A" fill-opacity="1" stroke="#1E293B"/><text x="41.3" y="172.5" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-FWD</text>
+  <rect x="73.6" y="159" width="54.6" height="20" rx="4" fill="#0F172A" fill-opacity="1" stroke="#1E293B"/><text x="100.9" y="172.5" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-RWD</text>
+  <rect x="133.1" y="159" width="54.6" height="20" rx="4" fill="#0F172A" fill-opacity="1" stroke="#1E293B"/><text x="160.4" y="172.5" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-AWD</text>
+  <rect x="192.7" y="159" width="54.6" height="20" rx="4" fill="#0F172A" fill-opacity="1" stroke="#1E293B"/><text x="220" y="172.5" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-4WD</text>
+  <rect x="252.3" y="159" width="54.6" height="20" rx="4" fill="#0F172A" fill-opacity="1" stroke="#1E293B"/><text x="279.6" y="172.5" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">EV-FWD</text>
+  <rect x="311.9" y="159" width="54.6" height="20" rx="4" fill="#00E5FF" fill-opacity="0.24" stroke="#00E5FF"/><text x="339.2" y="172.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">EV-RWD</text>
+  <rect x="371.4" y="159" width="54.6" height="20" rx="4" fill="#00E5FF" fill-opacity="0.24" stroke="#00E5FF"/><text x="398.7" y="172.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">EV-AWD</text>
+</svg>

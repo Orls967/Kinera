@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" fill="none">
+  <defs>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#00E5FF"/></marker>
+    <marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#F59E0B"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#10B981"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#3B82F6"/></marker>
+  </defs>
+  <rect width="880" height="360" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.8"/>
+  <rect width="880" height="58" rx="10" fill="#121720"/>
+  <line x1="0" y1="58" x2="880" y2="58" stroke="#262F3D"/>
+  <line x1="40" y1="62" x2="40" y2="322" stroke="#141B25" stroke-width="1"/><line x1="80" y1="62" x2="80" y2="322" stroke="#141B25" stroke-width="1"/><line x1="120" y1="62" x2="120" y2="322" stroke="#141B25" stroke-width="1"/><line x1="160" y1="62" x2="160" y2="322" stroke="#141B25" stroke-width="1"/><line x1="200" y1="62" x2="200" y2="322" stroke="#141B25" stroke-width="1"/><line x1="240" y1="62" x2="240" y2="322" stroke="#141B25" stroke-width="1"/><line x1="280" y1="62" x2="280" y2="322" stroke="#141B25" stroke-width="1"/><line x1="320" y1="62" x2="320" y2="322" stroke="#141B25" stroke-width="1"/><line x1="360" y1="62" x2="360" y2="322" stroke="#141B25" stroke-width="1"/><line x1="400" y1="62" x2="400" y2="322" stroke="#141B25" stroke-width="1"/><line x1="440" y1="62" x2="440" y2="322" stroke="#141B25" stroke-width="1"/><line x1="480" y1="62" x2="480" y2="322" stroke="#141B25" stroke-width="1"/><line x1="520" y1="62" x2="520" y2="322" stroke="#141B25" stroke-width="1"/><line x1="560" y1="62" x2="560" y2="322" stroke="#141B25" stroke-width="1"/><line x1="600" y1="62" x2="600" y2="322" stroke="#141B25" stroke-width="1"/><line x1="640" y1="62" x2="640" y2="322" stroke="#141B25" stroke-width="1"/><line x1="680" y1="62" x2="680" y2="322" stroke="#141B25" stroke-width="1"/><line x1="720" y1="62" x2="720" y2="322" stroke="#141B25" stroke-width="1"/><line x1="760" y1="62" x2="760" y2="322" stroke="#141B25" stroke-width="1"/><line x1="800" y1="62" x2="800" y2="322" stroke="#141B25" stroke-width="1"/><line x1="840" y1="62" x2="840" y2="322" stroke="#141B25" stroke-width="1"/><line x1="20" y1="80" x2="860" y2="80" stroke="#141B25" stroke-width="1"/><line x1="20" y1="120" x2="860" y2="120" stroke="#141B25" stroke-width="1"/><line x1="20" y1="160" x2="860" y2="160" stroke="#141B25" stroke-width="1"/><line x1="20" y1="200" x2="860" y2="200" stroke="#141B25" stroke-width="1"/><line x1="20" y1="240" x2="860" y2="240" stroke="#141B25" stroke-width="1"/><line x1="20" y1="280" x2="860" y2="280" stroke="#141B25" stroke-width="1"/><line x1="20" y1="320" x2="860" y2="320" stroke="#141B25" stroke-width="1"/>
+  <rect x="18" y="14" width="4" height="30" rx="2" fill="#38BDF8"/>
+  <text x="30" y="31" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="16" font-weight="700">Battery Management System (BMS) Operating Envelope</text>
+  <text x="30" y="48" fill="#7B879B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">insight.ev.bms · EV ENGINEERING</text>
+  <rect x="605" y="13" width="257" height="32" rx="6" fill="#0E1116" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="733" y="33" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="700">ΔSOC = −(V_oc·I·Δt)/E_pack</text>
+  
+        <line x1="88" y1="268" x2="810" y2="268" stroke="#475569" stroke-width="1.8"/>
+        <line x1="88" y1="96" x2="88" y2="268" stroke="#475569" stroke-width="1.8"/>
+        <!-- Low SOC Cutoff zone (0-2%) -->
+        <rect x="88" y="96" width="38" height="172" fill="#EF4444" fill-opacity="0.24"/>
+        <!-- Normal full discharge/regen zone (2-95%) -->
+        <rect x="126" y="96" width="600" height="172" fill="#00E5FF" fill-opacity="0.06"/>
+        <!-- High SOC regen taper zone (95-100%) -->
+        <rect x="726" y="96" width="84" height="172" fill="#F59E0B" fill-opacity="0.18"/>
+        <!-- Discharge ceiling curve -->
+        <polyline points="88,268 126,268 126,122 810,122" stroke="#00E5FF" stroke-width="3.2" fill="none"/>
+        <!-- Regen acceptance curve -->
+        <polyline points="88,168 726,168 810,268" stroke="#10B981" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+        <text x="150" y="114" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">Max Discharge: 165 kW (Single) / 240 kW (Dual)</text>
+        <text x="150" y="160" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Max Regen Acceptance (tapers smoothly &gt; 95% SOC)</text>
+        <text x="94" y="294" fill="#FCA5A5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">≤2% CUT</text>
+        <text x="440" y="294" text-anchor="middle" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">Battery State of Charge (SOC 0% -> 100%)</text>
+        <text x="742" y="294" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">&gt;95% TAPER</text>
+        
+  <line x1="18" y1="326" x2="862" y2="326" stroke="#262F3D"/>
+  <text x="24" y="346" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.8">Example: V_oc=400 V, I=150 A, Δt=60 s, E_pack=216 MJ => ΔSOC = −1.67%.</text>
+</svg>

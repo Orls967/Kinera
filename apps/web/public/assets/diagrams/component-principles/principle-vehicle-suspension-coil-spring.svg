@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 167" width="560" height="167" role="img" aria-label="Working principle: Helical Coil Springs">
+  <rect x="0.75" y="0.75" width="558.5" height="165.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#10B981"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Helical Coil Springs</text>
+  <text x="546" y="24" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">vehicle.suspension.coil-spring</text>
+  <rect x="14" y="52" width="168" height="101" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#10B981" fill-opacity="0.22"/><text x="30" y="70.2" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Static sprung corner mass</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">compresses the coil spring to</text>
+  <text x="22" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">its equilibrium ride height.</text>
+  <rect x="196" y="52" width="168" height="101" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="212" cy="67" r="8" fill="#10B981" fill-opacity="0.22"/><text x="212" y="70.2" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="204" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">When a wheel hits a bump,</text>
+  <text x="204" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">upward hub travel compresses</text>
+  <text x="204" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">the spring further, storing</text>
+  <text x="204" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">kinetic impact energy as</text>
+  <text x="204" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">elastic potential energy.</text>
+  <path d="M 185 98.5 l 7 4 l -7 4 z" fill="#10B981"/>
+  <rect x="378" y="52" width="168" height="101" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="394" cy="67" r="8" fill="#10B981" fill-opacity="0.22"/><text x="394" y="70.2" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="386" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">During rebound, the</text>
+  <text x="386" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">compressed spring pushes the</text>
+  <text x="386" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">tire back down toward the</text>
+  <text x="386" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">pavement to maintain normal</text>
+  <text x="386" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">load F_z.</text>
+  <path d="M 367 98.5 l 7 4 l -7 4 z" fill="#10B981"/>
+</svg>

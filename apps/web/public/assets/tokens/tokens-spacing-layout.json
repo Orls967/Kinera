@@ -1,0 +1,16 @@
+{
+  "unitPx": 4,
+  "radiusPx": {
+    "sm": 4,
+    "md": 8,
+    "lg": 12,
+    "xl": 16
+  },
+  "breakpointsPx": {
+    "mobile": 390,
+    "tablet": 1024,
+    "laptop": 1280,
+    "desktop": 1440,
+    "projector": 1920
+  }
+}

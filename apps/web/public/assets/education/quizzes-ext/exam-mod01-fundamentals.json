@@ -1,0 +1,170 @@
+{
+ "examId": "exam.mod01-fundamentals",
+ "moduleId": "library.module.automotive-fundamentals",
+ "title": "Module 1 exam: Automotive Engineering Fundamentals",
+ "passThresholdPct": 80,
+ "questionCount": 10,
+ "stimulusAsset": "assets/education/quizzes-ext/exam-stim-mod01-fundamentals.svg",
+ "questions": [
+  {
+   "id": "Q-01-01",
+   "module": "mod01-fundamentals",
+   "topic": "Reading a chart",
+   "prompt": "The chart shows shaft power at a constant torque of 200 N·m. How does the power at B (3,000 RPM) compare with A (1,500 RPM)?",
+   "usesStimulus": true,
+   "options": [
+    "It is twice as large",
+    "It is four times as large",
+    "It is half as large",
+    "It is the same"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.powertrain.mechanical-power",
+   "explanation": "P = T·ω. Torque is constant and ω doubles, so power doubles from 31.4 kW to 62.8 kW."
+  },
+  {
+   "id": "Q-01-02",
+   "module": "mod01-fundamentals",
+   "topic": "SI units",
+   "prompt": "Which set of units does the KINERA physics engine use internally?",
+   "usesStimulus": false,
+   "options": [
+    "mph, rad/s, lb-ft, kW",
+    "km/h, RPM, N·m, hp",
+    "m/s, deg/s, kgf, W",
+    "m/s, rad/s, N·m, W"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.powertrain.mechanical-power",
+   "explanation": "All calculations use SI base and derived units. Other units appear only on the screen."
+  },
+  {
+   "id": "Q-01-03",
+   "module": "mod01-fundamentals",
+   "topic": "Axes",
+   "prompt": "In ISO 8855, which way do the +X, +Y and +Z axes of the vehicle point?",
+   "usesStimulus": false,
+   "options": [
+    "Forward, right, down",
+    "Forward, left, up",
+    "Left, up, forward",
+    "Rearward, right, up"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.dynamics.longitudinal-accel",
+   "explanation": "ISO 8855 uses a right-handed frame: X forward, Y left, Z up. SAE J670 has versions with Z down."
+  },
+  {
+   "id": "Q-01-04",
+   "module": "mod01-fundamentals",
+   "topic": "Power through gears",
+   "prompt": "A loss-free 4:1 reduction carries 50 kW at its input. What leaves the output?",
+   "usesStimulus": false,
+   "options": [
+    "50 kW at four times the speed",
+    "12.5 kW at a quarter of the speed",
+    "50 kW at a quarter of the speed",
+    "200 kW at the same speed"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.powertrain.gearbox-torque",
+   "explanation": "An ideal gear changes torque and speed by the same ratio, so their product stays the same."
+  },
+  {
+   "id": "Q-01-05",
+   "module": "mod01-fundamentals",
+   "topic": "Conversion",
+   "prompt": "A shaft turns at 2,500 RPM. What is its angular velocity?",
+   "usesStimulus": false,
+   "options": [
+    "150.0 rad/s",
+    "261.8 rad/s",
+    "41.7 rad/s",
+    "523.6 rad/s"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.powertrain.angular-velocity",
+   "explanation": "ω = 2π × 2,500 / 60 = 261.8 rad/s."
+  },
+  {
+   "id": "Q-01-06",
+   "module": "mod01-fundamentals",
+   "topic": "Speed units",
+   "prompt": "What is 72 km/h in m/s?",
+   "usesStimulus": false,
+   "options": [
+    "43.2 m/s",
+    "25.9 m/s",
+    "12 m/s",
+    "20 m/s"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.stopping-distance",
+   "explanation": "72 / 3.6 = 20 m/s."
+  },
+  {
+   "id": "Q-01-07",
+   "module": "mod01-fundamentals",
+   "topic": "Torque from power",
+   "prompt": "A motor delivers 50 kW at 400 rad/s. What is its torque?",
+   "usesStimulus": false,
+   "options": [
+    "125 N·m",
+    "12.5 N·m",
+    "800 N·m",
+    "20 N·m"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.powertrain.mechanical-power",
+   "explanation": "T = P / ω = 50,000 / 400 = 125 N·m."
+  },
+  {
+   "id": "Q-01-08",
+   "module": "mod01-fundamentals",
+   "topic": "Yaw sign",
+   "prompt": "Seen from above, a car turns left. What is the sign of its yaw rate in ISO 8855?",
+   "usesStimulus": false,
+   "options": [
+    "Negative",
+    "It depends on the speed",
+    "Positive",
+    "Zero"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.dynamics.bicycle-yaw",
+   "explanation": "Yaw is positive counterclockwise around the upward Z axis, which is a left turn."
+  },
+  {
+   "id": "Q-01-09",
+   "module": "mod01-fundamentals",
+   "topic": "Force and power",
+   "prompt": "A car needs 40 kW at the wheels to hold 20 m/s. What is the wheel force?",
+   "usesStimulus": false,
+   "options": [
+    "8,000 N",
+    "2,000 N",
+    "200 N",
+    "800 N"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.powertrain.tractive-force",
+   "explanation": "F = P / v = 40,000 / 20 = 2,000 N."
+  },
+  {
+   "id": "Q-01-10",
+   "module": "mod01-fundamentals",
+   "topic": "Body structures",
+   "prompt": "What carries the main loads in a unibody car?",
+   "usesStimulus": false,
+   "options": [
+    "The front subframe only",
+    "The driveshaft tunnel only",
+    "A separate ladder frame below the body",
+    "The body shell itself, built from closed box sections"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.weight-transfer-longitudinal",
+   "explanation": "In a unibody the shell is the structure. The ICE-4WD uses a separate ladder frame instead."
+  }
+ ]
+}

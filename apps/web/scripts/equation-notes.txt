@@ -1,0 +1,30 @@
+# id | formula | unit check | rearranged forms (separated by ;) | what to remember
+powertrain.angular-velocity | ω = 2π·RPM / 60 | rev/min × rad/rev ÷ s/min = rad/s | RPM = 60·ω / 2π | Twice the RPM gives twice the angular velocity.
+powertrain.mechanical-power | P = T·ω | N·m × rad/s = J/s = W | T = P / ω ; ω = P / T | At fixed power, twice the speed means half the torque.
+powertrain.ice-displacement | V_d = (π/4)·B²·S·N | m² × m × [–] = m³ | S = 4·V_d / (π·B²·N) ; B = √(4·V_d / (π·S·N)) | Volume grows with the square of the bore, but only linearly with stroke.
+powertrain.ice-torque-output | T = u·T_wot − (1 − u)·T_fric | [–] × N·m − [–] × N·m = N·m | u = (T + T_fric) / (T_wot + T_fric) | With the throttle closed (u = 0) the engine brakes with T_fric.
+powertrain.gearbox-torque | T_out = T_in·G·η | N·m × [–] × [–] = N·m | T_in = T_out / (G·η) ; G = T_out / (T_in·η) | Torque grows with G, and speed falls by the same ratio.
+powertrain.wheel-rpm | RPM_w = RPM_in / (|G|·F) | rev/min ÷ [–] = rev/min | RPM_in = RPM_w·|G|·F ; F = RPM_in / (RPM_w·|G|) | A larger total ratio turns the wheel more slowly.
+powertrain.tractive-force | F = T_w / r_eff | N·m ÷ m = N | T_w = F·r_eff ; r_eff = T_w / F | A smaller tire gives more force from the same wheel torque.
+powertrain.open-diff | T_L = T_R = min(T_axle/2, T_cap,L, T_cap,R) | min(N·m, N·m, N·m) = N·m | Total = 2·T_L ; Largest total = 2·min(T_cap,L, T_cap,R) | The wheel with less grip sets the torque on both sides.
+powertrain.lsd-diff | T_high ≤ TBR·T_low + T_pre | [–] × N·m + N·m = N·m | Total ≤ (1 + TBR)·T_low + T_pre ; TBR = (T_high − T_pre) / T_low | With no grip on one side, only the preload is left.
+powertrain.locked-diff | ω_L = ω_R, T_i ≤ T_cap,i | rad/s = rad/s; N·m ≤ N·m | Total ≤ T_cap,L + T_cap,R | Each wheel can use all of its own grip.
+ev.motor-envelope | T_max = min(T_peak, P_peak / |ω|) | W ÷ rad/s = N·m | ω_base = P_peak / T_peak ; P_peak = T_max·ω above ω_base | Above base speed, twice the speed means half the torque.
+ev.electrical-power | P = V_term·I, V_term = V_oc − I·R | V × A = W; A × Ω = V | I = (V_oc − √(V_oc² − 4·R·P)) / 2R ; R = (V_oc − V_term) / I | Twice the current makes four times the heat, I²·R.
+ev.motor-efficiency | η = P_mech / P_ac | W ÷ W = [–] | P_ac = P_mech / η ; P_loss = P_mech·(1/η − 1) | While regenerating, the electrical power is the smaller one.
+ev.energy-consumption | ΔSOC = −V_oc·I·Δt / E_pack | V × A × s ÷ J = [–] | Δt = −ΔSOC·E_pack / (V_oc·I) ; E_pack [J] = 3.6·10⁶ × kWh | A negative current (regeneration) raises the state of charge.
+dynamics.longitudinal-net-force | F_net = F_trac − F_drag − F_roll − F_grade | N − N − N − N = N | F_trac = m·a_x + F_drag + F_roll + F_grade | At steady speed F_net is zero.
+dynamics.longitudinal-accel | a_x = F_net / m | N ÷ kg = m/s² | F_net = m·a_x ; m = F_net / a_x | With 10% more mass, acceleration falls by about 9%.
+dynamics.aero-drag | F = ½·ρ·C_d·A·v·|v| | kg/m³ × m² × (m/s)² = N | v = √(2·F / (ρ·C_d·A)) ; C_d = 2·F / (ρ·A·v²) | Twice the speed gives 4 times the force and 8 times the power.
+dynamics.rolling-resistance | F = C_rr·m·g·cos θ | [–] × kg × m/s² = N | C_rr = F / (m·g·cos θ) | It grows with mass and does not depend on speed in this model.
+dynamics.grade-resistance | F = m·g·sin θ | kg × m/s² = N | θ = arcsin(F / (m·g)) ; grade% = 100·tan θ | On a 10% grade the force is close to 10% of the weight.
+dynamics.bicycle-lateral | m·(v̇_y + v_x·r) = F_yf + F_yr | kg × m/s² = N | a_y = v̇_y + v_x·r ; v̇_y = (F_yf + F_yr)/m − v_x·r | In a steady turn a_y = v_x·r.
+dynamics.bicycle-yaw | I_z·ṙ = a·F_yf − b·F_yr | kg·m² × rad/s² = N·m | ṙ = (a·F_yf − b·F_yr) / I_z | In a steady turn a·F_yf = b·F_yr.
+dynamics.tire-linear-lateral | F_y = C_α·α | N/rad × rad = N | α = F_y / C_α ; C_α = F_y / α | The straight line holds up to about 6° of slip.
+dynamics.understeer-gradient | K_us = m·b/(L·C_αf) − m·a/(L·C_αr) | kg × m ÷ (m × N/rad) = rad/(m/s²) | K_us = 0 when a·C_αf = b·C_αr ; v_crit = √(L / |K_us|) if K_us < 0 | Moving the CG rearward (larger a) lowers K_us.
+dynamics.braking-force | F = m·|a| | kg × m/s² = N | |a| = F / m ; largest |a| = μ·g | A heavier car needs more brake force for the same deceleration.
+dynamics.stopping-distance | d = v₀² / (2·|a|) | (m/s)² ÷ m/s² = m | v₀ = √(2·|a|·d) ; |a| = v₀² / (2·d) | Twice the speed needs four times the distance.
+dynamics.weight-transfer-longitudinal | ΔF_z = m·a_x·h / L | kg × m/s² × m ÷ m = N | a_x = ΔF_z·L / (m·h) ; h = ΔF_z·L / (m·a_x) | A low CG and a long wheelbase move less load.
+dynamics.weight-transfer-lateral | ΔF_z ≈ m·a_y·h / t | kg × m/s² × m ÷ m = N | Inner wheels lift at a_y = g·t / (2·h) | A low CG and a wide track move less load.
+dynamics.friction-limit | F_max = μ·F_z | [–] × N = N | μ = F_max / F_z ; F_z = F_max / μ | On ice (0.15) a tire has one sixth of its dry grip (0.90).
+dynamics.friction-circle | (F_x/μF_z)² + (F_y/μF_z)² ≤ 1 | (N ÷ N)² = [–] | F_y,max = √((μ·F_z)² − F_x²) | With 80% used for braking, 60% is left for cornering.

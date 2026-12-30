@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "lighting.underbody-pit",
+  "hdri": "./assets/env/studio-underbody-inspection-1k.hdr",
+  "exposure": 1.15,
+  "lights": [
+    {
+      "type": "directional",
+      "name": "pitUpFront",
+      "position": [
+        0.0,
+        -2.5,
+        1.8
+      ],
+      "intensity": 2.0,
+      "color": "#E0F2FE"
+    },
+    {
+      "type": "directional",
+      "name": "pitUpRear",
+      "position": [
+        0.0,
+        -2.5,
+        -1.8
+      ],
+      "intensity": 1.8,
+      "color": "#FEF3C7"
+    }
+  ]
+}

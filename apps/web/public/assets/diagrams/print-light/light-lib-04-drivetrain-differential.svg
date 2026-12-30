@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 599" width="720" height="599" role="img" aria-label="Print sheet: Drivetrain and Differential Systems">
+  <rect x="1" y="1" width="718" height="597" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">MODULE 4</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Drivetrain and Differential Systems</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <text x="24" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">What to learn</text>
+  <text x="370" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Formulas</text>
+  <rect x="24" y="108" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="118" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Prove mathematically why an open</text>
+  <text x="43" y="135" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">differential always delivers equal</text>
+  <text x="43" y="152" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">left/right torque capped by the</text>
+  <text x="43" y="169" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">lowest-traction tire.</text>
+  <rect x="24" y="183" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="193" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Compare Open, Simplified LSD (TBR +</text>
+  <text x="43" y="210" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">preload), Locked spool, Center Diff, and</text>
+  <text x="43" y="227" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">EV Electronic Allocation.</text>
+  <rect x="24" y="241" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="251" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Compute stage-by-stage drivetrain</text>
+  <text x="43" y="268" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">efficiency across FWD, RWD, AWD, 4WD, and</text>
+  <text x="43" y="285" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">EV topologies without double-counting.</text>
+  <text x="370" y="118" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_L = T_R = min(T_axle/2, T_cap,L, T_cap,R)</text>
+  <text x="370" y="143" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_high ≤ TBR·T_low + T_pre</text>
+  <text x="370" y="168" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">ω_L = ω_R, T_i ≤ T_cap,i</text>
+  <text x="370" y="193" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_out = T_in·G·η</text>
+  <text x="24" y="323" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Words to know</text>
+  <text x="24" y="344" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Torque Bias Ratio: Maximum torque multiplier an LSD can sustain on the gripping wheel relative to</text>
+  <text x="24" y="361" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">the slipping wheel.</text>
+  <text x="24" y="383" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Hypoid Gearset: 90-degree offset spiral bevel final-drive gearset used in longitudinal RWD/AWD/4WD</text>
+  <text x="24" y="400" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">axles.</text>
+  <text x="24" y="422" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Driveline Wind-Up: Torsional stress built up when locked 4WD axles turn on high-friction pavement.</text>
+  <text x="24" y="447" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Notes</text>
+  <line x1="24" y1="473" x2="696" y2="473" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="499" x2="696" y2="499" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="525" x2="696" y2="525" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="24" y="515" width="672" height="48" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="532" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Open, Limited-Slip, Locked, Center Differentials, Transfer Cases &amp; Single-Pass</text>
+  <text x="36" y="550" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Efficiency Accounting</text>
+  <text x="24" y="587" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
+</svg>

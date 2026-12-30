@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" width="760" height="180" role="img" aria-label="Operating Principle: Mod 01 — Automotive Fundamentals">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B111C"/>
+      <stop offset="100%" stop-color="#131D2E"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E293B" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="760" height="180" rx="10" fill="url(#bg)"/>
+  <rect width="760" height="180" rx="10" fill="url(#grid)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="758.5" height="178.5" rx="9.5" fill="none" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="760" height="4" fill="url(#acc)"/>
+  <text x="20" y="28" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">HOW IT WORKS · MOD 01 — AUTOMOTIVE FUNDAMENTALS</text>
+  <text x="740" y="28" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">5 STEPS</text>
+  <rect x="20" y="52" width="126" height="86" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <circle cx="38" cy="70" r="9" fill="#06B6D4" opacity="0.22"/>
+  <text x="38" y="74" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10" font-weight="700">1</text>
+  <text x="32" y="98" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">SI Input (RPM,</text>
+  <text x="32" y="114" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">N·m)</text>
+  <line x1="149" y1="95" x2="160" y2="95" stroke="#06B6D4" stroke-width="2"/>
+  <polygon points="165,95 158,90 158,100" fill="#06B6D4"/>
+  <rect x="168" y="52" width="126" height="86" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.6"/>
+  <circle cx="186" cy="70" r="9" fill="#06B6D4" opacity="0.22"/>
+  <text x="186" y="74" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10" font-weight="700">2</text>
+  <text x="180" y="98" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">ω = 2π·RPM / 60</text>
+  <line x1="297" y1="95" x2="308" y2="95" stroke="#06B6D4" stroke-width="2"/>
+  <polygon points="313,95 306,90 306,100" fill="#06B6D4"/>
+  <rect x="316" y="52" width="126" height="86" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.6"/>
+  <circle cx="334" cy="70" r="9" fill="#06B6D4" opacity="0.22"/>
+  <text x="334" y="74" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10" font-weight="700">3</text>
+  <text x="328" y="98" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">Power P = T·ω</text>
+  <text x="328" y="114" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">(W)</text>
+  <line x1="445" y1="95" x2="456" y2="95" stroke="#06B6D4" stroke-width="2"/>
+  <polygon points="461,95 454,90 454,100" fill="#06B6D4"/>
+  <rect x="464" y="52" width="126" height="86" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.6"/>
+  <circle cx="482" cy="70" r="9" fill="#06B6D4" opacity="0.22"/>
+  <text x="482" y="74" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10" font-weight="700">4</text>
+  <text x="476" y="98" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">Tractive F = P</text>
+  <text x="476" y="114" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">/ v (N)</text>
+  <line x1="593" y1="95" x2="604" y2="95" stroke="#06B6D4" stroke-width="2"/>
+  <polygon points="609,95 602,90 602,100" fill="#06B6D4"/>
+  <rect x="612" y="52" width="126" height="86" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <circle cx="630" cy="70" r="9" fill="#06B6D4" opacity="0.22"/>
+  <text x="630" y="74" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10" font-weight="700">5</text>
+  <text x="624" y="98" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">Motion (m/s,</text>
+  <text x="624" y="114" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600">m/s²)</text>
+  <text x="20" y="164" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">KINERA TECHNICAL LIBRARY</text>
+</svg>

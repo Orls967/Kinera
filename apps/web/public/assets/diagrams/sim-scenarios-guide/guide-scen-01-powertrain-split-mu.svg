@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 200" width="520" height="200" role="img" aria-label="Example: Split friction and the differential">
+  <rect x="0.75" y="0.75" width="518.5" height="198.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="502" height="3.5" fill="#8B5CF6"/>
+  <text x="20" y="26" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">EXAMPLE · POWERTRAIN</text>
+  <text x="20" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700">Split friction and the differential</text>
+  <text x="20" y="72" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11">Left wheels on ice (0.15), right wheels on dry asphalt (0.90). Compare wheel</text>
+  <text x="20" y="88" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11">force with an open, limited-slip and locked differential.</text>
+  <rect x="20" y="128" width="154" height="52" rx="6" fill="#0F172A" stroke="#8B5CF6"/>
+  <text x="32" y="147" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700">STEP 1</text>
+  <text x="32" y="166" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="700">Load the example</text>
+  <rect x="183" y="128" width="154" height="52" rx="6" fill="#0F172A" stroke="#8B5CF6"/>
+  <text x="195" y="147" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700">STEP 2</text>
+  <text x="195" y="166" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="700">Switch the differential</text>
+  <rect x="346" y="128" width="154" height="52" rx="6" fill="#0F172A" stroke="#8B5CF6"/>
+  <text x="358" y="147" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700">STEP 3</text>
+  <text x="358" y="166" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="700">Compare wheel torque</text>
+</svg>

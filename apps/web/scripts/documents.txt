@@ -1,0 +1,464 @@
+# Text of the diagrams in public/assets/docs. Each block: file | source document | title | flow or set.
+# Then one line per box, "Heading: detail", and one closing line that starts with ">".
+
+product-ops/doc-00-product-scope-v1-v2 | 00-project-foundation/PRODUCT_SCOPE.md | What version 1 covers, and what waits | set
+In version 1: Six sections, seven cars, Rust/WASM physics, 3D anatomy, offline use.
+Simplified on purpose: Linear two-wheel cornering model, friction circle, conceptual ABS.
+Planned next: Quizzes and lab sheets (1.1), hybrid cars (1.2), nonlinear tires (2.0).
+Left out: CFD, combustion chemistry, crash and finite-element analysis.
+> Each result names the model behind it, so a simplified answer is never shown as a measured one.
+
+product-ops/doc-00-product-vision-pillars | 00-project-foundation/PRODUCT_VISION.md | Three connected pillars | flow
+Vehicle architecture: Where the parts sit. Seven layouts, chassis, suspension, brakes, wheels.
+Powertrain engineering: How torque is made, multiplied and split on its way to the wheels.
+Vehicle dynamics: How wheel forces move the car, shift its load and reach the grip limit.
+> The loop closes: load transfer changes how much drive torque each tire can use.
+
+product-ops/doc-01-acceptance-criteria-tree | 01-product-specification/ACCEPTANCE_CRITERIA.md | Acceptance criteria AC-001 to AC-022 by subject | set
+Application shell: AC-001 to AC-003. Six sections, seven cars, one shared engine.
+Anatomy and Journey: AC-004 to AC-007. All vehicle systems, 3D tools, part data, playback.
+Simulation: AC-008 to AC-015. Powertrain, differentials, dynamics, braking, comparison.
+Learning content: AC-016 and AC-019. Topics, modules, equations and their references.
+Platform: AC-017, AC-018, AC-020. Worker, offline use, 3D budget and accessibility.
+Limits: AC-021 and AC-022. 19 edge cases handled, no claims beyond the models.
+> Every criterion is a pass or fail statement with a named verification method.
+
+product-ops/doc-01-app-information-arch | 01-product-specification/APPLICATION_STRUCTURE.md | Six sections around one selected car | set
+Overview: Shows the active car in 3D and where to start.
+Vehicle Anatomy: Take the car apart, isolate and section its components.
+Powertrain Journey: Follow energy step by step from source to road.
+Engineering Simulator: Powertrain, vehicle dynamics and configuration comparison.
+Engineering Insights: 37 short briefs, each on one concept.
+Technical Library: Ten modules with equations, examples and references.
+> Changing the car in the header updates all six sections at once.
+
+product-ops/doc-01-functional-req-map | 01-product-specification/FUNCTIONAL_REQUIREMENTS.md | Functional requirements KIN-FR-001 to 048 by section | set
+Navigation and configuration: FR-001 to 007. Sections, car selector, units, offline status, 4WD modes.
+Vehicle Anatomy: FR-008 to 017. Presets, picking, isolation, section cut, inspector, cameras.
+Powertrain Journey: FR-018 to 023. Steps per layout, playback controls, torque split, regeneration.
+Engineering Simulator: FR-024 to 041. Powertrain, dynamics and comparison modules.
+Insights and Library: FR-042 onward. Learning content, search and links between topics.
+> Each requirement points back to a product requirement (KIN-PRD) and forward to a test.
+
+product-ops/doc-01-nfr-budgets-dashboard | 01-product-specification/NON_FUNCTIONAL_REQUIREMENTS.md | Targets for speed, accuracy and reach | set
+3D scene: About 150,000 triangles and 120 draw calls. Hard limits 180,000 and 150.
+Frame rate: 60 frames per second, so at most 16.67 ms per frame.
+Simulation: A single operating point returns within 2 ms.
+Accuracy: Results match closed-form benchmarks within 1e-6 relative error.
+First load: Interactive within 3.0 s on a simulated fast connection.
+Screens: No overflow at 375 px, 768 px and desktop widths.
+> These are design targets from the specification. They are not measurements.
+
+product-ops/doc-05-comparison-baseline-arch | 05-simulation-engine/CONFIGURATION_COMPARISON_SPECIFICATION.md | How a fair comparison is set up | flow
+Choose cars: Two to seven configurations run the same scenario.
+Match the baseline: Mass, tire radius, drag, rolling resistance and grip are made equal.
+Compare settings: Each parameter is marked MATCHED or DIFFERENT.
+Run one engine: The same solver steps every car with the same time step.
+Show the trade-offs: Differences stay visible beside the results.
+> No layout is called best. A result holds only for the conditions shown with it.
+
+product-ops/doc-05-dynamics-solver-dataflow | 05-simulation-engine/VEHICLE_DYNAMICS_SIMULATION_SPECIFICATION.md | One time step of the dynamics solver | flow
+Tire loads: Static load plus transfer from the current acceleration.
+Drive and brake force: Powertrain torque and brake demand, limited by grip.
+Lateral force: Slip angles times cornering stiffness, front and rear.
+Friction circle: Combined force on each tire is capped at μ · Fz.
+Integrate: RK4 updates speed, yaw rate, position and battery charge.
+Record: The frame and any warnings are stored for the charts.
+> Loads depend on acceleration and acceleration depends on loads, so the step solves them together.
+
+product-ops/doc-05-error-contract-pipeline | 05-simulation-engine/SIMULATION_ERROR_HANDLING.md | What happens to a bad input | flow
+Input arrives: Every number has to be finite.
+Range check: Mass, voltage, efficiency, ratio, steering and time step have limits.
+Layout check: The car must exist, and its drive path must reach the driven axle.
+Reject or run: A failure returns an error code and the field that caused it.
+Warn: A valid run can still report limits, such as wheel lift or saturated grip.
+> The specification lists 19 edge cases. The Resources page shows the engine's answer to each one.
+
+product-ops/doc-05-powertrain-solver-flow | 05-simulation-engine/POWERTRAIN_SIMULATION_SPECIFICATION.md | From engine or motor to the road | flow
+Prime mover: Engine torque curve times throttle, or the motor's torque envelope.
+Gearbox: Torque times ratio times efficiency. Neutral gives zero.
+Center coupling: AWD splits front to rear. 4WD uses its transfer case.
+Axle differential: Open, limited-slip or locked, checked against each wheel's grip.
+Wheel force: Wheel torque divided by tire radius, summed over the driven wheels.
+> Efficiency is applied once per stage, and lost power is reported as heat.
+
+product-ops/doc-05-rk4-numerical-stability | 05-simulation-engine/NUMERICAL_METHODS_AND_STABILITY.md | Keeping the integration stable | set
+Method: Classical fourth-order Runge-Kutta with a fixed step.
+Time step: 0.01 s by default. Values outside 0.001 to 0.05 s are rejected.
+Low speed: The lateral model gets stiff as speed drops, so it stops below 1 m/s.
+Stopping: Braking ends at zero speed. The car never rolls backward.
+Crossings: 0 to 100 km/h times are interpolated between two steps.
+> Error falls with the fourth power of the step: half the step gives about 1/16 of the error.
+
+product-ops/doc-05-sim-lifecycle-fsm | 05-simulation-engine/SIMULATION_STATE_AND_LIFECYCLE.md | States of a simulation run | flow
+Idle: No result yet.
+Validating: The input is checked before the engine starts.
+Running: The worker computes while the page stays responsive.
+Completed: The result is kept, so playback needs no new computation.
+Stale: A changed setting marks the result as out of date and starts a new run.
+> A run can also end in Error or Cancelled. A newer request always replaces an older one.
+
+product-ops/doc-08-3d-performance-budget | 08-3d-and-visualization/3D_PERFORMANCE_BUDGET.md | Triangle budget of the standard scene | set
+Powertrain: 42,000 triangles
+Body shell: 25,000 triangles
+Transmission and drivetrain: 24,000 triangles
+Chassis and subframes: 22,000 triangles
+Brakes and wheels: 18,000 triangles
+Suspension, steering, overlays: 19,000 triangles
+> 150,000 in total. Low-detail models replace the full ones on weaker graphics hardware.
+
+product-ops/doc-08-assembly-scenegraph | 08-3d-and-visualization/ASSEMBLY_HIERARCHY.md | How a car is put together in 3D | set
+Body shell: Outer skin with adjustable transparency.
+Chassis: Unibody or ladder frame, front and rear subframes.
+Propulsion: The only group that changes completely with the layout.
+Suspension and steering: Four corners plus the rack.
+Brakes: Master cylinder, lines, calipers, pads and discs.
+Wheels and tires: Four hubs that turn with the simulated speed.
+> All cars share one structure. Switching the car swaps only the groups that differ.
+
+product-ops/doc-08-camera-viewport-rig | 08-3d-and-visualization/CAMERA_AND_VIEWPORT_SPECIFICATION.md | Camera presets | set
+Isometric front: The default three-quarter view.
+Side profile: Wheelbase, center of gravity and driveshaft slope.
+Top plan: Front to rear layout of each drivetrain.
+Front and rear axle: Close views of the driven hardware.
+Underbody: Driveshaft tunnel, floor battery and transfer case.
+Powertrain focus: Frames the engine or motor of the current car.
+> Zoom runs from 0.6 to 12 m, and the camera stays above the floor except in the underbody view.
+
+product-ops/doc-08-component-interaction-fsm | 08-3d-and-visualization/COMPONENT_INTERACTION_SPECIFICATION.md | What a click on a part does | flow
+Hover: The part lights up and shows its name.
+Select: The inspector opens and the part tree scrolls to it.
+Isolate: Everything else fades or disappears.
+Follow links: Jump to the part before or after it in the power flow.
+Reset: The full assembly returns.
+> Everything works from the keyboard too, through the part tree.
+
+product-ops/doc-08-explode-section-cut | 08-3d-and-visualization/EXPLODED_VIEW_AND_SECTION_CUT.md | Exploded view and section cut | set
+Explode 0 to 35%: The shell lifts and the wheels move outward.
+Explode 35 to 70%: Subframes, suspension and casings separate.
+Explode 70 to 100%: Pistons, gears, rotors and modules spread out.
+Section axes: Cut across the X, Y or Z axis and slide the plane.
+> The cut goes through housings while the working parts inside stay whole.
+
+product-ops/doc-08-visual-identity-hierarchy | 08-3d-and-visualization/VISUAL_IDENTITY.md | What the colors mean | set
+Graphite: #0E1116. Background surfaces.
+Titanium: #C8D0DC. Metal and structure.
+Electric cyan: #00E5FF. Active energy flow and selection.
+Deep blue: #2563EB. Baselines and reference lines.
+Amber: #F59E0B. Torque, load and warnings.
+Red: #EF4444. A physical limit has been reached.
+> Red is kept for limits and errors, so it always means something.
+
+product-ops/doc-11-env-feature-matrix | 11-delivery-and-operations/ENVIRONMENT_CONFIGURATION.md | Environment variables | set
+Base path: VITE_BASE_PATH sets the address prefix. It is /Kinera/ on GitHub Pages.
+Specified for later: VITE_APP_VERSION, VITE_API_BASE_URL and the performance display.
+Optional server: KINERA_API_HOST, KINERA_API_PORT and KINERA_ALLOWED_ORIGINS.
+Secrets: None. The site is static and ships no keys.
+> The app reads only VITE_BASE_PATH today. The others are defined in the document for later use.
+
+product-ops/doc-11-offline-sw-cache-tiers | 06-software-architecture/OFFLINE_FIRST_ARCHITECTURE.md | What is stored for offline use, and when | flow
+First visit: Pages, engine, fonts, icons and low-detail car models are stored.
+While browsing: Any other model, picture or sound is stored when first opened.
+Offline packs: The settings menu can fetch a whole group ahead of a class.
+Offline: Physics runs on the device, so simulations need no connection.
+> A new release replaces the stored pages on the next visit.
+
+product-ops/doc-11-rust-wasm-build-pipeline | 11-delivery-and-operations/BUILD_AND_RELEASE_PROCESS.md | From source to a published page | flow
+Rust checks: cargo test and clippy, with warnings treated as errors.
+Engine build: wasm-pack compiles the crate to WebAssembly.
+Web checks: Type check, ESLint and Vitest.
+Site build: Vite bundles the app and lists the files to store offline.
+Publish: GitHub Pages serves the build from the main branch.
+> Browser tests with Playwright are run by hand before a release. They are not part of this pipeline.
+
+product-ops/doc-11-security-csp-boundary | 11-delivery-and-operations/SECURITY_CONSIDERATIONS.md | Security of a site without a server | set
+No accounts: Nothing to log in to and no personal data collected.
+Local computing: Simulations run in the browser. Nothing is uploaded.
+Checked imports: A scenario file is parsed and range-checked before it is used.
+Safe engine: Bad numbers return an error code instead of reaching the solver.
+Self-hosted files: Fonts, engine and models come from the same address.
+> A strict content security policy is specified. GitHub Pages cannot send that header, so it is not active there.
+
+product-ops/doc-11-static-edge-deployment | 11-delivery-and-operations/DEPLOYMENT_ARCHITECTURE.md | How the app reaches the browser | flow
+Static host: Serves HTML, scripts, engine, models and data over HTTPS.
+Service worker: Stores those files in the browser.
+Web worker: Runs the Rust engine beside the page.
+Page: Draws the interface and the 3D scene.
+> The optional Python server in the document is not needed for any feature of the app.
+
+product-ops/doc-11-v1-v2-expansion-arch | 11-delivery-and-operations/MAINTENANCE_AND_FUTURE_EXPANSION.md | Adding a new kind of car | flow
+Describe it: A new configuration entry follows the vehicle schema.
+Add its parts: New component IDs get a 3D model and a place in the assembly.
+Test the layout: Add a topology check and an analytical benchmark.
+Extend the solver: Only when the car couples power in a new way, such as a hybrid.
+> Planned: hybrid cars in 1.2, nonlinear tires and body roll in 2.0.
+
+contracts-qa/doc-07-component-schema-ontology | 07-data-and-contracts/COMPONENT_SCHEMA.md | What the app knows about a part | set
+Identity: One canonical ID for each of the 76 components.
+Role: Name, system, function and the cars that use it.
+Neighbors: What feeds it and what it drives.
+Learning links: Related equations, insights and library modules.
+Pictures and model: Diagram, render and 3D file under the same ID.
+> 29 equations, 37 insights and 10 modules refer to the same IDs.
+
+contracts-qa/doc-07-data-versioning-migration | 07-data-and-contracts/DATA_VERSIONING.md | Version numbers for data files | set
+Patch 1.0.x: Text fixes and tuned values. The fields stay the same.
+Minor 1.x.0: New optional fields, topics or scenarios. Old files still open.
+Major x.0.0: Renamed fields or a new output structure. Old files need conversion.
+Retired IDs: Kept as aliases for at least one major version.
+> Every input carries schemaVersion. The engine rejects a major version it does not know.
+
+contracts-qa/doc-07-error-validation-pipeline | 07-data-and-contracts/ERROR_CONTRACTS.md | Checks before the physics runs | flow
+Read: The text must be valid JSON with a known schema version.
+Finite: No missing or infinite numbers.
+In range: Each value is compared with its physical limits.
+Reachable: Power must be able to reach each driven axle.
+Answer: A result, or one error with a code, a message and the field.
+> The engine defines 14 error codes and 10 warning codes, plus one note that ABS is active.
+
+contracts-qa/doc-07-sim-input-contract-tree | 07-data-and-contracts/SIMULATION_CONTRACTS.md | What the engine is given | set
+Mode: Single point, time series, benchmark or comparison.
+Driver: Throttle, brake, steering angle, gear, 4WD range, differential.
+Environment: Road grade, air density, gravity and grip for each wheel.
+Solver: Time step, duration, starting speed and charge, ABS.
+Overrides: Optional mass, drag, center of gravity or ratios.
+> All values are in SI units. The interface converts km/h, RPM and degrees.
+
+contracts-qa/doc-07-sim-output-timeseries-schema | 07-data-and-contracts/SIMULATION_CONTRACTS.md | What the engine returns | set
+Metadata: Engine version, schema version and model name.
+Snapshot: Speeds, torques and losses at one operating point.
+Time series: Speed, distance, forces, yaw rate and tire loads for each frame.
+Comparison: One entry per car and the list of differing parameters.
+Warnings: Codes with a message for every limit that was reached.
+> The same input always gives the same output.
+
+contracts-qa/doc-07-vehicle-config-schema-map | 07-data-and-contracts/VEHICLE_CONFIGURATION_SCHEMA.md | What defines a car | set
+Body: Mass, wheelbase, track, center of gravity, drag and tire radius.
+Powertrain: Engine or motors, gearbox and battery.
+Layout: Driven axles, center coupling and low range.
+Drive paths: Ordered parts from the source to each driven axle.
+Parts list: Every component ID that this car contains.
+> The engine and the 3D scene read the same description.
+
+contracts-qa/doc-10-3d-visual-regression-gate | 10-quality-assurance/3D_AND_INTERACTION_TEST_PLAN.md | Checking the 3D models | set
+Loads: Every model opens without an error.
+Size: Dimensions are in meters and match the car data.
+Detail: Triangle counts stay inside the budget of each level.
+Names: Meshes carry the canonical component ID, so a click finds the part.
+Interaction: Explode, section cut, isolation and reset behave as described.
+> This is the plan. The browser test covers loading and interaction. The other checks are made by hand.
+
+contracts-qa/doc-10-performance-budget-allocation | 10-quality-assurance/PERFORMANCE_TEST_PLAN.md | Where 16.67 ms per frame goes | set
+Interface: Up to 3 ms for React.
+3D scene: Up to 9 ms for drawing.
+Reserve: About 4 ms for the browser itself.
+Physics: Runs in a worker, outside the frame.
+> These are planned shares of a 60 Hz frame. Real numbers depend on the device.
+
+contracts-qa/doc-10-requirements-traceability-map | 12-project-governance/REQUIREMENTS_TRACEABILITY_MATRIX.md | From requirement to test | flow
+Product goal: KIN-PRD. What the app is for.
+Requirement: KIN-FR, KIN-3D, KIN-SIM and KIN-NFR. What it must do.
+Acceptance: AC-001 to AC-022. When it counts as done.
+Test: Rust, Vitest or Playwright, or a check by hand.
+> A requirement without a test is visible in the matrix as a gap.
+
+contracts-qa/doc-12-offline-pwa-lifecycle-fsm | 06-software-architecture/OFFLINE_FIRST_ARCHITECTURE.md | Life of the offline copy | flow
+Install: The service worker stores the app shell.
+Activate: It takes over the open page and clears old files.
+Serve: Stored files are used first, the network second.
+Update: A new release installs in the background.
+> The app then opens without a connection.
+
+contracts-qa/doc-12-risk-register-severity-matrix | 12-project-governance/RISK_REGISTER.md | Main project risks and the answer to each | set
+Misread results: High likelihood. Estimates are labeled and linear limits raise a warning.
+Heavy 3D scenes: High likelihood. Shared parts, lazy loading and three detail levels.
+Bad numbers: Medium likelihood. Range checks and tests for every edge case.
+Offline gaps: Medium likelihood. A browser test reloads the app without a network.
+Late answers: Medium likelihood. Each request has a number, and old replies are dropped.
+Axis mix-ups: Medium likelihood. One fixed mapping from ISO 8855 to the 3D scene.
+> Shown: six of the nine risks in the register.
+
+contracts-qa/doc-12-semver-release-governance | 11-delivery-and-operations/MAINTENANCE_AND_FUTURE_EXPANSION.md | Planned versions | flow
+1.0: Seven cars, simulator, insights and library.
+1.1: Guided quizzes, lab worksheets and presets.
+1.2: Hybrid cars and simple thermal limits.
+2.0: Nonlinear tires, body roll and stability control.
+> Only 1.0 is a released scope. The later versions are plans and may change.
+
+engineering/doc-02-braking-dual-diagonal-circuit | 02-vehicle-architecture/BRAKING_SYSTEM_SPECIFICATION.md | Two brake circuits, split diagonally | flow
+Pedal and booster: The booster multiplies the driver's force.
+Tandem master cylinder: Two pistons feed two separate circuits.
+ABS unit: Holds or releases pressure for each wheel.
+Circuit A: Front left and rear right.
+Circuit B: Front right and rear left.
+> If one circuit leaks, one front and one rear brake still work.
+
+engineering/doc-02-ev-skateboard-crash-zones | 02-vehicle-architecture/EV_ARCHITECTURE.md | How a floor battery is protected | set
+Side rails: Extruded rails beside the pack absorb a side impact.
+Cross members: Divide the modules and carry load from side to side.
+Skid plate: Shields the pack from stones and curbs.
+Pyrotechnic fuse: Opens the high-voltage circuit in a crash.
+> Shown for understanding. KINERA has no crash model.
+
+engineering/doc-02-ladder-frame-articulation | 02-vehicle-architecture/VEHICLE_ARCHITECTURE_OVERVIEW.md | Ladder frame of the 4WD car | set
+Boxed rails: Two long beams carry the main bending load.
+Cross members: Tie the rails together and resist twist.
+Body mounts: Rubber mounts separate the cab from the frame.
+Solid rear axle: Lets one wheel drop while the other rises.
+> The ICE-4WD car uses this frame. The other six use a unibody.
+
+engineering/doc-02-steering-rack-ratio-geometry | 02-vehicle-architecture/SUSPENSION_AND_STEERING_SPECIFICATION.md | From steering wheel to road wheel | flow
+Steering column: Turns with the driver's hands.
+Pinion: A small gear at the end of the column.
+Rack: Turns the rotation into sideways movement.
+Tie rods: Push and pull the steering arms.
+Road wheels: At 15:1, 90° at the steering wheel gives 6° at the road.
+> The specification allows ratios from 14:1 to 16:1. The simulator takes the road wheel angle directly.
+
+engineering/doc-02-suspension-macpherson-multilink | 02-vehicle-architecture/SUSPENSION_AND_STEERING_SPECIFICATION.md | Suspension terms | set
+Camber: Tilt of the wheel seen from the front.
+Toe: Angle of the wheel seen from above.
+Roll center: The point about which the axle lets the body roll.
+Anti-roll bar: Resists roll and shifts load between the outer wheels.
+Spring and damper: Carry the body and calm its movement.
+> The 3D parts are for viewing. The simulator treats the car as a rigid body.
+
+engineering/doc-02-unibody-load-paths | 02-vehicle-architecture/VEHICLE_ARCHITECTURE_OVERVIEW.md | Where a unibody carries its load | set
+Front rails: Carry the engine and fold in a frontal impact.
+Firewall and A-pillars: Pass front loads up into the roof.
+Sills and tunnel: Give the floor its bending stiffness.
+C-pillars and rear floor: Carry the rear suspension mounts.
+> Panels and beams share the load, so there is no separate frame.
+
+engineering/doc-03-drivetrain-cascaded-efficiency | 03-powertrain-engineering/DRIVETRAIN_EFFICIENCY_MODEL.md | Efficiency in fourth gear | set
+ICE-FWD: 91.7%. Gearbox and final drive in one housing.
+ICE-RWD: 88.5%. Driveshaft and hypoid gears add losses.
+ICE-AWD: 84.9%. A center differential as well.
+EV cars: 94.1% after the motor. One reduction gear and a differential.
+> Stage values are multiplied: 0.965 × 0.96 × 0.99 = 0.917 for ICE-FWD.
+
+engineering/doc-04-bicycle-2dof-statespace | 04-vehicle-dynamics/LATERAL_DYNAMICS_BICYCLE_MODEL.md | The two-wheel cornering model | flow
+Steering angle δ: The input at the front axle.
+Slip angles: How far each axle drifts from where it points.
+Side forces: Slip angle times cornering stiffness.
+Motion: Side speed and yaw rate follow from force and moment balance.
+> Valid up to about 6° of slip and 0.4 g. Beyond that the engine raises a warning.
+
+engineering/doc-04-coupled-pitch-roll-transfer | 04-vehicle-dynamics/WEIGHT_TRANSFER_MODEL.md | Load on each tire | flow
+Static load: Front share b / L, rear share a / L.
+Accelerate or brake: m · ax · h / L moves between the axles.
+Turn: m · ay · h / t moves between left and right.
+Each corner: The parts add up, and a wheel can never carry less than zero.
+> The four loads always add up to the weight of the car.
+
+engineering/doc-04-longitudinal-ode-fbd | 04-vehicle-dynamics/LONGITUDINAL_DYNAMICS.md | Forces along the road | set
+Drive force: Wheel torque divided by tire radius, up to the grip limit.
+Air drag: ½ · ρ · Cd · A · v². Grows with the square of speed.
+Rolling resistance: Crr · m · g · cos θ. Almost constant.
+Grade: m · g · sin θ. Helps when going downhill.
+> Drive force minus the other three, divided by mass, is the acceleration.
+
+engineering/doc-04-regen-friction-blending-map | 04-vehicle-dynamics/BRAKING_DYNAMICS.md | Sharing the braking between motor and pads | flow
+Demand: The pedal asks for a total braking force.
+Motor limit: Torque, power and charge set what the motor can take.
+Regeneration: The motor brakes first and charges the battery.
+Friction brakes: The pads supply the rest.
+> Above 95% charge, regeneration fades out because the battery cannot accept the energy.
+
+engineering/doc-04-tire-adhesion-slip-mechanics | 04-vehicle-dynamics/TIRE_TRACTION_AND_FRICTION_MODEL.md | Inside the contact patch | flow
+Front edge: The rubber meets the road without stretch.
+Grip zone: It sticks and stretches, so force builds up.
+Slip zone: Stretch passes the grip limit and the rubber slides.
+Rear edge: The rubber lets go and springs back.
+> This is the brush model, shown to explain slip. The simulator uses linear stiffness with a friction cap.
+
+architecture/arch-system-overview | 06-software-architecture/SYSTEM_ARCHITECTURE.md | The four layers of the app | set
+Interface: React and TypeScript. Six sections and KaTeX equations.
+3D scene: Three.js through React Three Fiber, with three detail levels.
+State and worker: Zustand holds the settings. A web worker runs the solver.
+Physics and storage: Rust compiled to WebAssembly, and a service worker for offline use.
+> Everything runs in the browser. No server takes part.
+
+architecture/arch-3d-lod-draco-loading-pipeline | 08-3d-and-visualization/3D_ASSET_SPECIFICATION.md | How 3D models are loaded | flow
+Pick a detail level: High, medium or low, by setting or measured frame rate.
+Shared parts: Chassis, brakes and wheels are loaded once.
+This car's parts: Shell and drivetrain load when the car is selected.
+Bind: Each mesh gets its component ID, material and clip plane.
+> The specification mentions Draco compression. The current models are plain glTF, so no decoder is needed.
+
+architecture/arch-canonical-id-ontology | 07-data-and-contracts/CANONICAL_ID_REGISTRY.md | One name for each thing | set
+Cars: 7 IDs, vehicle.config.*
+Components: 76 IDs, such as ice.engine.crankshaft
+Equations: 29 IDs, eq.*
+Insights: 37 IDs, insight.*
+Library modules: 10 IDs, library.module.*
+> The 3D scene, simulator, texts and pictures all look things up by these IDs.
+
+architecture/arch-ci-cd-github-pages-pipeline | 11-delivery-and-operations/DEPLOYMENT_ARCHITECTURE.md | What GitHub Actions runs | flow
+Engine: cargo test, clippy, then wasm-pack build.
+Web: Type check, ESLint and Vitest.
+Build: vite build with the /Kinera/ path.
+Check files: The expected build output must exist.
+Deploy: Upload to GitHub Pages.
+> The Playwright browser test is run locally with npm run test:e2e.
+
+architecture/arch-error-envelope-contract | 07-data-and-contracts/ERROR_CONTRACTS.md | Errors and warnings are different things | set
+Error: ERR_ codes. The input was refused, so there is no result.
+What it carries: Code, category, message, field and whether it can be fixed.
+Warning: WARN_ codes. The result is valid, but a limit was reached.
+On screen: Errors replace the chart. Warnings appear as badges beside it.
+> 14 error codes, 10 warning codes, and INFO_ABS_ACTIVE.
+
+architecture/arch-offline-pwa-cache-topology | 06-software-architecture/OFFLINE_FIRST_ARCHITECTURE.md | Two stores in the browser | set
+Precache: Pages, scripts, engine, fonts, icons and low-detail models.
+Runtime cache: Full models, textures, pictures and sounds, once opened.
+Offline packs: Whole groups downloaded from the settings menu.
+Local storage: Your settings and progress.
+> The caches are cleared by the browser's own site data controls.
+
+architecture/arch-rk4-solver-loop | 05-simulation-engine/NUMERICAL_METHODS_AND_STABILITY.md | The RK4 loop | flow
+Start: Speed, side speed, yaw rate, position and charge.
+Four slopes: k1 at the start, k2 and k3 in the middle, k4 at the end.
+Weighted step: y + Δt / 6 · (k1 + 2·k2 + 2·k3 + k4).
+Limits: No reverse roll when stopping, no negative tire load.
+Repeat: Until the duration is reached or the car stops.
+> With Δt = 0.01 s, a six-second run takes 600 steps.
+
+architecture/arch-rust-wasm-worker-pipeline | 06-software-architecture/WORKER_COMMUNICATION.md | A slider moves. What happens next? | flow
+Interface: The new value goes into the store in SI units.
+Client: Builds the input and gives it a request number.
+Worker: Receives it away from the main thread.
+Rust engine: Checks the input and computes the result.
+Interface: Draws the answer, unless a newer request replaced it.
+> The page stays responsive because the engine never runs on its thread.
+
+architecture/arch-security-csp-trust-boundary | 11-delivery-and-operations/SECURITY_CONSIDERATIONS.md | What crosses the browser's boundary | set
+Coming in: Files from the app's own address, and scenario files you open.
+Checked: Scenario files are parsed and range-checked first.
+Staying inside: Settings, progress, results and exports.
+Going out: Nothing. There is no analytics and no account.
+> If the 3D context or the worker fails, the app says so and offers to try again.
+
+architecture/arch-test-pyramid-l1-l5 | 10-quality-assurance/TEST_STRATEGY.md | Five test levels | set
+L1 Units: Rust and TypeScript functions.
+L2 Physics: Engine results against closed-form equations and edge cases.
+L3 Data: IDs, schemas and drive paths of all seven cars.
+L4 Interface: Components and pages in Vitest.
+L5 Browser: The whole app in Chrome, including offline.
+> L1 to L4 run on every push to main. L5 is run by hand.
+
+architecture/arch-topology-graph-validation | 10-quality-assurance/TOPOLOGY_VALIDATION_TESTS.md | Can power reach the wheels? | flow
+Known car: The ID must be one of the seven.
+Path length: Every path needs at least two parts.
+No repeats: A part may appear only once, so there are no loops.
+Right end: The path must finish at the axle it claims to drive.
+All axles: Each driven axle needs its own path.
+> A failure returns ERR_TOPO_DISCONNECTED_PATH or ERR_TOPO_UNSUPPORTED_CONFIG.
+
+architecture/arch-zustand-state-flow | 06-software-architecture/STATE_MANAGEMENT.md | One store, shared by every page | set
+Car: The active configuration and 4WD range.
+Anatomy: Selected and isolated part, explode, section cut, camera.
+Journey: Stage, playback and regeneration.
+Simulator: Inputs, tabs, results and warnings.
+Learning: Current insight and library module.
+> Changing the car clears the selected part and restarts the Journey, so no page shows old data.

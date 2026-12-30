@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 433" width="480" height="433" role="img" aria-label="Worked example: Battery Terminal Voltage Sag &amp; Current Calculation">
+  <rect x="0.75" y="0.75" width="478.5" height="431.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#34D399"/>
+  <text x="18" y="26" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 6 · WORKED EXAMPLE</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Battery Terminal Voltage Sag &amp; Current</text>
+  <text x="18" y="71" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Calculation</text>
+  <rect x="18" y="92" width="444" height="67.75" rx="6" fill="#0F172A" stroke="#22D3EE"/>
+  <text x="30" y="108" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">GIVEN</text>
+  <text x="30" y="126" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">EV-RWD battery with V_oc = 400 V, R_int = 0.065 Ohm</text>
+  <text x="30" y="143.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">supplying P_bus = 150,000 W.</text>
+  <rect x="18" y="169.75" width="444" height="168.5" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="185.75" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">STEPS</text>
+  <text x="30" y="203.75" fill="#64748B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">1.</text>
+  <text x="47" y="203.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Evaluate discriminant: V_oc² - 4·R_int·P_bus = 160,000 -</text>
+  <text x="47" y="221.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">4·0.065·150,000 = 160,000 - 39,000 = 121,000 V².</text>
+  <text x="30" y="243.25" fill="#64748B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">2.</text>
+  <text x="47" y="243.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Take square root: sqrt(121,000) = 347.85 V.</text>
+  <text x="30" y="265" fill="#64748B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">3.</text>
+  <text x="47" y="265" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Battery current: I_batt = (400 - 347.85) / (2·0.065) =</text>
+  <text x="47" y="282.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">52.15 / 0.13 = 401.15 A.</text>
+  <text x="30" y="304.5" fill="#64748B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">4.</text>
+  <text x="47" y="304.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Terminal voltage: V_term = 400 - 401.15·0.065 = 373.93 V</text>
+  <text x="47" y="322.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">(Joule heat = I²·R_int = 10.46 kW).</text>
+  <rect x="18" y="348.25" width="444" height="68.46000000000001" rx="6" fill="#0F172A" stroke="#34D399"/>
+  <text x="30" y="364.25" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">RESULT</text>
+  <text x="30" y="382.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="13">I_batt = 401.2 A, V_term = 373.9 V, internal Joule loss =</text>
+  <text x="30" y="400.7" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="13">10.46 kW.</text>
+</svg>

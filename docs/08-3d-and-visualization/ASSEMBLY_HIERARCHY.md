@@ -6,6 +6,8 @@
 
 ---
 
+![How a car is put together in 3D](../../apps/web/public/assets/docs/product-ops/doc-08-assembly-scenegraph.svg)
+
 ## 1. Purpose
 
 Defines KINERA's modular, configuration-driven 3D scene graph (`KIN-3D-010`–`KIN-3D-011`) allowing all seven vehicle configurations to share common chassis/suspension/braking/wheel subassemblies while swapping only layout-specific propulsion and drivetrain mounts.

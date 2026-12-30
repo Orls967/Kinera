@@ -6,6 +6,8 @@
 
 ---
 
+![One store, shared by every page](../../apps/web/public/assets/docs/architecture/arch-zustand-state-flow.svg)
+
 ## 1. Purpose
 
 Specifies KINERA's Zustand store architecture, shared `VehicleState` contract connecting all six application sections, and transient state rules for high-frequency 3D animation.

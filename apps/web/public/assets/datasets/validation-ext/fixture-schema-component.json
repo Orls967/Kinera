@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ice.engine.crankshaft",
+  "name": "Forged Steel Crankshaft",
+  "layer": "powerplant",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-fwd",
+    "vehicle.config.ice-rwd"
+  ]
+}

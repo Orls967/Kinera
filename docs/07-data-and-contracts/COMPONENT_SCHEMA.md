@@ -6,6 +6,8 @@
 
 ---
 
+![What the app knows about a part](../../apps/web/public/assets/docs/contracts-qa/doc-07-component-schema-ontology.svg)
+
 ## 1. Purpose
 
 Defines the normative metadata contract for every component in the Component Registry validated by [`../schemas/component.schema.json`](../schemas/component.schema.json) (`KIN-DATA-013`–`KIN-DATA-014`).

@@ -6,6 +6,8 @@
 
 ---
 
+![Where 16.67 ms per frame goes](../../apps/web/public/assets/docs/contracts-qa/doc-10-performance-budget-allocation.svg)
+
 ## 1. Purpose
 
 Specifies automated and benchmark profiling gates enforcing KINERA's NFR and 3D performance budgets: frame rate, triangle/draw-call budgets, Rust/WASM Web Worker solver latency, bundle weight, memory bounds, and offline cold-load startup (`KIN-NFR-001`–`KIN-NFR-006`, `KIN-3D-022`–`KIN-3D-025`, `AC-017`, `AC-020`).

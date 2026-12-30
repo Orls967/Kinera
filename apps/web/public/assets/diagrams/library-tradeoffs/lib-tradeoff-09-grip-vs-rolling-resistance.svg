@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" width="480" height="212" role="img" aria-label="Trade-off: Grip or low rolling resistance">
+  <rect x="0.75" y="0.75" width="478.5" height="210.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="18" y="26" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 9 · TRADE-OFF</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Grip or low rolling resistance</text>
+  <rect x="18" y="71" width="218" height="126.79999999999995" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="244" y="71" width="218" height="126.79999999999995" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Soft, grippy tire</text>
+  <text x="28" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="41" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Short stops</text>
+  <text x="28" y="134.2" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="41" y="134.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">More cornering force</text>
+  <text x="28" y="155.39999999999998" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="41" y="155.4" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Wears faster</text>
+  <text x="28" y="176.59999999999997" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="41" y="176.6" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Uses more energy</text>
+  <text x="254" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Low-resistance tire</text>
+  <text x="254" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="267" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Less energy per km</text>
+  <text x="254" y="134.2" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="267" y="134.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Lasts longer</text>
+  <text x="254" y="155.39999999999998" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="267" y="155.4" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Less grip on wet roads</text>
+</svg>

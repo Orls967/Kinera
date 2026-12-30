@@ -6,6 +6,8 @@
 
 ---
 
+![The four layers of the app](../../apps/web/public/assets/docs/architecture/arch-system-overview.svg)
+
 ## 1. Purpose
 
 Defines the end-to-end software system architecture of **KINERA**, enforcing strict separation between presentation/3D rendering, physics computation, domain registries, and optional backend services while honoring the offline-first mandate.

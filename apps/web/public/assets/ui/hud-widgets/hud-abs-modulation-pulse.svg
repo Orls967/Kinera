@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 76" width="200" height="76" role="img" aria-label="ABS Modulation Pulse">
+  <rect width="200" height="76" rx="8" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="200" height="3" rx="1.5" fill="#06B6D4"/>
+
+  <text x="14" y="19" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">ABS 4-CH MODULATION</text>
+  <rect x="146" y="8" width="42" height="15" rx="3" fill="#10B981" opacity="0.24" stroke="#10B981"/>
+  <text x="167" y="18.5" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="8" font-weight="700">ACTIVE</text>
+  <path d="M 16 54 L 34 32 L 50 32 L 60 54 L 78 32 L 94 32 L 104 54 L 122 32 L 138 32 L 148 54 L 166 32 L 184 32" fill="none" stroke="#06B6D4" stroke-width="2.2"/>
+  <text x="100" y="68" text-anchor="middle" fill="#64748B" font-family="ui-monospace,monospace" font-size="8">BUILD → HOLD → DUMP · 15 Hz</text>
+</svg>

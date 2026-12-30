@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" role="img" aria-label="Scenario: EV-DUAL-AWD 100→0 km/h Dual Regen Stop">
+  <rect x="0.75" y="0.75" width="398.5" height="178.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="382" height="3.5" fill="#10B981"/>
+  <text x="14" y="26" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700">SCENARIO 32</text>
+  <text x="386" y="26" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" text-anchor="end">EV-DUAL-AWD</text>
+  <text x="14" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">EV-DUAL-AWD 100→0 km/h Dual Regen Stop</text>
+  <rect x="14" y="78" width="372" height="48" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="24" y="96" fill="#CBD5E1" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.2">brake=0.45 · soc=0.6 · initialSpeedMps=27.78 · mu=0.9 ·</text>
+  <text x="24" y="109" fill="#CBD5E1" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.2">absEnabled=true</text>
+  <text x="14" y="146" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700">No warnings expected</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 153" width="520" height="153" role="img" aria-label="Inputs, outputs and configurations: Front-Left Half-Shaft">
+  <rect x="0.75" y="0.75" width="518.5" height="151.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="502" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Front-Left Half-Shaft</text>
+  <text x="506" y="24" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">5 OF 7 CONFIGURATIONS</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">drivetrain.common.axle-shaft-front-left</text>
+  <rect x="14" y="51" width="66.0" height="20" rx="4" fill="#F59E0B" fill-opacity="0.24" stroke="#F59E0B"/><text x="47" y="64.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-FWD</text>
+  <rect x="85" y="51" width="66.0" height="20" rx="4" fill="#0F172A" fill-opacity="1" stroke="#1E293B"/><text x="118" y="64.5" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-RWD</text>
+  <rect x="156" y="51" width="66.0" height="20" rx="4" fill="#F59E0B" fill-opacity="0.24" stroke="#F59E0B"/><text x="189" y="64.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-AWD</text>
+  <rect x="227" y="51" width="66.0" height="20" rx="4" fill="#F59E0B" fill-opacity="0.24" stroke="#F59E0B"/><text x="260" y="64.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">ICE-4WD</text>
+  <rect x="298" y="51" width="66.0" height="20" rx="4" fill="#F59E0B" fill-opacity="0.24" stroke="#F59E0B"/><text x="331" y="64.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">EV-FWD</text>
+  <rect x="369" y="51" width="66.0" height="20" rx="4" fill="#0F172A" fill-opacity="1" stroke="#1E293B"/><text x="402" y="64.5" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">EV-RWD</text>
+  <rect x="440" y="51" width="66.0" height="20" rx="4" fill="#F59E0B" fill-opacity="0.24" stroke="#F59E0B"/><text x="473" y="64.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle">EV-AWD</text>
+  <rect x="14" y="82" width="233" height="57" rx="6" fill="#111827" stroke="#1E3A5F"/>
+  <text x="24" y="98" fill="#38BDF8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700">TAKES IN</text>
+  
+  <text x="24" y="114" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="9">Driven by active front differential left</text>
+  <text x="24" y="126.5" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="9">side gear.</text>
+  <rect x="273" y="82" width="233" height="57" rx="6" fill="#111827" stroke="#1E3A5F"/>
+  <text x="283" y="98" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700">PASSES ON</text>
+  
+  <text x="283" y="114" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="9">Drives front-left wheel hub &amp; bearing</text>
+  <text x="283" y="126.5" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="9">unit.</text>
+  <path d="M 250 110.5 H 264" stroke="#F59E0B" stroke-width="2"/><path d="M 263 106.5 l 7 4 l -7 4 z" fill="#F59E0B"/>
+</svg>

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "quiz-dynamics",
+  "title": "Vehicle Dynamics Quiz",
+  "domain": "vehicle-dynamics",
+  "questions": [
+    {
+      "index": 1,
+      "prompt": "Doubling vehicle speed from 60 to 120 km/h multiplies aerodynamic drag POWER by:",
+      "choices": [
+        "2\u00d7",
+        "4\u00d7",
+        "8\u00d7",
+        "16\u00d7"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.dynamics.aero-drag",
+      "explanation": "Force scales as v\u00b2 (4\u00d7) and Power = F\u00b7v scales as v\u00b3 (8\u00d7)."
+    },
+    {
+      "index": 2,
+      "prompt": "Doubling initial speed from 50 to 100 km/h multiplies constant-decel stopping distance by:",
+      "choices": [
+        "2\u00d7",
+        "3\u00d7",
+        "4\u00d7",
+        "8\u00d7"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.dynamics.stopping-distance",
+      "explanation": "d = v\u2080\u00b2 / (2|a|) is quadratic in initial speed."
+    },
+    {
+      "index": 3,
+      "prompt": "What is KINERA's V1 linear bicycle validity ceiling?",
+      "choices": [
+        "|\u03b1| \u2264 6\u00b0 and |a_y| \u2264 0.4g",
+        "|\u03b1| \u2264 25\u00b0 and |a_y| \u2264 1.2g",
+        "Speed < 50 km/h",
+        "Throttle < 50%"
+      ],
+      "correctIndex": 0,
+      "equationId": "eq.dynamics.tire-linear-lateral",
+      "explanation": "Exceeding 6\u00b0 slip or 0.4g emits WARN_LINEAR_BICYCLE_EXCEEDED."
+    },
+    {
+      "index": 4,
+      "prompt": "Moving CG rearward (increasing a, decreasing b) shifts understeer gradient K_us:",
+      "choices": [
+        "More positive (understeer)",
+        "More negative (toward oversteer)",
+        "Unchanged",
+        "Always zero"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.dynamics.understeer-gradient",
+      "explanation": "K_us = mb/(LC_af) \u2212 ma/(LC_ar) decreases as a rises."
+    },
+    {
+      "index": 5,
+      "prompt": "If braking uses 80% of a tire's friction circle radius, how much lateral grip remains?",
+      "choices": [
+        "20%",
+        "40%",
+        "60%",
+        "80%"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.dynamics.friction-circle",
+      "explanation": "\u221a(1 \u2212 0.8\u00b2) = \u221a0.36 = 0.60 (60%)."
+    },
+    {
+      "index": 6,
+      "prompt": "Why is rear-axle brake lockup more dangerous than front-axle lockup?",
+      "choices": [
+        "Shorter stop",
+        "Loss of rear lateral grip creates unstable yaw spin-out",
+        "Damages battery",
+        "No effect"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.dynamics.braking-force",
+      "explanation": "Rear sliding loses the yaw restoring moment."
+    },
+    {
+      "index": 7,
+      "prompt": "During flat straight-line braking, what happens to the sum of all four normal loads \u03a3F_z?",
+      "choices": [
+        "Increases 50%",
+        "Decreases 50%",
+        "Remains strictly conserved equal to m\u00b7g",
+        "Becomes zero"
+      ],
+      "correctIndex": 2,
+      "equationId": "eq.dynamics.weight-transfer-longitudinal",
+      "explanation": "Weight transfers from rear to front; total vertical force is conserved."
+    },
+    {
+      "index": 8,
+      "prompt": "In KINERA's conceptual ABS model, how does ABS ON compare to locked-wheel slide?",
+      "choices": [
+        "0.95\u03bc vs 0.80\u03bc locked slide",
+        "0.50\u03bc vs 0.90\u03bc",
+        "Identical grip",
+        "Disables front brakes"
+      ],
+      "correctIndex": 0,
+      "equationId": "eq.dynamics.friction-limit",
+      "explanation": "ABS maintains near-peak rubber adhesion and steering control."
+    },
+    {
+      "index": 9,
+      "prompt": "What causes WARN_WHEEL_LIFT in high-speed cornering?",
+      "choices": [
+        "Low battery",
+        "Lateral load transfer m\u00b7a_y\u00b7h/t drives inner wheel F_z to 0 N",
+        "Open diff",
+        "Overdrive gear"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.dynamics.weight-transfer-lateral",
+      "explanation": "High CG height h and narrow track t reduce SSF = t/(2h)."
+    },
+    {
+      "index": 10,
+      "prompt": "Why does Matched Baseline Lock equalize m, C_d, \u03bc, and r_eff in Comparison tab?",
+      "choices": [
+        "Hide EV speed",
+        "Isolate pure drivetrain layout physics from curb weight differences",
+        "Force identical 0-100 times",
+        "Disable RK4"
+      ],
+      "correctIndex": 1,
+      "equationId": "eq.dynamics.longitudinal-accel",
+      "explanation": "Scientific control separates packaging mass from drivetrain topology."
+    }
+  ]
+}

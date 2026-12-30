@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 110" fill="none">
+  
+  <defs>
+    <marker id="aCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00E5FF"/>
+    </marker>
+    <marker id="aAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F97316"/>
+    </marker>
+    <marker id="aEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="aRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EF4444"/>
+    </marker>
+    <marker id="aBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="aSil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8E99AA"/>
+    </marker>
+  </defs>
+
+  <rect width="340" height="110" rx="8" fill="#0B0E13" stroke="#262F3D" stroke-width="1.3"/>
+  <rect x="0" y="0" width="340" height="32" rx="8" fill="#121720"/>
+  <line x1="0" y1="32" x2="340" y2="32" stroke="#262F3D" stroke-width="1"/>
+  <rect x="10" y="7" width="3.5" height="18" rx="1.5" fill="#F59E0B"/>
+  <text x="19" y="18" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="10" font-weight="700">06 · RWD PROPSHAFT</text>
+  <text x="19" y="28" fill="#8E99AA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.5">Cardan U-Joints + Main Longitudinal Driveshaft</text>
+  <rect x="26" y="56" width="44" height="30" rx="4" fill="#182230" stroke="#C8D0DC"/><circle cx="84" cy="71" r="7" fill="#2A1F12" stroke="#F59E0B" stroke-width="1.8"/><line x1="91" y1="71" x2="245" y2="71" stroke="#F59E0B" stroke-width="4.5"/><circle cx="252" cy="71" r="7" fill="#2A1F12" stroke="#F59E0B" stroke-width="1.8"/><circle cx="294" cy="71" r="18" fill="#182230" stroke="#F59E0B" stroke-width="2"/><text x="168" y="61" text-anchor="middle" fill="#FCD34D" font-family="JetBrains Mono, monospace" font-size="8">MAIN LONGITUDINAL SHAFT</text>
+</svg>

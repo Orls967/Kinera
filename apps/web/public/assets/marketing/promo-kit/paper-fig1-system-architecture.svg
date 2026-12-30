@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Fig. 1. KINERA runs entirely in the browser. The solver works in its own thread.">
+  <rect width="1200" height="750" fill="#FFFFFF"/>
+  <defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#0F172A"/></marker></defs>
+  <rect x="40" y="40" width="1120" height="420" rx="14" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="62" y="74" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="16" font-weight="700">BROWSER</text>
+  <rect x="70" y="100" width="320" height="150" rx="10" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="3"/>
+  <text x="94" y="142" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">Interface</text>
+  <text x="94" y="176" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">React pages, charts and</text>
+  <text x="94" y="201" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">KaTeX equations.</text>
+  <rect x="70" y="290" width="320" height="150" rx="10" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="3"/>
+  <text x="94" y="332" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">3D scene</text>
+  <text x="94" y="366" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">Three.js with three levels</text>
+  <text x="94" y="391" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">of model detail.</text>
+  <rect x="480" y="195" width="250" height="150" rx="10" fill="#F8FAFC" stroke="#047857" stroke-width="3"/>
+  <text x="504" y="237" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">Store</text>
+  <text x="504" y="271" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">Zustand. One set of</text>
+  <text x="504" y="296" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">settings in SI units.</text>
+  <rect x="820" y="100" width="310" height="150" rx="10" fill="#F8FAFC" stroke="#B45309" stroke-width="3"/>
+  <text x="844" y="142" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">Web worker</text>
+  <text x="844" y="176" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">Rust solver as WebAssembly,</text>
+  <text x="844" y="201" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">RK4 at 0.01 s.</text>
+  <rect x="820" y="290" width="310" height="150" rx="10" fill="#F8FAFC" stroke="#7C3AED" stroke-width="3"/>
+  <text x="844" y="332" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">Service worker</text>
+  <text x="844" y="366" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">Keeps pages, engine and</text>
+  <text x="844" y="391" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">models for offline use.</text>
+  <path d="M 390 175 H 435 V 245 H 478" fill="none" stroke="#0F172A" stroke-width="2.5" marker-end="url(#tip)"/>
+  <path d="M 480 300 H 435 V 365 H 392" fill="none" stroke="#0F172A" stroke-width="2.5" marker-end="url(#tip)"/>
+  <path d="M 730 245 H 775 V 165 H 818" fill="none" stroke="#0F172A" stroke-width="2.5" marker-end="url(#tip)"/>
+  <text x="742" y="152" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="15">input</text>
+  <path d="M 820 205 H 795 V 285 H 732" fill="none" stroke="#0F172A" stroke-width="2.5" marker-end="url(#tip)"/>
+  <text x="738" y="312" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="15">result</text>
+  <rect x="390" y="500" width="420" height="126" rx="10" fill="#F8FAFC" stroke="#0F172A" stroke-width="3"/>
+  <text x="414" y="542" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">Static file host</text>
+  <text x="414" y="576" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">Needed for the first visit and for</text>
+  <text x="414" y="601" fill="#334155" font-family="Inter,system-ui,sans-serif" font-size="17">updates only.</text>
+  <path d="M 810 563 H 975 V 442" fill="none" stroke="#0F172A" stroke-width="2.5" marker-end="url(#tip)"/>
+  <text x="60" y="698" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="21" font-weight="700">Fig. 1. KINERA runs entirely in the browser. The solver works in its own thread.</text>
+  <text x="60" y="732" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="14">Drawn from docs/06-software-architecture.</text>
+</svg>

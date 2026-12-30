@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" width="640" height="356" role="img" aria-label="Text contrast">
+  <rect x="0.75" y="0.75" width="638.5" height="354.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="622" height="3.5" fill="#06B6D4"/>
+  <text x="28" y="42" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="21" font-weight="700">Text contrast</text>
+  <text x="28" y="66" fill="#A8B3C5" font-family="Inter,system-ui,sans-serif" font-size="13">Measured from the app colors. WCAG AA needs 4.5 and AAA needs 7.</text>
+  <rect x="28" y="88" width="236" height="32" rx="6" fill="#151a22" stroke="#26354D"/>
+  <text x="44" y="109" fill="#f1f5f9" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Main text Aa 123</text>
+  <text x="290" y="109" fill="#A8B3C5" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">#F1F5F9 on #151A22</text>
+  <text x="530" y="109" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">15.9 : 1</text>
+  <text x="612" y="109" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">AAA</text>
+  <rect x="28" y="130" width="236" height="32" rx="6" fill="#151a22" stroke="#26354D"/>
+  <text x="44" y="151" fill="#a8b3c5" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Second text Aa 123</text>
+  <text x="290" y="151" fill="#A8B3C5" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">#A8B3C5 on #151A22</text>
+  <text x="530" y="151" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">8.2 : 1</text>
+  <text x="612" y="151" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">AAA</text>
+  <rect x="28" y="172" width="236" height="32" rx="6" fill="#151a22" stroke="#26354D"/>
+  <text x="44" y="193" fill="#7b879b" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Notes Aa 123</text>
+  <text x="290" y="193" fill="#A8B3C5" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">#7B879B on #151A22</text>
+  <text x="530" y="193" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">4.8 : 1</text>
+  <text x="612" y="193" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">AA</text>
+  <rect x="28" y="214" width="236" height="32" rx="6" fill="#151a22" stroke="#26354D"/>
+  <text x="44" y="235" fill="#00e5ff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Links and values Aa 123</text>
+  <text x="290" y="235" fill="#A8B3C5" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">#00E5FF on #151A22</text>
+  <text x="530" y="235" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">11.4 : 1</text>
+  <text x="612" y="235" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">AAA</text>
+  <rect x="28" y="256" width="236" height="32" rx="6" fill="#151a22" stroke="#26354D"/>
+  <text x="44" y="277" fill="#f59e0b" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Warnings Aa 123</text>
+  <text x="290" y="277" fill="#A8B3C5" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">#F59E0B on #151A22</text>
+  <text x="530" y="277" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">8.1 : 1</text>
+  <text x="612" y="277" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">AAA</text>
+  <rect x="28" y="298" width="236" height="32" rx="6" fill="#FFFFFF" stroke="#26354D"/>
+  <text x="44" y="319" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Print sheets Aa 123</text>
+  <text x="290" y="319" fill="#A8B3C5" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">#0F172A on #FFFFFF</text>
+  <text x="530" y="319" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">17.9 : 1</text>
+  <text x="612" y="319" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">AAA</text>
+</svg>

@@ -6,6 +6,8 @@
 
 ---
 
+![One time step of the dynamics solver](../../apps/web/public/assets/docs/product-ops/doc-05-dynamics-solver-dataflow.svg)
+
 ## 1. Purpose
 
 Defines execution workflows, state coupling, solver rules, and validity monitoring for Module 2 (**Vehicle Dynamics Simulation**, `KIN-SIM-015`–`KIN-SIM-019`) across Longitudinal, Lateral Bicycle, Braking, Weight Transfer, and Tire Traction sub-solvers.

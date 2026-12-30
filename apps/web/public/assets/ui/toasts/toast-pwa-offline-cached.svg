@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" role="img" aria-label="READY FOR OFFLINE USE">
+  <rect width="320" height="64" rx="10" fill="#0B111C" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="0" y="0" width="6" height="64" rx="3" fill="#10B981"/>
+  <circle cx="28" cy="32" r="11" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+  <circle cx="28" cy="32" r="4" fill="#10B981"/>
+  <text x="50" y="27" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="11" font-weight="700">READY FOR OFFLINE USE</text>
+  <text x="50" y="45" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="11">The simulator works without internet</text>
+</svg>

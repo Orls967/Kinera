@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 428" width="720" height="428" role="img" aria-label="Print sheet: Full-throttle torque and power, 2.0 L engine">
+  <rect x="1" y="1" width="718" height="426" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">ENGINE</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Full-throttle torque and power, 2.0 L engine</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <line x1="84" y1="92" x2="84" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="282" x2="554" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="84" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">800</text>
+  <text x="78" y="286" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">0</text>
+  <line x1="201.5" y1="92" x2="201.5" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="234.5" x2="554" y2="234.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="201.5" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">2,300</text>
+  <text x="78" y="238.5" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">60</text>
+  <line x1="319" y1="92" x2="319" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="187" x2="554" y2="187" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="319" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">3,800</text>
+  <text x="78" y="191" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">120</text>
+  <line x1="436.5" y1="92" x2="436.5" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="139.5" x2="554" y2="139.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="436.5" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">5,300</text>
+  <text x="78" y="143.5" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">180</text>
+  <line x1="554" y1="92" x2="554" y2="282" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="84" y1="92" x2="554" y2="92" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="554" y="297" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="middle">6,800</text>
+  <text x="78" y="96" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" text-anchor="end">240</text>
+  <line x1="84" y1="92" x2="84" y2="282" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="84" y1="282" x2="554" y2="282" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="319" y="313" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12" text-anchor="middle">Engine speed (RPM)</text>
+  <text transform="translate(38 187) rotate(-90)" text-anchor="middle" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">N·m or kW</text>
+  <polyline points="84,175.1 99.7,169.9 115.3,164.7 131,159.5 146.7,155 162.3,151.2 178,147.4 193.7,143.6 209.3,139.8 225,136.7 240.7,134.1 256.3,131.6 272,129.1 287.7,126.5 303.3,124.6 319,123.4 334.7,122.2 350.3,120.9 366,119.7 381.7,121.3 397.3,122.9 413,124.5 428.7,126 444.3,127.6 460,130 475.7,133.2 491.3,136.3 507,139.5 522.7,142.7 538.3,148.2 554,153.8" fill="none" stroke="#1D4ED8" stroke-width="2.5"/>
+  <polyline points="84,273 99.7,270.3 115.3,267.3 131,264 146.7,260.7 162.3,257.3 178,253.8 193.7,250.1 209.3,246.3 225,242.4 240.7,238.6 256.3,234.7 272,230.7 287.7,226.6 303.3,222.7 319,218.9 334.7,215 350.3,211.2 366,207.2 381.7,204.6 397.3,202 413,199.5 428.7,197.1 444.3,194.7 460,192.9 475.7,191.6 491.3,190.5 507,189.5 522.7,188.6 538.3,189.5 554,190.7" fill="none" stroke="#B91C1C" stroke-width="2.5" stroke-dasharray="8 4"/>
+  <line x1="568" y1="106" x2="590" y2="106" stroke="#1D4ED8" stroke-width="2.5"/><text x="596" y="110" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Torque (N·m)</text>
+  <line x1="568" y1="128" x2="590" y2="128" stroke="#B91C1C" stroke-width="2.5" stroke-dasharray="8 4"/><text x="596" y="132" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Power (kW)</text>
+  <circle cx="366" cy="119.7" r="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="366" y="108.7" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="middle">205 N·m</text>
+  <circle cx="522.7" cy="188.6" r="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="522.7" y="208.6" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="middle">118 kW</text>
+  <rect x="24" y="362" width="672" height="30" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="379" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">P [kW] = T [N·m] × RPM / 9,549. Power peaks later than torque because speed keeps rising.</text>
+  <text x="24" y="416" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
+</svg>

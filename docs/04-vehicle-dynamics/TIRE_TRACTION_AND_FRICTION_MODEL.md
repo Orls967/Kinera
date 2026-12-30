@@ -6,6 +6,8 @@
 
 ---
 
+![Inside the contact patch](../../apps/web/public/assets/docs/engineering/doc-04-tire-adhesion-slip-mechanics.svg)
+
 ## 1. Purpose
 
 Specifies V1 tire-road grip bounds, longitudinal traction capping, wheel-slip warning indicators, and the **Simplified Friction Circle** (`KIN-VDY-022`–`KIN-VDY-025`) connecting powertrain drive/brake forces with lateral cornering demand.

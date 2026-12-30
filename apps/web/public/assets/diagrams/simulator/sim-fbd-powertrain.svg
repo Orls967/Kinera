@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" fill="none">
+  
+  <defs>
+    <marker id="aCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00E5FF"/>
+    </marker>
+    <marker id="aAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F97316"/>
+    </marker>
+    <marker id="aEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="aRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EF4444"/>
+    </marker>
+    <marker id="aBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="aSil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8E99AA"/>
+    </marker>
+  </defs>
+
+  <rect width="720" height="260" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="720" height="42" rx="10" fill="#121720"/>
+  <line x1="0" y1="42" x2="720" y2="42" stroke="#262F3D" stroke-width="1"/>
+  <line x1="36" y1="44" x2="36" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="72" y1="44" x2="72" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="108" y1="44" x2="108" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="144" y1="44" x2="144" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="180" y1="44" x2="180" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="216" y1="44" x2="216" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="252" y1="44" x2="252" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="288" y1="44" x2="288" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="324" y1="44" x2="324" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="360" y1="44" x2="360" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="396" y1="44" x2="396" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="432" y1="44" x2="432" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="468" y1="44" x2="468" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="504" y1="44" x2="504" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="540" y1="44" x2="540" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="576" y1="44" x2="576" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="612" y1="44" x2="612" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="648" y1="44" x2="648" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="684" y1="44" x2="684" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="60" x2="708" y2="60" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="96" x2="708" y2="96" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="132" x2="708" y2="132" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="168" x2="708" y2="168" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="204" x2="708" y2="204" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="240" x2="708" y2="240" stroke="#151C26" stroke-width="0.9"/>
+  <rect x="14" y="10" width="4" height="22" rx="2" fill="#00E5FF"/>
+  <text x="26" y="23" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">Powertrain Steady-State Torque &amp; Traction Chain</text>
+  <text x="26" y="36" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8">Prime Mover -&gt; Gearbox/Final Drive -&gt; Differential Mode -&gt; 4-Wheel Contact Patch Cap</text>
+  <text x="706" y="25" text-anchor="end" fill="#475569" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="700">KINERA WASM MODEL FBD</text>
+  
+    <!-- Block chain -->
+    <rect x="24" y="84" width="128" height="84" rx="8" fill="#182230" stroke="#F59E0B" stroke-width="1.6"/>
+    <text x="88" y="106" text-anchor="middle" fill="#F59E0B" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Prime Mover</text>
+    <text x="88" y="124" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">ICE T_eng(ω,u)</text>
+    <text x="88" y="139" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">EV T_mot(ω,SOC)</text>
+    <text x="88" y="156" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">P = T_pm · ω_pm</text>
+
+    <line x1="152" y1="126" x2="188" y2="126" stroke="#F59E0B" stroke-width="2.6" marker-end="url(#aAmber)"/>
+    <rect x="192" y="84" width="132" height="84" rx="8" fill="#182230" stroke="#00E5FF" stroke-width="1.6"/>
+    <text x="258" y="106" text-anchor="middle" fill="#00E5FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Gearbox &amp; Final</text>
+    <text x="258" y="125" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">G_tot = G_k · G_fd · G_tc</text>
+    <text x="258" y="141" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">T_out = T_pm · G_tot · η</text>
+    <text x="258" y="157" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">ω_w = ω_pm / G_tot</text>
+
+    <line x1="324" y1="126" x2="360" y2="126" stroke="#00E5FF" stroke-width="2.6" marker-end="url(#aCyan)"/>
+    <rect x="364" y="84" width="144" height="84" rx="8" fill="#182230" stroke="#3B82F6" stroke-width="1.6"/>
+    <text x="436" y="106" text-anchor="middle" fill="#60A5FA" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Differential Split</text>
+    <text x="436" y="124" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.6">Open: T_L = T_R ≤ T_min</text>
+    <text x="436" y="139" text-anchor="middle" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.6">LSD: Bias Ratio (3.0:1)</text>
+    <text x="436" y="154" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.6">Locked / EV Electronic</text>
+
+    <line x1="508" y1="106" x2="544" y2="96" stroke="#10B981" stroke-width="2.2" marker-end="url(#aEm)"/>
+    <line x1="508" y1="146" x2="544" y2="156" stroke="#10B981" stroke-width="2.2" marker-end="url(#aEm)"/>
+    <rect x="548" y="68" width="148" height="116" rx="8" fill="#13222B" stroke="#10B981" stroke-width="1.6"/>
+    <text x="622" y="90" text-anchor="middle" fill="#10B981" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">4-Wheel Traction</text>
+    <text x="622" y="110" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">F_w,i = T_w,i / r_eff</text>
+    <text x="622" y="127" text-anchor="middle" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">F_cap,i = μ_i · F_z,i</text>
+    <text x="622" y="146" text-anchor="middle" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.6">F_eff = min(F_w, F_cap)</text>
+    <text x="622" y="166" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8">Split-μ: μ_L ≠ μ_R</text>
+
+    <!-- Footer note -->
+    <rect x="24" y="194" width="672" height="46" rx="6" fill="#121720" stroke="#262F3D"/>
+    <text x="38" y="213" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="700">STEADY-STATE CONSERVATION:</text>
+    <text x="198" y="213" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">P_wheel = Σ(F_eff,i · v) ≤ η_total · P_pm  |  EV Regen reverses path with η_inv · η_mot</text>
+    <text x="38" y="230" fill="#8E99AA" font-family="Inter, system-ui, sans-serif" font-size="9.5">Evaluates per-wheel torque cap, split-μ traction saturation warnings, and overall drivetrain efficiency instantaneously in Rust/WASM.</text>
+    
+</svg>

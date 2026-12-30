@@ -1,0 +1,15 @@
+{
+  "theme": "dark-automotive-lab",
+  "canvas": "#0B111C",
+  "surface": "#111827",
+  "surfaceElevated": "#131D2E",
+  "border": "#26354D",
+  "textPrimary": "#F8FAFC",
+  "textSecondary": "#94A3B8",
+  "textMuted": "#64748B",
+  "accentCyan": "#06B6D4",
+  "accentAmber": "#F59E0B",
+  "accentEmerald": "#10B981",
+  "accentRose": "#E11D48",
+  "accentBlue": "#3B82F6"
+}

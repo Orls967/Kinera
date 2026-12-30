@@ -1,0 +1,25 @@
+# code | when it appears | what to do. Limits are the ones checked in crates/kinera-core.
+ERR_SCHEMA_PARSE|The input is not valid JSON, or a required field is missing or has the wrong type.|Compare the file with docs/schemas/simulation-input.schema.json.
+ERR_SCHEMA_VERSION_MISMATCH|The schemaVersion field of the file is not 1.x.x.|Export the scenario again, or set schemaVersion to 1.0.0.
+ERR_SERIALIZATION|The engine finished but could not write its result as JSON.|Reset the inputs to their defaults and run again.
+ERR_SIM_INVALID_EFFICIENCY|The efficiency override is outside 0.05 to 1.00.|Clear the field to use stage-by-stage efficiency, or enter a value in range.
+ERR_SIM_INVALID_ENVIRONMENT|Air density, gravity, road grade or a tire friction value is outside its range.|Use air density 0.5 to 1.6 kg/m³, grade within ±30° and friction 0 to 1.5.
+ERR_SIM_INVALID_GEAR|The gear does not exist in this gearbox, such as third gear in a single-speed EV.|Choose gears R, N or 1 for an EV, and R, N or 1 to 6 for an ICE car.
+ERR_SIM_INVALID_INPUT|Throttle or brake is outside 0 to 1, or a number is not finite.|Reset the scenario, then change one input at a time.
+ERR_SIM_INVALID_MASS|Vehicle mass is outside 100 to 50,000 kg.|Enter the curb mass in kilograms. The slider covers 800 to 3,200 kg.
+ERR_SIM_INVALID_RATIO|A gear ratio is outside 0.2 to 25, or the final drive is outside 0.5 to 20.|Use the ratios of the selected car, such as final drive 3.94.
+ERR_SIM_INVALID_STEERING|The road wheel angle is beyond ±45°.|Use the steering slider, and note that input files store radians.
+ERR_SIM_INVALID_TIMESTEP|The time step is outside 0.001 to 0.05 s, or the duration is outside 0.01 to 300 s.|Set the time step back to 0.01 s.
+ERR_SIM_INVALID_VOLTAGE|The battery voltage is outside 48 to 1,200 V.|Use 400 V, the voltage of the three EV configurations.
+ERR_TOPO_DISCONNECTED_PATH|A drivetrain path is empty, repeats a part, or does not reach its driven axle.|Pick one of the seven built-in configurations.
+ERR_TOPO_UNSUPPORTED_CONFIG|The configuration is unknown, or 2H, 4H or 4L was asked of a car without a transfer case.|Use transfer case modes only with ICE-4WD.
+WARN_4WD_WINDUP_RISK|ICE-4WD is in 4H or 4L, steered more than 4.6°, with friction of 0.75 or more.|Select 2H on dry pavement. Keep 4H and 4L for loose surfaces.
+WARN_BATTERY_DEPLETED|State of charge is 2% or less, so the engine sets propulsion power to zero.|Raise the initial state of charge.
+WARN_CRITICAL_SPEED_APPROACHED|An oversteering car is close to its critical speed, where yaw grows without limit.|Lower the speed, or move the center of gravity forward.
+WARN_LINEAR_BICYCLE_EXCEEDED|Tire slip angle is above 6° or lateral acceleration is above 0.4 g.|Reduce steering or speed. Beyond this point the linear model is not reliable.
+WARN_PERF_TIMEOUT|The car did not reach 100 km/h within 35 s.|Raise friction, reduce mass, or select a higher range.
+WARN_RPM_CLAMPED|Engine speed is above 6,800 RPM, or motor speed is above 14,000 RPM.|Lower the speed slider or select a higher gear. The fuel cut gives zero engine torque.
+WARN_TRACTION_SATURATED|Wheel torque or braking asks for more force than friction times load allows.|Ease the throttle or brake, raise friction, or drive more wheels.
+WARN_WHEEL_LIFT|Load transfer has taken all normal load off a wheel.|Lower the center of gravity, widen the track, or reduce acceleration.
+WARN_WHEEL_LOCK_FRONT|Front brake force exceeds front grip with ABS off. The car stops steering.|Turn ABS on, or move brake bias to the rear.
+WARN_WHEEL_LOCK_REAR|Rear brake force exceeds rear grip with ABS off. The car can spin.|Turn ABS on, or move brake bias to the front.

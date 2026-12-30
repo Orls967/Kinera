@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 206" width="560" height="206" role="img" aria-label="Working principle: Camshaft &amp; Valvetrain">
+  <rect x="0.75" y="0.75" width="558.5" height="204.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Camshaft &amp; Valvetrain</text>
+  <text x="546" y="24" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">ice.engine.valvetrain</text>
+  <rect x="14" y="52" width="122.5" height="140" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="30" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Timing belt/chain</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">reduces crankshaft</text>
+  <text x="22" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">speed by 2:1 so one</text>
+  <text x="22" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">camshaft turn equals</text>
+  <text x="22" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">720° of crank</text>
+  <text x="22" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">rotation.</text>
+  <rect x="150.5" y="52" width="122.5" height="140" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="166.5" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="166.5" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="158.5" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Intake cam lobes</text>
+  <text x="158.5" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">depress intake</text>
+  <text x="158.5" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">valves during 0–180°</text>
+  <text x="158.5" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">(with slight</text>
+  <text x="158.5" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">overlap/late-closing</text>
+  <text x="158.5" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">tuning for</text>
+  <text x="158.5" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">volumetric</text>
+  <text x="158.5" y="181" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">efficiency).</text>
+  <path d="M 139.5 118 l 7 4 l -7 4 z" fill="#F59E0B"/>
+  <rect x="287" y="52" width="122.5" height="140" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="303" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="303" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="295" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Both valve sets</text>
+  <text x="295" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">remain shut during</text>
+  <text x="295" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">compression and</text>
+  <text x="295" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">combustion</text>
+  <text x="295" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">(180–540°).</text>
+  <path d="M 276 118 l 7 4 l -7 4 z" fill="#F59E0B"/>
+  <rect x="423.5" y="52" width="122.5" height="140" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="439.5" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="439.5" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">4</text>
+  <text x="431.5" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Exhaust cam lobes</text>
+  <text x="431.5" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">open exhaust valves</text>
+  <text x="431.5" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">across 540–720° to</text>
+  <text x="431.5" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">clear burned gas.</text>
+  <path d="M 412.5 118 l 7 4 l -7 4 z" fill="#F59E0B"/>
+</svg>

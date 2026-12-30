@@ -1,0 +1,19 @@
+{
+  "suite": "SIMULATION_TEST_CASES_CORE",
+  "count": 12,
+  "toleranceRel": 0.01,
+  "cases": [
+    "TEST-SIM-001",
+    "TEST-SIM-002",
+    "TEST-SIM-003",
+    "TEST-SIM-004",
+    "TEST-SIM-005",
+    "TEST-SIM-006",
+    "TEST-SIM-007",
+    "TEST-SIM-008",
+    "TEST-SIM-009",
+    "TEST-SIM-010",
+    "TEST-SIM-011",
+    "TEST-SIM-012"
+  ]
+}

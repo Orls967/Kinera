@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 176" width="480" height="176" role="img" aria-label="What to do about ERR_SIM_INVALID_INPUT">
+  <rect x="0.75" y="0.75" width="478.5" height="174.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#EF4444"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11.5" font-weight="700">ERR_SIM_INVALID_INPUT</text>
+  <text x="466" y="25" fill="#EF4444" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="end">RUN STOPS</text>
+  <rect x="14" y="38" width="452" height="58" rx="6" fill="#111827" stroke="#26354D"/>
+  <text x="24" y="54" fill="#FB7185" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">WHEN IT APPEARS</text>
+  <text x="24" y="70" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">Throttle or brake is outside 0 to 1, or a number is not finite.</text>
+  <rect x="14" y="104" width="452" height="58" rx="6" fill="#0E201C" stroke="#10B981"/>
+  <text x="24" y="120" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">WHAT TO DO</text>
+  <text x="24" y="136" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="10">Reset the scenario, then change one input at a time.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 570" width="720" height="570" role="img" aria-label="Print sheet: Electric Motors and Power Electronics">
+  <rect x="1" y="1" width="718" height="568" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">MODULE 7</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Electric Motors and Power Electronics</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <text x="24" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">What to learn</text>
+  <text x="370" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Formulas</text>
+  <rect x="24" y="108" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="118" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Compute base speed omega_base = P_peak /</text>
+  <text x="43" y="135" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">T_peak and motor torque across</text>
+  <text x="43" y="152" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">constant-torque and field-weakening zones.</text>
+  <rect x="24" y="166" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="176" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Chain inverter efficiency (96%) and motor</text>
+  <text x="43" y="193" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">efficiency (78%–96%) cleanly in both</text>
+  <text x="43" y="210" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">propulsion and regeneration.</text>
+  <rect x="24" y="224" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="234" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Explain why AC induction motors eliminate</text>
+  <text x="43" y="251" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">unpowered permanent-magnet back-EMF drag.</text>
+  <text x="370" y="118" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_max = min(T_peak, P_peak / |ω|)</text>
+  <text x="370" y="143" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">η = P_mech / P_ac</text>
+  <text x="370" y="168" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">P = V_term·I, V_term = V_oc − I·R</text>
+  <text x="24" y="289" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Words to know</text>
+  <text x="24" y="310" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Field Weakening: Negative d-axis stator current reducing net air-gap flux to permit rotation above</text>
+  <text x="24" y="327" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">base speed.</text>
+  <text x="24" y="349" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Base Speed: Speed P_peak / T_peak where motor transitions from constant torque to constant power.</text>
+  <text x="24" y="371" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">PMSM: Permanent Magnet Synchronous Motor with embedded rotor magnets.</text>
+  <text x="24" y="393" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">FOC: Field-Oriented Control decoupling stator flux and torque current components.</text>
+  <text x="24" y="418" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Notes</text>
+  <line x1="24" y1="444" x2="696" y2="444" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="470" x2="696" y2="470" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="496" x2="696" y2="496" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="24" y="486" width="672" height="48" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="503" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Bidirectional Traction Inverters, PMSM Field-Weakening Envelopes &amp; AC Induction</text>
+  <text x="36" y="521" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Variants</text>
+  <text x="24" y="558" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
+</svg>

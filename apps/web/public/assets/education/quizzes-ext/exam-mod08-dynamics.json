@@ -1,0 +1,170 @@
+{
+ "examId": "exam.mod08-dynamics",
+ "moduleId": "library.module.vehicle-dynamics",
+ "title": "Module 8 exam: Vehicle Dynamics Fundamentals",
+ "passThresholdPct": 80,
+ "questionCount": 10,
+ "stimulusAsset": "assets/education/quizzes-ext/exam-stim-mod08-dynamics.svg",
+ "questions": [
+  {
+   "id": "Q-08-01",
+   "module": "mod08-dynamics",
+   "topic": "Reading a chart",
+   "prompt": "The chart shows air drag against speed. How does the force at B (40 m/s) compare with A (20 m/s)?",
+   "usesStimulus": true,
+   "options": [
+    "The same",
+    "Four times as large",
+    "Twice as large",
+    "Eight times as large"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.dynamics.aero-drag",
+   "explanation": "Drag force grows with speed squared."
+  },
+  {
+   "id": "Q-08-02",
+   "module": "mod08-dynamics",
+   "topic": "Acceleration",
+   "prompt": "A net force of 3,500 N acts on 1,400 kg. What is the acceleration?",
+   "usesStimulus": false,
+   "options": [
+    "4.9 m/s²",
+    "0.4 m/s²",
+    "2.5 m/s²",
+    "25 m/s²"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.dynamics.longitudinal-accel",
+   "explanation": "a = 3,500 / 1,400 = 2.5 m/s²."
+  },
+  {
+   "id": "Q-08-03",
+   "module": "mod08-dynamics",
+   "topic": "Drag",
+   "prompt": "What is the drag at 30 m/s with ρ = 1.225 kg/m³, C_d = 0.28 and A = 2.2 m²?",
+   "usesStimulus": false,
+   "options": [
+    "3,400 N",
+    "679 N",
+    "11 N",
+    "340 N"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.aero-drag",
+   "explanation": "½ × 1.225 × 0.28 × 2.2 × 30² = 340 N."
+  },
+  {
+   "id": "Q-08-04",
+   "module": "mod08-dynamics",
+   "topic": "Grade",
+   "prompt": "How large is the slope force on 1,500 kg on a 10% grade?",
+   "usesStimulus": false,
+   "options": [
+    "1,464 N",
+    "14,710 N",
+    "14,637 N",
+    "150 N"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.dynamics.grade-resistance",
+   "explanation": "m·g·sin(arctan 0.10) = 14,710 × 0.0995 = 1,464 N."
+  },
+  {
+   "id": "Q-08-05",
+   "module": "mod08-dynamics",
+   "topic": "Load transfer",
+   "prompt": "How much load moves for m = 1,500 kg, a = 5 m/s², h = 0.54 m and L = 2.70 m?",
+   "usesStimulus": false,
+   "options": [
+    "300 N",
+    "1,500 N",
+    "37,500 N",
+    "7,500 N"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.dynamics.weight-transfer-longitudinal",
+   "explanation": "1,500 × 5 × 0.54 / 2.70 = 1,500 N."
+  },
+  {
+   "id": "Q-08-06",
+   "module": "mod08-dynamics",
+   "topic": "Understeer",
+   "prompt": "What does a positive understeer gradient mean?",
+   "usesStimulus": false,
+   "options": [
+    "The car becomes unstable above a critical speed",
+    "The steering has no effect",
+    "The rear tires slip more than the front tires",
+    "The car needs more steering angle as lateral acceleration grows"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.understeer-gradient",
+   "explanation": "With K_us > 0 the front slips more than the rear, which is stable."
+  },
+  {
+   "id": "Q-08-07",
+   "module": "mod08-dynamics",
+   "topic": "Moving the CG",
+   "prompt": "Heavy luggage moves the center of gravity rearward. What happens to the understeer gradient?",
+   "usesStimulus": false,
+   "options": [
+    "It rises, toward more understeer",
+    "It becomes infinite",
+    "It falls, toward oversteer",
+    "It stays the same"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.dynamics.understeer-gradient",
+   "explanation": "A larger a and smaller b reduce the first term and increase the second."
+  },
+  {
+   "id": "Q-08-08",
+   "module": "mod08-dynamics",
+   "topic": "Steady turn",
+   "prompt": "A car drives at 20 m/s on a 100 m radius. What is its yaw rate?",
+   "usesStimulus": false,
+   "options": [
+    "0.2 rad/s",
+    "5 rad/s",
+    "0.05 rad/s",
+    "2 rad/s"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.dynamics.bicycle-lateral",
+   "explanation": "r = v / R = 20 / 100 = 0.2 rad/s."
+  },
+  {
+   "id": "Q-08-09",
+   "module": "mod08-dynamics",
+   "topic": "Model limit",
+   "prompt": "When does the linear bicycle model stop being valid in KINERA?",
+   "usesStimulus": false,
+   "options": [
+    "Above 6 m/s",
+    "Above 45° of steering wheel angle",
+    "Only on ice",
+    "Above 6° of slip or 0.4 g of lateral acceleration"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.tire-linear-lateral",
+   "explanation": "Real tires stop following the straight line F_y = C_α·α there."
+  },
+  {
+   "id": "Q-08-10",
+   "module": "mod08-dynamics",
+   "topic": "Critical speed",
+   "prompt": "An oversteering car has L = 2.70 m and K_us = −0.002 rad/(m/s²). What is its critical speed?",
+   "usesStimulus": false,
+   "options": [
+    "18.4 m/s",
+    "5.4 m/s",
+    "36.7 m/s",
+    "1,350 m/s"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.dynamics.understeer-gradient",
+   "explanation": "√(2.70 / 0.002) = 36.7 m/s, about 132 km/h."
+  }
+ ]
+}

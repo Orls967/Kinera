@@ -1,0 +1,77 @@
+# id | failure mode | cause | symptom | safeguard
+vehicle.structure.unibody|Sill or pillar fatigue crack|Repeated torsion, or corrosion at a spot weld|Creaks, door gaps that change, vague handling|Closed high-strength sections and sealed seams
+vehicle.structure.ladder-frame|Rail crack at a bracket or crossmember weld|Off-road twist with a heavy payload|Bent rail, uneven ride height, body misalignment|Boxed rails, gusseted joints, payload limit
+vehicle.structure.front-subframe|Bushing tear or bolt loosening|Curb impact, or bolts below their torque|Clunk when braking, steering pulls to one side|Torqued and marked bolts, voided rubber bushings
+vehicle.structure.rear-subframe|Bushing wear or corroded mount|Drive torque reversals and road salt|Rear shift felt on throttle lift-off, tire wear|Coated steel, large-diameter bushings
+vehicle.structure.powertrain-mounts|Rubber tear or fluid leak|Heat ageing and torque reaction cycles|Idle vibration, thump when shifting|Torque rod limits rock, periodic inspection
+ice.engine.assembly|Overspeed or overheating|Missed downshift, or coolant loss|Fuel cut near redline, power loss, WARN_RPM_CLAMPED|Rev limiter and coolant temperature warning
+ice.engine.block|Cylinder scuffing or cracked bore wall|Oil film loss, or freezing without antifreeze|Oil use, low compression, coolant loss|Cast-iron liners or coating, correct coolant mix
+ice.engine.cylinder-head|Head gasket leak or warped deck|Overheating, or uneven bolt load|White exhaust smoke, coolant loss, misfire|Multi-layer steel gasket, staged bolt torque
+ice.engine.piston|Ring land break or skirt scuffing|Engine knock, or too little lubrication|Blow-by, oil smoke, falling compression|Knock sensor retards spark, oil jets cool the crown
+ice.engine.connecting-rod|Rod bolt fatigue or bearing seizure|Overspeed inertia load, or oil starvation|Rod knock that rises with speed, then seizure|Rev limiter, forged rod, stretch-controlled bolts
+ice.engine.crankshaft|Bearing wear or fillet fatigue crack|Oil film collapse, or torsional resonance|Low oil pressure, deep knock, vibration|Rolled fillets and a torsional damper
+ice.engine.valvetrain|Timing slip or valve float|Worn chain or tensioner, or overspeed|Misfire, rattle, valve touches the piston|Hydraulic tensioner and rev limiter
+ice.intake.manifold|Vacuum leak or stuck throttle|Hardened gasket, or carbon deposits|High or hunting idle, lean mixture code|Return spring, twin position sensors, limp mode
+ice.fuel.delivery-system|Clogged injector or weak pump|Dirty fuel, or running on a near-empty tank|Lean misfire, power loss under load|Fuel filter and rail pressure feedback
+ice.exhaust.manifold-system|Manifold crack or melted catalyst|Thermal cycling, or repeated misfire|Ticking when cold, blocked flow, high emissions|Flexible joint and oxygen sensor monitoring
+ice.cooling.radiator-loop|Coolant loss or stuck thermostat|Hose ageing, or failed water pump seal|Temperature climbs at low road speed|Pressure cap, electric fan, temperature warning
+ice.lubrication.oil-circuit|Loss of oil pressure|Low level, blocked pickup, or worn pump|Warning lamp, noisy lifters, bearing damage|Relief valve, filter bypass, pressure switch
+ev.battery.pack|Deep discharge or thermal runaway|High current at low charge, cell damage|Voltage sag, power limit, WARN_BATTERY_DEPLETED|Management system limits current; pack fuse
+ev.battery.enclosure|Seal breach or crushed tray|Underbody strike, or aged gasket|Water inside, isolation fault|Side crush beams, skid plate, isolation monitor
+ev.battery.cell-module|Cell imbalance or internal short|Lithium plating from cold fast charging|One cell group hits its limit early|Cell balancing and temperature-limited charging
+ev.bms.controller|Wrong charge estimate or lost sensing|Sensor drift, or an open sense wire|Range jumps, unexpected power limit|Redundant voltage sensing, contactors open on fault
+ev.hv.pdu-cabling|Isolation loss or loose lug|Chafed insulation, or low bolt torque|Isolation warning, hot connector, shutdown|Interlock loop, orange shielding, main fuse
+ev.thermal.battery-motor-loop|Coolant leak or pump failure|Damaged hose, or seized electric pump|Power limit in heat, slow fast charging|Temperature sensors and derating strategy
+ev.inverter.front|Power switch overheating|Long peak current, or weak coolant flow|Front torque limited, efficiency drops|Junction temperature model limits current
+ev.inverter.rear|Power switch overheating|Long peak current, or weak coolant flow|Rear torque limited, efficiency drops|Junction temperature model limits current
+ev.motor.front|Winding overheating or bearing wear|Holding torque at standstill, shaft currents|Torque roll-off, whine, WARN_RPM_CLAMPED|Winding sensor, shaft grounding, speed limit
+ev.motor.rear|Winding overheating or bearing wear|Repeated full launches, shaft currents|Torque roll-off, whine, WARN_RPM_CLAMPED|Winding sensor, shaft grounding, speed limit
+ev.motor.pmsm|Partial loss of magnetism|Rotor too hot during strong field weakening|Less torque for the same current|Rotor temperature estimate and current limit
+ev.motor.induction|Rotor bar crack or overheating|High slip at high load|Torque ripple, extra heat, lower efficiency|Slip control and rotor thermal model
+ice.clutch.flywheel|Heat cracks or worn starter teeth|Long clutch slip, repeated starts|Judder on take-up, grinding starter|Resurface or replace with the clutch
+ice.clutch.disc-pressure-plate|Lining wear, slip and glazing|Riding the clutch, or oil on the lining|Engine speed rises without acceleration|Clamp capacity above peak torque
+ice.transmission.manual.gear-set|Synchronizer wear or gear pitting|Forced shifts, or low and old oil|Grinding on engagement, jumps out of gear|Correct oil, clutch fully released on shifts
+ice.transmission.transaxle|Bearing or final-drive wear|Low oil level, or shock launches|Whine that follows road speed, leaks|Oil level check and magnetic drain plug
+ice.transmission.automatic-conceptual|Clutch pack slip or valve wear|Overheated or degraded fluid|Shift flare, harsh or late shifts|Fluid cooler and temperature-based shift map
+ev.transmission.reduction-gearbox-front|Gear tooth pitting or bearing noise|High launch torque, thin oil film|Whine that changes with drive and regen|Ground helical gears and torque ramp limit
+ev.transmission.reduction-gearbox-rear|Gear tooth pitting or bearing noise|High launch torque, thin oil film|Whine that changes with drive and regen|Ground helical gears and torque ramp limit
+drivetrain.common.universal-joint|Needle bearing wear|Dry grease, or too large a joint angle|Clunk on take-up, vibration with speed|Greased, sealed caps and small, equal angles
+drivetrain.common.driveshaft-main|Whirl at critical speed or tube dent|Lost balance weight, or an impact|Vibration that grows with road speed|Balanced tube, critical speed above the maximum
+drivetrain.common.driveshaft-front|Joint wear or spline seizure|Locked 4WD on dry road, dry splines|Vibration, clunk when 4WD engages|Slip spline grease, 2H on dry road
+drivetrain.common.driveshaft-rear|Center bearing or joint wear|Water ingress, or torque reversals|Drone at one road speed, take-up clunk|Sealed center bearing and balanced shaft
+drivetrain.fwd.front-differential|Pinion gear and cross-shaft wear|One wheel spinning for a long time|Clicks in turns, metal in the oil|Traction control limits one-wheel spin
+drivetrain.rwd.rear-differential|Ring and pinion scoring|Low oil, or wrong gear contact pattern|Howl on drive or coast|Hypoid oil and set backlash and preload
+drivetrain.awd.center-differential|Coupling wear or overheating|Mismatched tire sizes, long wheel slip|Binding in tight turns, lost torque split|Four matched tires, temperature protection
+drivetrain.awd.front-differential|Gear wear or seal leak|Heavy front torque share, low oil|Whine, oil on the housing|Oil level check and torque split limit
+drivetrain.awd.rear-differential|Gear wear or seal leak|Long loose-surface driving, low oil|Whine, oil on the housing|Oil level check and coupling protection
+drivetrain.4wd.transfer-case|Driveline wind-up, chain stretch|4H or 4L on a dry, grippy road|Tight turns bind and hop, WARN_4WD_WINDUP_RISK|Use 2H on dry road, 4H and 4L on loose ground
+drivetrain.4wd.front-differential|Tooth break under wind-up|Locked 4WD turning on a grippy road|Bang under load, WARN_4WD_WINDUP_RISK|Hub disconnect, 2H on dry road
+drivetrain.4wd.rear-differential|Axle or gear overload|Low range torque with one wheel stuck|Loss of drive, metal in the oil|Low range torque limit, smooth throttle
+drivetrain.ev.front-differential|Pinion gear wear|Instant torque with one wheel on ice|Clicks in turns, one wheel spins|Motor torque control reacts within milliseconds
+drivetrain.ev.rear-differential|Pinion gear wear|Repeated launches with uneven grip|Clicks in turns, one wheel spins|Motor torque control reacts within milliseconds
+drivetrain.common.cv-joint|Boot tear, then ball and race wear|Boot ageing, high torque at full steer|Grease on the wheel, clicking in turns|Inspect boots, limit joint angle
+drivetrain.common.axle-shaft-front-left|Torsional failure or spline wear|Launch at full steer, shock load|Lost drive to the wheel, clunk|Induction-hardened shaft, torque ramp
+drivetrain.common.axle-shaft-front-right|Torsional failure or spline wear|Launch at full steer, shock load|Lost drive to the wheel, clunk|Induction-hardened shaft, torque ramp
+drivetrain.common.axle-shaft-rear-left|Torsional failure or spline wear|Clutch-drop launch, wheel hop|Lost drive to the wheel, clunk|Induction-hardened shaft, torque ramp
+drivetrain.common.axle-shaft-rear-right|Torsional failure or spline wear|Clutch-drop launch, wheel hop|Lost drive to the wheel, clunk|Induction-hardened shaft, torque ramp
+vehicle.suspension.front-control-arm|Ball joint wear or bent arm|Pothole impact, or torn dust boot|Clunk, steering wander, inner tire wear|Sealed ball joint, inspection after impact
+vehicle.suspension.rear-control-arm|Bushing wear or bent link|Curb impact, aged rubber|Rear steers itself, uneven tire wear|Alignment check, matched bushing stiffness
+vehicle.suspension.coil-spring|Coil fracture or sag|Corrosion pit under cyclic stress|Low corner, knock over bumps|Shot peening and coating, bump stop
+vehicle.suspension.damper|Seal leak or loss of damping|Worn rod seal, overheated oil|Repeated bouncing, longer stops on rough road|Replace in pairs, gas-pressurized design
+vehicle.suspension.anti-roll-bar|Drop link or bushing wear|Repeated roll cycles|Rattle over small bumps, more body roll|Ball-jointed links; watch for WARN_WHEEL_LIFT
+vehicle.steering.column-wheel|Joint play or stiff column|Worn intermediate joint|Free play at the wheel, notchy feel|Collapsible column, sealed joints
+vehicle.steering.rack-pinion|Rack wear or assist loss|Torn gaiter, or failed assist motor|Heavy steering, play around center|Mechanical link stays if assist fails
+vehicle.steering.tie-rod|Ball stud wear|Lost grease, or curb impact|Toe change, shimmy, feathered tires|Locking nut, alignment check
+vehicle.braking.pedal-booster|Loss of vacuum or assist|Diaphragm leak, failed check valve|Hard pedal, longer stopping distance|Check valve stores one or two assisted stops
+vehicle.braking.master-cylinder|Internal seal bypass|Worn cup seal, contaminated fluid|Pedal sinks slowly, uneven circuits|Two separate circuits, level warning
+vehicle.braking.abs-modulator|Stuck valve or lost speed signal|Dirty fluid, broken sensor wire|Warning lamp, wheels can lock hard|Falls back to normal brakes without ABS
+vehicle.braking.hydraulic-lines|Line corrosion or vapor lock|Road salt, or old fluid that has absorbed water|Spongy pedal, fluid loss|Diagonal split circuits, regular fluid change
+vehicle.braking.caliper|Seized piston or slide pin|Corrosion, torn dust boot|Pull to one side, hot wheel, uneven pads|Square-cut seal retracts the piston
+vehicle.braking.pads|Friction fade or worn lining|Repeated stops from high speed|Longer stops, smell, squeal|Wear indicator, heat-stable compound
+vehicle.braking.disc-rotor|Thickness variation or heat cracks|Uneven pad deposits, thermal shock|Pedal pulses, steering shake|Vented rotor, minimum thickness limit
+vehicle.wheel.rim|Bent rim or loose wheel nuts|Pothole impact, wrong torque|Vibration, slow air loss|Cross-pattern torque, re-check after fitting
+vehicle.wheel.hub-bearing|Raceway spalling or preload loss|Water ingress, curb impact|Hum that changes in turns, wheel play|Sealed cartridge unit
+vehicle.wheel.tire|Grip saturation or carcass damage|Combined cornering and drive, low pressure|Slide or spin, WARN_TRACTION_SATURATED|Pressure monitoring, tread depth limit
+vehicle.wheel.contact-patch|Loss of grip|Demand above the friction limit, standing water|Locked or spinning wheel, WARN_WHEEL_LOCK_FRONT|Friction-circle limit, tread drains water
+vehicle.axle.front|Overload or misalignment|Payload above rating, curb impact|Wander, uneven tire wear|Axle load rating, alignment check
+vehicle.axle.rear|Overload or misalignment|Payload above rating, curb impact|Rear steps to one side, tire wear|Axle load rating, alignment check

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" fill="none">
+  <defs>
+  <marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#00E5FF"/></marker>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#F59E0B"/></marker>
+  <marker id="e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#10B981"/></marker>
+  <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#EF4444"/></marker>
+</defs>
+  <rect width="360" height="150" rx="8" fill="#0B0E13" stroke="#262F3D" stroke-width="1.3"/>
+  <rect x="0" y="0" width="360" height="32" rx="8" fill="#121720"/>
+  <line x1="0" y1="32" x2="360" y2="32" stroke="#262F3D"/>
+  <line x1="36" y1="36" x2="36" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="72" y1="36" x2="72" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="108" y1="36" x2="108" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="144" y1="36" x2="144" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="180" y1="36" x2="180" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="216" y1="36" x2="216" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="252" y1="36" x2="252" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="288" y1="36" x2="288" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="324" y1="36" x2="324" y2="144" stroke="#151C26" stroke-width="0.8"/>
+  <rect x="10" y="7" width="3.5" height="18" rx="1.5" fill="#F59E0B"/>
+  <text x="19" y="18" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="10.2" font-weight="700">Lateral Weight Transfer</text>
+  <text x="19" y="28.5" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8">ΔF_z,lat ≈ m · a_y · h / t</text>
+  <text x="350" y="19" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.2">SSF = t / 2h</text>
+  <line x1="28" y1="126" x2="196" y2="126" stroke="#475569" stroke-width="2"/><rect x="54" y="68" width="116" height="40" rx="6" transform="rotate(4 112 88)" fill="#182230" stroke="#C8D0DC"/><line x1="68" y1="126" x2="68" y2="104" stroke="#3B82F6" stroke-width="2" marker-end="url(#c)"/><line x1="156" y1="126" x2="156" y2="56" stroke="#EF4444" stroke-width="2.8" marker-end="url(#r)"/><text x="210" y="70" fill="#EF4444" font-family="JetBrains Mono,monospace" font-size="8">Outer F_z + ΔF_z</text><text x="210" y="90" fill="#3B82F6" font-family="JetBrains Mono,monospace" font-size="8">Inner F_z − ΔF_z</text><text x="210" y="112" fill="#F59E0B" font-family="JetBrains Mono,monospace" font-size="7.8">Lift if a_y &gt; t/(2h)·g</text>
+</svg>

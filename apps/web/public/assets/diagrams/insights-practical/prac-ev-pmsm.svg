@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 233" width="480" height="233" role="img" aria-label="In practice: Permanent Magnet Synchronous Motor (PMSM)">
+  <rect x="0.75" y="0.75" width="478.5" height="231.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#34D399"/>
+  <text x="18" y="26" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">IN PRACTICE · TOPIC 33 OF 37</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Permanent Magnet Synchronous Motor (PMSM)</text>
+  <rect x="18" y="71" width="444" height="67.75" rx="6" fill="#0F172A" stroke="#34D399"/>
+  <text x="30" y="87" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">WHERE IT IS USED</text>
+  <text x="30" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">High-efficiency interior permanent magnet motors power</text>
+  <text x="30" y="122.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">nearly all modern long-range passenger EVs.</text>
+  <rect x="18" y="148.75" width="444" height="67.75" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="164.75" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">WHAT IT CONNECTS TO</text>
+  <text x="30" y="182.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Excited by Traction Inverter, mechanically coupled to</text>
+  <text x="30" y="200.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Single-Speed Reduction Gearbox.</text>
+</svg>

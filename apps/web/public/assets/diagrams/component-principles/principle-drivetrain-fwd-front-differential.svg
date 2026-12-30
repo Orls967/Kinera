@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 180" width="560" height="180" role="img" aria-label="Working principle: ICE FWD Front Differential">
+  <rect x="0.75" y="0.75" width="558.5" height="178.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">ICE FWD Front Differential</text>
+  <text x="546" y="24" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">drivetrain.fwd.front-differential</text>
+  <rect x="14" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="30" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Helical final-drive ring</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">gear spins the differential</text>
+  <text x="22" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">carrier at wheel-average</text>
+  <text x="22" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">RPM.</text>
+  <rect x="196" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="212" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="212" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="204" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Spider gears rotate on their</text>
+  <text x="204" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">cross pin only when left and</text>
+  <text x="204" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">right wheel speeds differ</text>
+  <text x="204" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">(cornering or wheelspin).</text>
+  <path d="M 185 105 l 7 4 l -7 4 z" fill="#F59E0B"/>
+  <rect x="378" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="394" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="394" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="386" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">In Open mode, spider torque</text>
+  <text x="386" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">balance enforces T_L = T_R</text>
+  <text x="386" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">&lt;= min(T_cap,L, T_cap,R);</text>
+  <text x="386" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">LSD biases up to TBR*T_low</text>
+  <text x="386" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">+ T_preload; Locked forces</text>
+  <text x="386" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">omega_L = omega_R.</text>
+  <path d="M 367 105 l 7 4 l -7 4 z" fill="#F59E0B"/>
+</svg>

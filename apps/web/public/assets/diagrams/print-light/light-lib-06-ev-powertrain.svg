@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 570" width="720" height="570" role="img" aria-label="Print sheet: Electric Vehicle Powertrain">
+  <rect x="1" y="1" width="718" height="568" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">MODULE 6</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Electric Vehicle Powertrain</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <text x="24" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">What to learn</text>
+  <text x="370" y="96" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Formulas</text>
+  <rect x="24" y="108" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="118" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Convert between kWh and SI Joules (1 kWh =</text>
+  <text x="43" y="135" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">3.6 MJ) and solve terminal voltage V_term =</text>
+  <text x="43" y="152" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">V_oc - I_batt·R_int.</text>
+  <rect x="24" y="166" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="176" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Analyze BMS discharge ceilings (165 kW</text>
+  <text x="43" y="193" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">single / 240 kW dual), 2% low-SOC cutoff,</text>
+  <text x="43" y="210" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">and &gt;95% regen tapering.</text>
+  <rect x="24" y="224" width="11" height="11" fill="none" stroke="#0F172A"/>
+  <text x="43" y="234" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Evaluate software front/rear torque</text>
+  <text x="43" y="251" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">allocation in EV-DUAL-AWD without</text>
+  <text x="43" y="268" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">mechanical shafts.</text>
+  <text x="370" y="118" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">P = V_term·I, V_term = V_oc − I·R</text>
+  <text x="370" y="143" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">ΔSOC = −V_oc·I·Δt / E_pack</text>
+  <text x="24" y="306" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Words to know</text>
+  <text x="24" y="327" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">State of Charge: Fraction of remaining usable electrochemical battery energy.</text>
+  <text x="24" y="349" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">BMS: Battery Management System supervising voltage, current, SOC, thermal margins, and power caps.</text>
+  <text x="24" y="371" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Open-Circuit Voltage: Equilibrium pack voltage at zero load current.</text>
+  <text x="24" y="393" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12">Joule Heating: Internal resistive thermal loss inside battery cells and busbars.</text>
+  <text x="24" y="418" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Notes</text>
+  <line x1="24" y1="444" x2="696" y2="444" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="470" x2="696" y2="470" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="24" y1="496" x2="696" y2="496" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="24" y="486" width="672" height="48" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="503" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Battery Packs, Thevenin Voltage Sag, BMS Guardrails, Energy Accounting (Wh/km) &amp;</text>
+  <text x="36" y="521" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Dual-Motor Allocation</text>
+  <text x="24" y="558" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
+</svg>

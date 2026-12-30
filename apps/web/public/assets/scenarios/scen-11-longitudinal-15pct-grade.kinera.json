@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0.0",
+  "mode": "time_series_dynamics",
+  "configurationIds": [
+    "vehicle.config.ice-4wd"
+  ],
+  "driverInputs": {
+    "throttle": 1.0,
+    "brakeDemand": 0,
+    "steeringAngleRad": 0,
+    "gearIndex": 2,
+    "primeMoverRpm": null,
+    "fourWdMode": "4L",
+    "diffMode": "locked",
+    "evFrontSplit": null
+  },
+  "environment": {
+    "roadGradeRad": 0.1489,
+    "airDensityKgM3": 1.225,
+    "wheelMu": [
+      0.85,
+      0.85,
+      0.85,
+      0.85
+    ],
+    "gravityMps2": 9.80665
+  },
+  "solverConfig": {
+    "dtSec": 0.01,
+    "durationSec": 8.0,
+    "initialSpeedMps": 0.0,
+    "initialSoc": 0.8,
+    "absConceptualEnabled": true,
+    "matchedBaselineLock": false
+  }
+}

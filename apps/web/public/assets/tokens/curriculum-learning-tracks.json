@@ -1,0 +1,25 @@
+{
+  "personas": [
+    "Alya (ME Undergrad)",
+    "Rafi (EV Transition Learner)",
+    "Dr. Hendra (University Lecturer)",
+    "Dito (Analytical Enthusiast)"
+  ],
+  "tracks": [
+    {
+      "id": "J1",
+      "title": "Mechanics-to-Motion (ICE-FWD vs ICE-RWD)",
+      "estimatedMinutes": 45
+    },
+    {
+      "id": "J2",
+      "title": "EV Architecture & Regenerative Loop",
+      "estimatedMinutes": 40
+    },
+    {
+      "id": "J3",
+      "title": "Cornering, Friction Circle & Braking Safety",
+      "estimatedMinutes": 50
+    }
+  ]
+}

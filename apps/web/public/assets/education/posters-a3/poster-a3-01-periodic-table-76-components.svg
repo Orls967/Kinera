@@ -1,0 +1,459 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1123 1587" width="1123" height="1587" role="img" aria-label="Periodic Table of 76 KINERA Components">
+  <rect width="1123" height="1587" fill="#0B111C"/>
+  <rect x="0" y="0" width="1123" height="14" fill="#06B6D4"/>
+  <text x="36" y="72" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA ENGINEERING LAB WALL POSTER · A3 (01 / 10)</text>
+  <text x="36" y="132" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="44" font-weight="700">Periodic Table of 76 Automotive Components</text>
+  <text textLength="1081" lengthAdjust="spacingAndGlyphs" x="36" y="176" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="20">Complete Canonical Taxonomy: Structure (STR) · ICE Powerplant · EV Drive · Drivetrain (DRV) · Suspension/Steering (SUS) · Braking (BRK) · Wheels (WHL)</text>
+  <rect x="32" y="224" width="122" height="114" rx="8" fill="#0F172A" stroke="#94A3B8" stroke-width="1.6"/>
+  <text x="40" y="242" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11" font-weight="700">01</text>
+  <text x="146" y="242" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">STR</text>
+  <text x="93.0" y="278" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">UMS</text>
+  <text x="93.0" y="302" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Unibody</text>
+  <text x="93.0" y="315" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Monocoque Shell</text>
+  <rect x="166" y="224" width="122" height="114" rx="8" fill="#0F172A" stroke="#94A3B8" stroke-width="1.6"/>
+  <text x="174" y="242" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11" font-weight="700">02</text>
+  <text x="280" y="242" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">STR</text>
+  <text x="227.0" y="278" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">BOF</text>
+  <text x="227.0" y="302" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Body-on-Frame</text>
+  <text x="227.0" y="315" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Ladder Chassis</text>
+  <rect x="300" y="224" width="122" height="114" rx="8" fill="#0F172A" stroke="#94A3B8" stroke-width="1.6"/>
+  <text x="308" y="242" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11" font-weight="700">03</text>
+  <text x="414" y="242" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">STR</text>
+  <text x="361.0" y="278" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FSC</text>
+  <text x="361.0" y="302" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Front Subframe</text>
+  <text x="361.0" y="315" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Cradle</text>
+  <rect x="434" y="224" width="122" height="114" rx="8" fill="#0F172A" stroke="#94A3B8" stroke-width="1.6"/>
+  <text x="442" y="242" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11" font-weight="700">04</text>
+  <text x="548" y="242" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">STR</text>
+  <text x="495.0" y="278" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">RSC</text>
+  <text x="495.0" y="302" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rear Subframe</text>
+  <text x="495.0" y="315" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Cradle</text>
+  <rect x="568" y="224" width="122" height="114" rx="8" fill="#0F172A" stroke="#94A3B8" stroke-width="1.6"/>
+  <text x="576" y="242" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11" font-weight="700">05</text>
+  <text x="682" y="242" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">STR</text>
+  <text x="629.0" y="278" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">EMT</text>
+  <text x="629.0" y="302" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Engine / E-Axle</text>
+  <text x="629.0" y="315" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Elastic Mounts</text>
+  <rect x="702" y="224" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="710" y="242" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">06</text>
+  <text x="816" y="242" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="763.0" y="278" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">2I4</text>
+  <text x="763.0" y="302" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">2.0L Inline-4</text>
+  <text x="763.0" y="315" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Gasoline Engine</text>
+  <rect x="836" y="224" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="844" y="242" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">07</text>
+  <text x="950" y="242" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="897.0" y="278" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">ECB</text>
+  <text x="897.0" y="302" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Engine Cylinder</text>
+  <text x="897.0" y="315" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Block</text>
+  <rect x="970" y="224" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="978" y="242" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">08</text>
+  <text x="1084" y="242" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="1031.0" y="278" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">DCH</text>
+  <text x="1031.0" y="302" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">DOHC Cylinder</text>
+  <text x="1031.0" y="315" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Head</text>
+  <rect x="32" y="350" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="40" y="368" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">09</text>
+  <text x="146" y="368" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="93.0" y="404" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">PA</text>
+  <text x="93.0" y="428" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Piston Assembly</text>
+  <rect x="166" y="350" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="174" y="368" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">10</text>
+  <text x="280" y="368" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="227.0" y="404" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">CR</text>
+  <text x="227.0" y="428" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Connecting Rod</text>
+  <rect x="300" y="350" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="308" y="368" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">11</text>
+  <text x="414" y="368" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="361.0" y="404" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">C</text>
+  <text x="361.0" y="428" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Crankshaft</text>
+  <rect x="434" y="350" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="442" y="368" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">12</text>
+  <text x="548" y="368" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="495.0" y="404" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">CSV</text>
+  <text x="495.0" y="428" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Camshaft &amp;</text>
+  <text x="495.0" y="441" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Valvetrain</text>
+  <rect x="568" y="350" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="576" y="368" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">13</text>
+  <text x="682" y="368" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="629.0" y="404" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">IMT</text>
+  <text x="629.0" y="428" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Intake Manifold</text>
+  <text x="629.0" y="441" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">&amp; Throttle Body</text>
+  <rect x="702" y="350" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="710" y="368" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">14</text>
+  <text x="816" y="368" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="763.0" y="404" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FTP</text>
+  <text x="763.0" y="428" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Fuel Tank, Pump</text>
+  <text x="763.0" y="441" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">&amp; Injectors</text>
+  <rect x="836" y="350" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="844" y="368" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">15</text>
+  <text x="950" y="368" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="897.0" y="404" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">EMC</text>
+  <text x="897.0" y="428" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Exhaust Manifold</text>
+  <text x="897.0" y="441" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">&amp; Catalytic Pipe</text>
+  <rect x="970" y="350" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="978" y="368" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">16</text>
+  <text x="1084" y="368" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="1031.0" y="404" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">LCR</text>
+  <text x="1031.0" y="428" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Liquid Cooling</text>
+  <text x="1031.0" y="441" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Radiator &amp; Pump</text>
+  <rect x="32" y="476" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="40" y="494" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">17</text>
+  <text x="146" y="494" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="93.0" y="530" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">OSP</text>
+  <text x="93.0" y="554" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Oil Sump, Pump &amp;</text>
+  <text x="93.0" y="567" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Galleries</text>
+  <rect x="166" y="476" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="174" y="494" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">18</text>
+  <text x="280" y="494" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="227.0" y="530" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">HVT</text>
+  <text x="227.0" y="554" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">High-Voltage</text>
+  <text x="227.0" y="567" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Traction Battery</text>
+  <rect x="300" y="476" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="308" y="494" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">19</text>
+  <text x="414" y="494" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="361.0" y="530" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">SBT</text>
+  <text x="361.0" y="554" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Structural</text>
+  <text x="361.0" y="567" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Battery Tray</text>
+  <rect x="434" y="476" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="442" y="494" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">20</text>
+  <text x="548" y="494" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="495.0" y="530" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">BCM</text>
+  <text x="495.0" y="554" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Battery Cell</text>
+  <text x="495.0" y="567" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Modules</text>
+  <rect x="568" y="476" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="576" y="494" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">21</text>
+  <text x="682" y="494" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="629.0" y="530" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">BMS</text>
+  <text x="629.0" y="554" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Battery</text>
+  <text x="629.0" y="567" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Management</text>
+  <rect x="702" y="476" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="710" y="494" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">22</text>
+  <text x="816" y="494" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="763.0" y="530" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">HJB</text>
+  <text x="763.0" y="554" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">HV Junction Box</text>
+  <text x="763.0" y="567" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">&amp; Bus Cabling</text>
+  <rect x="836" y="476" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="844" y="494" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">23</text>
+  <text x="950" y="494" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="897.0" y="530" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">ELT</text>
+  <text x="897.0" y="554" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">EV Liquid</text>
+  <text x="897.0" y="567" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Thermal Loop</text>
+  <rect x="970" y="476" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="978" y="494" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">24</text>
+  <text x="1084" y="494" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="1031.0" y="530" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FTI</text>
+  <text x="1031.0" y="554" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Front Traction</text>
+  <text x="1031.0" y="567" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Inverter</text>
+  <rect x="32" y="602" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="40" y="620" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">25</text>
+  <text x="146" y="620" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="93.0" y="656" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">RTI</text>
+  <text x="93.0" y="680" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rear Traction</text>
+  <text x="93.0" y="693" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Inverter</text>
+  <rect x="166" y="602" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="174" y="620" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">26</text>
+  <text x="280" y="620" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="227.0" y="656" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FEA</text>
+  <text x="227.0" y="680" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Front E-Axle</text>
+  <text x="227.0" y="693" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Traction Motor</text>
+  <rect x="300" y="602" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="308" y="620" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">27</text>
+  <text x="414" y="620" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="361.0" y="656" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">REA</text>
+  <text x="361.0" y="680" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rear E-Axle</text>
+  <text x="361.0" y="693" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Traction Motor</text>
+  <rect x="434" y="602" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="442" y="620" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">28</text>
+  <text x="548" y="620" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="495.0" y="656" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">PAR</text>
+  <text x="495.0" y="680" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">PMSM</text>
+  <text x="495.0" y="693" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Architecture</text>
+  <rect x="568" y="602" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="576" y="620" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">29</text>
+  <text x="682" y="620" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="629.0" y="656" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">AIM</text>
+  <text x="629.0" y="680" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">AC Induction</text>
+  <text x="629.0" y="693" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Motor</text>
+  <rect x="702" y="602" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="710" y="620" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">30</text>
+  <text x="816" y="620" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="763.0" y="656" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">EF</text>
+  <text x="763.0" y="680" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Engine Flywheel</text>
+  <rect x="836" y="602" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="844" y="620" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">31</text>
+  <text x="950" y="620" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="897.0" y="656" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FCD</text>
+  <text x="897.0" y="680" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Friction Clutch</text>
+  <text x="897.0" y="693" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Disc &amp; Plate</text>
+  <rect x="970" y="602" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="978" y="620" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">32</text>
+  <text x="1084" y="620" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="1031.0" y="656" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">6SM</text>
+  <text x="1031.0" y="680" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">6-Speed Manual</text>
+  <text x="1031.0" y="693" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Gearbox</text>
+  <rect x="32" y="728" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="40" y="746" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">33</text>
+  <text x="146" y="746" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="93.0" y="782" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">IFT</text>
+  <text x="93.0" y="806" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Integrated Front</text>
+  <text x="93.0" y="819" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Transaxle</text>
+  <rect x="166" y="728" width="122" height="114" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="174" y="746" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">34</text>
+  <text x="280" y="746" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">ICE</text>
+  <text x="227.0" y="782" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">AT</text>
+  <text x="227.0" y="806" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Automatic</text>
+  <text x="227.0" y="819" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Transmission</text>
+  <rect x="300" y="728" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="308" y="746" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">35</text>
+  <text x="414" y="746" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="361.0" y="782" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FSS</text>
+  <text x="361.0" y="806" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Front Single-</text>
+  <text x="361.0" y="819" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Speed Reduction</text>
+  <rect x="434" y="728" width="122" height="114" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="442" y="746" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">36</text>
+  <text x="548" y="746" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">EV</text>
+  <text x="495.0" y="782" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">RSS</text>
+  <text x="495.0" y="806" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rear Single-</text>
+  <text x="495.0" y="819" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Speed Reduction</text>
+  <rect x="568" y="728" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="576" y="746" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">37</text>
+  <text x="682" y="746" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="629.0" y="782" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">UJ</text>
+  <text x="629.0" y="806" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Universal Joint</text>
+  <text x="629.0" y="819" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">(U-Joint)</text>
+  <rect x="702" y="728" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="710" y="746" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">38</text>
+  <text x="816" y="746" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="763.0" y="782" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">MLD</text>
+  <text x="763.0" y="806" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Main Propeller</text>
+  <text x="763.0" y="819" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Shaft</text>
+  <rect x="836" y="728" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="844" y="746" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">39</text>
+  <text x="950" y="746" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="897.0" y="782" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FPS</text>
+  <text x="897.0" y="806" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Front Propeller</text>
+  <text x="897.0" y="819" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Shaft</text>
+  <rect x="970" y="728" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="978" y="746" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">40</text>
+  <text x="1084" y="746" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="1031.0" y="782" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">RPS</text>
+  <text x="1031.0" y="806" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rear Propeller</text>
+  <text x="1031.0" y="819" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Shaft</text>
+  <rect x="32" y="854" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="40" y="872" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">41</text>
+  <text x="146" y="872" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="93.0" y="908" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">IFF</text>
+  <text x="93.0" y="932" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">ICE FWD Front</text>
+  <text x="93.0" y="945" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Differential</text>
+  <rect x="166" y="854" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="174" y="872" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">42</text>
+  <text x="280" y="872" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="227.0" y="908" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">IRR</text>
+  <text x="227.0" y="932" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">ICE RWD Rear</text>
+  <text x="227.0" y="945" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Differential</text>
+  <rect x="300" y="854" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="308" y="872" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">43</text>
+  <text x="414" y="872" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="361.0" y="908" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">ACD</text>
+  <text x="361.0" y="932" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">AWD Center</text>
+  <text x="361.0" y="945" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Differential</text>
+  <rect x="434" y="854" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="442" y="872" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">44</text>
+  <text x="548" y="872" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="495.0" y="908" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">AFD</text>
+  <text x="495.0" y="932" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">AWD Front</text>
+  <text x="495.0" y="945" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Differential</text>
+  <rect x="568" y="854" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="576" y="872" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">45</text>
+  <text x="682" y="872" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="629.0" y="908" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">ARD</text>
+  <text x="629.0" y="932" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">AWD Rear</text>
+  <text x="629.0" y="945" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Differential</text>
+  <rect x="702" y="854" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="710" y="872" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">46</text>
+  <text x="816" y="872" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="763.0" y="908" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">4TC</text>
+  <text x="763.0" y="932" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">4WD Transfer</text>
+  <text x="763.0" y="945" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Case</text>
+  <rect x="836" y="854" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="844" y="872" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">47</text>
+  <text x="950" y="872" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="897.0" y="908" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">4FD</text>
+  <text x="897.0" y="932" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">4WD Front</text>
+  <text x="897.0" y="945" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Differential</text>
+  <rect x="970" y="854" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="978" y="872" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">48</text>
+  <text x="1084" y="872" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="1031.0" y="908" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">4RD</text>
+  <text x="1031.0" y="932" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">4WD Rear</text>
+  <text x="1031.0" y="945" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Differential</text>
+  <rect x="32" y="980" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="40" y="998" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">49</text>
+  <text x="146" y="998" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="93.0" y="1034" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">EFD</text>
+  <text x="93.0" y="1058" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">EV Front</text>
+  <text x="93.0" y="1071" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Differential</text>
+  <rect x="166" y="980" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="174" y="998" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">50</text>
+  <text x="280" y="998" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="227.0" y="1034" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">ERD</text>
+  <text x="227.0" y="1058" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">EV Rear</text>
+  <text x="227.0" y="1071" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Differential</text>
+  <rect x="300" y="980" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="308" y="998" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">51</text>
+  <text x="414" y="998" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="361.0" y="1034" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">CVJ</text>
+  <text x="361.0" y="1058" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Constant-</text>
+  <text x="361.0" y="1071" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Velocity (CV)</text>
+  <rect x="434" y="980" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="442" y="998" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">52</text>
+  <text x="548" y="998" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="495.0" y="1034" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FLH</text>
+  <text x="495.0" y="1058" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Front-Left Half-</text>
+  <text x="495.0" y="1071" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Shaft</text>
+  <rect x="568" y="980" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="576" y="998" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">53</text>
+  <text x="682" y="998" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="629.0" y="1034" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FRH</text>
+  <text x="629.0" y="1058" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Front-Right</text>
+  <text x="629.0" y="1071" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Half-Shaft</text>
+  <rect x="702" y="980" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="710" y="998" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">54</text>
+  <text x="816" y="998" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="763.0" y="1034" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">RLA</text>
+  <text x="763.0" y="1058" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rear-Left Axle</text>
+  <text x="763.0" y="1071" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Shaft</text>
+  <rect x="836" y="980" width="122" height="114" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="844" y="998" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">55</text>
+  <text x="950" y="998" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">DRV</text>
+  <text x="897.0" y="1034" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">RRA</text>
+  <text x="897.0" y="1058" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rear-Right Axle</text>
+  <text x="897.0" y="1071" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Shaft</text>
+  <rect x="970" y="980" width="122" height="114" rx="8" fill="#0F172A" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="978" y="998" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">56</text>
+  <text x="1084" y="998" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">SUS</text>
+  <text x="1031.0" y="1034" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FCA</text>
+  <text x="1031.0" y="1058" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Front Control</text>
+  <text x="1031.0" y="1071" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Arms</text>
+  <rect x="32" y="1106" width="122" height="114" rx="8" fill="#0F172A" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="40" y="1124" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">57</text>
+  <text x="146" y="1124" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">SUS</text>
+  <text x="93.0" y="1160" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">RML</text>
+  <text x="93.0" y="1184" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rear Multi-Link</text>
+  <text x="93.0" y="1197" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Arms</text>
+  <rect x="166" y="1106" width="122" height="114" rx="8" fill="#0F172A" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="174" y="1124" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">58</text>
+  <text x="280" y="1124" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">SUS</text>
+  <text x="227.0" y="1160" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">HCS</text>
+  <text x="227.0" y="1184" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Helical Coil</text>
+  <text x="227.0" y="1197" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Springs</text>
+  <rect x="300" y="1106" width="122" height="114" rx="8" fill="#0F172A" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="308" y="1124" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">59</text>
+  <text x="414" y="1124" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">SUS</text>
+  <text x="361.0" y="1160" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">HTD</text>
+  <text x="361.0" y="1184" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Telescopic</text>
+  <text x="361.0" y="1197" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Dampers</text>
+  <rect x="434" y="1106" width="122" height="114" rx="8" fill="#0F172A" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="442" y="1124" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">60</text>
+  <text x="548" y="1124" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">SUS</text>
+  <text x="495.0" y="1160" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">ARS</text>
+  <text x="495.0" y="1184" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Anti-Roll</text>
+  <text x="495.0" y="1197" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Stabilizer Bar</text>
+  <rect x="568" y="1106" width="122" height="114" rx="8" fill="#0F172A" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="576" y="1124" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">61</text>
+  <text x="682" y="1124" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">SUS</text>
+  <text x="629.0" y="1160" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">SCW</text>
+  <text x="629.0" y="1184" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Steering Column</text>
+  <text x="629.0" y="1197" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">&amp; Wheel</text>
+  <rect x="702" y="1106" width="122" height="114" rx="8" fill="#0F172A" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="710" y="1124" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">62</text>
+  <text x="816" y="1124" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">SUS</text>
+  <text x="763.0" y="1160" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">RAP</text>
+  <text x="763.0" y="1184" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rack-and-Pinion</text>
+  <text x="763.0" y="1197" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Steering Gear</text>
+  <rect x="836" y="1106" width="122" height="114" rx="8" fill="#0F172A" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="844" y="1124" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">63</text>
+  <text x="950" y="1124" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">SUS</text>
+  <text x="897.0" y="1160" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">STR</text>
+  <text x="897.0" y="1184" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Steering Tie</text>
+  <text x="897.0" y="1197" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rods</text>
+  <rect x="970" y="1106" width="122" height="114" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.6"/>
+  <text x="978" y="1124" fill="#E11D48" font-family="ui-monospace,monospace" font-size="11" font-weight="700">64</text>
+  <text x="1084" y="1124" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">BRK</text>
+  <text x="1031.0" y="1160" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">BPB</text>
+  <text x="1031.0" y="1184" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Brake Pedal &amp;</text>
+  <text x="1031.0" y="1197" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Booster</text>
+  <rect x="32" y="1232" width="122" height="114" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.6"/>
+  <text x="40" y="1250" fill="#E11D48" font-family="ui-monospace,monospace" font-size="11" font-weight="700">65</text>
+  <text x="146" y="1250" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">BRK</text>
+  <text x="93.0" y="1286" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">TBM</text>
+  <text x="93.0" y="1310" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Tandem Brake</text>
+  <text x="93.0" y="1323" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Master Cylinder</text>
+  <rect x="166" y="1232" width="122" height="114" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.6"/>
+  <text x="174" y="1250" fill="#E11D48" font-family="ui-monospace,monospace" font-size="11" font-weight="700">66</text>
+  <text x="280" y="1250" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">BRK</text>
+  <text x="227.0" y="1286" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">AHM</text>
+  <text x="227.0" y="1310" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">ABS Hydraulic</text>
+  <text x="227.0" y="1323" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Modulator</text>
+  <rect x="300" y="1232" width="122" height="114" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.6"/>
+  <text x="308" y="1250" fill="#E11D48" font-family="ui-monospace,monospace" font-size="11" font-weight="700">67</text>
+  <text x="414" y="1250" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">BRK</text>
+  <text x="361.0" y="1286" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">BHC</text>
+  <text x="361.0" y="1310" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Brake Hydraulic</text>
+  <text x="361.0" y="1323" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Circuit &amp; Lines</text>
+  <rect x="434" y="1232" width="122" height="114" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.6"/>
+  <text x="442" y="1250" fill="#E11D48" font-family="ui-monospace,monospace" font-size="11" font-weight="700">68</text>
+  <text x="548" y="1250" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">BRK</text>
+  <text x="495.0" y="1286" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">HBC</text>
+  <text x="495.0" y="1310" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Hydraulic Brake</text>
+  <text x="495.0" y="1323" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Caliper</text>
+  <rect x="568" y="1232" width="122" height="114" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.6"/>
+  <text x="576" y="1250" fill="#E11D48" font-family="ui-monospace,monospace" font-size="11" font-weight="700">69</text>
+  <text x="682" y="1250" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">BRK</text>
+  <text x="629.0" y="1286" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FBP</text>
+  <text x="629.0" y="1310" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Friction Brake</text>
+  <text x="629.0" y="1323" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Pads</text>
+  <rect x="702" y="1232" width="122" height="114" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.6"/>
+  <text x="710" y="1250" fill="#E11D48" font-family="ui-monospace,monospace" font-size="11" font-weight="700">70</text>
+  <text x="816" y="1250" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">BRK</text>
+  <text x="763.0" y="1286" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">VCI</text>
+  <text x="763.0" y="1310" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Vented Cast-Iron</text>
+  <text x="763.0" y="1323" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Disc Rotors</text>
+  <rect x="836" y="1232" width="122" height="114" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.6"/>
+  <text x="844" y="1250" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">71</text>
+  <text x="950" y="1250" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">WHL</text>
+  <text x="897.0" y="1286" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">AWR</text>
+  <text x="897.0" y="1310" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Alloy Wheel Rim</text>
+  <rect x="970" y="1232" width="122" height="114" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.6"/>
+  <text x="978" y="1250" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">72</text>
+  <text x="1084" y="1250" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">WHL</text>
+  <text x="1031.0" y="1286" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">WHB</text>
+  <text x="1031.0" y="1310" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Wheel Hub &amp;</text>
+  <text x="1031.0" y="1323" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Bearing Unit</text>
+  <rect x="32" y="1358" width="122" height="114" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.6"/>
+  <text x="40" y="1376" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">73</text>
+  <text x="146" y="1376" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">WHL</text>
+  <text x="93.0" y="1412" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">PRT</text>
+  <text x="93.0" y="1436" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Pneumatic Radial</text>
+  <text x="93.0" y="1449" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Tire</text>
+  <rect x="166" y="1358" width="122" height="114" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.6"/>
+  <text x="174" y="1376" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">74</text>
+  <text x="280" y="1376" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">WHL</text>
+  <text x="227.0" y="1412" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">TRC</text>
+  <text x="227.0" y="1436" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Tire-Road</text>
+  <text x="227.0" y="1449" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Contact Patch</text>
+  <rect x="300" y="1358" width="122" height="114" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.6"/>
+  <text x="308" y="1376" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">75</text>
+  <text x="414" y="1376" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">WHL</text>
+  <text x="361.0" y="1412" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">FAA</text>
+  <text x="361.0" y="1436" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Front Axle</text>
+  <text x="361.0" y="1449" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Assembly</text>
+  <rect x="434" y="1358" width="122" height="114" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.6"/>
+  <text x="442" y="1376" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">76</text>
+  <text x="548" y="1376" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">WHL</text>
+  <text x="495.0" y="1412" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="24" font-weight="700">RAA</text>
+  <text x="495.0" y="1436" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Rear Axle</text>
+  <text x="495.0" y="1449" text-anchor="middle" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="9.5">Assembly</text>
+  <text x="36" y="1548" fill="#64748B" font-family="ui-monospace,monospace" font-size="15">KINERA — Explore the Mechanics. Understand the Motion.  |  ISO 8855 · Strict SI · 76 Canonical IDs</text>
+</svg>

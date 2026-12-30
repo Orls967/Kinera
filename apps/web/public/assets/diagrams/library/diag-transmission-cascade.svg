@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" fill="none">
+  <defs>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00E5FF"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EF4444"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3B82F6"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="520" rx="12" fill="#0B0E13" stroke="#262F3D" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="74" rx="12" fill="#121720"/>
+  <line x1="0" y1="74" x2="1200" y2="74" stroke="#262F3D" stroke-width="1.5"/>
+  <line x1="40" y1="78" x2="40" y2="504" stroke="#151C26" stroke-width="1"/><line x1="80" y1="78" x2="80" y2="504" stroke="#151C26" stroke-width="1"/><line x1="120" y1="78" x2="120" y2="504" stroke="#151C26" stroke-width="1"/><line x1="160" y1="78" x2="160" y2="504" stroke="#151C26" stroke-width="1"/><line x1="200" y1="78" x2="200" y2="504" stroke="#151C26" stroke-width="1"/><line x1="240" y1="78" x2="240" y2="504" stroke="#151C26" stroke-width="1"/><line x1="280" y1="78" x2="280" y2="504" stroke="#151C26" stroke-width="1"/><line x1="320" y1="78" x2="320" y2="504" stroke="#151C26" stroke-width="1"/><line x1="360" y1="78" x2="360" y2="504" stroke="#151C26" stroke-width="1"/><line x1="400" y1="78" x2="400" y2="504" stroke="#151C26" stroke-width="1"/><line x1="440" y1="78" x2="440" y2="504" stroke="#151C26" stroke-width="1"/><line x1="480" y1="78" x2="480" y2="504" stroke="#151C26" stroke-width="1"/><line x1="520" y1="78" x2="520" y2="504" stroke="#151C26" stroke-width="1"/><line x1="560" y1="78" x2="560" y2="504" stroke="#151C26" stroke-width="1"/><line x1="600" y1="78" x2="600" y2="504" stroke="#151C26" stroke-width="1"/><line x1="640" y1="78" x2="640" y2="504" stroke="#151C26" stroke-width="1"/><line x1="680" y1="78" x2="680" y2="504" stroke="#151C26" stroke-width="1"/><line x1="720" y1="78" x2="720" y2="504" stroke="#151C26" stroke-width="1"/><line x1="760" y1="78" x2="760" y2="504" stroke="#151C26" stroke-width="1"/><line x1="800" y1="78" x2="800" y2="504" stroke="#151C26" stroke-width="1"/><line x1="840" y1="78" x2="840" y2="504" stroke="#151C26" stroke-width="1"/><line x1="880" y1="78" x2="880" y2="504" stroke="#151C26" stroke-width="1"/><line x1="920" y1="78" x2="920" y2="504" stroke="#151C26" stroke-width="1"/><line x1="960" y1="78" x2="960" y2="504" stroke="#151C26" stroke-width="1"/><line x1="1000" y1="78" x2="1000" y2="504" stroke="#151C26" stroke-width="1"/><line x1="1040" y1="78" x2="1040" y2="504" stroke="#151C26" stroke-width="1"/><line x1="1080" y1="78" x2="1080" y2="504" stroke="#151C26" stroke-width="1"/><line x1="1120" y1="78" x2="1120" y2="504" stroke="#151C26" stroke-width="1"/><line x1="1160" y1="78" x2="1160" y2="504" stroke="#151C26" stroke-width="1"/><line x1="20" y1="80" x2="1180" y2="80" stroke="#151C26" stroke-width="1"/><line x1="20" y1="120" x2="1180" y2="120" stroke="#151C26" stroke-width="1"/><line x1="20" y1="160" x2="1180" y2="160" stroke="#151C26" stroke-width="1"/><line x1="20" y1="200" x2="1180" y2="200" stroke="#151C26" stroke-width="1"/><line x1="20" y1="240" x2="1180" y2="240" stroke="#151C26" stroke-width="1"/><line x1="20" y1="280" x2="1180" y2="280" stroke="#151C26" stroke-width="1"/><line x1="20" y1="320" x2="1180" y2="320" stroke="#151C26" stroke-width="1"/><line x1="20" y1="360" x2="1180" y2="360" stroke="#151C26" stroke-width="1"/><line x1="20" y1="400" x2="1180" y2="400" stroke="#151C26" stroke-width="1"/><line x1="20" y1="440" x2="1180" y2="440" stroke="#151C26" stroke-width="1"/><line x1="20" y1="480" x2="1180" y2="480" stroke="#151C26" stroke-width="1"/>
+  <rect x="24" y="18" width="4" height="38" rx="2" fill="#00E5FF"/>
+  <text x="38" y="37" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="19" font-weight="700">Module 03 — Torque Multiplication &amp; Speed Scaling Cascade (ICE 6-Speed vs EV Single-Speed)</text>
+  <text x="38" y="57" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">T_out = T_in · G · η | RPM_wheel = RPM_in / (|G| · F) | 4WD 4L Low-Range = 36.81:1 total reduction</text>
+  <text x="1176" y="38" text-anchor="end" fill="#374357" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="700">KINERA CAD SPEC · SI</text>
+  
+    <!-- Top Cascade Flowchart -->
+    <rect x="35" y="96" width="215" height="122" rx="8" fill="#151A22" stroke="#F59E0B" stroke-width="2"/>
+    <text x="52" y="124" fill="#FCD34D" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">1. Prime Mover</text>
+    <text x="52" y="148" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">ICE: 205 N·m (800–6.8k)</text>
+    <text x="52" y="168" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">EV: 310 N·m (0–14k RPM)</text>
+    <text x="52" y="196" fill="#7B879B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">P = T_in · ω_in</text>
+    <line x1="250" y1="157" x2="306" y2="157" stroke="#00E5FF" stroke-width="3" marker-end="url(#arrCyan)"/>
+
+    <rect x="312" y="96" width="250" height="122" rx="8" fill="#151A22" stroke="#00E5FF" stroke-width="2"/>
+    <text x="328" y="124" fill="#00E5FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">2. Gearbox / Reducer</text>
+    <text x="328" y="148" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5">T_out = T_in · G_k · η_g</text>
+    <text x="328" y="170" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">ω_out = ω_in / |G_k|</text>
+    <text x="328" y="196" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">4WD 4L adds ×2.48 planetary</text>
+    <line x1="562" y1="157" x2="618" y2="157" stroke="#00E5FF" stroke-width="3" marker-end="url(#arrCyan)"/>
+
+    <rect x="624" y="96" width="235" height="122" rx="8" fill="#151A22" stroke="#3B82F6" stroke-width="2"/>
+    <text x="640" y="124" fill="#93C5FD" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">3. Final Drive (F)</text>
+    <text x="640" y="148" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Passenger: F = 3.94:1</text>
+    <text x="640" y="168" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">ICE-4WD: F = 4.10:1</text>
+    <text x="640" y="196" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">EV: 8.65:1 combined reducer</text>
+    <line x1="859" y1="157" x2="915" y2="157" stroke="#10B981" stroke-width="3" marker-end="url(#arrEmerald)"/>
+
+    <rect x="921" y="96" width="244" height="122" rx="8" fill="#151A22" stroke="#10B981" stroke-width="2"/>
+    <text x="938" y="124" fill="#6EE7B7" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">4. Wheel Contact</text>
+    <text x="938" y="148" fill="#F1F5F9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5">F_x = T_wheel / r_eff</text>
+    <text x="938" y="170" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Cap: F_x ≤ μ · F_z</text>
+    <text x="938" y="196" fill="#7B879B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Neutral (G=0) -> T_out = 0</text>
+
+    <!-- Bottom Left: 6-Speed Ratio Bars -->
+    <rect x="35" y="242" width="600" height="254" rx="8" fill="#121720" stroke="#262F3D"/>
+    <text x="50" y="268" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700">ICE 6-Speed Stepped Multiplication (1st Launch -> 6th Overdrive)</text>
+    <text x="48" y="301" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">1st</text><rect x="96" y="285" width="416.3" height="22" rx="4" fill="#EF4444" fill-opacity="0.28" stroke="#EF4444" stroke-width="1.5"/><text x="504" y="300" text-anchor="end" fill="#FCA5A5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">G=3.62 (Total 14.26:1)</text><text x="48" y="332" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">2nd</text><rect x="96" y="316" width="234.6" height="22" rx="4" fill="#F59E0B" fill-opacity="0.28" stroke="#F59E0B" stroke-width="1.5"/><text x="338.6" y="331" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">G=2.04 (Total 8.04:1)</text><text x="48" y="363" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">3rd</text><rect x="96" y="347" width="158.7" height="22" rx="4" fill="#10B981" fill-opacity="0.28" stroke="#10B981" stroke-width="1.5"/><text x="262.7" y="362" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">G=1.38 (Total 5.44:1)</text><text x="48" y="394" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">4th</text><rect x="96" y="378" width="118.5" height="22" rx="4" fill="#00E5FF" fill-opacity="0.28" stroke="#00E5FF" stroke-width="1.5"/><text x="222.4" y="393" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">G=1.03 (Total 4.06:1)</text><text x="48" y="425" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">5th</text><rect x="96" y="409" width="94.3" height="22" rx="4" fill="#3B82F6" fill-opacity="0.28" stroke="#3B82F6" stroke-width="1.5"/><text x="198.3" y="424" fill="#3B82F6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">G=0.82 (Total 3.23:1)</text><text x="48" y="456" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">6th</text><rect x="96" y="440" width="79.3" height="22" rx="4" fill="#A855F7" fill-opacity="0.28" stroke="#A855F7" stroke-width="1.5"/><text x="183.3" y="455" fill="#A855F7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">G=0.69 (Total 2.72:1)</text>
+
+    <!-- Bottom Right: EV Single-Speed Comparison -->
+    <rect x="655" y="242" width="510" height="254" rx="8" fill="#121720" stroke="#00E5FF" stroke-opacity="0.5"/>
+    <text x="675" y="268" fill="#00E5FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700">EV Single-Speed Two-Stage Helical Reducer (8.65:1)</text>
+    <circle cx="760" cy="365" r="34" fill="#1C232E" stroke="#00E5FF" stroke-width="2.5"/>
+    <text x="760" y="369" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Motor</text>
+    <circle cx="868" cy="365" r="56" fill="#1C232E" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="868" cy="365" r="24" fill="#0E1116" stroke="#C8D0DC" stroke-width="2"/>
+    <text x="868" y="438" text-anchor="middle" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Intermediate Stage</text>
+    <circle cx="998" cy="365" r="68" fill="#1C232E" stroke="#10B981" stroke-width="2.5"/>
+    <text x="998" y="369" text-anchor="middle" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Bull Gear/Diff</text>
+    <text x="675" y="476" fill="#A8B3C5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">0–14,000 RPM motor -> 0–192 km/h without shifting (η ≈ 95%)</text>
+    
+</svg>

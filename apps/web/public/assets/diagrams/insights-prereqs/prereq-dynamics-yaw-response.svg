@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 237" width="480" height="237" role="img" aria-label="Learning path: Yaw Rate, Sideslip &amp; Transient Response">
+  <rect x="0.75" y="0.75" width="478.5" height="235.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#22D3EE"/>
+  <text x="18" y="26" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">LEARNING PATH · TOPIC 26 OF 37</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Yaw Rate, Sideslip &amp; Transient Response</text>
+  <rect x="18" y="71" width="444" height="50" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="87" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">KNOW THIS FIRST</text>
+  <text x="30" y="105" fill="#64748B" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">←</text>
+  <text x="47" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Lateral Dynamics &amp; Linear Bicycle Model</text>
+  <rect x="18" y="131" width="444" height="89.5" rx="6" fill="#0F172A" stroke="#22D3EE"/>
+  <text x="30" y="147" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">AFTER THIS TOPIC YOU CAN</text>
+  <text x="30" y="165" fill="#22D3EE" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">✓</text>
+  <text x="47" y="165" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Distinguish vehicle heading angle psi from velocity vector</text>
+  <text x="47" y="182.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">direction (body sideslip β).</text>
+  <text x="30" y="204.5" fill="#22D3EE" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">✓</text>
+  <text x="47" y="204.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Inspect transient yaw damping as forward speed v_x rises.</text>
+</svg>

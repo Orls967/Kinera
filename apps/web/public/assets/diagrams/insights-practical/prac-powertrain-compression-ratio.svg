@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 268" width="480" height="268" role="img" aria-label="In practice: Compression Ratio &amp; Cycle Context">
+  <rect x="0.75" y="0.75" width="478.5" height="266.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="18" y="26" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">IN PRACTICE · TOPIC 4 OF 37</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Compression Ratio &amp; Cycle Context</text>
+  <rect x="18" y="71" width="444" height="85.5" rx="6" fill="#0F172A" stroke="#F59E0B"/>
+  <text x="30" y="87" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">WHERE IT IS USED</text>
+  <text x="30" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Direct injection, cooled EGR, and Miller/Atkinson valve</text>
+  <text x="30" y="122.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">timing enable higher geometric compression ratios without</text>
+  <text x="30" y="140.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">knock on modern hybrids.</text>
+  <rect x="18" y="166.5" width="444" height="85.5" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="30" y="182.5" fill="#64748B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">WHAT IT CONNECTS TO</text>
+  <text x="30" y="200.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Links cylinder head clearance dome geometry (DOHC Cylinder</text>
+  <text x="30" y="218.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Head) to cooling radiator heat rejection (Liquid Cooling</text>
+  <text x="30" y="236" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Radiator &amp; Water Pump) and cruise energy intensity.</text>
+</svg>

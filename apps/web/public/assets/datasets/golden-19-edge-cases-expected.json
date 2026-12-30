@@ -1,0 +1,100 @@
+{
+  "source": "Results of the KINERA engine, one run per case",
+  "edgeCases": [
+    {
+      "id": "EDGE-01",
+      "scenario": "Speed is zero",
+      "expectedCode": "OK"
+    },
+    {
+      "id": "EDGE-02",
+      "scenario": "Mass is negative",
+      "expectedCode": "ERR_SIM_INVALID_MASS"
+    },
+    {
+      "id": "EDGE-03",
+      "scenario": "Road wheels are turned past 45°",
+      "expectedCode": "ERR_SIM_INVALID_STEERING"
+    },
+    {
+      "id": "EDGE-04",
+      "scenario": "Engine speed is above 6,800 RPM",
+      "expectedCode": "WARN_RPM_CLAMPED"
+    },
+    {
+      "id": "EDGE-05",
+      "scenario": "Motor speed is above 14,000 RPM",
+      "expectedCode": "WARN_RPM_CLAMPED"
+    },
+    {
+      "id": "EDGE-06",
+      "scenario": "State of charge is 0%",
+      "expectedCode": "WARN_BATTERY_DEPLETED"
+    },
+    {
+      "id": "EDGE-07",
+      "scenario": "State of charge is 100% while braking",
+      "expectedCode": "OK"
+    },
+    {
+      "id": "EDGE-08",
+      "scenario": "4H on dry pavement in a turn",
+      "expectedCode": "WARN_4WD_WINDUP_RISK"
+    },
+    {
+      "id": "EDGE-09",
+      "scenario": "Hard braking with a high center of gravity",
+      "expectedCode": "INFO_ABS_ACTIVE"
+    },
+    {
+      "id": "EDGE-10",
+      "scenario": "Steering and full throttle on gravel",
+      "expectedCode": "WARN_LINEAR_BICYCLE_EXCEEDED"
+    },
+    {
+      "id": "EDGE-11",
+      "scenario": "Slip angle above 6°",
+      "expectedCode": "WARN_LINEAR_BICYCLE_EXCEEDED"
+    },
+    {
+      "id": "EDGE-12",
+      "scenario": "Oversteering car above critical speed",
+      "expectedCode": "WARN_CRITICAL_SPEED_APPROACHED"
+    },
+    {
+      "id": "EDGE-13",
+      "scenario": "Friction is zero",
+      "expectedCode": "WARN_TRACTION_SATURATED"
+    },
+    {
+      "id": "EDGE-14",
+      "scenario": "Grade is above 45°",
+      "expectedCode": "ERR_SIM_INVALID_ENVIRONMENT"
+    },
+    {
+      "id": "EDGE-15",
+      "scenario": "Throttle is not a number",
+      "expectedCode": "ERR_SCHEMA_PARSE"
+    },
+    {
+      "id": "EDGE-16",
+      "scenario": "Brake bias is above 1",
+      "expectedCode": "ERR_SIM_INVALID_INPUT"
+    },
+    {
+      "id": "EDGE-17",
+      "scenario": "Configuration is unknown",
+      "expectedCode": "ERR_TOPO_UNSUPPORTED_CONFIG"
+    },
+    {
+      "id": "EDGE-18",
+      "scenario": "Left wheels have no friction",
+      "expectedCode": "WARN_TRACTION_SATURATED"
+    },
+    {
+      "id": "EDGE-19",
+      "scenario": "Time step is negative",
+      "expectedCode": "ERR_SIM_INVALID_TIMESTEP"
+    }
+  ]
+}

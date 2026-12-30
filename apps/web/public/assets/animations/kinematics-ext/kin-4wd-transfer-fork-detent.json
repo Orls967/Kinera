@@ -1,0 +1,29 @@
+{
+  "mechanism": "Part-Time 4WD Transfer Case Shift Fork",
+  "positions": [
+    {
+      "mode": "2H",
+      "forkMm": 0.0,
+      "ratio": 1.0,
+      "frontLocked": false
+    },
+    {
+      "mode": "4H",
+      "forkMm": 14.0,
+      "ratio": 1.0,
+      "frontLocked": true
+    },
+    {
+      "mode": "N",
+      "forkMm": 24.0,
+      "ratio": 0.0,
+      "frontLocked": false
+    },
+    {
+      "mode": "4L",
+      "forkMm": 38.0,
+      "ratio": 2.48,
+      "frontLocked": true
+    }
+  ]
+}

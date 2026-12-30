@@ -6,6 +6,10 @@
 
 ---
 
+![How the app reaches the browser](../../apps/web/public/assets/docs/product-ops/doc-11-static-edge-deployment.svg)
+
+![What is stored for offline use, and when](../../apps/web/public/assets/docs/product-ops/doc-11-offline-sw-cache-tiers.svg)
+
 ## 1. Purpose
 
 Defines the runtime hosting, edge CDN delivery, offline Service Worker cache topology, and optional FastAPI companion service deployment architecture for KINERA.

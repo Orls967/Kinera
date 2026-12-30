@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-label="Lab 02: Best engine speed for changing up">
+  <rect width="794" height="1123" fill="#FFFFFF"/>
+  <rect width="794" height="6" fill="#1D4ED8"/>
+  <text x="46" y="44" fill="#1D4ED8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">KINERA LAB 02</text>
+  <text x="748" y="44" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12" text-anchor="end">About 40 minutes</text>
+  <text x="46" y="76" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Best engine speed for changing up</text>
+  <text x="46" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Name</text><text x="426" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Class</text><text x="591" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Date</text>
+  <path d="M 88 114 H 406 M 464 114 H 576 M 626 114 H 748" stroke="#94A3B8"/>
+  <text x="46" y="150" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Goal</text>
+  <text x="46" y="171" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Find out whether it ever pays to change up before the redline.</text>
+  <text x="46" y="203" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Setup</text>
+  <text x="46" y="224" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Powertrain Simulation. Car ICE-RWD. Throttle 100%. Change gear and engine speed as listed. Dry</text>
+  <text x="46" y="243" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">asphalt.</text>
+  <text x="46" y="275" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Equations</text>
+  <rect x="46" y="281" width="702" height="34" rx="5" fill="#F1F5F9"/>
+  <text x="60" y="303" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">F = T · G · Gfinal · η / r  v = ω · r / (G · Gfinal)</text>
+  <text x="46" y="343" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Predict first</text>
+  <text x="46" y="364" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Sketch wheel force against road speed for gears 2 and 3. Mark where you expect them to cross.</text>
+  <line x1="46" x2="748" y1="397" y2="397" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="425" y2="425" stroke="#94A3B8"/>
+  <text x="46" y="455" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Measure</text>
+  <rect x="46" y="468" width="702" height="42" fill="#E2E8F0"/>
+  <text x="53" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Engine speed</text>
+  <text x="53" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(RPM)</text>
+  <text x="171" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Gear 2: speed</text>
+  <text x="171" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(km/h)</text>
+  <text x="287.8" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Gear 2: force</text>
+  <text x="287.8" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(N)</text>
+  <text x="404.6" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Gear 3: speed</text>
+  <text x="404.6" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(km/h)</text>
+  <text x="521.4" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Gear 3: force</text>
+  <text x="521.4" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(N)</text>
+  <text x="638.2" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Higher at equal</text>
+  <text x="638.2" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">speed</text>
+  <text x="53" y="530" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">2,500</text>
+  <text x="53" y="561" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">3,500</text>
+  <text x="53" y="592" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">4,400</text>
+  <text x="53" y="623" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">5,500</text>
+  <text x="53" y="654" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">6,400</text>
+  <text x="53" y="685" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">6,700</text>
+  <line x1="46" x2="748" y1="510" y2="510" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="541" y2="541" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="572" y2="572" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="603" y2="603" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="634" y2="634" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="665" y2="665" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="696" y2="696" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="468" y2="468" stroke="#94A3B8"/>
+  <line x1="46" x2="46" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="164" x2="164" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="280.8" x2="280.8" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="397.6" x2="397.6" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="514.4" x2="514.4" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="631.2" x2="631.2" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="748" x2="748" y1="468" y2="696" stroke="#94A3B8"/>
+  <text x="46" y="730" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Explain</text>
+  <text x="46" y="751" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">1.</text>
+  <text x="70" y="751" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Do the two force curves cross before 6,800 RPM? What does that say about the best shift</text>
+  <text x="70" y="770" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">point?</text>
+  <line x1="70" x2="748" y1="800" y2="800" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="825" y2="825" stroke="#CBD5E1"/>
+  <text x="46" y="868" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">2.</text>
+  <text x="70" y="868" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Why does gear 3 give less force although the engine torque is the same?</text>
+  <line x1="70" x2="748" y1="898" y2="898" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="923" y2="923" stroke="#CBD5E1"/>
+  <text x="46" y="966" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">3.</text>
+  <text x="70" y="966" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Which gear ratios does the simulator use for gears 2 and 3?</text>
+  <line x1="70" x2="748" y1="996" y2="996" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="1021" y2="1021" stroke="#CBD5E1"/>
+  <line x1="46" x2="748" y1="1078" y2="1078" stroke="#94A3B8"/>
+  <text x="46" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11">Marks: prediction 20, measurements 40, explanation 40</text>
+  <text x="748" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11" text-anchor="end">All values in SI units unless a column says otherwise</text>
+</svg>

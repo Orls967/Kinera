@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-label="Lab 10: Center of gravity and cornering balance">
+  <rect width="794" height="1123" fill="#FFFFFF"/>
+  <rect width="794" height="6" fill="#1D4ED8"/>
+  <text x="46" y="44" fill="#1D4ED8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">KINERA LAB 10</text>
+  <text x="748" y="44" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12" text-anchor="end">About 45 minutes</text>
+  <text x="46" y="76" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Center of gravity and cornering balance</text>
+  <text x="46" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Name</text><text x="426" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Class</text><text x="591" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Date</text>
+  <path d="M 88 114 H 406 M 464 114 H 576 M 626 114 H 748" stroke="#94A3B8"/>
+  <text x="46" y="150" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Goal</text>
+  <text x="46" y="171" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Find where the center of gravity makes a car neutral.</text>
+  <text x="46" y="203" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Setup</text>
+  <text x="46" y="224" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Vehicle Dynamics, Lateral. Car ICE-RWD. Start at 20 m/s, steering 0.02 rad, throttle 10%, 6 s.</text>
+  <text x="46" y="243" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Move only the center of gravity.</text>
+  <text x="46" y="275" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Equations</text>
+  <rect x="46" y="281" width="702" height="34" rx="5" fill="#F1F5F9"/>
+  <text x="60" y="303" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Kus = (m / L) · (b / Cαf − a / Cαr)  r = v · δ / (L + Kus · v²)</text>
+  <text x="46" y="343" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Predict first</text>
+  <text x="46" y="364" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Calculate Kus for a = 1.296 m. Use L 2.70 m, Cαf 65,000 and Cαr 70,000 N/rad.</text>
+  <line x1="46" x2="748" y1="397" y2="397" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="425" y2="425" stroke="#94A3B8"/>
+  <text x="46" y="455" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Measure</text>
+  <rect x="46" y="468" width="702" height="42" fill="#E2E8F0"/>
+  <text x="53" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">a (m)</text>
+  <text x="171" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">b = L − a (m)</text>
+  <text x="287.8" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Kus, calculated</text>
+  <text x="404.6" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Final speed</text>
+  <text x="404.6" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(m/s)</text>
+  <text x="521.4" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Yaw rate shown</text>
+  <text x="521.4" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(rad/s)</text>
+  <text x="638.2" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Yaw rate,</text>
+  <text x="638.2" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">calculated</text>
+  <text x="53" y="530" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">1.00</text>
+  <text x="53" y="561" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">1.10</text>
+  <text x="53" y="592" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">1.20</text>
+  <text x="53" y="623" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">1.30</text>
+  <text x="53" y="654" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">1.40</text>
+  <text x="53" y="685" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">1.50</text>
+  <line x1="46" x2="748" y1="510" y2="510" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="541" y2="541" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="572" y2="572" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="603" y2="603" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="634" y2="634" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="665" y2="665" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="696" y2="696" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="468" y2="468" stroke="#94A3B8"/>
+  <line x1="46" x2="46" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="164" x2="164" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="280.8" x2="280.8" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="397.6" x2="397.6" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="514.4" x2="514.4" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="631.2" x2="631.2" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="748" x2="748" y1="468" y2="696" stroke="#94A3B8"/>
+  <text x="46" y="730" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Explain</text>
+  <text x="46" y="751" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">1.</text>
+  <text x="70" y="751" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">At which a does Kus change sign? What is the car called on each side?</text>
+  <line x1="70" x2="748" y1="781" y2="781" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="806" y2="806" stroke="#CBD5E1"/>
+  <text x="46" y="855.3333333333334" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">2.</text>
+  <text x="70" y="855.3" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Why does the yaw rate rise as the center of gravity moves back?</text>
+  <line x1="70" x2="748" y1="885.3333333333334" y2="885.3333333333334" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="910.3333333333334" y2="910.3333333333334" stroke="#CBD5E1"/>
+  <text x="46" y="959.6666666666667" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">3.</text>
+  <text x="70" y="959.7" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Why should you trust the model less when lateral acceleration passes 0.4 g?</text>
+  <line x1="70" x2="748" y1="989.6666666666667" y2="989.6666666666667" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="1014.6666666666667" y2="1014.6666666666667" stroke="#CBD5E1"/>
+  <line x1="46" x2="748" y1="1078" y2="1078" stroke="#94A3B8"/>
+  <text x="46" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11">Marks: prediction 20, measurements 40, explanation 40</text>
+  <text x="748" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11" text-anchor="end">All values in SI units unless a column says otherwise</text>
+</svg>

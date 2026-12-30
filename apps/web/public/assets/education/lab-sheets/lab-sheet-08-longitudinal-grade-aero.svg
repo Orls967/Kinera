@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-label="Lab 08: Forces against the car">
+  <rect width="794" height="1123" fill="#FFFFFF"/>
+  <rect width="794" height="6" fill="#1D4ED8"/>
+  <text x="46" y="44" fill="#1D4ED8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">KINERA LAB 08</text>
+  <text x="748" y="44" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12" text-anchor="end">About 45 minutes</text>
+  <text x="46" y="76" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Forces against the car</text>
+  <text x="46" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Name</text><text x="426" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Class</text><text x="591" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Date</text>
+  <path d="M 88 114 H 406 M 464 114 H 576 M 626 114 H 748" stroke="#94A3B8"/>
+  <text x="46" y="150" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Goal</text>
+  <text x="46" y="171" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Separate air drag, rolling resistance and grade force, and see how each depends on speed.</text>
+  <text x="46" y="203" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Setup</text>
+  <text x="46" y="224" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Vehicle Dynamics, Longitudinal. Car ICE-RWD. Throttle 0%, gear 6. Run for 1 s. Read the forces</text>
+  <text x="46" y="243" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">at the first moment.</text>
+  <text x="46" y="275" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Equations</text>
+  <rect x="46" y="281" width="702" height="34" rx="5" fill="#F1F5F9"/>
+  <text x="60" y="303" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Fdrag = ½ · ρ · Cd · A · v²  Froll = Crr · m · g · cos θ  Fgrade = m · g · sin θ</text>
+  <text x="46" y="343" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Predict first</text>
+  <text x="46" y="364" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">At which speed is air drag equal to rolling resistance? Use Cd 0.29, A 2.25 m², Crr 0.011, m</text>
+  <text x="46" y="383" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">1,420 kg.</text>
+  <line x1="46" x2="748" y1="416" y2="416" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="444" y2="444" stroke="#94A3B8"/>
+  <text x="46" y="474" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Measure</text>
+  <rect x="46" y="487" width="702" height="42" fill="#E2E8F0"/>
+  <text x="53" y="505" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Start speed and grade</text>
+  <text x="221" y="505" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Air drag (N)</text>
+  <text x="327.8" y="505" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Rolling (N)</text>
+  <text x="434.6" y="505" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Grade (N)</text>
+  <text x="541.4" y="505" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Sum (N)</text>
+  <text x="648.2" y="505" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Power needed</text>
+  <text x="648.2" y="519" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(kW)</text>
+  <text x="53" y="549" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">10 m/s, flat</text>
+  <text x="53" y="580" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">20 m/s, flat</text>
+  <text x="53" y="611" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">30 m/s, flat</text>
+  <text x="53" y="642" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">40 m/s, flat</text>
+  <text x="53" y="673" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">20 m/s, +0.10 rad</text>
+  <text x="53" y="704" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">20 m/s, −0.10 rad</text>
+  <line x1="46" x2="748" y1="529" y2="529" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="560" y2="560" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="591" y2="591" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="622" y2="622" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="653" y2="653" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="684" y2="684" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="715" y2="715" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="487" y2="487" stroke="#94A3B8"/>
+  <line x1="46" x2="46" y1="487" y2="715" stroke="#94A3B8"/>
+  <line x1="214" x2="214" y1="487" y2="715" stroke="#94A3B8"/>
+  <line x1="320.8" x2="320.8" y1="487" y2="715" stroke="#94A3B8"/>
+  <line x1="427.6" x2="427.6" y1="487" y2="715" stroke="#94A3B8"/>
+  <line x1="534.4" x2="534.4" y1="487" y2="715" stroke="#94A3B8"/>
+  <line x1="641.2" x2="641.2" y1="487" y2="715" stroke="#94A3B8"/>
+  <line x1="748" x2="748" y1="487" y2="715" stroke="#94A3B8"/>
+  <text x="46" y="749" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Explain</text>
+  <text x="46" y="770" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">1.</text>
+  <text x="70" y="770" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Speed doubles from 20 to 40 m/s. By what factor do drag and power rise?</text>
+  <line x1="70" x2="748" y1="800" y2="800" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="825" y2="825" stroke="#CBD5E1"/>
+  <text x="46" y="868" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">2.</text>
+  <text x="70" y="868" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Which force matters most in a city, and which on a motorway?</text>
+  <line x1="70" x2="748" y1="898" y2="898" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="923" y2="923" stroke="#CBD5E1"/>
+  <text x="46" y="966" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">3.</text>
+  <text x="70" y="966" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">On the downhill run, does the car speed up or slow down? Show it with the forces.</text>
+  <line x1="70" x2="748" y1="996" y2="996" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="1021" y2="1021" stroke="#CBD5E1"/>
+  <line x1="46" x2="748" y1="1078" y2="1078" stroke="#94A3B8"/>
+  <text x="46" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11">Marks: prediction 20, measurements 40, explanation 40</text>
+  <text x="748" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11" text-anchor="end">All values in SI units unless a column says otherwise</text>
+</svg>

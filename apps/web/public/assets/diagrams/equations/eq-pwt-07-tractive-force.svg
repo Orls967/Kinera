@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" fill="none">
+  <defs>
+  <marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#00E5FF"/></marker>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#F59E0B"/></marker>
+  <marker id="e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#10B981"/></marker>
+  <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 z" fill="#EF4444"/></marker>
+</defs>
+  <rect width="360" height="150" rx="8" fill="#0B0E13" stroke="#262F3D" stroke-width="1.3"/>
+  <rect x="0" y="0" width="360" height="32" rx="8" fill="#121720"/>
+  <line x1="0" y1="32" x2="360" y2="32" stroke="#262F3D"/>
+  <line x1="36" y1="36" x2="36" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="72" y1="36" x2="72" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="108" y1="36" x2="108" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="144" y1="36" x2="144" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="180" y1="36" x2="180" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="216" y1="36" x2="216" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="252" y1="36" x2="252" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="288" y1="36" x2="288" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="324" y1="36" x2="324" y2="144" stroke="#151C26" stroke-width="0.8"/>
+  <rect x="10" y="7" width="3.5" height="18" rx="1.5" fill="#10B981"/>
+  <text x="19" y="18" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="10.2" font-weight="700">Wheel Tractive Force</text>
+  <text x="19" y="28.5" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8">F_tractive,i = T_wheel,i / r_eff</text>
+  <text x="350" y="19" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.2">Lever Arm r_eff</text>
+  <circle cx="110" cy="86" r="38" fill="#141C28" stroke="#C8D0DC" stroke-width="4"/><line x1="28" y1="126" x2="230" y2="126" stroke="#475569" stroke-width="2"/><line x1="110" y1="86" x2="110" y2="124" stroke="#00E5FF" stroke-width="2"/><text x="116" y="109" fill="#00E5FF" font-family="JetBrains Mono,monospace" font-size="8">r_eff</text><path d="M92,70 A22,22 0 1,1 128,70" stroke="#F59E0B" stroke-width="2" marker-end="url(#a)"/><text x="110" y="62" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono,monospace" font-size="8">T_w</text><line x1="110" y1="126" x2="215" y2="126" stroke="#10B981" stroke-width="3" marker-end="url(#e)"/><text x="172" y="140" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="8.5" font-weight="700">F_trac = T_w / r_eff</text><text x="242" y="80" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="8">Smaller r_eff →</text><text x="242" y="95" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="8">More Thrust F_x</text><text x="242" y="114" fill="#EF4444" font-family="JetBrains Mono,monospace" font-size="7.8">Cap: ≤ μ·F_z</text>
+</svg>

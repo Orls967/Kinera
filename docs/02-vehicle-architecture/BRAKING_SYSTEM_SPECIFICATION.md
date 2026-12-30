@@ -6,6 +6,8 @@
 
 ---
 
+![Two brake circuits, split diagonally](../../apps/web/public/assets/docs/engineering/doc-02-braking-dual-diagonal-circuit.svg)
+
 ## 1. Purpose
 
 Specifies the mechanical, hydraulic, conceptual ABS, and EV regenerative braking system anatomy in KINERA (`KIN-VEH-027`–`KIN-VEH-028`), linking 3D hardware inspection directly to `BRAKING_DYNAMICS.md`.

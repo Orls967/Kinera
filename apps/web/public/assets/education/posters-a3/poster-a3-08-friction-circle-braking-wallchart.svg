@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1123 1587" width="1123" height="1587" role="img" aria-label="Tire Friction Circle, Brake Bias &amp; Conceptual ABS Safety">
+  <rect width="1123" height="1587" fill="#0B111C"/>
+  <rect x="0" y="0" width="1123" height="14" fill="#E11D48"/>
+  <text x="44" y="76" fill="#E11D48" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA ENGINEERING LAB WALL POSTER · A3 (08 / 10)</text>
+  <text x="44" y="142" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="40" font-weight="700">Tire Friction Circle, Brake Bias &amp; Conceptual ABS Safety</text>
+  <line x1="44" y1="184" x2="1079" y2="184" stroke="#26354D" stroke-width="2"/>
+  <rect x="44" y="250" width="1035" height="142" rx="14" fill="#0F172A" stroke="#E11D48" stroke-width="2"/>
+  <circle cx="96" cy="321" r="24" fill="#E11D48" fill-opacity="0.22" stroke="#E11D48" stroke-width="2"/>
+  <text x="96" y="329" text-anchor="middle" fill="#E11D48" font-family="ui-monospace,monospace" font-size="22" font-weight="700">01</text>
+  <text x="148" y="308" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Isotropic Friction Limit: Combined vector √(Fx² + Fy²)</text>
+  <text x="148" y="340" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">cannot exceed μ · Fz</text>
+  <rect x="44" y="420" width="1035" height="142" rx="14" fill="#0F172A" stroke="#E11D48" stroke-width="2"/>
+  <circle cx="96" cy="491" r="24" fill="#E11D48" fill-opacity="0.22" stroke="#E11D48" stroke-width="2"/>
+  <text x="96" y="499" text-anchor="middle" fill="#E11D48" font-family="ui-monospace,monospace" font-size="22" font-weight="700">02</text>
+  <text x="148" y="478" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Surface Friction μ: Dry 0.90 · Wet 0.55 · Gravel 0.45 ·</text>
+  <text x="148" y="510" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Packed Snow 0.30 · Ice 0.15</text>
+  <rect x="44" y="590" width="1035" height="142" rx="14" fill="#0F172A" stroke="#E11D48" stroke-width="2"/>
+  <circle cx="96" cy="661" r="24" fill="#E11D48" fill-opacity="0.22" stroke="#E11D48" stroke-width="2"/>
+  <text x="96" y="669" text-anchor="middle" fill="#E11D48" font-family="ui-monospace,monospace" font-size="22" font-weight="700">03</text>
+  <text x="148" y="648" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Corner-Exit Trade-Off: Using 80% lateral grip leaves only</text>
+  <text x="148" y="680" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">60% longitudinal acceleration cap</text>
+  <rect x="44" y="760" width="1035" height="142" rx="14" fill="#0F172A" stroke="#E11D48" stroke-width="2"/>
+  <circle cx="96" cy="831" r="24" fill="#E11D48" fill-opacity="0.22" stroke="#E11D48" stroke-width="2"/>
+  <text x="96" y="839" text-anchor="middle" fill="#E11D48" font-family="ui-monospace,monospace" font-size="22" font-weight="700">04</text>
+  <text x="148" y="818" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Braking Pitch Shift: Front axle load rises sharply while</text>
+  <text x="148" y="850" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">rear unloads → front bias required</text>
+  <rect x="44" y="930" width="1035" height="142" rx="14" fill="#0F172A" stroke="#E11D48" stroke-width="2"/>
+  <circle cx="96" cy="1001" r="24" fill="#E11D48" fill-opacity="0.22" stroke="#E11D48" stroke-width="2"/>
+  <text x="96" y="1009" text-anchor="middle" fill="#E11D48" font-family="ui-monospace,monospace" font-size="22" font-weight="700">05</text>
+  <text x="148" y="988" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Rear Lockup Instability: Locked rear wheels lose lateral</text>
+  <text x="148" y="1020" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">restoring force and induce spin</text>
+  <rect x="44" y="1100" width="1035" height="142" rx="14" fill="#0F172A" stroke="#E11D48" stroke-width="2"/>
+  <circle cx="96" cy="1171" r="24" fill="#E11D48" fill-opacity="0.22" stroke="#E11D48" stroke-width="2"/>
+  <text x="96" y="1179" text-anchor="middle" fill="#E11D48" font-family="ui-monospace,monospace" font-size="22" font-weight="700">06</text>
+  <text x="148" y="1158" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">Conceptual ABS: Modulates brake pressure near 15% slip to</text>
+  <text x="148" y="1190" fill="#F1F5F9" font-family="system-ui,sans-serif" font-size="24" font-weight="600">preserve steering control</text>
+  <line x1="44" y1="1496" x2="1079" y2="1496" stroke="#26354D" stroke-width="2"/>
+  <text x="44" y="1542" fill="#64748B" font-family="ui-monospace,monospace" font-size="15">KINERA — Explore the Mechanics. Understand the Motion.  |  Printable A3 Vector Edition</text>
+</svg>

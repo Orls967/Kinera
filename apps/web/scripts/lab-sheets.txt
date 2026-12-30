@@ -1,0 +1,135 @@
+# The 12 printable lab sheets. Blocks are separated by an empty line.
+# file | title | simulator tab | minutes
+# goal: / set: / eq: / predict: / cols: / row: (cells separated by |, ... leaves a blank) / q:
+
+lab-sheet-01-si-power-audit | Power from torque and speed | Powertrain Simulation | 30
+goal: Check that power is torque times angular speed at every engine speed.
+set: Car ICE-FWD. Throttle 100%. Gear 3. Dry asphalt on all wheels.
+eq: ω = 2π · RPM / 60        P = T · ω
+predict: At 4,400 RPM the engine makes 205 N·m. Calculate ω and P before you run it.
+cols: Engine speed (RPM) | Torque T (N·m) | ω (rad/s) | P = T · ω (kW) | Power shown (kW) | Difference (%)
+rows: 1,000 | 2,000 | 3,000 | 4,400 | 5,500 | 6,400
+q: At which speed is torque highest, and at which is power highest? Why are they different?
+q: What would happen to P if you forgot to convert RPM to rad/s?
+q: The difference should be below 0.1%. What could cause a larger one?
+
+lab-sheet-02-ice-wot-shift-points | Best engine speed for changing up | Powertrain Simulation | 40
+goal: Find out whether it ever pays to change up before the redline.
+set: Car ICE-RWD. Throttle 100%. Change gear and engine speed as listed. Dry asphalt.
+eq: F = T · G · Gfinal · η / r        v = ω · r / (G · Gfinal)
+predict: Sketch wheel force against road speed for gears 2 and 3. Mark where you expect them to cross.
+cols: Engine speed (RPM) | Gear 2: speed (km/h) | Gear 2: force (N) | Gear 3: speed (km/h) | Gear 3: force (N) | Higher at equal speed
+rows: 2,500 | 3,500 | 4,400 | 5,500 | 6,400 | 6,700
+q: Do the two force curves cross before 6,800 RPM? What does that say about the best shift point?
+q: Why does gear 3 give less force although the engine torque is the same?
+q: Which gear ratios does the simulator use for gears 2 and 3?
+
+lab-sheet-03-ev-vs-ice-tractive-envelope | Electric against combustion drive | Configuration Comparison | 40
+goal: Compare acceleration when mass, tires and drag are equal.
+set: Select ICE-FWD, ICE-RWD, ICE-AWD, EV-FWD, EV-RWD and EV-DUAL-AWD. Matched Baseline on. Dry asphalt.
+eq: a = (Fdrive − Fdrag − Froll) / m        Fmax = μ · Fz
+predict: Rank the six cars from 0 to 100 km/h before you run the comparison.
+cols: Car | Your rank | 0–100 km/h (s) | Top speed (km/h) | Power to weight (W/kg) | Rank found
+rows: ICE-FWD | ICE-RWD | ICE-AWD | EV-FWD | EV-RWD | EV-DUAL-AWD
+q: EV-FWD and EV-RWD have the same motor. Why does one accelerate faster?
+q: Why do the combustion cars reach a higher top speed?
+q: Turn Matched Baseline off. Which result changes most, and why?
+
+lab-sheet-04-split-mu-differential-bench | Differentials on a split surface | Powertrain Simulation | 40
+goal: Measure how much pull each differential keeps when one side is slippery.
+set: Car ICE-RWD. Gear 1, 4,400 RPM, throttle 100%. Left wheels μ 0.15, right wheels μ 0.90.
+eq: Open: TL = TR = μlow · Fz · r        Limited-slip: Thigh ≤ 2.5 · Tlow + 40 N·m
+predict: Rear wheel load is about 3,340 N and the tire radius is 0.315 m. Calculate the open-differential torque.
+cols: Differential and left μ | Left torque (N·m) | Right torque (N·m) | Total force (N) | Calculated force (N) | Gain over open (%)
+rows: Open, 0.15 | Limited-slip, 0.15 | Locked, 0.15 | Open, 0.45 | Limited-slip, 0.45 | Locked, 0.45
+q: Why does the right wheel get so little torque with an open differential, although it has plenty of grip?
+q: At which left μ does the limited-slip differential match the locked one?
+q: Name one disadvantage of a locked differential on a dry road.
+
+lab-sheet-05-4wd-low-range-windup-audit | Transfer case and driveline wind-up | Powertrain Simulation | 35
+goal: Measure the effect of low range, and find when 4WD strains its own driveline.
+set: Car ICE-4WD. Gear 1, 2,000 RPM. Set range, steering angle and surface as listed.
+eq: Taxle = Tengine · G · Gtransfer · Gfinal · η        Gtransfer = 2.48 in 4L
+predict: By what factor should wheel force rise from 4H to 4L? Include the transfer case efficiency: 0.96 and 0.93.
+cols: Range, steering, surface | Front axle (N·m) | Rear axle (N·m) | Wheel force (N) | Warning shown | Force ÷ 4H force
+rows: 2H, 0 rad, dry | 4H, 0 rad, dry | 4L, 0 rad, dry | 4H, 0.2 rad, dry | 4H, 0.2 rad, snow | 4L, 0.2 rad, dry
+q: Is the measured 4L factor equal to 2.48? Explain the difference.
+q: Why does the wind-up warning appear on dry asphalt but not on snow?
+q: When would you choose 4L over 4H?
+
+lab-sheet-06-ev-thevenin-voltage-sag | Battery voltage under load | Powertrain Simulation | 35
+goal: Follow how battery current rises and terminal voltage falls as the battery empties.
+set: Car EV-RWD. Motor speed 4,621 RPM, throttle 100%. Change only the state of charge.
+eq: Voc = 400 · (0.875 + 0.175 · SOC)        Vterm = Voc − I · R        R = 0.065 Ω
+predict: Calculate Voc at 100% and at 20% charge.
+cols: State of charge | Voc (V), calculated | Current I (A) | Vterm = Voc − I · R (V) | Vterm · I (kW) | Heat I² · R (kW)
+rows: 100% | 80% | 60% | 40% | 20% | 10%
+q: Motor power stays the same. Why does the current rise?
+q: What share of the battery power becomes heat at 100% and at 10% charge?
+q: How would an 800 V battery change the heat for the same power?
+
+lab-sheet-07-pmsm-field-weakening-lab | Constant torque, then constant power | Powertrain Simulation | 35
+goal: Find the base speed of the motor and describe what happens above it.
+set: Car EV-FWD. Throttle 100%, state of charge 100%. Change only the motor speed.
+eq: T = min(310 N·m, Pmax / ω)        ωbase = Pmax / Tmax
+predict: With 150 kW and 310 N·m, calculate the base speed in rad/s and in RPM.
+cols: Motor speed (RPM) | Torque (N·m) | Power (kW) | Calculated torque (N·m) | Vehicle speed (km/h) | Region: torque or power
+rows: 1,500 | 3,000 | 4,621 | 7,000 | 10,000 | 13,500
+q: At which vehicle speed does this car leave the constant-torque region?
+q: Why can the motor not hold 310 N·m at high speed?
+q: Why does this car manage with one gear while ICE-FWD needs six?
+
+lab-sheet-08-longitudinal-grade-aero | Forces against the car | Vehicle Dynamics, Longitudinal | 45
+goal: Separate air drag, rolling resistance and grade force, and see how each depends on speed.
+set: Car ICE-RWD. Throttle 0%, gear 6. Run for 1 s. Read the forces at the first moment.
+eq: Fdrag = ½ · ρ · Cd · A · v²        Froll = Crr · m · g · cos θ        Fgrade = m · g · sin θ
+predict: At which speed is air drag equal to rolling resistance? Use Cd 0.29, A 2.25 m², Crr 0.011, m 1,420 kg.
+cols: Start speed and grade | Air drag (N) | Rolling (N) | Grade (N) | Sum (N) | Power needed (kW)
+rows: 10 m/s, flat | 20 m/s, flat | 30 m/s, flat | 40 m/s, flat | 20 m/s, +0.10 rad | 20 m/s, −0.10 rad
+q: Speed doubles from 20 to 40 m/s. By what factor do drag and power rise?
+q: Which force matters most in a city, and which on a motorway?
+q: On the downhill run, does the car speed up or slow down? Show it with the forces.
+
+lab-sheet-09-launch-weight-transfer-fwd-rwd | Load transfer at launch | Vehicle Dynamics, Longitudinal | 45
+goal: Show why front-wheel drive loses grip at launch and rear-wheel drive gains it.
+set: Gear 1, throttle 100%, start at 0 m/s, run for 1 s. Set the car and surface as listed.
+eq: ΔFz = m · ax · h / L        Fmax = μ · Fz on the driven axle
+predict: At 4.5 m/s², how much load moves to the rear of ICE-RWD? Use m 1,420 kg, h 0.54 m, L 2.70 m.
+cols: Car and surface | Acceleration (m/s²) | Front axle load (N) | Rear axle load (N) | ΔFz calculated (N) | Speed after 1 s (m/s)
+rows: ICE-FWD, dry | ICE-RWD, dry | ICE-AWD, dry | ICE-FWD, wet | ICE-RWD, wet | ICE-AWD, wet
+q: Which axle gets heavier, and what does that do to the available drive force?
+q: On which surface is the advantage of all-wheel drive largest?
+q: How would a higher center of gravity change each result?
+
+lab-sheet-10-2dof-understeer-cg-sweep | Center of gravity and cornering balance | Vehicle Dynamics, Lateral | 45
+goal: Find where the center of gravity makes a car neutral.
+set: Car ICE-RWD. Start at 20 m/s, steering 0.02 rad, throttle 10%, 6 s. Move only the center of gravity.
+eq: Kus = (m / L) · (b / Cαf − a / Cαr)        r = v · δ / (L + Kus · v²)
+predict: Calculate Kus for a = 1.296 m. Use L 2.70 m, Cαf 65,000 and Cαr 70,000 N/rad.
+cols: a (m) | b = L − a (m) | Kus, calculated | Final speed (m/s) | Yaw rate shown (rad/s) | Yaw rate, calculated
+rows: 1.00 | 1.10 | 1.20 | 1.30 | 1.40 | 1.50
+q: At which a does Kus change sign? What is the car called on each side?
+q: Why does the yaw rate rise as the center of gravity moves back?
+q: Why should you trust the model less when lateral acceleration passes 0.4 g?
+
+lab-sheet-11-friction-circle-corner-exit | Sharing grip between turning and driving | Vehicle Dynamics, Friction circle | 40
+goal: Find how much throttle a tire can take while it is cornering.
+set: Car ICE-RWD. Gear 2, start at 15 m/s, run for 2 s. Dry asphalt. Set steering and throttle as listed.
+eq: Use = √(Fx² + Fy²) / (μ · Fz) ≤ 1
+predict: If a tire uses 80% of its grip for turning, what share is left for driving? It is more than 20%.
+cols: Steering and throttle | Highest tire use (%) | Which wheel | Lateral acceleration (m/s²) | Final speed (m/s) | Warning shown
+rows: 0.02 rad, 0% | 0.02 rad, 50% | 0.02 rad, 100% | 0.06 rad, 0% | 0.06 rad, 50% | 0.06 rad, 100%
+q: Which wheel reaches its limit first, and why that one?
+q: What would you feel in a rear-driven car when the rear tires pass their limit?
+q: Repeat the last row on wet asphalt. What changes?
+
+lab-sheet-12-braking-bias-abs-stopping | Stopping distance and ABS | Vehicle Dynamics, Braking | 40
+goal: Confirm that stopping distance grows with the square of speed, and measure what ABS adds.
+set: Car ICE-AWD. Brake demand 100%, front brake share 70%, dry asphalt. Run for 10 s.
+eq: d = v² / (2 · a)        ABS holds 0.95 · μ, a locked wheel slides at 0.80 · μ
+predict: From 13.9 to 27.8 m/s, by what factor should the distance grow?
+cols: Start speed | ABS on: distance (m) | ABS off: distance (m) | ABS on: mean a (m/s²) | ABS gain (%) | Warnings
+rows: 8.3 m/s (30 km/h) | 13.9 m/s (50 km/h) | 19.4 m/s (70 km/h) | 22.2 m/s (80 km/h) | 27.8 m/s (100 km/h) | 33.3 m/s (120 km/h)
+q: Does doubling the speed give four times the distance? Compare 50 and 100 km/h.
+q: ABS shortens the stop only a little here. What is its more important benefit?
+q: Repeat 100 km/h on ice. How far does the car travel?

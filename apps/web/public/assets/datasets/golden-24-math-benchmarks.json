@@ -1,0 +1,174 @@
+{
+  "source": "crates/kinera-core/tests/validation_suite.rs",
+  "toleranceRel": 0.0001,
+  "benchmarks": [
+    {
+      "id": "BM-01",
+      "domain": "units",
+      "formula": "omega(6000 RPM)",
+      "expectedSI": 628.3185,
+      "unit": "rad/s"
+    },
+    {
+      "id": "BM-02",
+      "domain": "power",
+      "formula": "P = 205 * 460.767",
+      "expectedSI": 94457.2,
+      "unit": "W"
+    },
+    {
+      "id": "BM-03",
+      "domain": "ice",
+      "formula": "V_d(86mm, 86mm, 4)",
+      "expectedSI": 0.001998,
+      "unit": "m^3"
+    },
+    {
+      "id": "BM-04",
+      "domain": "ice",
+      "formula": "P_peak @ 6400 RPM",
+      "expectedSI": 117956.0,
+      "unit": "W"
+    },
+    {
+      "id": "BM-05",
+      "domain": "trans",
+      "formula": "T_wheel 1st gear ICE-FWD",
+      "expectedSI": 2634.1,
+      "unit": "N·m"
+    },
+    {
+      "id": "BM-06",
+      "domain": "trans",
+      "formula": "F_tractive 1st gear",
+      "expectedSI": 8362.2,
+      "unit": "N"
+    },
+    {
+      "id": "BM-07",
+      "domain": "diff",
+      "formula": "Open split-mu 0.15/0.90",
+      "expectedSI": 330.8,
+      "unit": "N·m"
+    },
+    {
+      "id": "BM-08",
+      "domain": "diff",
+      "formula": "LSD TBR=2.5, preload 40 N·m, split-mu",
+      "expectedSI": 618.8,
+      "unit": "N·m"
+    },
+    {
+      "id": "BM-09",
+      "domain": "diff",
+      "formula": "Locked split-mu",
+      "expectedSI": 1157.6,
+      "unit": "N·m"
+    },
+    {
+      "id": "BM-10",
+      "domain": "4wd",
+      "formula": "4L total ratio G1",
+      "expectedSI": 36.8,
+      "unit": "ratio"
+    },
+    {
+      "id": "BM-11",
+      "domain": "ev",
+      "formula": "PMSM base speed 150kW/310Nm",
+      "expectedSI": 483.87,
+      "unit": "rad/s"
+    },
+    {
+      "id": "BM-12",
+      "domain": "ev",
+      "formula": "PMSM torque @ 10000 RPM",
+      "expectedSI": 143.24,
+      "unit": "N·m"
+    },
+    {
+      "id": "BM-13",
+      "domain": "ev",
+      "formula": "Battery V_term @ 200A",
+      "expectedSI": 386.0,
+      "unit": "V"
+    },
+    {
+      "id": "BM-14",
+      "domain": "ev",
+      "formula": "Battery Joule loss 200A",
+      "expectedSI": 2800.0,
+      "unit": "W"
+    },
+    {
+      "id": "BM-15",
+      "domain": "aero",
+      "formula": "F_aero @ 30 m/s",
+      "expectedSI": 342.8,
+      "unit": "N"
+    },
+    {
+      "id": "BM-16",
+      "domain": "roll",
+      "formula": "F_roll 1400kg Crr=0.011",
+      "expectedSI": 151.1,
+      "unit": "N"
+    },
+    {
+      "id": "BM-17",
+      "domain": "grade",
+      "formula": "mg*sin(atan(0.15))",
+      "expectedSI": 2037.2,
+      "unit": "N"
+    },
+    {
+      "id": "BM-18",
+      "domain": "wt",
+      "formula": "Delta Fz @ 5 m/s^2",
+      "expectedSI": 1338.2,
+      "unit": "N"
+    },
+    {
+      "id": "BM-19",
+      "domain": "lat",
+      "formula": "K_us 55/45 split",
+      "expectedSI": 0.00176,
+      "unit": "rad/(m/s^2)"
+    },
+    {
+      "id": "BM-20",
+      "domain": "lat",
+      "formula": "Steady yaw rate 20m/s R=50m",
+      "expectedSI": 0.4,
+      "unit": "rad/s"
+    },
+    {
+      "id": "BM-21",
+      "domain": "tire",
+      "formula": "Friction cap mu=0.9 Fz=3500",
+      "expectedSI": 3150.0,
+      "unit": "N"
+    },
+    {
+      "id": "BM-22",
+      "domain": "tire",
+      "formula": "Remaining Fx @ 80% Fy",
+      "expectedSI": 1890.0,
+      "unit": "N"
+    },
+    {
+      "id": "BM-23",
+      "domain": "brake",
+      "formula": "Stopping dist 100km/h dry",
+      "expectedSI": 43.69,
+      "unit": "m"
+    },
+    {
+      "id": "BM-24",
+      "domain": "rk4",
+      "formula": "Constant accel 0-10s a=2",
+      "expectedSI": 20.0,
+      "unit": "m/s"
+    }
+  ]
+}

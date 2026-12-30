@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 84" width="220" height="84" role="img" aria-label="Understeer Gradient K_us">
+  <rect width="220" height="84" rx="8" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="220" height="3" rx="1.5" fill="#06B6D4"/>
+
+  <text x="110" y="18" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">UNDERSTEER GRADIENT K_us</text>
+  <rect x="16" y="32" width="60" height="14" rx="3" fill="#E11D48" opacity="0.75"/>
+  <rect x="80" y="32" width="60" height="14" rx="3" fill="#10B981" opacity="0.75"/>
+  <rect x="144" y="32" width="60" height="14" rx="3" fill="#06B6D4" opacity="0.75"/>
+  <polygon points="154,28 148,19 160,19" fill="#F59E0B"/>
+  <text x="46" y="63" text-anchor="middle" fill="#E11D48" font-family="ui-monospace,monospace" font-size="8">OVER &lt;0</text>
+  <text x="110" y="63" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="8">NEUTRAL</text>
+  <text x="174" y="63" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="8">UNDER &gt;0</text>
+</svg>

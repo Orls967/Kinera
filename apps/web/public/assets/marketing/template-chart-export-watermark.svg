@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 40" fill="none">
+  <rect x="1" y="1" width="238" height="38" rx="6" fill="#0E1116" fill-opacity="0.72" stroke="#262F3D" stroke-width="1"/>
+  <circle cx="19" cy="20" r="8" stroke="#00E5FF" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="19" cy="20" r="3" fill="#F59E0B" fill-opacity="0.9"/>
+  <text x="34" y="18" fill="#C8D0DC" fill-opacity="0.88" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">KINERA</text>
+  <text x="34" y="30" fill="#8E99AA" fill-opacity="0.85" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.5">Simulated Model Estimate (V1)</text>
+</svg>

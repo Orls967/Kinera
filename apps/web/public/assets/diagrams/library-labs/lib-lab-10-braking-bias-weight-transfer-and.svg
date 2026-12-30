@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 278" width="480" height="278" role="img" aria-label="Simulator lab: Braking Bias, Weight Transfer &amp; Conceptual ABS Lab">
+  <rect x="0.75" y="0.75" width="478.5" height="276.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#22D3EE"/>
+  <text x="18" y="26" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 10 · SIMULATOR LAB</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Braking Bias, Weight Transfer &amp; Conceptual</text>
+  <text x="18" y="71" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">ABS Lab</text>
+  <rect x="18" y="92" width="444" height="50" rx="6" fill="#0F172A" stroke="#22D3EE"/>
+  <text x="30" y="108" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">OPEN</text>
+  <text x="30" y="126" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Dynamics, braking tab with EV-RWD</text>
+  <rect x="18" y="152" width="444" height="50" rx="6" fill="#0F172A" stroke="#F59E0B"/>
+  <text x="30" y="168" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">CHANGE</text>
+  <text x="30" y="186" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">ABS and the front brake share</text>
+  <rect x="18" y="212" width="444" height="50" rx="6" fill="#0F172A" stroke="#34D399"/>
+  <text x="30" y="228" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">WATCH</text>
+  <text x="30" y="246" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Wheel loads move forward and the friction limit is reached.</text>
+</svg>

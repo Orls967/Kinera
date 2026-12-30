@@ -1,0 +1,80 @@
+{
+  "mechanism": "EV PMSM 150 kW Field Weakening",
+  "samples": [
+    {
+      "rpm": 0,
+      "torqueNm": 310.0,
+      "powerKw": 0.0
+    },
+    {
+      "rpm": 1000,
+      "torqueNm": 310.0,
+      "powerKw": 32.46
+    },
+    {
+      "rpm": 2000,
+      "torqueNm": 310.0,
+      "powerKw": 64.93
+    },
+    {
+      "rpm": 3000,
+      "torqueNm": 310.0,
+      "powerKw": 97.39
+    },
+    {
+      "rpm": 4000,
+      "torqueNm": 310.0,
+      "powerKw": 129.85
+    },
+    {
+      "rpm": 5000,
+      "torqueNm": 286.48,
+      "powerKw": 150.0
+    },
+    {
+      "rpm": 6000,
+      "torqueNm": 238.73,
+      "powerKw": 150.0
+    },
+    {
+      "rpm": 7000,
+      "torqueNm": 204.63,
+      "powerKw": 150.0
+    },
+    {
+      "rpm": 8000,
+      "torqueNm": 179.05,
+      "powerKw": 150.0
+    },
+    {
+      "rpm": 9000,
+      "torqueNm": 159.15,
+      "powerKw": 150.0
+    },
+    {
+      "rpm": 10000,
+      "torqueNm": 143.24,
+      "powerKw": 150.0
+    },
+    {
+      "rpm": 11000,
+      "torqueNm": 130.22,
+      "powerKw": 150.0
+    },
+    {
+      "rpm": 12000,
+      "torqueNm": 119.37,
+      "powerKw": 150.0
+    },
+    {
+      "rpm": 13000,
+      "torqueNm": 110.18,
+      "powerKw": 150.0
+    },
+    {
+      "rpm": 14000,
+      "torqueNm": 102.31,
+      "powerKw": 150.0
+    }
+  ]
+}

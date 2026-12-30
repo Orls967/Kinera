@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 90" width="200" height="90" role="img" aria-label="Torque Split F/R">
+  <rect width="200" height="90" rx="8" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="200" height="3" rx="1.5" fill="#06B6D4"/>
+
+  <text x="100" y="18" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">AXLE TORQUE SPLIT (F : R)</text>
+  <rect x="16" y="30" width="168" height="20" rx="5" fill="#0F172A" stroke="#1E293B"/>
+  <rect x="16" y="30" width="68" height="20" rx="5" fill="#06B6D4"/>
+  <rect x="86" y="30" width="98" height="20" rx="5" fill="#10B981"/>
+  <text x="50" y="44" text-anchor="middle" fill="#0B111C" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">40% F</text>
+  <text x="135" y="44" text-anchor="middle" fill="#0B111C" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">60% R</text>
+  <text x="100" y="72" text-anchor="middle" fill="#64748B" font-family="ui-monospace,monospace" font-size="8.5">100:0 · 50:50 · 40:60 · 0:100</text>
+</svg>

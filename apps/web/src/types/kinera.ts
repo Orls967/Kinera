@@ -179,6 +179,57 @@ export type InsightDomain =
   | 'vehicle-dynamics'
   | 'ev-engineering';
 
+export interface ComponentParameter {
+  name: string;
+  symbol: string;
+  unit: string;
+  meaning: string;
+  effectOnSystem: string;
+  typicalRange: string;
+  role: 'simulator_input' | 'derived_output' | 'vehicle_spec' | 'conceptual';
+}
+
+export interface ComponentFormula {
+  name: string;
+  latex: string;
+  variables: { symbol: string; meaning: string; unit: string }[];
+  interpretation: string;
+  assumptions: string;
+  validityRange: string;
+  application: string;
+  referenceId: string;
+}
+
+export interface ComponentKnowledge {
+  componentId: string;
+  aliases: string[];
+  classification: string;
+  overview: string;
+  internalAnatomy: {
+    summary: string;
+    parts: { name: string; role: string; construction: string }[];
+    representation3dNote: string;
+  };
+  workingPrincipleSteps: string[];
+  parameters: ComponentParameter[];
+  equationIds: string[];
+  supplementalFormulas?: ComponentFormula[];
+  systemRelationships: {
+    upstreamSummary: string;
+    downstreamSummary: string;
+    energyOrSignalFlow: string;
+  };
+  limitations: string[];
+  relatedInsightIds: string[];
+  relatedLibraryIds: string[];
+  simulatorLink?: {
+    tab: 'powertrain' | 'dynamics' | 'comparison';
+    subTab?: 'longitudinal' | 'lateral' | 'braking' | 'traction';
+    label: string;
+    configId?: ConfigId;
+  };
+}
+
 export interface LearningInsightTopic {
   id: string;
   schemaVersion: string;
@@ -186,6 +237,8 @@ export interface LearningInsightTopic {
   group: InsightDomain;
   title: string;
   summary: string;
+  background?: string;
+  corePrinciple?: string;
   learningObjectives: string[];
   prerequisites: string[];
   explanation: string[];
@@ -196,12 +249,27 @@ export interface LearningInsightTopic {
     label: string;
     configId?: ConfigId;
     tab?: string;
+    subTab?: string;
   };
   workedExample: {
     prompt: string;
+    steps?: string[];
     resultSummary: string;
+    interpretation?: string;
   };
+  practicalApplication?: string;
+  systemRelationships?: string;
+  assumptionsAndLimitations?: string[];
+  relatedLibraryIds?: string[];
   referenceIds: string[];
+}
+
+export interface LibraryWorkedExample {
+  title: string;
+  given: string;
+  steps: string[];
+  result: string;
+  interpretation: string;
 }
 
 export interface TechnicalLibraryModule {
@@ -217,17 +285,66 @@ export interface TechnicalLibraryModule {
   fundamentals: string[];
   componentIds: string[];
   operatingPrinciples: string[];
+  mechanismsAndAnatomy?: string[];
   equationIds: string[];
+  workedExamples?: LibraryWorkedExample[];
   engineeringApplications: string[];
+  assumptionsAndLimitations?: string[];
+  diagramId?: string;
   relatedSimulations: {
     title: string;
     description: string;
     route: string;
     configId: ConfigId;
+    tab?: 'powertrain' | 'dynamics' | 'comparison';
+    subTab?: 'longitudinal' | 'lateral' | 'braking' | 'traction';
   }[];
   glossaryTerms: { term: string; symbol?: string; unit?: string; definition: string }[];
   linkedInsightIds: string[];
   referenceIds: string[];
+}
+
+export interface SimulatorInputGuide {
+  id: string;
+  name: string;
+  symbol?: string;
+  unit: string;
+  definition: string;
+  physicalSignificance: string;
+  effectIncrease: string;
+  effectDecrease: string;
+  controlType: 'user_controlled' | 'derived';
+}
+
+export interface SimulatorOutputGuide {
+  id: string;
+  name: string;
+  symbol?: string;
+  unit: string;
+  represents: string;
+  calculation: string;
+  influencedBy: string;
+  interpretation: string;
+  limitations: string;
+}
+
+export interface SimulatorTabGuide {
+  id: string;
+  title: string;
+  physicalModel: string;
+  governingEquationIds: string[];
+  assumptions: string[];
+  numericalMethod: string;
+  validityConditions: string[];
+  interpretationGuide: string[];
+  exampleScenario: {
+    title: string;
+    description: string;
+    expectedObservation: string;
+  };
+  limitations: string[];
+  inputs: SimulatorInputGuide[];
+  outputs: SimulatorOutputGuide[];
 }
 
 export type SimulationMode =

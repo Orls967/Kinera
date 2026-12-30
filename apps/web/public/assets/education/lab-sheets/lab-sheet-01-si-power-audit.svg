@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-label="Lab 01: Power from torque and speed">
+  <rect width="794" height="1123" fill="#FFFFFF"/>
+  <rect width="794" height="6" fill="#1D4ED8"/>
+  <text x="46" y="44" fill="#1D4ED8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">KINERA LAB 01</text>
+  <text x="748" y="44" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12" text-anchor="end">About 30 minutes</text>
+  <text x="46" y="76" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Power from torque and speed</text>
+  <text x="46" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Name</text><text x="426" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Class</text><text x="591" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Date</text>
+  <path d="M 88 114 H 406 M 464 114 H 576 M 626 114 H 748" stroke="#94A3B8"/>
+  <text x="46" y="150" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Goal</text>
+  <text x="46" y="171" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Check that power is torque times angular speed at every engine speed.</text>
+  <text x="46" y="203" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Setup</text>
+  <text x="46" y="224" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Powertrain Simulation. Car ICE-FWD. Throttle 100%. Gear 3. Dry asphalt on all wheels.</text>
+  <text x="46" y="256" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Equations</text>
+  <rect x="46" y="262" width="702" height="34" rx="5" fill="#F1F5F9"/>
+  <text x="60" y="284" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">ω = 2π · RPM / 60  P = T · ω</text>
+  <text x="46" y="324" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Predict first</text>
+  <text x="46" y="345" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">At 4,400 RPM the engine makes 205 N·m. Calculate ω and P before you run it.</text>
+  <line x1="46" x2="748" y1="378" y2="378" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="406" y2="406" stroke="#94A3B8"/>
+  <text x="46" y="436" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Measure</text>
+  <rect x="46" y="449" width="702" height="42" fill="#E2E8F0"/>
+  <text x="53" y="467" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Engine speed</text>
+  <text x="53" y="481" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(RPM)</text>
+  <text x="171" y="467" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Torque T (N·m)</text>
+  <text x="287.8" y="467" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">ω (rad/s)</text>
+  <text x="404.6" y="467" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">P = T · ω (kW)</text>
+  <text x="521.4" y="467" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Power shown</text>
+  <text x="521.4" y="481" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(kW)</text>
+  <text x="638.2" y="467" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Difference (%)</text>
+  <text x="53" y="511" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">1,000</text>
+  <text x="53" y="542" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">2,000</text>
+  <text x="53" y="573" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">3,000</text>
+  <text x="53" y="604" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">4,400</text>
+  <text x="53" y="635" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">5,500</text>
+  <text x="53" y="666" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">6,400</text>
+  <line x1="46" x2="748" y1="491" y2="491" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="522" y2="522" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="553" y2="553" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="584" y2="584" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="615" y2="615" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="646" y2="646" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="677" y2="677" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="449" y2="449" stroke="#94A3B8"/>
+  <line x1="46" x2="46" y1="449" y2="677" stroke="#94A3B8"/>
+  <line x1="164" x2="164" y1="449" y2="677" stroke="#94A3B8"/>
+  <line x1="280.8" x2="280.8" y1="449" y2="677" stroke="#94A3B8"/>
+  <line x1="397.6" x2="397.6" y1="449" y2="677" stroke="#94A3B8"/>
+  <line x1="514.4" x2="514.4" y1="449" y2="677" stroke="#94A3B8"/>
+  <line x1="631.2" x2="631.2" y1="449" y2="677" stroke="#94A3B8"/>
+  <line x1="748" x2="748" y1="449" y2="677" stroke="#94A3B8"/>
+  <text x="46" y="711" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Explain</text>
+  <text x="46" y="732" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">1.</text>
+  <text x="70" y="732" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">At which speed is torque highest, and at which is power highest? Why are they different?</text>
+  <line x1="70" x2="748" y1="762" y2="762" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="787" y2="787" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="812" y2="812" stroke="#CBD5E1"/>
+  <text x="46" y="842.6666666666666" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">2.</text>
+  <text x="70" y="842.7" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">What would happen to P if you forgot to convert RPM to rad/s?</text>
+  <line x1="70" x2="748" y1="872.6666666666666" y2="872.6666666666666" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="897.6666666666666" y2="897.6666666666666" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="922.6666666666666" y2="922.6666666666666" stroke="#CBD5E1"/>
+  <text x="46" y="953.3333333333333" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">3.</text>
+  <text x="70" y="953.3" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">The difference should be below 0.1%. What could cause a larger one?</text>
+  <line x1="70" x2="748" y1="983.3333333333333" y2="983.3333333333333" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="1008.3333333333333" y2="1008.3333333333333" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="1033.3333333333333" y2="1033.3333333333333" stroke="#CBD5E1"/>
+  <line x1="46" x2="748" y1="1078" y2="1078" stroke="#94A3B8"/>
+  <text x="46" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11">Marks: prediction 20, measurements 40, explanation 40</text>
+  <text x="748" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11" text-anchor="end">All values in SI units unless a column says otherwise</text>
+</svg>

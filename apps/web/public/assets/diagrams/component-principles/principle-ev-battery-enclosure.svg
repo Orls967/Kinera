@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 180" width="560" height="180" role="img" aria-label="Working principle: Structural Battery Tray &amp; Shield">
+  <rect x="0.75" y="0.75" width="558.5" height="178.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#00E5FF"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Structural Battery Tray &amp; Shield</text>
+  <text x="546" y="24" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">ev.battery.enclosure</text>
+  <rect x="14" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#00E5FF" fill-opacity="0.22"/><text x="30" y="70.2" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Bolted directly to the</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">unibody rocker sills, the</text>
+  <text x="22" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">tray adds torsional rigidity</text>
+  <text x="22" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">across the central floorpan.</text>
+  <rect x="196" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="212" cy="67" r="8" fill="#00E5FF" fill-opacity="0.22"/><text x="212" y="70.2" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="204" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Concentrated mass near y =</text>
+  <text x="204" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">0.21–0.48 m lowers overall</text>
+  <text x="204" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">vehicle CG height h compared</text>
+  <text x="204" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">to high-mounted ICE blocks.</text>
+  <path d="M 185 105 l 7 4 l -7 4 z" fill="#00E5FF"/>
+  <rect x="378" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="394" cy="67" r="8" fill="#00E5FF" fill-opacity="0.22"/><text x="394" y="70.2" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="386" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Lower h reduces both</text>
+  <text x="386" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">longitudinal weight transfer</text>
+  <text x="386" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">m*a_x*h/L and lateral weight</text>
+  <text x="386" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">transfer m*a_y*h/t, raising</text>
+  <text x="386" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Static Stability Factor</text>
+  <text x="386" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">t/(2h).</text>
+  <path d="M 367 105 l 7 4 l -7 4 z" fill="#00E5FF"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 279" width="480" height="279" role="img" aria-label="Quick check: Unibody vs Ladder &amp; CG">
+  <rect x="0.75" y="0.75" width="478.5" height="277.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="18" y="26" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">QUICK CHECK</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Unibody vs Ladder &amp; CG</text>
+  <rect x="18" y="71" width="444" height="72.46000000000001" rx="6" fill="#0F172A" stroke="#F59E0B"/>
+  <text x="30" y="87" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">BY THE NUMBERS</text>
+  <text x="30" y="105" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="13">EV Unibody h = 0.48 m</text>
+  <text x="30" y="127.5" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="13">4WD Ladder h = 0.65 m (+35%)</text>
+  <rect x="18" y="153.46" width="444" height="50" rx="6" fill="#0F172A" stroke="#FB7185"/>
+  <text x="30" y="169.46" fill="#FB7185" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">COMMON MISTAKE</text>
+  <text x="30" y="187.46" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">×</text>
+  <text x="47" y="187.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Heavier SUVs resist weight transfer better</text>
+  <rect x="18" y="213.46" width="444" height="50.00000000000003" rx="6" fill="#0F172A" stroke="#34D399"/>
+  <text x="30" y="229.46" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">WHAT REALLY HAPPENS</text>
+  <text x="30" y="247.46" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="700">✓</text>
+  <text x="47" y="247.5" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">Higher CG height h increases ΔF_z = m·a·h/L linearly.</text>
+</svg>

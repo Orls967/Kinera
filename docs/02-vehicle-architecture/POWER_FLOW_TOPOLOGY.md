@@ -6,6 +6,8 @@
 
 ---
 
+![Can power reach the wheels?](../../apps/web/public/assets/docs/architecture/arch-topology-graph-validation.svg)
+
 ## 1. Purpose
 
 Defines bidirectional energy and mechanical power-flow paths across all seven KINERA configurations, specifying stage efficiencies, speed transformation nodes, torque split nodes, and EV regenerative braking reversal paths (`KIN-VEH-019`–`KIN-VEH-020`).

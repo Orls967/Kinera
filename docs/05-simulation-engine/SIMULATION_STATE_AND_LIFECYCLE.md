@@ -6,6 +6,8 @@
 
 ---
 
+![States of a simulation run](../../apps/web/public/assets/docs/product-ops/doc-05-sim-lifecycle-fsm.svg)
+
 ## 1. Purpose
 
 Defines the simulation execution lifecycle state machine, playback scrubbing, parameter mutation invalidation, and deterministic state snapshots (`KIN-SIM-023`–`KIN-SIM-024`).

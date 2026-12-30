@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 232" width="560" height="232" role="img" aria-label="Working principle: High-Voltage Traction Battery Pack">
+  <rect x="0.75" y="0.75" width="558.5" height="230.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#00E5FF"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">High-Voltage Traction Battery Pack</text>
+  <text x="546" y="24" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">ev.battery.pack</text>
+  <rect x="14" y="52" width="122.5" height="166" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#00E5FF" fill-opacity="0.22"/><text x="30" y="70.2" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Open-circuit</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">voltage V_oc(SOC)</text>
+  <text x="22" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">varies smoothly with</text>
+  <text x="22" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">State of Charge</text>
+  <text x="22" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">around 400 V</text>
+  <text x="22" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">nominal.</text>
+  <rect x="150.5" y="52" width="122.5" height="166" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="166.5" cy="67" r="8" fill="#00E5FF" fill-opacity="0.22"/><text x="166.5" y="70.2" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="158.5" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Under discharge</text>
+  <text x="158.5" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">current I_batt &gt; 0,</text>
+  <text x="158.5" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">internal ohmic</text>
+  <text x="158.5" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">resistance R_int</text>
+  <text x="158.5" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">causes terminal</text>
+  <text x="158.5" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">voltage sag V_term</text>
+  <text x="158.5" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">= V_oc - I_batt *</text>
+  <text x="158.5" y="181" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">R_int and Joule</text>
+  <text x="158.5" y="194" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">heat I_batt^2 *</text>
+  <text x="158.5" y="207" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">R_int.</text>
+  <path d="M 139.5 131 l 7 4 l -7 4 z" fill="#00E5FF"/>
+  <rect x="287" y="52" width="122.5" height="166" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="303" cy="67" r="8" fill="#00E5FF" fill-opacity="0.22"/><text x="303" y="70.2" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="295" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">State of Charge</text>
+  <text x="295" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">evolves via Delta</text>
+  <text x="295" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">SOC = -(V_oc *</text>
+  <text x="295" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">I_batt * Delta t) /</text>
+  <text x="295" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">E_pack, accounting</text>
+  <text x="295" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">for both terminal</text>
+  <text x="295" y="168" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">electrical work and</text>
+  <text x="295" y="181" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">internal heat loss.</text>
+  <path d="M 276 131 l 7 4 l -7 4 z" fill="#00E5FF"/>
+  <rect x="423.5" y="52" width="122.5" height="166" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="439.5" cy="67" r="8" fill="#00E5FF" fill-opacity="0.22"/><text x="439.5" y="70.2" fill="#00E5FF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">4</text>
+  <text x="431.5" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">During regenerative</text>
+  <text x="431.5" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">braking (I_batt &lt;</text>
+  <text x="431.5" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">0), current flows</text>
+  <text x="431.5" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">back into the cells,</text>
+  <text x="431.5" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">raising SOC within</text>
+  <text x="431.5" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">BMS charge limits.</text>
+  <path d="M 412.5 131 l 7 4 l -7 4 z" fill="#00E5FF"/>
+</svg>

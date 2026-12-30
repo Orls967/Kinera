@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 148" width="480" height="148" role="img" aria-label="Model scope: Vented Cast-Iron Disc Rotors">
+  <rect x="0.75" y="0.75" width="478.5" height="146.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#EF4444"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Vented Cast-Iron Disc Rotors</text>
+  <text x="466" y="24" fill="#EF4444" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">MODEL SCOPE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">vehicle.braking.disc-rotor</text>
+  <rect x="14" y="52" width="190" height="82" rx="6" fill="#06221B" stroke="#10B981"/>
+  <text x="24" y="68" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">USED BY THE MODEL</text>
+  <text x="24" y="84" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">• Ideal Braking Force</text>
+  <text x="24" y="97" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">• Constant-Deceleration</text>
+  <text x="24" y="110" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Stopping Distance</text>
+  <rect x="212" y="52" width="254" height="82" rx="6" fill="#23170A" stroke="#F59E0B"/>
+  <text x="222" y="68" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">SIMPLIFIED OR LEFT OUT</text>
+  <text x="222" y="84" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">• Rotor thermal capacity, temperature rise</text>
+  <text x="222" y="97" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">delta_T = E_kin / (m_rotor * c_p), and</text>
+  <text x="222" y="110" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">brake fade are not tracked dynamically in</text>
+  <text x="222" y="123" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">V1.</text>
+</svg>

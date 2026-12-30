@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 141" width="560" height="141" role="img" aria-label="Working principle: 4WD Front Differential">
+  <rect x="0.75" y="0.75" width="558.5" height="139.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">4WD Front Differential</text>
+  <text x="546" y="24" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">drivetrain.4wd.front-differential</text>
+  <rect x="14" y="52" width="259" height="75" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="30" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Active only when transfer case is shifted</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">into 4H or 4L.</text>
+  <rect x="287" y="52" width="259" height="75" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="303" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="303" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="295" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Multiplies front propshaft torque by 4.10x</text>
+  <text x="295" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">and distributes it across FL and FR</text>
+  <text x="295" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">half-shafts.</text>
+  <path d="M 276 85.5 l 7 4 l -7 4 z" fill="#F59E0B"/>
+</svg>

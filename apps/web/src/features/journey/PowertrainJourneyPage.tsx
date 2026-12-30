@@ -1,16 +1,72 @@
-import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw, Zap } from 'lucide-react';
+import { ExternalLink, Gauge, RotateCcw } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { buildJourneyStagesForConfig } from '../../data/animations';
 import { COMPONENT_BY_ID } from '../../data/components';
 import { CONFIG_BY_ID } from '../../data/configs';
+import { EQUATIONS } from '../../data/equations';
+import { STAGE_SOUNDS } from '../../audio/mix';
+import { playSound, setLoops } from '../../audio/sound';
 import { KineraViewport } from '../../scene3d/KineraViewport';
+import { AssetImage } from '../../shared/AssetImage';
+import { Gauge as Dial } from '../../shared/Gauge';
+import { Icon } from '../../shared/Icon';
+import { useT } from '../../i18n/useT';
+import { KatexMath } from '../../shared/KatexMath';
 import { simulationClient } from '../../simulation/SimulationClient';
 import { formatAngularSpeed, formatPower, formatTorque } from '../../simulation/units';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { FourWdMode, PowertrainSnapshot, SimulationInput } from '../../types/kinera';
+import { flowDiagram, stageImages } from './stageImages';
+
+function getStageEquationId(telemetryKey: string, isEv: boolean): string {
+  if (isEv) {
+    switch (telemetryKey) {
+      case 'source':
+        return 'eq.ev.electrical-power';
+      case 'coupling':
+        return 'eq.ev.energy-consumption';
+      case 'prime_mover':
+        return 'eq.ev.motor-envelope';
+      case 'gearbox':
+        return 'eq.powertrain.gearbox-torque';
+      case 'differential':
+        return 'eq.powertrain.open-diff';
+      default:
+        return 'eq.powertrain.tractive-force';
+    }
+  }
+  switch (telemetryKey) {
+    case 'source':
+      return 'eq.powertrain.ice-displacement';
+    case 'prime_mover':
+      return 'eq.powertrain.ice-torque-output';
+    case 'coupling':
+      return 'eq.powertrain.mechanical-power';
+    case 'gearbox':
+    case 'transfer':
+      return 'eq.powertrain.gearbox-torque';
+    case 'differential':
+      return 'eq.powertrain.open-diff';
+    default:
+      return 'eq.powertrain.tractive-force';
+  }
+}
+
+const FLOW_ICONS = {
+  chemical: 'chemical',
+  mechanical: 'mechanical',
+  electrical_dc: 'electrical-dc',
+  electrical_ac: 'electrical-ac',
+  regen: 'regen',
+} as const;
 
 export function PowertrainJourneyPage() {
+  const navigate = useNavigate();
+  const t = useT();
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
+  const selectComponent = useKineraStore((s) => s.selectComponent);
+  const setSimActiveTab = useKineraStore((s) => s.setSimActiveTab);
   const unitMode = useKineraStore((s) => s.unitMode);
   const fourWdMode = useKineraStore((s) => s.fourWdMode);
   const setFourWdMode = useKineraStore((s) => s.setFourWdMode);
@@ -52,6 +108,15 @@ export function PowertrainJourneyPage() {
     }, intervalMs);
     return () => window.clearInterval(id);
   }, [journeyPlaying, journeySpeed, stages.length, setJourneyStepIndex]);
+
+  // Each step has its own sound while the journey plays.
+  const stageId = currentStage?.id;
+  useEffect(() => {
+    const sound = journeyPlaying && stageId ? STAGE_SOUNDS[stageId] : undefined;
+    if (sound?.open) playSound(sound.open, { gain: 0.8 });
+    setLoops('journey', sound?.loops ?? []);
+    return () => setLoops('journey', []);
+  }, [journeyPlaying, stageId]);
 
   // Keep telemetry synchronized with shared Rust/WASM powertrain solver
   useEffect(() => {
@@ -108,6 +173,18 @@ export function PowertrainJourneyPage() {
     [currentStage],
   );
 
+  const images = currentStage ? stageImages(currentStage.id, journeyEvRegen) : null;
+  const flowPath = flowDiagram(config, journeyEvRegen && config.powertrainType === 'ev', fourWdMode);
+  const lightbox = [
+    ...(images && currentStage
+      ? [
+          { path: images.diagram, title: `${currentStage.title}: schematic` },
+          { path: images.still, title: `${currentStage.title}: 3D view` },
+        ]
+      : []),
+    { path: flowPath, title: `${config.code} energy path` },
+  ];
+
   const pmOmega = snapshot?.primeMoverOmegaRadS ?? 0;
   const pmFmt = formatAngularSpeed(pmOmega, unitMode);
   const pmPower = formatPower(snapshot?.primeMoverPowerW ?? 0, unitMode);
@@ -119,7 +196,7 @@ export function PowertrainJourneyPage() {
       {/* Left Rail: Ordered Journey Sequence */}
       <aside className="kin-panel" style={{ display: 'flex', flexDirection: 'column' }}>
         <div className="kin-panel-header">
-          <h2 className="kin-panel-title">Powertrain Sequence</h2>
+          <h2 className="kin-panel-title">{t('Powertrain Sequence')}</h2>
           <span className="kin-badge mono">{config.code}</span>
         </div>
 
@@ -132,7 +209,7 @@ export function PowertrainJourneyPage() {
                 onClick={() => setJourneyEvRegen(!journeyEvRegen)}
                 data-testid="journey-regen-toggle"
               >
-                <Zap size={13} />
+                <Icon name={`flow/ico-flow-${journeyEvRegen ? 'regen' : 'mechanical'}`} />
                 Mode: {journeyEvRegen ? 'Regenerative Braking' : 'Propulsion'}
               </button>
               {config.id === 'vehicle.config.ev-dual-awd' && (
@@ -167,6 +244,7 @@ export function PowertrainJourneyPage() {
                   style={{ flex: 1 }}
                   onClick={() => setFourWdMode(m)}
                 >
+                  <Icon name={`sim/ico-4wd-${m.toLowerCase()}`} size={18} />
                   {m}
                 </button>
               ))}
@@ -203,7 +281,7 @@ export function PowertrainJourneyPage() {
 
       {/* Center: 3D Stage & Playback Transport */}
       <section style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem', minWidth: 0 }}>
-        <div style={{ position: 'relative', flex: 1, minHeight: 500 }}>
+        <div className="kin-stage">
           <KineraViewport
             height="100%"
             journeyHighlightIds={highlightIds}
@@ -213,7 +291,12 @@ export function PowertrainJourneyPage() {
             <span className="kin-badge kin-badge-cyan">
               Step {safeIdx + 1} / {stages.length}
             </span>
-            <span className="kin-badge mono">{currentStage?.flowMode?.toUpperCase()}</span>
+            {currentStage && (
+              <span className="kin-badge mono">
+                <Icon name={`flow/ico-flow-${FLOW_ICONS[currentStage.flowMode]}`} />
+                {currentStage.flowMode.replace('_', ' ').toUpperCase()}
+              </span>
+            )}
           </div>
         </div>
 
@@ -238,8 +321,8 @@ export function PowertrainJourneyPage() {
               }}
               aria-label="Previous stage"
             >
-              <ChevronLeft size={15} />
-              Prev
+              <Icon name="controls/ctrl-playback-step-back" />
+              {t('Prev')}
             </button>
             <button
               type="button"
@@ -247,8 +330,8 @@ export function PowertrainJourneyPage() {
               onClick={() => setJourneyPlaying(!journeyPlaying)}
               data-testid="journey-play-pause"
             >
-              {journeyPlaying ? <Pause size={14} /> : <Play size={14} />}
-              {journeyPlaying ? 'Pause' : 'Play'}
+              <Icon name={`controls/ctrl-playback-${journeyPlaying ? 'pause' : 'play'}`} />
+              {t(journeyPlaying ? 'Pause' : 'Play')}
             </button>
             <button
               type="button"
@@ -260,8 +343,8 @@ export function PowertrainJourneyPage() {
               aria-label="Next stage"
               data-testid="journey-next-btn"
             >
-              Next
-              <ChevronRight size={15} />
+              {t('Next')}
+              <Icon name="controls/ctrl-playback-step-forward" />
             </button>
             <button
               type="button"
@@ -273,7 +356,7 @@ export function PowertrainJourneyPage() {
               data-testid="journey-restart-btn"
             >
               <RotateCcw size={13} />
-              Restart
+              {t('Restart')}
             </button>
           </div>
 
@@ -313,19 +396,76 @@ export function PowertrainJourneyPage() {
                 </p>
               </div>
 
+              {images && (
+                <div className="kin-stack">
+                  <AssetImage path={images.diagram} title={`${currentStage.title}: schematic`} group={lightbox} />
+                  <AssetImage path={images.still} title={`${currentStage.title}: 3D view`} group={lightbox} />
+                </div>
+              )}
+
               <div>
                 <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)', marginBottom: '0.3rem' }}>
-                  Active Stage Components
+                  Active Stage Components (Click to inspect in 3D Anatomy)
                 </div>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
                   {currentStage.componentIds.map((cid) => (
-                    <span key={cid} className="kin-badge mono" style={{ fontSize: '0.7rem' }}>
+                    <button
+                      key={cid}
+                      type="button"
+                      className="kin-btn kin-btn-sm mono"
+                      style={{ fontSize: '0.7rem', padding: '0.2rem 0.45rem' }}
+                      onClick={() => {
+                        selectComponent(cid);
+                        navigate('/anatomy');
+                      }}
+                    >
                       {COMPONENT_BY_ID[cid]?.name ?? cid}
-                    </span>
+                      <ExternalLink size={10} />
+                    </button>
                   ))}
                 </div>
               </div>
+
+              {(() => {
+                const eq = EQUATIONS[getStageEquationId(currentStage.telemetryKey, config.powertrainType === 'ev')];
+                if (!eq) return null;
+                return (
+                  <div style={{ background: '#0e1116', border: '1px solid var(--border-hairline)', borderRadius: 6, padding: '0.55rem 0.65rem' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.74rem', marginBottom: '0.25rem' }}>
+                      <strong style={{ color: 'var(--accent-cyan)' }}>{eq.name}</strong>
+                      <span className="kin-badge mono" style={{ fontSize: '0.66rem' }}>{eq.modelClass}</span>
+                    </div>
+                    <div style={{ overflowX: 'auto' }}>
+                      <KatexMath latex={eq.latex} displayMode />
+                    </div>
+                    <div style={{ fontSize: '0.71rem', color: 'var(--text-muted)' }}>
+                      {eq.assumptions} ({eq.validityLimits})
+                    </div>
+                  </div>
+                );
+              })()}
+
+              <button
+                type="button"
+                className="kin-btn kin-btn-sm kin-btn-primary"
+                onClick={() => {
+                  setSimActiveTab('powertrain');
+                  navigate('/simulator');
+                }}
+              >
+                <Gauge size={13} />
+                Open in Powertrain Simulator
+              </button>
             </>
+          )}
+
+          <AssetImage path={flowPath} title={`${config.code} energy path`} group={lightbox} caption />
+
+          {snapshot && (
+            <div style={{ display: 'flex', gap: '0.6rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+              <Dial id={config.powertrainType === 'ev' ? 'evRpm' : 'iceRpm'} value={(Math.abs(pmOmega) * 60) / (2 * Math.PI)} />
+              <Dial id="power" value={(snapshot.primeMoverPowerW ?? 0) / 1000} />
+            </div>
           )}
 
           {snapshot && (

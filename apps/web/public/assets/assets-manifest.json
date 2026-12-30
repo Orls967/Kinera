@@ -1,0 +1,2203 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "KINERA",
+  "coordinateSystem": "Three.js right-handed (+X left, +Y up, +Z forward), ISO 8855 cyclic det=+1, 1 unit = 1.0 m SI",
+  "assets": {
+    "asset.vehicle.body-passenger": {
+      "id": "asset.vehicle.body-passenger",
+      "category": "shell",
+      "lods": {
+        "high": {
+          "path": "./assets/models/shells/body-passenger.high.glb",
+          "bytes": 26804,
+          "triangles": 648,
+          "sha256": "12d1c9941b6651e019049544b394d740ceb73c44a814ca1c410084c06c29fabd"
+        },
+        "med": {
+          "path": "./assets/models/shells/body-passenger.med.glb",
+          "bytes": 18356,
+          "triangles": 288,
+          "sha256": "70e10d6b0271b6e178dc33f8db9d9debefa3dca9e4bbe5f80b41fb423d2d5261"
+        },
+        "low": {
+          "path": "./assets/models/shells/body-passenger.low.glb",
+          "bytes": 16512,
+          "triangles": 216,
+          "sha256": "c3172ca21b205f4a775c93aa3cf0cf04514ebd25a17fd93f7a05816e7eacb8b6"
+        }
+      },
+      "canonicalIds": [
+        "vehicle.structure.unibody"
+      ]
+    },
+    "asset.vehicle.body-utility-4wd": {
+      "id": "asset.vehicle.body-utility-4wd",
+      "category": "shell",
+      "lods": {
+        "high": {
+          "path": "./assets/models/shells/body-utility-4wd.high.glb",
+          "bytes": 31876,
+          "triangles": 728,
+          "sha256": "6ebb00a5540f9450468060612a5b54486fd6652e2c8271cb6be793933f187c69"
+        },
+        "med": {
+          "path": "./assets/models/shells/body-utility-4wd.med.glb",
+          "bytes": 23428,
+          "triangles": 368,
+          "sha256": "2dce29d92b9f78eb777d22e9ecce0c7b823c90c2a8118cdedcd6adc5e04337f8"
+        },
+        "low": {
+          "path": "./assets/models/shells/body-utility-4wd.low.glb",
+          "bytes": 21584,
+          "triangles": 296,
+          "sha256": "b6ee028e63ce57678b1a3b4382430fa29ddd4fa4179c1936ffd748131d928432"
+        }
+      },
+      "canonicalIds": [
+        "vehicle.structure.ladder-frame"
+      ]
+    },
+    "asset.vehicle.shared-chassis-wheels": {
+      "id": "asset.vehicle.shared-chassis-wheels",
+      "category": "assembly",
+      "lods": {
+        "high": {
+          "path": "./assets/models/assemblies/shared-chassis-wheels.high.glb",
+          "bytes": 1666444,
+          "triangles": 40724,
+          "sha256": "ebd9d367396c719ee652d1c1520bec43f7d8c9e2ae07a18911551126f926ada7"
+        },
+        "med": {
+          "path": "./assets/models/assemblies/shared-chassis-wheels.med.glb",
+          "bytes": 1170676,
+          "triangles": 24924,
+          "sha256": "4d9ba94b11e0ea78d7f723dd3c241fb5c56f2288d0ed72b5a5f2fd2e7a8951a9"
+        },
+        "low": {
+          "path": "./assets/models/assemblies/shared-chassis-wheels.low.glb",
+          "bytes": 945504,
+          "triangles": 18284,
+          "sha256": "bc1e457129aeef6224ba4faf11e8f238c58ca0f6ae8856c855a88cf1faf621fa"
+        }
+      },
+      "canonicalIds": [
+        "vehicle.braking.abs-modulator",
+        "vehicle.braking.caliper",
+        "vehicle.braking.disc-rotor",
+        "vehicle.braking.hydraulic-lines",
+        "vehicle.braking.master-cylinder",
+        "vehicle.braking.pads",
+        "vehicle.braking.pedal-booster",
+        "vehicle.steering.column-wheel",
+        "vehicle.steering.rack-pinion",
+        "vehicle.steering.tie-rod",
+        "vehicle.structure.front-subframe",
+        "vehicle.structure.powertrain-mounts",
+        "vehicle.structure.rear-subframe",
+        "vehicle.structure.unibody",
+        "vehicle.suspension.anti-roll-bar",
+        "vehicle.suspension.coil-spring",
+        "vehicle.suspension.damper",
+        "vehicle.suspension.front-control-arm",
+        "vehicle.suspension.rear-control-arm",
+        "vehicle.wheel.contact-patch",
+        "vehicle.wheel.hub-bearing",
+        "vehicle.wheel.rim",
+        "vehicle.wheel.tire"
+      ]
+    },
+    "asset.vehicle.chassis-ladder-4wd": {
+      "id": "asset.vehicle.chassis-ladder-4wd",
+      "category": "assembly",
+      "lods": {
+        "high": {
+          "path": "./assets/models/assemblies/chassis-ladder-4wd.high.glb",
+          "bytes": 596596,
+          "triangles": 17156,
+          "sha256": "f6982aca4028c517cc132dcc9b1777a32f9026fb97418de7e4dd5eddbe445c5f"
+        },
+        "med": {
+          "path": "./assets/models/assemblies/chassis-ladder-4wd.med.glb",
+          "bytes": 409436,
+          "triangles": 9828,
+          "sha256": "4f12bb764221e29f5c08719ee13900f47d600051a62486359b3411162a98d325"
+        },
+        "low": {
+          "path": "./assets/models/assemblies/chassis-ladder-4wd.low.glb",
+          "bytes": 316580,
+          "triangles": 6404,
+          "sha256": "cf0bbffd8f9318267998d98bbae58238662d6dc06d2d960ba13cb756a5bfd608"
+        }
+      },
+      "canonicalIds": [
+        "vehicle.structure.front-subframe",
+        "vehicle.structure.ladder-frame",
+        "vehicle.structure.powertrain-mounts",
+        "vehicle.structure.rear-subframe",
+        "vehicle.wheel.rim",
+        "vehicle.wheel.tire"
+      ]
+    },
+    "asset.ice.inline4-powerplant": {
+      "id": "asset.ice.inline4-powerplant",
+      "category": "assembly",
+      "lods": {
+        "high": {
+          "path": "./assets/models/assemblies/ice-inline4-cutaway.high.glb",
+          "bytes": 736616,
+          "triangles": 16400,
+          "sha256": "d09347b88367ac024f16d8bdf33dcc2d56ed72094d78d1d6b4247a4885f39ee8"
+        },
+        "med": {
+          "path": "./assets/models/assemblies/ice-inline4-cutaway.med.glb",
+          "bytes": 586364,
+          "triangles": 11296,
+          "sha256": "2979d6c03772af1b921540e749e1056ecb866c622ba40daa2b4730c77fc32303"
+        },
+        "low": {
+          "path": "./assets/models/assemblies/ice-inline4-cutaway.low.glb",
+          "bytes": 507004,
+          "triangles": 9324,
+          "sha256": "5651f436ffd036dde68f9812a1caf231433a45e49e6de70b08240b24c23dab77"
+        }
+      },
+      "canonicalIds": [
+        "ice.cooling.radiator-loop",
+        "ice.engine.assembly",
+        "ice.engine.block",
+        "ice.engine.connecting-rod",
+        "ice.engine.crankshaft",
+        "ice.engine.cylinder-head",
+        "ice.engine.piston",
+        "ice.engine.valvetrain",
+        "ice.exhaust.manifold-system",
+        "ice.fuel.delivery-system",
+        "ice.intake.manifold",
+        "ice.lubrication.oil-circuit"
+      ]
+    },
+    "asset.ice.drivetrain-fwd-transaxle": {
+      "id": "asset.ice.drivetrain-fwd-transaxle",
+      "category": "assembly",
+      "lods": {
+        "high": {
+          "path": "./assets/models/assemblies/ice-drivetrain-fwd.high.glb",
+          "bytes": 1282868,
+          "triangles": 21512,
+          "sha256": "454014162e2db1e6861303d723501395b0a85560936184579220bf2dfebc8b38"
+        },
+        "med": {
+          "path": "./assets/models/assemblies/ice-drivetrain-fwd.med.glb",
+          "bytes": 818244,
+          "triangles": 15232,
+          "sha256": "6ce043c6b0090a4be7270c62dba67292b629c85231e7e93dd444f8a9a5dc7cdb"
+        },
+        "low": {
+          "path": "./assets/models/assemblies/ice-drivetrain-fwd.low.glb",
+          "bytes": 627280,
+          "triangles": 11972,
+          "sha256": "16cd837a43ce95bea3e35a3bcbb5ec657ad93c7749b03ad335e7b2b2682076f7"
+        }
+      },
+      "canonicalIds": [
+        "drivetrain.common.axle-shaft-front-left",
+        "drivetrain.common.axle-shaft-front-right",
+        "drivetrain.common.cv-joint",
+        "drivetrain.fwd.front-differential",
+        "ice.clutch.disc-pressure-plate",
+        "ice.clutch.flywheel",
+        "ice.transmission.transaxle"
+      ]
+    },
+    "asset.ice.drivetrain-rwd": {
+      "id": "asset.ice.drivetrain-rwd",
+      "category": "assembly",
+      "lods": {
+        "high": {
+          "path": "./assets/models/assemblies/ice-drivetrain-rwd.high.glb",
+          "bytes": 1480560,
+          "triangles": 24512,
+          "sha256": "97683b4303b35ac82ed3f236bdb03ba81ac774d94c163356426a5898ceb879c2"
+        },
+        "med": {
+          "path": "./assets/models/assemblies/ice-drivetrain-rwd.med.glb",
+          "bytes": 928568,
+          "triangles": 17120,
+          "sha256": "89e68e350cc6fef4cac49bbc42df07211c19ad1c32c99e0f149482a379cff6cb"
+        },
+        "low": {
+          "path": "./assets/models/assemblies/ice-drivetrain-rwd.low.glb",
+          "bytes": 713480,
+          "triangles": 13468,
+          "sha256": "c82f9bc8948b1775272af3a801a1d88bfa63f76a739fb1134cbf60a3ed7dfe90"
+        }
+      },
+      "canonicalIds": [
+        "drivetrain.common.axle-shaft-rear-left",
+        "drivetrain.common.axle-shaft-rear-right",
+        "drivetrain.common.cv-joint",
+        "drivetrain.common.driveshaft-main",
+        "drivetrain.common.universal-joint",
+        "drivetrain.rwd.rear-differential",
+        "ice.clutch.disc-pressure-plate",
+        "ice.clutch.flywheel",
+        "ice.transmission.manual.gear-set"
+      ]
+    },
+    "asset.ice.drivetrain-awd": {
+      "id": "asset.ice.drivetrain-awd",
+      "category": "assembly",
+      "lods": {
+        "high": {
+          "path": "./assets/models/assemblies/ice-drivetrain-awd.high.glb",
+          "bytes": 2022236,
+          "triangles": 30576,
+          "sha256": "41c012452dcdf6a94e0ed31564fa3105d83fe766211693705cc82e57f65ac546"
+        },
+        "med": {
+          "path": "./assets/models/assemblies/ice-drivetrain-awd.med.glb",
+          "bytes": 1276508,
+          "triangles": 21872,
+          "sha256": "675ccf53ce0de420c6ecb7e9ffd63c277eb701d2494ddc38757b0deaae57f1f0"
+        },
+        "low": {
+          "path": "./assets/models/assemblies/ice-drivetrain-awd.low.glb",
+          "bytes": 968764,
+          "triangles": 16860,
+          "sha256": "b767b8e703170b6b8cdbb3ef9bef7311fb3c4f5585d8720dac75f61eca423745"
+        }
+      },
+      "canonicalIds": [
+        "drivetrain.awd.center-differential",
+        "drivetrain.awd.front-differential",
+        "drivetrain.awd.rear-differential",
+        "drivetrain.common.axle-shaft-front-left",
+        "drivetrain.common.axle-shaft-front-right",
+        "drivetrain.common.axle-shaft-rear-left",
+        "drivetrain.common.axle-shaft-rear-right",
+        "drivetrain.common.driveshaft-front",
+        "drivetrain.common.driveshaft-rear",
+        "drivetrain.common.universal-joint",
+        "ice.clutch.disc-pressure-plate",
+        "ice.clutch.flywheel",
+        "ice.transmission.manual.gear-set"
+      ]
+    },
+    "asset.ice.drivetrain-4wd": {
+      "id": "asset.ice.drivetrain-4wd",
+      "category": "assembly",
+      "lods": {
+        "high": {
+          "path": "./assets/models/assemblies/ice-drivetrain-4wd.high.glb",
+          "bytes": 2050040,
+          "triangles": 31424,
+          "sha256": "27df6b2a5e4f65654a437614b90ade9328d98151090f865dfad0a72f8fd02160"
+        },
+        "med": {
+          "path": "./assets/models/assemblies/ice-drivetrain-4wd.med.glb",
+          "bytes": 1330700,
+          "triangles": 22904,
+          "sha256": "7583b7bcb552fa321e0c13c709e586e6bbf7c66f06cef07f23a3bee9e2e7fb85"
+        },
+        "low": {
+          "path": "./assets/models/assemblies/ice-drivetrain-4wd.low.glb",
+          "bytes": 1008884,
+          "triangles": 17644,
+          "sha256": "ccc93441063b88397bd0062ef7555776ab86b90b8893646838f7075254e3005b"
+        }
+      },
+      "canonicalIds": [
+        "drivetrain.4wd.front-differential",
+        "drivetrain.4wd.rear-differential",
+        "drivetrain.4wd.transfer-case",
+        "drivetrain.common.axle-shaft-front-left",
+        "drivetrain.common.axle-shaft-front-right",
+        "drivetrain.common.axle-shaft-rear-left",
+        "drivetrain.common.axle-shaft-rear-right",
+        "drivetrain.common.driveshaft-front",
+        "drivetrain.common.driveshaft-rear",
+        "drivetrain.common.universal-joint",
+        "ice.clutch.disc-pressure-plate",
+        "ice.clutch.flywheel",
+        "ice.transmission.manual.gear-set"
+      ]
+    },
+    "asset.ev.battery-skate-pack": {
+      "id": "asset.ev.battery-skate-pack",
+      "category": "assembly",
+      "lods": {
+        "high": {
+          "path": "./assets/models/assemblies/ev-battery-pack.high.glb",
+          "bytes": 167940,
+          "triangles": 2600,
+          "sha256": "50850d64f4496cb4124a67520be6b41863195ed8b82170c27782f7850e5fc1d7"
+        },
+        "med": {
+          "path": "./assets/models/assemblies/ev-battery-pack.med.glb",
+          "bytes": 155960,
+          "triangles": 2120,
+          "sha256": "37bd1af14d0bf627babb411c528b5619d11a27ab84de344a404e851a6fa024e7"
+        },
+        "low": {
+          "path": "./assets/models/assemblies/ev-battery-pack.low.glb",
+          "bytes": 149188,
+          "triangles": 1848,
+          "sha256": "f39a6559bdade72bd5d1b0cfd541d792d7429c9bdb47f577aed3ac86efa23e29"
+        }
+      },
+      "canonicalIds": [
+        "ev.battery.cell-module",
+        "ev.battery.enclosure",
+        "ev.battery.pack",
+        "ev.bms.controller",
+        "ev.hv.pdu-cabling",
+        "ev.thermal.battery-motor-loop"
+      ]
+    },
+    "asset.ev.e-axle-front": {
+      "id": "asset.ev.e-axle-front",
+      "category": "assembly",
+      "lods": {
+        "high": {
+          "path": "./assets/models/assemblies/ev-e-axle-front.high.glb",
+          "bytes": 844788,
+          "triangles": 14992,
+          "sha256": "5c6c2c085798813da6d8348b7873fa880f702cdda4a3b3df2247a4798bd34202"
+        },
+        "med": {
+          "path": "./assets/models/assemblies/ev-e-axle-front.med.glb",
+          "bytes": 572600,
+          "triangles": 10808,
+          "sha256": "77886f4c179fa1e77e3355567fa6405470b0489f00e2a6110d17c2e2b31757aa"
+        },
+        "low": {
+          "path": "./assets/models/assemblies/ev-e-axle-front.low.glb",
+          "bytes": 455288,
+          "triangles": 8840,
+          "sha256": "2e3386e60a6559fd40bf5757aee801e63de9a44ae8c57e130b8193ebaba07a0c"
+        }
+      },
+      "canonicalIds": [
+        "drivetrain.common.axle-shaft-front-left",
+        "drivetrain.common.axle-shaft-front-right",
+        "drivetrain.common.cv-joint",
+        "drivetrain.ev.front-differential",
+        "ev.inverter.front",
+        "ev.motor.front",
+        "ev.transmission.reduction-gearbox-front"
+      ]
+    },
+    "asset.ev.e-axle-rear": {
+      "id": "asset.ev.e-axle-rear",
+      "category": "assembly",
+      "lods": {
+        "high": {
+          "path": "./assets/models/assemblies/ev-e-axle-rear.high.glb",
+          "bytes": 844784,
+          "triangles": 14992,
+          "sha256": "3805d4aeadb4a14042ea961d140a3945c49f8e817027e2def52e223c1331a676"
+        },
+        "med": {
+          "path": "./assets/models/assemblies/ev-e-axle-rear.med.glb",
+          "bytes": 572600,
+          "triangles": 10808,
+          "sha256": "7f741b97cbcbd5ff8f06a22f038226d496e5c28096490850e3cb6cdd0ef6d836"
+        },
+        "low": {
+          "path": "./assets/models/assemblies/ev-e-axle-rear.low.glb",
+          "bytes": 455288,
+          "triangles": 8840,
+          "sha256": "d525b365f30995956713ed52e7be3bbb754283a6239ec3d919823871126ae212"
+        }
+      },
+      "canonicalIds": [
+        "drivetrain.common.axle-shaft-rear-left",
+        "drivetrain.common.axle-shaft-rear-right",
+        "drivetrain.common.cv-joint",
+        "drivetrain.ev.rear-differential",
+        "ev.inverter.rear",
+        "ev.motor.rear",
+        "ev.transmission.reduction-gearbox-rear"
+      ]
+    },
+    "asset.comp.vehicle-structure-unibody": {
+      "id": "asset.comp.vehicle-structure-unibody",
+      "category": "component",
+      "canonicalId": "vehicle.structure.unibody",
+      "path": "./assets/models/components/structure/unibody.glb",
+      "bytes": 65628,
+      "triangles": 1092,
+      "sha256": "426a1cac3e3dfc345a23d032da83146e1d902005ae7aad89a42ab32f6702a505",
+      "extras": {
+        "canonicalId": "vehicle.structure.unibody",
+        "layer": "structure",
+        "clippable": true,
+        "explodeVector": [
+          0,
+          0.35,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-structure-ladder-frame": {
+      "id": "asset.comp.vehicle-structure-ladder-frame",
+      "category": "component",
+      "canonicalId": "vehicle.structure.ladder-frame",
+      "path": "./assets/models/components/structure/ladder-frame.glb",
+      "bytes": 43528,
+      "triangles": 796,
+      "sha256": "97cbeaeb01d2f90c3f99c466ab9219f3be17262bb5c6b7f2023e1e806bf14aaa",
+      "extras": {
+        "canonicalId": "vehicle.structure.ladder-frame",
+        "layer": "structure",
+        "clippable": true,
+        "explodeVector": [
+          0,
+          0.35,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-structure-front-subframe": {
+      "id": "asset.comp.vehicle-structure-front-subframe",
+      "category": "component",
+      "canonicalId": "vehicle.structure.front-subframe",
+      "path": "./assets/models/components/structure/front-subframe.glb",
+      "bytes": 24560,
+      "triangles": 252,
+      "sha256": "f7d73e3015dd785113afec009414a3b2b681e917577a9dc0c21c5dcbbbb7e3fa",
+      "extras": {
+        "canonicalId": "vehicle.structure.front-subframe",
+        "layer": "structure",
+        "explodeVector": [
+          0,
+          -0.15,
+          0.25
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-structure-rear-subframe": {
+      "id": "asset.comp.vehicle-structure-rear-subframe",
+      "category": "component",
+      "canonicalId": "vehicle.structure.rear-subframe",
+      "path": "./assets/models/components/structure/rear-subframe.glb",
+      "bytes": 22936,
+      "triangles": 240,
+      "sha256": "97b002f0ab84bc50eca8ea0f1f4172519533a65ef5edd4ba28a0e935e9f7418a",
+      "extras": {
+        "canonicalId": "vehicle.structure.rear-subframe",
+        "layer": "structure",
+        "explodeVector": [
+          0,
+          -0.15,
+          -0.25
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-structure-powertrain-mounts": {
+      "id": "asset.comp.vehicle-structure-powertrain-mounts",
+      "category": "component",
+      "canonicalId": "vehicle.structure.powertrain-mounts",
+      "path": "./assets/models/components/structure/powertrain-mounts.glb",
+      "bytes": 30764,
+      "triangles": 412,
+      "sha256": "864045bb0520806f0be2178efe0cb26afc77d3a82921ed6ecbb7e43e4f814f0a",
+      "extras": {
+        "canonicalId": "vehicle.structure.powertrain-mounts",
+        "layer": "structure",
+        "explodeVector": [
+          0,
+          -0.12,
+          0.18
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-engine-assembly": {
+      "id": "asset.comp.ice-engine-assembly",
+      "category": "component",
+      "canonicalId": "ice.engine.assembly",
+      "path": "./assets/models/components/ice/engine-assembly-envelope.glb",
+      "bytes": 28696,
+      "triangles": 560,
+      "sha256": "62b217aa39ec76cd1b99041a20ac1c56aaa034a338e9bf1b76c38c9f58ae8239",
+      "extras": {
+        "canonicalId": "ice.engine.assembly",
+        "layer": "powerplant",
+        "explodeVector": [
+          0,
+          0.28,
+          0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-engine-block": {
+      "id": "asset.comp.ice-engine-block",
+      "category": "component",
+      "canonicalId": "ice.engine.block",
+      "path": "./assets/models/components/ice/engine-block.glb",
+      "bytes": 49256,
+      "triangles": 764,
+      "sha256": "d44a4501a90bd6fb04882c296ea4fd6ece58123b86c98e8fc1d502a3ce1ab6d8",
+      "extras": {
+        "canonicalId": "ice.engine.block",
+        "layer": "powerplant",
+        "clippable": true,
+        "explodeVector": [
+          0,
+          0.25,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-engine-cylinder-head": {
+      "id": "asset.comp.ice-engine-cylinder-head",
+      "category": "component",
+      "canonicalId": "ice.engine.cylinder-head",
+      "path": "./assets/models/components/ice/engine-cylinder-head.glb",
+      "bytes": 24908,
+      "triangles": 232,
+      "sha256": "845de40915773e5e38637978df199a6d5f1475da98fdd5720ae6ee58cfacbfec",
+      "extras": {
+        "canonicalId": "ice.engine.cylinder-head",
+        "layer": "powerplant",
+        "clippable": true,
+        "explodeVector": [
+          0,
+          0.52,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-engine-piston": {
+      "id": "asset.comp.ice-engine-piston",
+      "category": "component",
+      "canonicalId": "ice.engine.piston",
+      "path": "./assets/models/components/ice/engine-piston.glb",
+      "bytes": 41436,
+      "triangles": 1200,
+      "sha256": "b51cb08052a397f695631cb232f0c0a19841222556375badeeb31fd79c88448d",
+      "extras": {
+        "canonicalId": "ice.engine.piston",
+        "layer": "powerplant",
+        "clipExclude": true,
+        "explodeVector": [
+          0,
+          0.36,
+          0
+        ],
+        "explodeOrder": 3
+      }
+    },
+    "asset.comp.ice-engine-connecting-rod": {
+      "id": "asset.comp.ice-engine-connecting-rod",
+      "category": "component",
+      "canonicalId": "ice.engine.connecting-rod",
+      "path": "./assets/models/components/ice/engine-connecting-rod.glb",
+      "bytes": 24240,
+      "triangles": 328,
+      "sha256": "f629ebb975ff1f3c9d1a220d2423674b0f8bc726713795e6a382f4b924e1be8d",
+      "extras": {
+        "canonicalId": "ice.engine.connecting-rod",
+        "layer": "powerplant",
+        "clipExclude": true,
+        "explodeVector": [
+          0,
+          0.18,
+          0
+        ],
+        "explodeOrder": 3
+      }
+    },
+    "asset.comp.ice-engine-crankshaft": {
+      "id": "asset.comp.ice-engine-crankshaft",
+      "category": "component",
+      "canonicalId": "ice.engine.crankshaft",
+      "path": "./assets/models/components/ice/engine-crankshaft.glb",
+      "bytes": 70188,
+      "triangles": 1032,
+      "sha256": "9b1d8f356bb3a4bd4e13a663f77e95270fdb02da050c55ce6daf7b6421d074a1",
+      "extras": {
+        "canonicalId": "ice.engine.crankshaft",
+        "layer": "powerplant",
+        "clipExclude": true,
+        "pivotAxis": "z",
+        "explodeVector": [
+          0,
+          -0.18,
+          0
+        ],
+        "explodeOrder": 3
+      }
+    },
+    "asset.comp.ice-engine-valvetrain": {
+      "id": "asset.comp.ice-engine-valvetrain",
+      "category": "component",
+      "canonicalId": "ice.engine.valvetrain",
+      "path": "./assets/models/components/ice/engine-valvetrain.glb",
+      "bytes": 206032,
+      "triangles": 3312,
+      "sha256": "0205260640458ec4157764874d9e6cb97d9d953e21d801dda0bdca4e02e1640c",
+      "extras": {
+        "canonicalId": "ice.engine.valvetrain",
+        "layer": "powerplant",
+        "clipExclude": true,
+        "pivotAxis": "z",
+        "explodeVector": [
+          0,
+          0.68,
+          0
+        ],
+        "explodeOrder": 3
+      }
+    },
+    "asset.comp.ice-intake-manifold": {
+      "id": "asset.comp.ice-intake-manifold",
+      "category": "component",
+      "canonicalId": "ice.intake.manifold",
+      "path": "./assets/models/components/ice/intake-manifold.glb",
+      "bytes": 44956,
+      "triangles": 1208,
+      "sha256": "59a20040b4405a9fa573273c5e3de0989aba7470cfef9c125dc804269ea9d553",
+      "extras": {
+        "canonicalId": "ice.intake.manifold",
+        "layer": "powerplant",
+        "explodeVector": [
+          0.35,
+          0.35,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-fuel-delivery-system": {
+      "id": "asset.comp.ice-fuel-delivery-system",
+      "category": "component",
+      "canonicalId": "ice.fuel.delivery-system",
+      "path": "./assets/models/components/ice/fuel-delivery-system.glb",
+      "bytes": 29672,
+      "triangles": 532,
+      "sha256": "ae4c78798a7eded03e3052441ca76451d0e853e22ccf0e9a027d32778895cc07",
+      "extras": {
+        "canonicalId": "ice.fuel.delivery-system",
+        "layer": "powerplant",
+        "explodeVector": [
+          0.22,
+          0.18,
+          -0.25
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-exhaust-manifold-system": {
+      "id": "asset.comp.ice-exhaust-manifold-system",
+      "category": "component",
+      "canonicalId": "ice.exhaust.manifold-system",
+      "path": "./assets/models/components/ice/exhaust-manifold-system.glb",
+      "bytes": 51864,
+      "triangles": 1568,
+      "sha256": "49a11a9aa098bda18b6d2ebadf06b5de5e3e1a635dfae838c0cd74f271556b74",
+      "extras": {
+        "canonicalId": "ice.exhaust.manifold-system",
+        "layer": "powerplant",
+        "explodeVector": [
+          -0.35,
+          0.2,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-cooling-radiator-loop": {
+      "id": "asset.comp.ice-cooling-radiator-loop",
+      "category": "component",
+      "canonicalId": "ice.cooling.radiator-loop",
+      "path": "./assets/models/components/ice/cooling-radiator-loop.glb",
+      "bytes": 39508,
+      "triangles": 788,
+      "sha256": "e5fd894be8cc7f2a4ba354ae718f75d9c2eb87a4df64d4e44f08521f20eb048a",
+      "extras": {
+        "canonicalId": "ice.cooling.radiator-loop",
+        "layer": "powerplant",
+        "explodeVector": [
+          0,
+          0.15,
+          0.45
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-lubrication-oil-circuit": {
+      "id": "asset.comp.ice-lubrication-oil-circuit",
+      "category": "component",
+      "canonicalId": "ice.lubrication.oil-circuit",
+      "path": "./assets/models/components/ice/lubrication-oil-circuit.glb",
+      "bytes": 19040,
+      "triangles": 292,
+      "sha256": "43cf95d781aae10257b689700902060a595ff91366e361c1ba46d9dc6e1ac977",
+      "extras": {
+        "canonicalId": "ice.lubrication.oil-circuit",
+        "layer": "powerplant",
+        "explodeVector": [
+          0,
+          -0.32,
+          0
+        ],
+        "explodeOrder": 3
+      }
+    },
+    "asset.comp.ev-battery-pack": {
+      "id": "asset.comp.ev-battery-pack",
+      "category": "component",
+      "canonicalId": "ev.battery.pack",
+      "path": "./assets/models/components/ev/battery-pack.glb",
+      "bytes": 27600,
+      "triangles": 168,
+      "sha256": "dbd59be82b5356cb0590b39072b52a78c72367794429d4f2de2f3d1ced5ee739",
+      "extras": {
+        "canonicalId": "ev.battery.pack",
+        "layer": "powerplant",
+        "explodeVector": [
+          0,
+          -0.22,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-battery-enclosure": {
+      "id": "asset.comp.ev-battery-enclosure",
+      "category": "component",
+      "canonicalId": "ev.battery.enclosure",
+      "path": "./assets/models/components/ev/battery-enclosure.glb",
+      "bytes": 15008,
+      "triangles": 72,
+      "sha256": "f02babe012a5d10e128b776b9ac14133430772f61ef8d00a88e966c5c8c57983",
+      "extras": {
+        "canonicalId": "ev.battery.enclosure",
+        "layer": "structure",
+        "clippable": true,
+        "explodeVector": [
+          0,
+          -0.35,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-battery-cell-module": {
+      "id": "asset.comp.ev-battery-cell-module",
+      "category": "component",
+      "canonicalId": "ev.battery.cell-module",
+      "path": "./assets/models/components/ev/battery-cell-module.glb",
+      "bytes": 65660,
+      "triangles": 456,
+      "sha256": "57470bb171197396b540fe8722cbb69a16f6ce8d5bd0725dcee7f0a4a234c2fc",
+      "extras": {
+        "canonicalId": "ev.battery.cell-module",
+        "layer": "powerplant",
+        "clipExclude": true,
+        "explodeVector": [
+          0,
+          -0.14,
+          0
+        ],
+        "explodeOrder": 3
+      }
+    },
+    "asset.comp.ev-bms-controller": {
+      "id": "asset.comp.ev-bms-controller",
+      "category": "component",
+      "canonicalId": "ev.bms.controller",
+      "path": "./assets/models/components/ev/bms-controller.glb",
+      "bytes": 13492,
+      "triangles": 60,
+      "sha256": "82ca3aacd02ba135cd1fdd8a228edeac919fbdb6c1d37eaf6e8bbd3dc678d1f3",
+      "extras": {
+        "canonicalId": "ev.bms.controller",
+        "layer": "powerplant",
+        "explodeVector": [
+          0,
+          0.15,
+          0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-hv-pdu-cabling": {
+      "id": "asset.comp.ev-hv-pdu-cabling",
+      "category": "component",
+      "canonicalId": "ev.hv.pdu-cabling",
+      "path": "./assets/models/components/ev/hv-pdu-cabling.glb",
+      "bytes": 44456,
+      "triangles": 1260,
+      "sha256": "5d963159683fec15a825296bd81d20f3330a3a60f19ef8d236095ab3a2d7d856",
+      "extras": {
+        "canonicalId": "ev.hv.pdu-cabling",
+        "layer": "powerplant",
+        "explodeVector": [
+          0,
+          0.12,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-thermal-battery-motor-loop": {
+      "id": "asset.comp.ev-thermal-battery-motor-loop",
+      "category": "component",
+      "canonicalId": "ev.thermal.battery-motor-loop",
+      "path": "./assets/models/components/ev/thermal-battery-motor-loop.glb",
+      "bytes": 28156,
+      "triangles": 584,
+      "sha256": "12ac5c87451e63ed9edbec06758abfe62803c296197afc37651356d5b1fd17cd",
+      "extras": {
+        "canonicalId": "ev.thermal.battery-motor-loop",
+        "layer": "powerplant",
+        "explodeVector": [
+          0,
+          -0.28,
+          0.18
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-inverter-front": {
+      "id": "asset.comp.ev-inverter-front",
+      "category": "component",
+      "canonicalId": "ev.inverter.front",
+      "path": "./assets/models/components/ev/inverter-front.glb",
+      "bytes": 30596,
+      "triangles": 192,
+      "sha256": "1fe32dff0acd5e21b5569dd2e68f3f6a521a6ed0012cae8fdc4813ffc9ae6cbe",
+      "extras": {
+        "canonicalId": "ev.inverter.front",
+        "layer": "powerplant",
+        "explodeVector": [
+          0,
+          0.35,
+          0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-inverter-rear": {
+      "id": "asset.comp.ev-inverter-rear",
+      "category": "component",
+      "canonicalId": "ev.inverter.rear",
+      "path": "./assets/models/components/ev/inverter-rear.glb",
+      "bytes": 30592,
+      "triangles": 192,
+      "sha256": "e92501a8cdd6dd4d139a6faf9f06b6079973efc00b6272ef19dc8e3a07beb4ae",
+      "extras": {
+        "canonicalId": "ev.inverter.rear",
+        "layer": "powerplant",
+        "explodeVector": [
+          0,
+          0.35,
+          -0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-motor-front": {
+      "id": "asset.comp.ev-motor-front",
+      "category": "component",
+      "canonicalId": "ev.motor.front",
+      "path": "./assets/models/components/ev/motor-front.glb",
+      "bytes": 30424,
+      "triangles": 544,
+      "sha256": "28e2af67292239a9508fb71897bf39e331dfde4301b06ff0c7459125e161de4c",
+      "extras": {
+        "canonicalId": "ev.motor.front",
+        "layer": "powerplant",
+        "clippable": true,
+        "pivotAxis": "x",
+        "explodeVector": [
+          -0.25,
+          0,
+          0.1
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-motor-rear": {
+      "id": "asset.comp.ev-motor-rear",
+      "category": "component",
+      "canonicalId": "ev.motor.rear",
+      "path": "./assets/models/components/ev/motor-rear.glb",
+      "bytes": 30424,
+      "triangles": 544,
+      "sha256": "928fc2154aeb2749a147ec1d601b03330b70217dde90895ad13d401828c351d8",
+      "extras": {
+        "canonicalId": "ev.motor.rear",
+        "layer": "powerplant",
+        "clippable": true,
+        "pivotAxis": "x",
+        "explodeVector": [
+          -0.25,
+          0,
+          -0.1
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-motor-pmsm": {
+      "id": "asset.comp.ev-motor-pmsm",
+      "category": "component",
+      "canonicalId": "ev.motor.pmsm",
+      "path": "./assets/models/components/ev/motor-pmsm-reference.glb",
+      "bytes": 43332,
+      "triangles": 648,
+      "sha256": "fe0fb80d445c8cf3238f348998d80ca1db7f2bdd08da84a3c5fb2d50e201b433",
+      "extras": {
+        "canonicalId": "ev.motor.pmsm",
+        "layer": "powerplant",
+        "pivotAxis": "x",
+        "explodeVector": [
+          0,
+          0.2,
+          0
+        ],
+        "explodeOrder": 3
+      }
+    },
+    "asset.comp.ev-motor-induction": {
+      "id": "asset.comp.ev-motor-induction",
+      "category": "component",
+      "canonicalId": "ev.motor.induction",
+      "path": "./assets/models/components/ev/motor-induction-reference.glb",
+      "bytes": 71704,
+      "triangles": 1456,
+      "sha256": "51f93d13f3d3e7d30fc6c9f2c89fa734e5feffd10cfcb2e5661a9b2455f0f924",
+      "extras": {
+        "canonicalId": "ev.motor.induction",
+        "layer": "powerplant",
+        "pivotAxis": "x",
+        "explodeVector": [
+          0,
+          0.2,
+          0
+        ],
+        "explodeOrder": 3
+      }
+    },
+    "asset.comp.ice-clutch-flywheel": {
+      "id": "asset.comp.ice-clutch-flywheel",
+      "category": "component",
+      "canonicalId": "ice.clutch.flywheel",
+      "path": "./assets/models/components/drivetrain/clutch-flywheel.glb",
+      "bytes": 76780,
+      "triangles": 1296,
+      "sha256": "5ef9d3f2523d095cbbce3358380c8e9c518f3778d490dd7d7877fb131524a620",
+      "extras": {
+        "canonicalId": "ice.clutch.flywheel",
+        "layer": "drivetrain",
+        "pivotAxis": "y",
+        "explodeVector": [
+          0,
+          0,
+          -0.18
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-clutch-disc-pressure-plate": {
+      "id": "asset.comp.ice-clutch-disc-pressure-plate",
+      "category": "component",
+      "canonicalId": "ice.clutch.disc-pressure-plate",
+      "path": "./assets/models/components/drivetrain/clutch-disc-pressure-plate.glb",
+      "bytes": 41020,
+      "triangles": 704,
+      "sha256": "2043f4bd2fb5de0b33037f574e2b83e7998af6304a276ca4f33ef2a63b783181",
+      "extras": {
+        "canonicalId": "ice.clutch.disc-pressure-plate",
+        "layer": "drivetrain",
+        "pivotAxis": "y",
+        "explodeVector": [
+          0,
+          0,
+          -0.22
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-transmission-manual-gear-set": {
+      "id": "asset.comp.ice-transmission-manual-gear-set",
+      "category": "component",
+      "canonicalId": "ice.transmission.manual.gear-set",
+      "path": "./assets/models/components/drivetrain/manual-gearbox-6spd.glb",
+      "bytes": 856676,
+      "triangles": 11932,
+      "sha256": "6defbb5ef3a48b315d60bd6b3151b34274244cf771a2fe31058045efc6985d4f",
+      "extras": {
+        "canonicalId": "ice.transmission.manual.gear-set",
+        "layer": "drivetrain",
+        "clippable": true,
+        "explodeVector": [
+          0,
+          -0.18,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-transmission-transaxle": {
+      "id": "asset.comp.ice-transmission-transaxle",
+      "category": "component",
+      "canonicalId": "ice.transmission.transaxle",
+      "path": "./assets/models/components/drivetrain/transaxle-fwd.glb",
+      "bytes": 725400,
+      "triangles": 9932,
+      "sha256": "751fc3b1ad7e1d113087ef33827e53812515f15b355bc938b919330b3cedbf6f",
+      "extras": {
+        "canonicalId": "ice.transmission.transaxle",
+        "layer": "drivetrain",
+        "clippable": true,
+        "explodeVector": [
+          0.35,
+          0,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ice-transmission-automatic-conceptual": {
+      "id": "asset.comp.ice-transmission-automatic-conceptual",
+      "category": "component",
+      "canonicalId": "ice.transmission.automatic-conceptual",
+      "path": "./assets/models/components/drivetrain/automatic-transmission-conceptual.glb",
+      "bytes": 265680,
+      "triangles": 4228,
+      "sha256": "89c63cdcff3d1dafabb014fcdc121338fd8084df1aa67ef27822c29584262d5c",
+      "extras": {
+        "canonicalId": "ice.transmission.automatic-conceptual",
+        "layer": "drivetrain",
+        "clippable": true,
+        "explodeVector": [
+          0,
+          -0.22,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-transmission-reduction-gearbox-front": {
+      "id": "asset.comp.ev-transmission-reduction-gearbox-front",
+      "category": "component",
+      "canonicalId": "ev.transmission.reduction-gearbox-front",
+      "path": "./assets/models/components/drivetrain/ev-reduction-gearbox-front.glb",
+      "bytes": 344240,
+      "triangles": 4676,
+      "sha256": "145918ad982da5375352205ce929ca3d1ac84b13a88491966da7913ab7ce9e59",
+      "extras": {
+        "canonicalId": "ev.transmission.reduction-gearbox-front",
+        "layer": "drivetrain",
+        "clippable": true,
+        "explodeVector": [
+          0.25,
+          0,
+          0.1
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.ev-transmission-reduction-gearbox-rear": {
+      "id": "asset.comp.ev-transmission-reduction-gearbox-rear",
+      "category": "component",
+      "canonicalId": "ev.transmission.reduction-gearbox-rear",
+      "path": "./assets/models/components/drivetrain/ev-reduction-gearbox-rear.glb",
+      "bytes": 344240,
+      "triangles": 4676,
+      "sha256": "75db25678c63562679b8498d340a1cd98fcfe4af9419dc5538a0570842607e6c",
+      "extras": {
+        "canonicalId": "ev.transmission.reduction-gearbox-rear",
+        "layer": "drivetrain",
+        "clippable": true,
+        "explodeVector": [
+          0.25,
+          0,
+          -0.1
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-common-universal-joint": {
+      "id": "asset.comp.drivetrain-common-universal-joint",
+      "category": "component",
+      "canonicalId": "drivetrain.common.universal-joint",
+      "path": "./assets/models/components/drivetrain/universal-joint.glb",
+      "bytes": 16912,
+      "triangles": 128,
+      "sha256": "de50bc6d95e980b29fdab6e93a582ee21697ccb0689c2670b51b98f85edc29f6",
+      "extras": {
+        "canonicalId": "drivetrain.common.universal-joint",
+        "layer": "drivetrain",
+        "pivotAxis": "z",
+        "explodeVector": [
+          0,
+          -0.2,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-common-driveshaft-main": {
+      "id": "asset.comp.drivetrain-common-driveshaft-main",
+      "category": "component",
+      "canonicalId": "drivetrain.common.driveshaft-main",
+      "path": "./assets/models/components/drivetrain/driveshaft-main.glb",
+      "bytes": 19496,
+      "triangles": 288,
+      "sha256": "55bdb37e368218c77c0b6901a7b0d18e7d5d55ab9d77b9ed15c469364dbfd654",
+      "extras": {
+        "canonicalId": "drivetrain.common.driveshaft-main",
+        "layer": "drivetrain",
+        "pivotAxis": "z",
+        "explodeVector": [
+          0,
+          -0.24,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-common-driveshaft-front": {
+      "id": "asset.comp.drivetrain-common-driveshaft-front",
+      "category": "component",
+      "canonicalId": "drivetrain.common.driveshaft-front",
+      "path": "./assets/models/components/drivetrain/driveshaft-front.glb",
+      "bytes": 19512,
+      "triangles": 288,
+      "sha256": "312f6cc95df6582fc8851a13e9e93156caadcaddb480ecdf7a4c8283886bb7f6",
+      "extras": {
+        "canonicalId": "drivetrain.common.driveshaft-front",
+        "layer": "drivetrain",
+        "pivotAxis": "z",
+        "explodeVector": [
+          0.15,
+          -0.24,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-common-driveshaft-rear": {
+      "id": "asset.comp.drivetrain-common-driveshaft-rear",
+      "category": "component",
+      "canonicalId": "drivetrain.common.driveshaft-rear",
+      "path": "./assets/models/components/drivetrain/driveshaft-rear.glb",
+      "bytes": 19476,
+      "triangles": 288,
+      "sha256": "ff4f11bbd4911f7cc4788fdc719cc96118e6c53c1758aac7db395842836b82b4",
+      "extras": {
+        "canonicalId": "drivetrain.common.driveshaft-rear",
+        "layer": "drivetrain",
+        "pivotAxis": "z",
+        "explodeVector": [
+          0,
+          -0.24,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-fwd-front-differential": {
+      "id": "asset.comp.drivetrain-fwd-front-differential",
+      "category": "component",
+      "canonicalId": "drivetrain.fwd.front-differential",
+      "path": "./assets/models/components/drivetrain/diff-fwd-front.glb",
+      "bytes": 201332,
+      "triangles": 3140,
+      "sha256": "a428c8fae48ed7ce77bff98d481a6ff16705af838fcdeb939bbe758b91fdd25b",
+      "extras": {
+        "canonicalId": "drivetrain.fwd.front-differential",
+        "layer": "drivetrain",
+        "clippable": true,
+        "pivotAxis": "x",
+        "explodeVector": [
+          0,
+          -0.22,
+          0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-rwd-rear-differential": {
+      "id": "asset.comp.drivetrain-rwd-rear-differential",
+      "category": "component",
+      "canonicalId": "drivetrain.rwd.rear-differential",
+      "path": "./assets/models/components/drivetrain/diff-rwd-rear.glb",
+      "bytes": 241940,
+      "triangles": 3724,
+      "sha256": "17f832810e62eb8f6668b2a9951dfd722a18b26727cf15032a123291b9770a66",
+      "extras": {
+        "canonicalId": "drivetrain.rwd.rear-differential",
+        "layer": "drivetrain",
+        "clippable": true,
+        "pivotAxis": "x",
+        "explodeVector": [
+          0,
+          -0.22,
+          -0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-awd-center-differential": {
+      "id": "asset.comp.drivetrain-awd-center-differential",
+      "category": "component",
+      "canonicalId": "drivetrain.awd.center-differential",
+      "path": "./assets/models/components/drivetrain/diff-awd-center.glb",
+      "bytes": 302312,
+      "triangles": 4140,
+      "sha256": "7ce715e1c0606ef2272c91bfd16a28aa13b065c2610ade85dd820b99ec04ab56",
+      "extras": {
+        "canonicalId": "drivetrain.awd.center-differential",
+        "layer": "drivetrain",
+        "clippable": true,
+        "explodeVector": [
+          0,
+          -0.22,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-awd-front-differential": {
+      "id": "asset.comp.drivetrain-awd-front-differential",
+      "category": "component",
+      "canonicalId": "drivetrain.awd.front-differential",
+      "path": "./assets/models/components/drivetrain/diff-awd-front.glb",
+      "bytes": 241944,
+      "triangles": 3724,
+      "sha256": "383f23b1b15f72c12e1336a93a301122f5477b58429a0050295872f3a6b366e4",
+      "extras": {
+        "canonicalId": "drivetrain.awd.front-differential",
+        "layer": "drivetrain",
+        "clippable": true,
+        "pivotAxis": "x",
+        "explodeVector": [
+          0,
+          -0.22,
+          0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-awd-rear-differential": {
+      "id": "asset.comp.drivetrain-awd-rear-differential",
+      "category": "component",
+      "canonicalId": "drivetrain.awd.rear-differential",
+      "path": "./assets/models/components/drivetrain/diff-awd-rear.glb",
+      "bytes": 241940,
+      "triangles": 3724,
+      "sha256": "4a1b3451c070c880eb9d40a2a4bb97db83d72be400cc26f65b393d8747aa8b00",
+      "extras": {
+        "canonicalId": "drivetrain.awd.rear-differential",
+        "layer": "drivetrain",
+        "clippable": true,
+        "pivotAxis": "x",
+        "explodeVector": [
+          0,
+          -0.22,
+          -0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-4wd-transfer-case": {
+      "id": "asset.comp.drivetrain-4wd-transfer-case",
+      "category": "component",
+      "canonicalId": "drivetrain.4wd.transfer-case",
+      "path": "./assets/models/components/drivetrain/transfer-case-4wd.glb",
+      "bytes": 330068,
+      "triangles": 4988,
+      "sha256": "75a0b0146ad4c014dd79fd97aee901bda3300bcd956a1c23538f49f7ac25eb4e",
+      "extras": {
+        "canonicalId": "drivetrain.4wd.transfer-case",
+        "layer": "drivetrain",
+        "clippable": true,
+        "explodeVector": [
+          0,
+          -0.25,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-4wd-front-differential": {
+      "id": "asset.comp.drivetrain-4wd-front-differential",
+      "category": "component",
+      "canonicalId": "drivetrain.4wd.front-differential",
+      "path": "./assets/models/components/drivetrain/diff-4wd-front.glb",
+      "bytes": 241960,
+      "triangles": 3724,
+      "sha256": "ce18922e066bb2aed027bc95327608e00e934273b38fa54fb6148718cd602cad",
+      "extras": {
+        "canonicalId": "drivetrain.4wd.front-differential",
+        "layer": "drivetrain",
+        "clippable": true,
+        "pivotAxis": "x",
+        "explodeVector": [
+          0,
+          -0.22,
+          0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-4wd-rear-differential": {
+      "id": "asset.comp.drivetrain-4wd-rear-differential",
+      "category": "component",
+      "canonicalId": "drivetrain.4wd.rear-differential",
+      "path": "./assets/models/components/drivetrain/diff-4wd-rear.glb",
+      "bytes": 241960,
+      "triangles": 3724,
+      "sha256": "4bca46407fb1e5f67888e487b80a8250b897e288ae35a07023140c2b948fb95a",
+      "extras": {
+        "canonicalId": "drivetrain.4wd.rear-differential",
+        "layer": "drivetrain",
+        "clippable": true,
+        "pivotAxis": "x",
+        "explodeVector": [
+          0,
+          -0.22,
+          -0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-ev-front-differential": {
+      "id": "asset.comp.drivetrain-ev-front-differential",
+      "category": "component",
+      "canonicalId": "drivetrain.ev.front-differential",
+      "path": "./assets/models/components/drivetrain/diff-ev-front.glb",
+      "bytes": 201348,
+      "triangles": 3140,
+      "sha256": "f43a3b92aebdbe9f20a65e0cf05e5cee4b250d0e8742fe3ea1af3ed2a4ff65b1",
+      "extras": {
+        "canonicalId": "drivetrain.ev.front-differential",
+        "layer": "drivetrain",
+        "clippable": true,
+        "pivotAxis": "x",
+        "explodeVector": [
+          0,
+          -0.22,
+          0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-ev-rear-differential": {
+      "id": "asset.comp.drivetrain-ev-rear-differential",
+      "category": "component",
+      "canonicalId": "drivetrain.ev.rear-differential",
+      "path": "./assets/models/components/drivetrain/diff-ev-rear.glb",
+      "bytes": 201348,
+      "triangles": 3140,
+      "sha256": "00eb6752baca837572feab5767f28c5cb4cad32e75a2385e80008fa589de759e",
+      "extras": {
+        "canonicalId": "drivetrain.ev.rear-differential",
+        "layer": "drivetrain",
+        "clippable": true,
+        "pivotAxis": "x",
+        "explodeVector": [
+          0,
+          -0.22,
+          -0.15
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-common-cv-joint": {
+      "id": "asset.comp.drivetrain-common-cv-joint",
+      "category": "component",
+      "canonicalId": "drivetrain.common.cv-joint",
+      "path": "./assets/models/components/drivetrain/cv-joint.glb",
+      "bytes": 70380,
+      "triangles": 2132,
+      "sha256": "62c110c365b7c027c026a258fbd0d80cb07b5c7972b71804960a5a1ef5f2a684",
+      "extras": {
+        "canonicalId": "drivetrain.common.cv-joint",
+        "layer": "drivetrain",
+        "pivotAxis": "x",
+        "explodeVector": [
+          0.34,
+          -0.1,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-common-axle-shaft-front-left": {
+      "id": "asset.comp.drivetrain-common-axle-shaft-front-left",
+      "category": "component",
+      "canonicalId": "drivetrain.common.axle-shaft-front-left",
+      "path": "./assets/models/components/drivetrain/axle-shaft-front-left.glb",
+      "bytes": 67408,
+      "triangles": 1088,
+      "sha256": "db4120d82a00580e3c418cb36594ee740c2efc1e0bbaa934e2a1fbc0589c9fe4",
+      "extras": {
+        "canonicalId": "drivetrain.common.axle-shaft-front-left",
+        "layer": "drivetrain",
+        "pivotAxis": "x",
+        "explodeVector": [
+          0.28,
+          -0.1,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-common-axle-shaft-front-right": {
+      "id": "asset.comp.drivetrain-common-axle-shaft-front-right",
+      "category": "component",
+      "canonicalId": "drivetrain.common.axle-shaft-front-right",
+      "path": "./assets/models/components/drivetrain/axle-shaft-front-right.glb",
+      "bytes": 67412,
+      "triangles": 1088,
+      "sha256": "53f3d1265eb38f6208c92251049be8dd49324a58db93ff7ef087bf4c98d7d183",
+      "extras": {
+        "canonicalId": "drivetrain.common.axle-shaft-front-right",
+        "layer": "drivetrain",
+        "pivotAxis": "x",
+        "explodeVector": [
+          -0.28,
+          -0.1,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-common-axle-shaft-rear-left": {
+      "id": "asset.comp.drivetrain-common-axle-shaft-rear-left",
+      "category": "component",
+      "canonicalId": "drivetrain.common.axle-shaft-rear-left",
+      "path": "./assets/models/components/drivetrain/axle-shaft-rear-left.glb",
+      "bytes": 67404,
+      "triangles": 1088,
+      "sha256": "e359c31e8e32befbe67a880adeb43b45b5856edad6c2fca2dcab45a228d52d36",
+      "extras": {
+        "canonicalId": "drivetrain.common.axle-shaft-rear-left",
+        "layer": "drivetrain",
+        "pivotAxis": "x",
+        "explodeVector": [
+          0.28,
+          -0.1,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.drivetrain-common-axle-shaft-rear-right": {
+      "id": "asset.comp.drivetrain-common-axle-shaft-rear-right",
+      "category": "component",
+      "canonicalId": "drivetrain.common.axle-shaft-rear-right",
+      "path": "./assets/models/components/drivetrain/axle-shaft-rear-right.glb",
+      "bytes": 67408,
+      "triangles": 1088,
+      "sha256": "2d6beb12e5e85bc8cb1b28e93906feeec80e45cdc11b91f980a78eebd2e54540",
+      "extras": {
+        "canonicalId": "drivetrain.common.axle-shaft-rear-right",
+        "layer": "drivetrain",
+        "pivotAxis": "x",
+        "explodeVector": [
+          -0.28,
+          -0.1,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-suspension-front-control-arm": {
+      "id": "asset.comp.vehicle-suspension-front-control-arm",
+      "category": "component",
+      "canonicalId": "vehicle.suspension.front-control-arm",
+      "path": "./assets/models/components/chassis/front-control-arm.glb",
+      "bytes": 25184,
+      "triangles": 540,
+      "sha256": "90b051ffc447389efac887bb845eb3f573a63d233e441301dc7c70f03fbdccc0",
+      "extras": {
+        "canonicalId": "vehicle.suspension.front-control-arm",
+        "layer": "suspension",
+        "explodeVector": [
+          0.25,
+          -0.1,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-suspension-rear-control-arm": {
+      "id": "asset.comp.vehicle-suspension-rear-control-arm",
+      "category": "component",
+      "canonicalId": "vehicle.suspension.rear-control-arm",
+      "path": "./assets/models/components/chassis/rear-control-arm.glb",
+      "bytes": 11476,
+      "triangles": 60,
+      "sha256": "adb4781807bc78222f10e84557041e8668613b1d16555342543ccc55ced7f6fb",
+      "extras": {
+        "canonicalId": "vehicle.suspension.rear-control-arm",
+        "layer": "suspension",
+        "explodeVector": [
+          0.25,
+          -0.1,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-suspension-coil-spring": {
+      "id": "asset.comp.vehicle-suspension-coil-spring",
+      "category": "component",
+      "canonicalId": "vehicle.suspension.coil-spring",
+      "path": "./assets/models/components/chassis/coil-spring.glb",
+      "bytes": 53356,
+      "triangles": 1712,
+      "sha256": "5d837ea5b9dd7b431680b1d171873d23b795d6affdb4e6a3d5879b77fb71cf20",
+      "extras": {
+        "canonicalId": "vehicle.suspension.coil-spring",
+        "layer": "suspension",
+        "explodeVector": [
+          0.22,
+          0.2,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-suspension-damper": {
+      "id": "asset.comp.vehicle-suspension-damper",
+      "category": "component",
+      "canonicalId": "vehicle.suspension.damper",
+      "path": "./assets/models/components/chassis/damper.glb",
+      "bytes": 22876,
+      "triangles": 348,
+      "sha256": "a751f7d800b8ab2c707f7cfb53d6865a78c8c17cb034235fc2100345630c40de",
+      "extras": {
+        "canonicalId": "vehicle.suspension.damper",
+        "layer": "suspension",
+        "explodeVector": [
+          0.18,
+          0.26,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-suspension-anti-roll-bar": {
+      "id": "asset.comp.vehicle-suspension-anti-roll-bar",
+      "category": "component",
+      "canonicalId": "vehicle.suspension.anti-roll-bar",
+      "path": "./assets/models/components/chassis/anti-roll-bar.glb",
+      "bytes": 22672,
+      "triangles": 564,
+      "sha256": "1166c0f2106eb9a042e05746ff3edc69191e379e086d798c9a7c7a2ae2311edb",
+      "extras": {
+        "canonicalId": "vehicle.suspension.anti-roll-bar",
+        "layer": "suspension",
+        "explodeVector": [
+          0,
+          -0.12,
+          0.2
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-steering-column-wheel": {
+      "id": "asset.comp.vehicle-steering-column-wheel",
+      "category": "component",
+      "canonicalId": "vehicle.steering.column-wheel",
+      "path": "./assets/models/components/chassis/steering-column-wheel.glb",
+      "bytes": 33688,
+      "triangles": 828,
+      "sha256": "61a7b00402a0a341bbbc18f56a0020fda8399df5d7513119b6d36cabab87ed3c",
+      "extras": {
+        "canonicalId": "vehicle.steering.column-wheel",
+        "layer": "suspension",
+        "pivotAxis": "z",
+        "explodeVector": [
+          0,
+          0.35,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-steering-rack-pinion": {
+      "id": "asset.comp.vehicle-steering-rack-pinion",
+      "category": "component",
+      "canonicalId": "vehicle.steering.rack-pinion",
+      "path": "./assets/models/components/chassis/steering-rack-pinion.glb",
+      "bytes": 60400,
+      "triangles": 832,
+      "sha256": "8eef865365d7abeae23b1f85d8f313a193251766930bbe7f9b5eff35fc70fcf1",
+      "extras": {
+        "canonicalId": "vehicle.steering.rack-pinion",
+        "layer": "suspension",
+        "explodeVector": [
+          0,
+          0.15,
+          0.2
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-steering-tie-rod": {
+      "id": "asset.comp.vehicle-steering-tie-rod",
+      "category": "component",
+      "canonicalId": "vehicle.steering.tie-rod",
+      "path": "./assets/models/components/chassis/steering-tie-rod.glb",
+      "bytes": 31576,
+      "triangles": 784,
+      "sha256": "e150351b5c4cdedfc4f4a2800d411dc7882ac962ec2bbbf81043b88710da14b1",
+      "extras": {
+        "canonicalId": "vehicle.steering.tie-rod",
+        "layer": "suspension",
+        "explodeVector": [
+          0,
+          0.12,
+          0.25
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-braking-pedal-booster": {
+      "id": "asset.comp.vehicle-braking-pedal-booster",
+      "category": "component",
+      "canonicalId": "vehicle.braking.pedal-booster",
+      "path": "./assets/models/components/chassis/brake-pedal-booster.glb",
+      "bytes": 13096,
+      "triangles": 112,
+      "sha256": "7e8a27d3fdd5a50d1eb980ca8b305fa24847d84af88eb56bb4db805ad4df1c47",
+      "extras": {
+        "canonicalId": "vehicle.braking.pedal-booster",
+        "layer": "braking",
+        "explodeVector": [
+          0.15,
+          0.25,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-braking-master-cylinder": {
+      "id": "asset.comp.vehicle-braking-master-cylinder",
+      "category": "component",
+      "canonicalId": "vehicle.braking.master-cylinder",
+      "path": "./assets/models/components/chassis/brake-master-cylinder.glb",
+      "bytes": 22276,
+      "triangles": 304,
+      "sha256": "cb11f3aa5fa6e8fd67e10cac52f358be9eb0cd2bae7ef98b2036f7f5aa171a7f",
+      "extras": {
+        "canonicalId": "vehicle.braking.master-cylinder",
+        "layer": "braking",
+        "explodeVector": [
+          0.15,
+          0.25,
+          0.12
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-braking-abs-modulator": {
+      "id": "asset.comp.vehicle-braking-abs-modulator",
+      "category": "component",
+      "canonicalId": "vehicle.braking.abs-modulator",
+      "path": "./assets/models/components/chassis/brake-abs-modulator.glb",
+      "bytes": 25036,
+      "triangles": 280,
+      "sha256": "3b556424222da3c9b1e600d370c075f5730cc76a02a52aa1577ead796be0a063",
+      "extras": {
+        "canonicalId": "vehicle.braking.abs-modulator",
+        "layer": "braking",
+        "explodeVector": [
+          -0.25,
+          0.25,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-braking-hydraulic-lines": {
+      "id": "asset.comp.vehicle-braking-hydraulic-lines",
+      "category": "component",
+      "canonicalId": "vehicle.braking.hydraulic-lines",
+      "path": "./assets/models/components/chassis/brake-hydraulic-lines.glb",
+      "bytes": 16384,
+      "triangles": 240,
+      "sha256": "48dcb623e59dbdfb80650b89274a80a7aba413afb8a81f2749240e1b65d84205",
+      "extras": {
+        "canonicalId": "vehicle.braking.hydraulic-lines",
+        "layer": "braking",
+        "explodeVector": [
+          0,
+          -0.15,
+          0
+        ],
+        "explodeOrder": 2
+      }
+    },
+    "asset.comp.vehicle-braking-caliper": {
+      "id": "asset.comp.vehicle-braking-caliper",
+      "category": "component",
+      "canonicalId": "vehicle.braking.caliper",
+      "path": "./assets/models/components/chassis/brake-caliper.glb",
+      "bytes": 19808,
+      "triangles": 216,
+      "sha256": "5523bb6dcbb996ad2cd382a78f8c52f8df8ebcd10fb8ee70210a3378dd464ed4",
+      "extras": {
+        "canonicalId": "vehicle.braking.caliper",
+        "layer": "braking",
+        "explodeVector": [
+          0.46,
+          0.08,
+          0
+        ],
+        "explodeOrder": 1
+      }
+    },
+    "asset.comp.vehicle-braking-pads": {
+      "id": "asset.comp.vehicle-braking-pads",
+      "category": "component",
+      "canonicalId": "vehicle.braking.pads",
+      "path": "./assets/models/components/chassis/brake-pads.glb",
+      "bytes": 11936,
+      "triangles": 48,
+      "sha256": "c2caf304b8f6903665d7fb718b150a9adc71b36ee823bad2e72b4197867408db",
+      "extras": {
+        "canonicalId": "vehicle.braking.pads",
+        "layer": "braking",
+        "explodeVector": [
+          0.44,
+          0.04,
+          0
+        ],
+        "explodeOrder": 1
+      }
+    },
+    "asset.comp.vehicle-braking-disc-rotor": {
+      "id": "asset.comp.vehicle-braking-disc-rotor",
+      "category": "component",
+      "canonicalId": "vehicle.braking.disc-rotor",
+      "path": "./assets/models/components/chassis/brake-disc-rotor.glb",
+      "bytes": 63980,
+      "triangles": 864,
+      "sha256": "9b729d4a5d6e27fc1de90ff8ad53b6643911686b7a54231950ab45593e4279b2",
+      "extras": {
+        "canonicalId": "vehicle.braking.disc-rotor",
+        "layer": "braking",
+        "pivotAxis": "x",
+        "explodeVector": [
+          0.42,
+          0,
+          0
+        ],
+        "explodeOrder": 1
+      }
+    },
+    "asset.comp.vehicle-wheel-rim": {
+      "id": "asset.comp.vehicle-wheel-rim",
+      "category": "component",
+      "canonicalId": "vehicle.wheel.rim",
+      "path": "./assets/models/components/chassis/wheel-rim.glb",
+      "bytes": 37640,
+      "triangles": 472,
+      "sha256": "4a44f405e18f7df608b49a602a6dd830bf635cf47994c3b72c8f756358e435c7",
+      "extras": {
+        "canonicalId": "vehicle.wheel.rim",
+        "layer": "wheels",
+        "pivotAxis": "x",
+        "explodeVector": [
+          0.56,
+          0,
+          0
+        ],
+        "explodeOrder": 1
+      }
+    },
+    "asset.comp.vehicle-wheel-hub-bearing": {
+      "id": "asset.comp.vehicle-wheel-hub-bearing",
+      "category": "component",
+      "canonicalId": "vehicle.wheel.hub-bearing",
+      "path": "./assets/models/components/chassis/wheel-hub-bearing.glb",
+      "bytes": 59296,
+      "triangles": 1320,
+      "sha256": "4323adaf46f45448783cf263c8ef0eee4551a30b3c4daa14b72f56d0dd2b93a5",
+      "extras": {
+        "canonicalId": "vehicle.wheel.hub-bearing",
+        "layer": "wheels",
+        "pivotAxis": "x",
+        "explodeVector": [
+          0.5,
+          0,
+          0
+        ],
+        "explodeOrder": 1
+      }
+    },
+    "asset.comp.vehicle-wheel-tire": {
+      "id": "asset.comp.vehicle-wheel-tire",
+      "category": "component",
+      "canonicalId": "vehicle.wheel.tire",
+      "path": "./assets/models/components/chassis/wheel-tire.glb",
+      "bytes": 95636,
+      "triangles": 3392,
+      "sha256": "367cb1a66a0ab1f368b33b13bd222ad72ec0e7007b283e3dc2cb03bbcc355547",
+      "extras": {
+        "canonicalId": "vehicle.wheel.tire",
+        "layer": "wheels",
+        "pivotAxis": "x",
+        "explodeVector": [
+          0.65,
+          0,
+          0
+        ],
+        "explodeOrder": 1
+      }
+    },
+    "asset.comp.vehicle-wheel-contact-patch": {
+      "id": "asset.comp.vehicle-wheel-contact-patch",
+      "category": "component",
+      "canonicalId": "vehicle.wheel.contact-patch",
+      "path": "./assets/models/components/chassis/wheel-contact-patch.glb",
+      "bytes": 8808,
+      "triangles": 24,
+      "sha256": "e43c0c54d4e0baed846f674cde8444158fdf08a6758a8d005949e95e1313dea1",
+      "extras": {
+        "canonicalId": "vehicle.wheel.contact-patch",
+        "layer": "wheels",
+        "explodeVector": [
+          0.65,
+          0,
+          0
+        ],
+        "explodeOrder": 1
+      }
+    },
+    "asset.comp.vehicle-axle-front": {
+      "id": "asset.comp.vehicle-axle-front",
+      "category": "component",
+      "canonicalId": "vehicle.axle.front",
+      "path": "./assets/models/components/chassis/axle-front-assembly-overlay.glb",
+      "bytes": 17532,
+      "triangles": 240,
+      "sha256": "df72bfa077c655ab044274e52f1d229c7d578f2ef74c9f6b55a2dfc2d3891911",
+      "extras": {
+        "canonicalId": "vehicle.axle.front",
+        "layer": "wheels",
+        "explodeVector": [
+          0,
+          -0.1,
+          0.25
+        ],
+        "explodeOrder": 1
+      }
+    },
+    "asset.comp.vehicle-axle-rear": {
+      "id": "asset.comp.vehicle-axle-rear",
+      "category": "component",
+      "canonicalId": "vehicle.axle.rear",
+      "path": "./assets/models/components/chassis/axle-rear-assembly-overlay.glb",
+      "bytes": 17528,
+      "triangles": 240,
+      "sha256": "5ebdd82c7efdc848cc6a1ea6eca9da0d8eb3b15339c05289ddb8bd59b32becc2",
+      "extras": {
+        "canonicalId": "vehicle.axle.rear",
+        "layer": "wheels",
+        "explodeVector": [
+          0,
+          -0.1,
+          -0.25
+        ],
+        "explodeOrder": 1
+      }
+    },
+    "asset.cutaway.cutaway-ice-single-cylinder-4stroke": {
+      "id": "asset.cutaway.cutaway-ice-single-cylinder-4stroke",
+      "category": "hero_cutaway",
+      "canonicalId": "ice.engine.piston",
+      "path": "./assets/models/cutaways/cutaway-ice-single-cylinder-4stroke.glb",
+      "bytes": 108980,
+      "triangles": 2632,
+      "sha256": "ccbd478ce61af6f2c53b9c5c816ca33ea3811f218adf906f8b2288069acdd2c6"
+    },
+    "asset.cutaway.cutaway-diff-open-bevel": {
+      "id": "asset.cutaway.cutaway-diff-open-bevel",
+      "category": "hero_cutaway",
+      "canonicalId": "drivetrain.rwd.rear-differential",
+      "path": "./assets/models/cutaways/cutaway-diff-open-bevel.glb",
+      "bytes": 251184,
+      "triangles": 3964,
+      "sha256": "4d8ca20a95ef340edc3fb2fd374f923de842efe29f93976784b5bb8d180587cc"
+    },
+    "asset.cutaway.cutaway-diff-lsd-clutchpack": {
+      "id": "asset.cutaway.cutaway-diff-lsd-clutchpack",
+      "category": "hero_cutaway",
+      "canonicalId": "drivetrain.rwd.rear-differential",
+      "path": "./assets/models/cutaways/cutaway-diff-lsd-clutchpack.glb",
+      "bytes": 297748,
+      "triangles": 5012,
+      "sha256": "97afc615d9580e045e480069f424476afd39764bca740f5c1c74df57f68da2d2"
+    },
+    "asset.cutaway.cutaway-diff-locked-spool": {
+      "id": "asset.cutaway.cutaway-diff-locked-spool",
+      "category": "hero_cutaway",
+      "canonicalId": "drivetrain.4wd.rear-differential",
+      "path": "./assets/models/cutaways/cutaway-diff-locked-spool.glb",
+      "bytes": 286788,
+      "triangles": 4588,
+      "sha256": "440946cb726cd62eeae0d1fc1c98a1a8e431c5fa9620bc18282c92576f2c6aa2"
+    },
+    "asset.cutaway.cutaway-gearbox-6spd-synchromesh": {
+      "id": "asset.cutaway.cutaway-gearbox-6spd-synchromesh",
+      "category": "hero_cutaway",
+      "canonicalId": "ice.transmission.manual.gear-set",
+      "path": "./assets/models/cutaways/cutaway-gearbox-6spd-synchromesh.glb",
+      "bytes": 879316,
+      "triangles": 12524,
+      "sha256": "bfebd05373e0f369b323eab11149a537c96b7c9833928029b8c35a57403fc3b1"
+    },
+    "asset.cutaway.cutaway-automatic-torque-converter-planetary": {
+      "id": "asset.cutaway.cutaway-automatic-torque-converter-planetary",
+      "category": "hero_cutaway",
+      "canonicalId": "ice.transmission.automatic-conceptual",
+      "path": "./assets/models/cutaways/cutaway-automatic-torque-converter-planetary.glb",
+      "bytes": 285992,
+      "triangles": 4936,
+      "sha256": "b34e9bda28332b7f46f5555aaba109c9e6a3af021b95b9eddd06b90f0bbb4248"
+    },
+    "asset.cutaway.cutaway-transfer-case-2h-4h-4l": {
+      "id": "asset.cutaway.cutaway-transfer-case-2h-4h-4l",
+      "category": "hero_cutaway",
+      "canonicalId": "drivetrain.4wd.transfer-case",
+      "path": "./assets/models/cutaways/cutaway-transfer-case-2h-4h-4l.glb",
+      "bytes": 340492,
+      "triangles": 5284,
+      "sha256": "78df76a3e79cf83375da292e50649e5ca21c8d5bda70d73b64fe7e2a460637c5"
+    },
+    "asset.cutaway.cutaway-ev-pmsm-rotor-stator": {
+      "id": "asset.cutaway.cutaway-ev-pmsm-rotor-stator",
+      "category": "hero_cutaway",
+      "canonicalId": "ev.motor.pmsm",
+      "path": "./assets/models/cutaways/cutaway-ev-pmsm-rotor-stator.glb",
+      "bytes": 49552,
+      "triangles": 808,
+      "sha256": "541db474bef8855e7e88dccda52450c4a92eda8333397889046040f3b0d05b7c"
+    },
+    "asset.cutaway.cutaway-ev-induction-squirrel-cage": {
+      "id": "asset.cutaway.cutaway-ev-induction-squirrel-cage",
+      "category": "hero_cutaway",
+      "canonicalId": "ev.motor.induction",
+      "path": "./assets/models/cutaways/cutaway-ev-induction-squirrel-cage.glb",
+      "bytes": 89488,
+      "triangles": 1896,
+      "sha256": "4fc7467d2518140d252ad2412718b3f646581e512f8c862804d1f6f68017480e"
+    },
+    "asset.cutaway.cutaway-ev-inverter-igbt-sic": {
+      "id": "asset.cutaway.cutaway-ev-inverter-igbt-sic",
+      "category": "hero_cutaway",
+      "canonicalId": "ev.inverter.rear",
+      "path": "./assets/models/cutaways/cutaway-ev-inverter-igbt-sic.glb",
+      "bytes": 30724,
+      "triangles": 192,
+      "sha256": "9918d552b2795ebd34b36e9d8aec0229be625db9cb07aab6e77ad9c970f1a621"
+    },
+    "asset.cutaway.cutaway-ev-battery-cell-thermal": {
+      "id": "asset.cutaway.cutaway-ev-battery-cell-thermal",
+      "category": "hero_cutaway",
+      "canonicalId": "ev.battery.cell-module",
+      "path": "./assets/models/cutaways/cutaway-ev-battery-cell-thermal.glb",
+      "bytes": 75432,
+      "triangles": 756,
+      "sha256": "1ab1d0dcb626202cda5d2703a1221d346a3029c5a2819a29880b585fe5acd646"
+    },
+    "asset.cutaway.cutaway-rzeppa-cv-joint": {
+      "id": "asset.cutaway.cutaway-rzeppa-cv-joint",
+      "category": "hero_cutaway",
+      "canonicalId": "drivetrain.common.cv-joint",
+      "path": "./assets/models/cutaways/cutaway-rzeppa-cv-joint.glb",
+      "bytes": 93880,
+      "triangles": 3092,
+      "sha256": "3d152a2b49829d1cfc9c4e768d39f212a3526705d300672fbe8afb74df14bae6"
+    },
+    "asset.cutaway.cutaway-steering-rack-pinion": {
+      "id": "asset.cutaway.cutaway-steering-rack-pinion",
+      "category": "hero_cutaway",
+      "canonicalId": "vehicle.steering.rack-pinion",
+      "path": "./assets/models/cutaways/cutaway-steering-rack-pinion.glb",
+      "bytes": 64028,
+      "triangles": 924,
+      "sha256": "1f7a97c3f193760c81383a7a51a1d973ab7d2e61841d250862f2fb6cd94038ed"
+    },
+    "asset.cutaway.cutaway-brake-caliper-vented-rotor": {
+      "id": "asset.cutaway.cutaway-brake-caliper-vented-rotor",
+      "category": "hero_cutaway",
+      "canonicalId": "vehicle.braking.caliper",
+      "path": "./assets/models/cutaways/cutaway-brake-caliper-vented-rotor.glb",
+      "bytes": 101004,
+      "triangles": 1396,
+      "sha256": "d4e935adcdc746e1686ac439f77eaab82547d5b37129ffb4aaa3b57ddc04f876"
+    },
+    "asset.stage.lab-turntable-platform": {
+      "id": "asset.stage.lab-turntable-platform",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/lab-turntable-platform.glb",
+      "bytes": 74632,
+      "triangles": 1056,
+      "sha256": "2595206c49499ae9d6bf9e0bec19efc073d9ff4826017b9196ed17040745e6ba"
+    },
+    "asset.stage.lab-floor-calibration-ticks": {
+      "id": "asset.stage.lab-floor-calibration-ticks",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/lab-floor-calibration-ticks.glb",
+      "bytes": 58176,
+      "triangles": 408,
+      "sha256": "c06dff289cdd545a7a5c6a5d5feac061660795e4a72a770e77263deba7990a6c"
+    },
+    "asset.stage.gizmo-iso8855-axis-triad": {
+      "id": "asset.stage.gizmo-iso8855-axis-triad",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/gizmo-iso8855-axis-triad.glb",
+      "bytes": 28176,
+      "triangles": 510,
+      "sha256": "4174702ed782bc8196cf1033d74fe498b1c34af65d8e8380497c959a12286420"
+    },
+    "asset.stage.gizmo-cg-marker-sphere": {
+      "id": "asset.stage.gizmo-cg-marker-sphere",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/gizmo-cg-marker-sphere.glb",
+      "bytes": 42408,
+      "triangles": 1360,
+      "sha256": "276298755882b47eb85d29bee854ffc95d5cb304383f77ffdbdd49dd936afc91"
+    },
+    "asset.stage.overlay-wheelbase-dimension-brackets": {
+      "id": "asset.stage.overlay-wheelbase-dimension-brackets",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/overlay-wheelbase-dimension-brackets.glb",
+      "bytes": 14980,
+      "triangles": 72,
+      "sha256": "bed3327121cdc402ca06e482aab7ebb140c09baa64696dcf62659e4c81f24d03"
+    },
+    "asset.stage.overlay-weight-transfer-load-bars": {
+      "id": "asset.stage.overlay-weight-transfer-load-bars",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/overlay-weight-transfer-load-bars.glb",
+      "bytes": 8628,
+      "triangles": 24,
+      "sha256": "3ada65787dc0f1b0697b9810d868bb79a19ca72e0adacad4535de33217c970df"
+    },
+    "asset.stage.overlay-friction-circle-ground-ring": {
+      "id": "asset.stage.overlay-friction-circle-ground-ring",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/overlay-friction-circle-ground-ring.glb",
+      "bytes": 25520,
+      "triangles": 388,
+      "sha256": "d422760873291d535ea39f7d94b74f704c5248c2032cae0fdcc1f1121309ce08"
+    },
+    "asset.stage.overlay-force-vector-arrow": {
+      "id": "asset.stage.overlay-force-vector-arrow",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/overlay-force-vector-arrow.glb",
+      "bytes": 11236,
+      "triangles": 104,
+      "sha256": "025f75dcd22c794fed0c1fcfc7eb54c0e362323049b2dc0f0945df8780cf5be5"
+    },
+    "asset.stage.overlay-torque-rotation-arc": {
+      "id": "asset.stage.overlay-torque-rotation-arc",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/overlay-torque-rotation-arc.glb",
+      "bytes": 17528,
+      "triangles": 264,
+      "sha256": "ff194fb4c70ea894b6a32ed4f1a659e89e3d48f38224c2bb37b2fa8fa7cb2e27"
+    },
+    "asset.stage.overlay-powerflow-chevron-pulse": {
+      "id": "asset.stage.overlay-powerflow-chevron-pulse",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/overlay-powerflow-chevron-pulse.glb",
+      "bytes": 7756,
+      "triangles": 36,
+      "sha256": "abb95c072e6be17b59d2fd28d1379ad25310d8302d1e6e58381008a490f17fb3"
+    },
+    "asset.stage.overlay-section-cut-laser-frame": {
+      "id": "asset.stage.overlay-section-cut-laser-frame",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/overlay-section-cut-laser-frame.glb",
+      "bytes": 11788,
+      "triangles": 48,
+      "sha256": "b5233a790a4d4deaaa92934591b978cf08387fa2699a69e701c1d939246eed3d"
+    },
+    "asset.stage.overlay-relationship-bezier-connector": {
+      "id": "asset.stage.overlay-relationship-bezier-connector",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/overlay-relationship-bezier-connector.glb",
+      "bytes": 15460,
+      "triangles": 318,
+      "sha256": "6138a73a59bfc65a94a66f8e1e28513c57356e2e6b2b1b6eff0bede6760ca698"
+    },
+    "asset.stage.mini-trajectory-vehicle-marker": {
+      "id": "asset.stage.mini-trajectory-vehicle-marker",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/mini-trajectory-vehicle-marker.glb",
+      "bytes": 13472,
+      "triangles": 212,
+      "sha256": "f2bdd77c90dc3066a53571dbebb5845e77c6644ce33df4bcfc56b099e3ea8886"
+    },
+    "asset.stage.overlay-chassis-pitch-roll-wireframe": {
+      "id": "asset.stage.overlay-chassis-pitch-roll-wireframe",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/overlay-chassis-pitch-roll-wireframe.glb",
+      "bytes": 7080,
+      "triangles": 12,
+      "sha256": "7dab48d3bd2488eb9799da685a24cb7a89fceb64a95e94f8b37fe01c79e608d6"
+    },
+    "asset.stage.overlay-aero-streamlines": {
+      "id": "asset.stage.overlay-aero-streamlines",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/overlay-aero-streamlines.glb",
+      "bytes": 51772,
+      "triangles": 1680,
+      "sha256": "298ec432e83446fb69ce7fbd5a6d534501935c327a7d72871cb6318479af0d3f"
+    },
+    "asset.stage.stage-soft-shadow-catcher": {
+      "id": "asset.stage.stage-soft-shadow-catcher",
+      "category": "stage_overlay",
+      "path": "./assets/models/stage/stage-soft-shadow-catcher.glb",
+      "bytes": 7112,
+      "triangles": 12,
+      "sha256": "8272124d7ee4ec677d2beb71ae8de4efad4196d1c8b1bb343328b71c9206486c"
+    },
+    "asset.roadmap.hev-ecvt": {
+      "id": "asset.roadmap.hev-ecvt",
+      "category": "roadmap_v12",
+      "path": "./assets/roadmap/model-hev-ecvt-power-split.glb",
+      "bytes": 274928,
+      "triangles": 3856,
+      "sha256": "f083fb4e1877e3a3f179ee71be1b11a2047e566bf3bfddddf39e5410009f94ca"
+    },
+    "asset.roadmap.ev-tri-motor": {
+      "id": "asset.roadmap.ev-tri-motor",
+      "category": "roadmap_v12",
+      "path": "./assets/roadmap/model-ev-tri-motor-torque-vectoring.glb",
+      "bytes": 80764,
+      "triangles": 1280,
+      "sha256": "3b31958dc53d6097dc56fcfa227205b772e882d0751647dd8311eacfdd607f03"
+    },
+    "asset.roadmap.esc-overlay": {
+      "id": "asset.roadmap.esc-overlay",
+      "category": "roadmap_v20",
+      "path": "./assets/roadmap/overlay-3d-esc-brake-intervention.glb",
+      "bytes": 26156,
+      "triangles": 484,
+      "sha256": "069d529d083ff4b43cc419f1f4f8c404b9c0a3f153d28c405d062cccdffac620"
+    }
+  }
+}

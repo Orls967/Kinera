@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "scenarioId": "scenario.ext.scen21-ice-redline-fuel-cut",
+  "title": "ICE 6,800+ RPM Redline Fuel Cut",
+  "unitSystem": "Strict SI",
+  "configId": "vehicle.config.ice-rwd",
+  "simulationMode": "powertrain",
+  "parameters": {
+    "throttle": 1,
+    "gear": 2,
+    "rpm": 7100,
+    "muLeft": 0.9,
+    "muRight": 0.9,
+    "diffMode": "open"
+  },
+  "solver": {
+    "method": "RK4",
+    "dtSec": 0.01,
+    "durationSec": 12
+  },
+  "expectedWarnings": [
+    "WARN_RPM_CLAMPED"
+  ]
+}

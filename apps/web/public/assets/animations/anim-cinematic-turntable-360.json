@@ -1,0 +1,32 @@
+{
+  "id": "anim.cinematic.turntable-360",
+  "schemaVersion": "1.0.0",
+  "title": "360\u00b0 Engineering Laboratory Turntable",
+  "category": "cinematic",
+  "vehicleConfigurations": [
+    "vehicle.config.ice-fwd",
+    "vehicle.config.ice-rwd",
+    "vehicle.config.ice-awd",
+    "vehicle.config.ice-4wd",
+    "vehicle.config.ev-fwd",
+    "vehicle.config.ev-rwd",
+    "vehicle.config.ev-dual-awd"
+  ],
+  "durationSec": 12.0,
+  "steps": [
+    {
+      "stepIndex": 0,
+      "id": "orbit-full",
+      "label": "Full 360\u00b0 Spatial Orientation",
+      "startTimeSec": 0.0,
+      "endTimeSec": 12.0,
+      "targetComponentIds": [
+        "vehicle.structure.unibody",
+        "vehicle.wheel.tire"
+      ],
+      "cameraPresetId": "isometric-front",
+      "flowMode": "mechanical",
+      "educationalPurpose": "Provides full spatial orientation of chassis proportions, wheelbase, overhangs, and drivetrain architecture."
+    }
+  ]
+}

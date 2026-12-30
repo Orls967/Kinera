@@ -1,7 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="12" fill="#0E1116"/>
-  <rect x="2" y="2" width="60" height="60" rx="10" stroke="#262F3D" stroke-width="2"/>
-  <circle cx="32" cy="32" r="18" stroke="#00E5FF" stroke-width="2.5"/>
-  <circle cx="32" cy="32" r="7" stroke="#C8D0DC" stroke-width="2.5"/>
-  <path d="M32 10V18M32 46V54M10 32H18M46 32H54" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="kinBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151C27"/>
+      <stop offset="100%" stop-color="#0E1116"/>
+    </linearGradient>
+    <linearGradient id="kinCyan" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#kinBg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#262F3D" stroke-width="2"/>
+  <path d="M 52.00 32.00 L 51.87 34.30 L 55.21 35.68 L 53.94 40.42 L 50.36 39.94 L 49.32 42.00 L 48.06 43.92 L 50.26 46.79 L 46.79 50.26 L 43.92 48.06 L 42.00 49.32 L 39.94 50.36 L 40.42 53.94 L 35.68 55.21 L 34.30 51.87 L 32.00 52.00 L 29.70 51.87 L 28.32 55.21 L 23.58 53.94 L 24.06 50.36 L 22.00 49.32 L 20.08 48.06 L 17.21 50.26 L 13.74 46.79 L 15.94 43.92 L 14.68 42.00 L 13.64 39.94 L 10.06 40.42 L 8.79 35.68 L 12.13 34.30 L 12.00 32.00 L 12.13 29.70 L 8.79 28.32 L 10.06 23.58 L 13.64 24.06 L 14.68 22.00 L 15.94 20.08 L 13.74 17.21 L 17.21 13.74 L 20.08 15.94 L 22.00 14.68 L 24.06 13.64 L 23.58 10.06 L 28.32 8.79 L 29.70 12.13 L 32.00 12.00 L 34.30 12.13 L 35.68 8.79 L 40.42 10.06 L 39.94 13.64 L 42.00 14.68 L 43.92 15.94 L 46.79 13.74 L 50.26 17.21 L 48.06 20.08 L 49.32 22.00 L 50.36 24.06 L 53.94 23.58 L 55.21 28.32 L 51.87 29.70 Z" stroke="#374357" stroke-width="1.5" fill="#151A22" fill-opacity="0.7"/>
+  <circle cx="32" cy="32" r="16.5" stroke="url(#kinCyan)" stroke-width="2.6"/>
+  <path d="M 32 10.5 V 17.5 M 32 46.5 V 53.5 M 10.5 32 H 17.5 M 46.5 32 H 53.5" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M 25.5 23 V 41 M 25.5 32 L 37.5 23 M 29.8 28.8 L 38.5 41" stroke="#C8D0DC" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="3" fill="#00E5FF"/>
 </svg>

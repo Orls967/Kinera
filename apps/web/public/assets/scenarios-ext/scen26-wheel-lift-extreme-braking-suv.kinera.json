@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "scenarioId": "scenario.ext.scen26-wheel-lift-extreme-braking-suv",
+  "title": "High-CG SUV Extreme Pitch Unloading",
+  "unitSystem": "Strict SI",
+  "configId": "vehicle.config.ice-4wd",
+  "simulationMode": "dynamics_braking",
+  "parameters": {
+    "brake": 1,
+    "initialSpeedMps": 33.33,
+    "mu": 1.25,
+    "brakeBiasFront": 0.72,
+    "absEnabled": true
+  },
+  "solver": {
+    "method": "RK4",
+    "dtSec": 0.01,
+    "durationSec": 12
+  },
+  "expectedWarnings": [
+    "WARN_TRACTION_SATURATED"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "ok",
+  "omegaRadS": 314.159,
+  "primeMoverTorqueNm": 115.6,
+  "shaftPowerW": 36324.7,
+  "tractiveForceN": 1366.2,
+  "warnings": []
+}

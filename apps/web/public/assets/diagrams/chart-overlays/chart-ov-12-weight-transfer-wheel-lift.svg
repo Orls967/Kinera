@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="Chart Overlay: EXTREME PITCH LOAD TRANSFER &amp; WHEEL LIFT ZONE">
+  <rect width="640" height="320" rx="8" fill="#0B111C" fill-opacity="0.88" stroke="#26354D" stroke-width="1.2"/>
+  <rect x="68" y="64" width="504" height="198" fill="#E11D48" fill-opacity="0.06" stroke="#1E293B" stroke-dasharray="4 4"/>
+  <line x1="68" y1="262" x2="576" y2="262" stroke="#475569" stroke-width="1.4"/>
+  <line x1="68" y1="64" x2="68" y2="262" stroke="#475569" stroke-width="1.4"/>
+  <path d="M 68 156 L 572 258" fill="none" stroke="#E11D48" stroke-width="2.8" stroke-dasharray="8 4"/>
+  <text x="20" y="28" fill="#E11D48" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">EXTREME PITCH LOAD TRANSFER &amp; WHEEL LIFT ZONE</text>
+  <rect x="78" y="72" width="330" height="22" rx="4" fill="#0F172A" fill-opacity="0.9" stroke="#E11D48" stroke-width="1"/>
+  <text x="88" y="86.5" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">WARN_WHEEL_LIFT WHEN Fz → 0</text>
+  <text x="20" y="302" fill="#64748B" font-family="ui-monospace,monospace" font-size="9">Concept sketch. Not simulator output.</text>
+</svg>

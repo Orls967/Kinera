@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 180" width="560" height="180" role="img" aria-label="Working principle: Connecting Rod">
+  <rect x="0.75" y="0.75" width="558.5" height="178.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Connecting Rod</text>
+  <text x="546" y="24" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">ice.engine.connecting-rod</text>
+  <rect x="14" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="30" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">The small end translates</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">purely vertically with the</text>
+  <text x="22" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">piston while the big end</text>
+  <text x="22" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">orbits circularly around the</text>
+  <text x="22" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">crankshaft axis at radius</text>
+  <text x="22" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">r_c = S/2.</text>
+  <rect x="196" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="212" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="212" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="204" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">At crank angle theta from</text>
+  <text x="204" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">TDC, rod obliquity angle phi</text>
+  <text x="204" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">creates a tangential force</text>
+  <text x="204" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">component at the crankpin.</text>
+  <path d="M 185 105 l 7 4 l -7 4 z" fill="#F59E0B"/>
+  <rect x="378" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="394" cy="67" r="8" fill="#F59E0B" fill-opacity="0.22"/><text x="394" y="70.2" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="386" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Tangential force acting at</text>
+  <text x="386" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">crank radius r_c generates</text>
+  <text x="386" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">instantaneous turning torque</text>
+  <text x="386" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">around the crankshaft</text>
+  <text x="386" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">centerline.</text>
+  <path d="M 367 105 l 7 4 l -7 4 z" fill="#F59E0B"/>
+</svg>

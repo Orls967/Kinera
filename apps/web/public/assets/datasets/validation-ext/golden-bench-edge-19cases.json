@@ -1,0 +1,26 @@
+{
+  "suite": "SIMULATION_TEST_CASES_EDGE",
+  "count": 19,
+  "nanTolerance": 0,
+  "cases": [
+    "TEST-EDGE-001",
+    "TEST-EDGE-002",
+    "TEST-EDGE-003",
+    "TEST-EDGE-004",
+    "TEST-EDGE-005",
+    "TEST-EDGE-006",
+    "TEST-EDGE-007",
+    "TEST-EDGE-008",
+    "TEST-EDGE-009",
+    "TEST-EDGE-010",
+    "TEST-EDGE-011",
+    "TEST-EDGE-012",
+    "TEST-EDGE-013",
+    "TEST-EDGE-014",
+    "TEST-EDGE-015",
+    "TEST-EDGE-016",
+    "TEST-EDGE-017",
+    "TEST-EDGE-018",
+    "TEST-EDGE-019"
+  ]
+}

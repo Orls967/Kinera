@@ -6,6 +6,10 @@
 
 ---
 
+![What crosses the browser's boundary](../../apps/web/public/assets/docs/architecture/arch-security-csp-trust-boundary.svg)
+
+![Security of a site without a server](../../apps/web/public/assets/docs/product-ops/doc-11-security-csp-boundary.svg)
+
 ## 1. Purpose
 
 Defines threat surface minimization, Content Security Policy (CSP), WASM/worker memory safety, input/upload validation, and optional API hardening controls for KINERA V1.

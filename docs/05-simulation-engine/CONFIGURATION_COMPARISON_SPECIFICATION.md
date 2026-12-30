@@ -6,6 +6,8 @@
 
 ---
 
+![How a fair comparison is set up](../../apps/web/public/assets/docs/product-ops/doc-05-comparison-baseline-arch.svg)
+
 ## 1. Purpose
 
 Defines the controlled experimental protocol, baseline-locking rules, parameter mismatch flags, and side-by-side output contracts for Module 3 (**Configuration Comparison**, `KIN-SIM-020`–`KIN-SIM-022`).

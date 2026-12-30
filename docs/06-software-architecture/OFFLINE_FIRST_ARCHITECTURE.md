@@ -6,6 +6,10 @@
 
 ---
 
+![Two stores in the browser](../../apps/web/public/assets/docs/architecture/arch-offline-pwa-cache-topology.svg)
+
+![Life of the offline copy](../../apps/web/public/assets/docs/contracts-qa/doc-12-offline-pwa-lifecycle-fsm.svg)
+
 ## 1. Purpose
 
 Defines KINERA's offline-first Progressive Web App (PWA) caching architecture, bundled asset strategy, offline capability matrix, and graceful degradation rules (`KIN-NFR-011`–`KIN-NFR-012`).

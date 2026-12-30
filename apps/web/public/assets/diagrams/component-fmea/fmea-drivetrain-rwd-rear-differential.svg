@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 125" width="560" height="125" role="img" aria-label="Failure modes: ICE RWD Rear Differential">
+  <rect x="0.75" y="0.75" width="558.5" height="123.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#E11D48"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">ICE RWD Rear Differential</text>
+  <text x="546" y="24" fill="#FB7185" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">FAILURE MODES</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">drivetrain.rwd.rear-differential</text>
+  <rect x="14" y="52" width="127.8" height="59" rx="6" fill="#1F121A" stroke="#E11D48"/>
+  <text x="22" y="67" fill="#FB7185" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">FAILURE MODE</text>
+  <text x="22" y="84" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">Ring and pinion</text>
+  <text x="22" y="97.5" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">scoring</text>
+  <rect x="148.8" y="52" width="127.8" height="59" rx="6" fill="#1C1911" stroke="#F59E0B"/>
+  <text x="156.8" y="67" fill="#FBBF24" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">CAUSE</text>
+  <text x="156.8" y="84" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">Low oil, or wrong</text>
+  <text x="156.8" y="97.5" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">gear contact pattern</text>
+  <rect x="283.5" y="52" width="127.8" height="59" rx="6" fill="#111C2D" stroke="#38BDF8"/>
+  <text x="291.5" y="67" fill="#38BDF8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">SYMPTOM</text>
+  <text x="291.5" y="84" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">Howl on drive or</text>
+  <text x="291.5" y="97.5" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">coast</text>
+  <rect x="418.3" y="52" width="127.8" height="59" rx="6" fill="#0E201C" stroke="#10B981"/>
+  <text x="426.3" y="67" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">SAFEGUARD</text>
+  <text x="426.3" y="84" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">Hypoid oil and set</text>
+  <text x="426.3" y="97.5" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="10">backlash and preload</text>
+</svg>

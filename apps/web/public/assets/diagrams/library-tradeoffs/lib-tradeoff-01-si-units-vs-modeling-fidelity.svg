@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 223" width="480" height="223" role="img" aria-label="Trade-off: Simple model or detailed simulation">
+  <rect x="0.75" y="0.75" width="478.5" height="221.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#F59E0B"/>
+  <text x="18" y="26" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 1 · TRADE-OFF</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Simple model or detailed simulation</text>
+  <rect x="18" y="71" width="218" height="138" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="244" y="71" width="218" height="138" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Simple model</text>
+  <text x="28" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="41" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Answers in milliseconds</text>
+  <text x="28" y="134.2" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="41" y="134.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Every step can be checked</text>
+  <text x="41" y="150.4" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">by hand</text>
+  <text x="28" y="171.6" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="41" y="171.6" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">No flexing parts or tire</text>
+  <text x="41" y="187.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">heat</text>
+  <text x="254" y="91" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Detailed simulation</text>
+  <text x="254" y="113" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="267" y="113" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Shows local stress and</text>
+  <text x="267" y="129.2" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">airflow</text>
+  <text x="254" y="150.4" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="267" y="150.4" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Hours of computing</text>
+  <text x="254" y="171.60000000000002" fill="#FB7185" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">−</text>
+  <text x="267" y="171.6" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12">Needs data few people have</text>
+</svg>

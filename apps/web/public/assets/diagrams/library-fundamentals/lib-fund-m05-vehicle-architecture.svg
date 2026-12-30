@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 249" width="480" height="249" role="img" aria-label="Symbols and units: Vehicle Architecture and Layout">
+  <rect x="0.75" y="0.75" width="478.5" height="247.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#22D3EE"/>
+  <text x="18" y="26" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 5 · SYMBOLS AND UNITS</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Vehicle Architecture and Layout</text>
+  <rect x="18" y="71" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="86" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">F_tractive,i</text>
+  <text x="227" y="86" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N</text>
+  <text x="28" y="100" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Wheel longitudinal force</text>
+  <rect x="243" y="71" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="253" y="86" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">T_wheel,i</text>
+  <text x="452" y="86" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N·m</text>
+  <text x="253" y="100" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Wheel torque</text>
+  <rect x="18" y="113" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="128" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">r_eff</text>
+  <text x="227" y="128" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">m</text>
+  <text x="28" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Effective rolling radius</text>
+  <rect x="243" y="113" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="253" y="128" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">ΔF_z,long</text>
+  <text x="452" y="128" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">N</text>
+  <text x="253" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Front-to-rear load transfer</text>
+  <rect x="18" y="155" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="170" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">h</text>
+  <text x="227" y="170" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">m</text>
+  <text x="28" y="184" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Center of gravity height</text>
+  <rect x="243" y="155" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="253" y="170" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">L</text>
+  <text x="452" y="170" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">m</text>
+  <text x="253" y="184" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Wheelbase</text>
+  <rect x="18" y="197" width="219" height="36" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <text x="28" y="212" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">K_us</text>
+  <text x="227" y="212" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" text-anchor="end">rad/(m/s²)</text>
+  <text x="28" y="226" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="10">Understeer gradient</text>
+</svg>

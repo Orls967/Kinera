@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none">
+  
+  <defs>
+    <marker id="aCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00E5FF"/>
+    </marker>
+    <marker id="aAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F97316"/>
+    </marker>
+    <marker id="aEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="aRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EF4444"/>
+    </marker>
+    <marker id="aBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="aSil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8E99AA"/>
+    </marker>
+  </defs>
+
+  <rect width="320" height="200" rx="8" fill="#0B0E13" stroke="#262F3D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="320" height="34" rx="8" fill="#121720"/>
+  <line x1="0" y1="34" x2="320" y2="34" stroke="#262F3D" stroke-width="1"/>
+  <line x1="32" y1="36" x2="32" y2="192" stroke="#151C26" stroke-width="0.8"/><line x1="64" y1="36" x2="64" y2="192" stroke="#151C26" stroke-width="0.8"/><line x1="96" y1="36" x2="96" y2="192" stroke="#151C26" stroke-width="0.8"/><line x1="128" y1="36" x2="128" y2="192" stroke="#151C26" stroke-width="0.8"/><line x1="160" y1="36" x2="160" y2="192" stroke="#151C26" stroke-width="0.8"/><line x1="192" y1="36" x2="192" y2="192" stroke="#151C26" stroke-width="0.8"/><line x1="224" y1="36" x2="224" y2="192" stroke="#151C26" stroke-width="0.8"/><line x1="256" y1="36" x2="256" y2="192" stroke="#151C26" stroke-width="0.8"/><line x1="288" y1="36" x2="288" y2="192" stroke="#151C26" stroke-width="0.8"/><line x1="8" y1="48" x2="312" y2="48" stroke="#151C26" stroke-width="0.8"/><line x1="8" y1="80" x2="312" y2="80" stroke="#151C26" stroke-width="0.8"/><line x1="8" y1="112" x2="312" y2="112" stroke="#151C26" stroke-width="0.8"/><line x1="8" y1="144" x2="312" y2="144" stroke="#151C26" stroke-width="0.8"/><line x1="8" y1="176" x2="312" y2="176" stroke="#151C26" stroke-width="0.8"/>
+  <rect x="10" y="8" width="3.5" height="18" rx="1.5" fill="#EF4444"/>
+  <text x="19" y="19" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">Vented Brake Disc Rotor</text>
+  <text x="19" y="29.5" fill="#7B879B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.4">vehicle.braking.disc-rotor</text>
+  <text x="310" y="21" text-anchor="end" fill="#EF4444" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.2" font-weight="700">CAD CUTAWAY</text>
+  
+        <circle cx="160" cy="110" r="44" fill="#1C2430" stroke="#C8D0DC" stroke-width="2"/>
+        <circle cx="160" cy="110" r="22" fill="#111722" stroke="#EF4444" stroke-width="1.6"/>
+        <line x1="184.0" y1="110.0" x2="199.6" y2="116.0" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="182.2" y1="119.2" x2="194.3" y2="130.7" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="177.0" y1="127.0" x2="183.7" y2="142.2" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="169.2" y1="132.2" x2="169.6" y2="148.8" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="160.0" y1="134.0" x2="154.0" y2="149.6" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="150.8" y1="132.2" x2="139.3" y2="144.3" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="143.0" y1="127.0" x2="127.8" y2="133.7" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="137.8" y1="119.2" x2="121.2" y2="119.6" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="136.0" y1="110.0" x2="120.4" y2="104.0" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="137.8" y1="100.8" x2="125.7" y2="89.3" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="143.0" y1="93.0" x2="136.3" y2="77.8" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="150.8" y1="87.8" x2="150.4" y2="71.2" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="160.0" y1="86.0" x2="166.0" y2="70.4" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="169.2" y1="87.8" x2="180.7" y2="75.7" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="177.0" y1="93.0" x2="192.2" y2="86.3" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/><line x1="182.2" y1="100.8" x2="198.8" y2="100.4" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="160" cy="110" r="8" fill="#0B0E13" stroke="#8E99AA"/>
+        
+  <circle cx="110.0" cy="90.0" r="2.2" fill="#EF4444"/><polyline points="110.0,90.0 16.0,58.0 22.0,58.0" stroke="#EF4444" stroke-width="0.9" stroke-opacity="0.8"/><text x="26.0" y="61.0" text-anchor="start" fill="#EF4444" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">Radial Cooling Vanes</text><circle cx="210.0" cy="90.0" r="2.2" fill="#C8D0DC"/><polyline points="210.0,90.0 304.0,58.0 298.0,58.0" stroke="#C8D0DC" stroke-width="0.9" stroke-opacity="0.8"/><text x="294.0" y="61.0" text-anchor="end" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">Cast-Iron Ring</text><circle cx="114.0" cy="134.0" r="2.2" fill="#EF4444"/><polyline points="114.0,134.0 16.0,174.0 22.0,174.0" stroke="#EF4444" stroke-width="0.9" stroke-opacity="0.8"/><text x="26.0" y="177.0" text-anchor="start" fill="#EF4444" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">Mounting Hat Bell</text>
+</svg>

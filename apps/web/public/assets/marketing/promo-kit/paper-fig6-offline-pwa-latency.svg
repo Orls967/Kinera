@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Fig. 6. Time the solver needs on the device itself. No network is involved.">
+  <rect width="1200" height="750" fill="#FFFFFF"/>
+  <text x="60" y="80" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">Median time per call</text>
+  <text x="358" y="205" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="19" font-weight="700" text-anchor="end">One operating point</text>
+  <rect x="370" y="155.6" width="2.0" height="78.0" rx="3" fill="#1D4ED8"/>
+  <text x="382" y="205" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="19">0.012 ms</text>
+  <text x="358" y="335" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="19" font-weight="700" text-anchor="end">Six-second drive, 600 steps</text>
+  <rect x="370" y="285.6" width="72.5" height="78.0" rx="3" fill="#047857"/>
+  <text x="452.5" y="335" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="19">0.937 ms</text>
+  <text x="358" y="465" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="19" font-weight="700" text-anchor="end">Comparison of seven cars</text>
+  <rect x="370" y="415.6" width="619.0" height="78.0" rx="3" fill="#B45309"/>
+  <text x="999" y="465" fill="#0F172A" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="19">8.0 ms</text>
+  <text x="60" y="570" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="18">One frame at 60 Hz lasts 16.7 ms.</text>
+  <text x="60" y="698" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="21" font-weight="700">Fig. 6. Time the solver needs on the device itself. No network is involved.</text>
+  <text x="60" y="732" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="14">Measured with the WebAssembly build in Node.js on an Apple laptop, JSON conversion included. Other devices differ.</text>
+</svg>

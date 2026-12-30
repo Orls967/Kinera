@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" fill="none">
+  
+  <defs>
+    <marker id="aCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00E5FF"/>
+    </marker>
+    <marker id="aAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F97316"/>
+    </marker>
+    <marker id="aEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="aRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EF4444"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="360" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="880" height="46" rx="10" fill="#121720"/>
+  <line x1="0" y1="46" x2="880" y2="46" stroke="#262F3D"/>
+  <rect x="16" y="11" width="4" height="24" rx="2" fill="#10B981"/>
+  <text x="28" y="25" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">Higher-DOF Roll Center, Roll Axis &amp; Anti-Geometry (V2.0 Roadmap)</text>
+  <text x="28" y="39" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">Instant Center Construction · Roll Moment Arm (h_CG − h_RC) · Anti-Dive &amp; Anti-Squat Kinematics</text>
+
+  <!-- Left: Front-View Roll Center Construction -->
+  <rect x="24" y="62" width="416" height="278" rx="8" fill="#111722" stroke="#262F3D"/>
+  <text x="40" y="84" fill="#00E5FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="700">Front View: Double-Wishbone Roll Center</text>
+  <line x1="48" y1="296" x2="416" y2="296" stroke="#475569" stroke-width="2"/>
+  <!-- Left & Right tires -->
+  <rect x="86" y="220" width="32" height="76" rx="6" fill="#182230" stroke="#C8D0DC" stroke-width="2"/>
+  <rect x="346" y="220" width="32" height="76" rx="6" fill="#182230" stroke="#C8D0DC" stroke-width="2"/>
+  <!-- Control arms -->
+  <line x1="118" y1="234" x2="188" y2="246" stroke="#00E5FF" stroke-width="2.4"/>
+  <line x1="118" y1="274" x2="188" y2="270" stroke="#00E5FF" stroke-width="2.4"/>
+  <line x1="346" y1="234" x2="276" y2="246" stroke="#00E5FF" stroke-width="2.4"/>
+  <line x1="346" y1="274" x2="276" y2="270" stroke="#00E5FF" stroke-width="2.4"/>
+  <!-- Construction lines to IC and RC -->
+  <line x1="102" y1="296" x2="232" y2="254" stroke="#F59E0B" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="362" y1="296" x2="232" y2="254" stroke="#F59E0B" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <!-- CG & RC -->
+  <circle cx="232" cy="176" r="6" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="244" y="180" fill="#FCA5A5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="700">CG (h_CG)</text>
+  <circle cx="232" cy="254" r="5.5" fill="#10B981" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="244" y="258" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="700">RC (h_RC)</text>
+  <line x1="232" y1="184" x2="232" y2="246" stroke="#F59E0B" stroke-width="2.2" marker-start="url(#aAmber)" marker-end="url(#aAmber)"/>
+  <text x="150" y="218" fill="#FCD34D" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.6">Roll Arm h_r</text>
+  <text x="40" y="324" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.4">Roll Moment M_φ = m_s · a_y · (h_CG − h_RC)</text>
+
+  <!-- Right: Side-View Roll Axis & Anti-Dive / Anti-Squat -->
+  <rect x="456" y="62" width="400" height="278" rx="8" fill="#111722" stroke="#262F3D"/>
+  <text x="472" y="84" fill="#10B981" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="700">Side View: Roll Axis &amp; Anti-Dive / Anti-Squat</text>
+  <line x1="478" y1="286" x2="834" y2="286" stroke="#475569" stroke-width="2"/>
+  <circle cx="552" cy="258" r="28" fill="#121822" stroke="#94A3B8" stroke-width="2.2"/>
+  <circle cx="760" cy="258" r="28" fill="#121822" stroke="#94A3B8" stroke-width="2.2"/>
+  <!-- Roll axis connecting Rear RC (higher) to Front RC (lower) -->
+  <line x1="552" y1="234" x2="760" y2="254" stroke="#10B981" stroke-width="2.6"/>
+  <circle cx="552" cy="234" r="5" fill="#10B981"/>
+  <circle cx="760" cy="254" r="5" fill="#10B981"/>
+  <text x="656" y="226" text-anchor="middle" fill="#6EE7B7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8">INCLINED ROLL AXIS</text>
+  <!-- Anti-squat & anti-dive pitch lines -->
+  <line x1="552" y1="286" x2="646" y2="174" stroke="#00E5FF" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <line x1="760" y1="286" x2="656" y2="174" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <circle cx="656" cy="174" r="5.5" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.4"/>
+  <text x="530" y="196" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5">Anti-Squat %</text>
+  <text x="722" y="196" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5">Anti-Dive %</text>
+  <text x="472" y="324" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.4">14-DOF Chassis Upgrade: Sprung Roll φ + Pitch θ + Heave z</text>
+</svg>

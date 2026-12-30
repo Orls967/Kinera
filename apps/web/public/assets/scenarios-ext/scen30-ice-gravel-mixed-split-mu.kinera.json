@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "scenarioId": "scenario.ext.scen30-ice-gravel-mixed-split-mu",
+  "title": "Asymmetric Ice (0.15) vs Gravel (0.45)",
+  "unitSystem": "Strict SI",
+  "configId": "vehicle.config.ice-awd",
+  "simulationMode": "powertrain",
+  "parameters": {
+    "throttle": 0.9,
+    "gear": 1,
+    "muLeft": 0.15,
+    "muRight": 0.45,
+    "diffMode": "lsd"
+  },
+  "solver": {
+    "method": "RK4",
+    "dtSec": 0.01,
+    "durationSec": 12
+  },
+  "expectedWarnings": [
+    "WARN_TRACTION_SATURATED"
+  ]
+}

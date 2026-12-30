@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 226" width="420" height="226" role="img" aria-label="How Initial Speed behaves in the simulator">
+  <rect x="0.75" y="0.75" width="418.5" height="224.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="402" height="3.5" fill="#F59E0B"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">Initial Speed</text>
+  <text x="406" y="24" fill="#38BDF8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">m/s (km/h)</text>
+  <text x="14" y="42" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8">Speed gained in 6 s (km/h)</text>
+  <rect x="14" y="56" width="180" height="118" rx="6" fill="#0F172A" stroke="#1E293B"/><polyline points="20.0,62.0 27.0,65.9 34.0,70.0 41.0,74.5 48.0,79.2 55.0,84.2 62.0,89.4 69.0,94.7 76.0,100.2 83.0,105.9 90.0,111.7 97.0,117.2 104.0,122.4 111.0,127.3 118.0,131.9 125.0,136.2 132.0,140.4 139.0,144.4 146.0,148.1 153.0,151.8 160.0,155.2 167.0,158.6 174.0,161.8 181.0,165.0 188.0,168.0" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linejoin="round"/>
+  <text x="188" y="67" fill="#CBD5E1" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8" text-anchor="end">92.6</text>
+  <text x="20" y="170" fill="#CBD5E1" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8">25.3</text>
+  <text x="14" y="186" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8">0</text>
+  <text x="194" y="186" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8" text-anchor="end">160</text>
+  <text x="104" y="198" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8" text-anchor="middle">Initial speed (km/h)</text>
+  <rect x="204" y="40" width="202" height="84" rx="6" fill="#0E201C" stroke="#10B981"/>
+  <text x="214" y="56" fill="#34D399" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">MORE</text>
+  <text x="214" y="70" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="8.8">Starts higher up the v^2 aerodynamic</text>
+  <text x="214" y="81" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="8.8">drag curve.</text>
+  <rect x="204" y="130" width="202" height="84" rx="6" fill="#111827" stroke="#26354D"/>
+  <text x="214" y="146" fill="#7DD3FC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="8.5" font-weight="700">LESS</text>
+  <text x="214" y="160" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="8.8">Starts closer to standstill launch</text>
+  <text x="214" y="171" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="8.8">where tire friction caps dominate.</text>
+  <text x="406" y="219" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="7.5" text-anchor="end">Computed for EV-RWD</text>
+</svg>

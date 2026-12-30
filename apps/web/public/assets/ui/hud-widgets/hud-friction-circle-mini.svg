@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="140" height="140" role="img" aria-label="Friction Circle Mini">
+  <rect width="140" height="140" rx="8" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="140" height="3" rx="1.5" fill="#06B6D4"/>
+
+  <text x="70" y="17" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">FRICTION CIRCLE</text>
+  <circle cx="70" cy="76" r="46" fill="#0F172A" stroke="#06B6D4" stroke-width="1.6"/>
+  <circle cx="70" cy="76" r="39" fill="none" stroke="#F59E0B" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="24" y1="76" x2="116" y2="76" stroke="#334155" stroke-width="1"/>
+  <line x1="70" y1="30" x2="70" y2="122" stroke="#334155" stroke-width="1"/>
+  <line x1="70" y1="76" x2="96" y2="52" stroke="#F59E0B" stroke-width="2.6"/>
+  <circle cx="96" cy="52" r="4.5" fill="#E11D48"/>
+  <text x="70" y="133" text-anchor="middle" fill="#64748B" font-family="ui-monospace,monospace" font-size="8">μ·Fz LIMIT</text>
+</svg>

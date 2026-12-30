@@ -1,0 +1,8 @@
+{
+  "tier": "low",
+  "lod": 2,
+  "dpr": 1.0,
+  "antialias": "none",
+  "matcapMode": true,
+  "hdriFallback": "skybox-ldr-engineering-lab-dark.webp"
+}

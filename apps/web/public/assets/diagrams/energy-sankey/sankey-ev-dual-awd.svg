@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 394" width="760" height="394" role="img" aria-label="Energy Sankey: EV-DUAL-AWD">
+  <rect width="760" height="394" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="760" height="4" fill="#06B6D4"/>
+  <text x="24" y="30" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">ENERGY &amp; THERMAL LOSS SANKEY // EV-DUAL-AWD</text>
+  <text x="736" y="30" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">100% STORED ENERGY BALANCE</text>
+  <rect x="24" y="66" width="132" height="220" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="2"/>
+  <text x="90" y="168" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="12" font-weight="700">BATTERY</text>
+  <text x="90" y="188" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="15" font-weight="700">100%</text>
+  <path d="M 156 158.4 C 310 158.4 350 158.4 488 158.4" fill="none" stroke="#10B981" stroke-width="158.9" stroke-opacity="0.58"/>
+  <rect x="488" y="66.0" width="244" height="184.8" rx="5" fill="#0F172A" stroke="#10B981" stroke-width="1.3"/>
+  <text x="500" y="162.4" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Wheel Propulsion</text>
+  <text x="722" y="162.4" text-anchor="end" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">84.0%</text>
+  <path d="M 156 257.8 C 310 257.8 350 265.8 488 265.8" fill="none" stroke="#F59E0B" stroke-width="12.0" stroke-opacity="0.58"/>
+  <rect x="488" y="258.8" width="244" height="22.0" rx="5" fill="#0F172A" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="500" y="273.8" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Battery I²R Joule Loss</text>
+  <text x="722" y="273.8" text-anchor="end" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">4.5%</text>
+  <path d="M 156 271.8 C 310 271.8 350 299.8 488 299.8" fill="none" stroke="#06B6D4" stroke-width="12.0" stroke-opacity="0.58"/>
+  <rect x="488" y="292.8" width="244" height="22.0" rx="5" fill="#0F172A" stroke="#06B6D4" stroke-width="1.3"/>
+  <text x="500" y="307.8" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Dual SiC Inverters</text>
+  <text x="722" y="307.8" text-anchor="end" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">4.0%</text>
+  <path d="M 156 285.8 C 310 285.8 350 333.8 488 333.8" fill="none" stroke="#3B82F6" stroke-width="12.0" stroke-opacity="0.58"/>
+  <rect x="488" y="326.8" width="244" height="22.0" rx="5" fill="#0F172A" stroke="#3B82F6" stroke-width="1.3"/>
+  <text x="500" y="341.8" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Dual PMSM Motors</text>
+  <text x="722" y="341.8" text-anchor="end" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">4.5%</text>
+  <path d="M 156 299.8 C 310 299.8 350 367.8 488 367.8" fill="none" stroke="#64748B" stroke-width="12.0" stroke-opacity="0.58"/>
+  <rect x="488" y="360.8" width="244" height="22.0" rx="5" fill="#0F172A" stroke="#64748B" stroke-width="1.3"/>
+  <text x="500" y="375.8" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Dual Reduction Gears</text>
+  <text x="722" y="375.8" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">3.0%</text>
+</svg>

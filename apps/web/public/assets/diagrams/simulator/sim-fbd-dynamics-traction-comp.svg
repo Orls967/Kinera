@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" fill="none">
+  
+  <defs>
+    <marker id="aCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00E5FF"/>
+    </marker>
+    <marker id="aAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F97316"/>
+    </marker>
+    <marker id="aEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="aRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EF4444"/>
+    </marker>
+    <marker id="aBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="aSil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8E99AA"/>
+    </marker>
+  </defs>
+
+  <rect width="720" height="260" rx="10" fill="#0B0E13" stroke="#262F3D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="720" height="42" rx="10" fill="#121720"/>
+  <line x1="0" y1="42" x2="720" y2="42" stroke="#262F3D" stroke-width="1"/>
+  <line x1="36" y1="44" x2="36" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="72" y1="44" x2="72" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="108" y1="44" x2="108" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="144" y1="44" x2="144" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="180" y1="44" x2="180" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="216" y1="44" x2="216" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="252" y1="44" x2="252" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="288" y1="44" x2="288" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="324" y1="44" x2="324" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="360" y1="44" x2="360" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="396" y1="44" x2="396" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="432" y1="44" x2="432" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="468" y1="44" x2="468" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="504" y1="44" x2="504" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="540" y1="44" x2="540" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="576" y1="44" x2="576" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="612" y1="44" x2="612" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="648" y1="44" x2="648" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="684" y1="44" x2="684" y2="250" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="60" x2="708" y2="60" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="96" x2="708" y2="96" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="132" x2="708" y2="132" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="168" x2="708" y2="168" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="204" x2="708" y2="204" stroke="#151C26" stroke-width="0.9"/><line x1="12" y1="240" x2="708" y2="240" stroke="#151C26" stroke-width="0.9"/>
+  <rect x="14" y="10" width="4" height="22" rx="2" fill="#00E5FF"/>
+  <text x="26" y="23" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">Combined Tire Friction Circle &amp; Comparison Baseline Audit</text>
+  <text x="26" y="36" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8">4-Wheel Combined Slip Utilization √(Fx²+Fy²) ≤ μFz + Matched Baseline vs Native Specs</text>
+  <text x="706" y="25" text-anchor="end" fill="#475569" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="700">KINERA WASM MODEL FBD</text>
+  
+    <!-- Left: 4-Wheel Friction Circle -->
+    <rect x="20" y="56" width="326" height="188" rx="8" fill="#121720" stroke="#262F3D" stroke-width="1.2"/>
+    <text x="34" y="76" fill="#00E5FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Isotropic Tire Friction Circle</text>
+    <circle cx="136" cy="154" r="62" fill="#EF4444" fill-opacity="0.10" stroke="#EF4444" stroke-width="1.8"/>
+    <circle cx="136" cy="154" r="52" fill="#F59E0B" fill-opacity="0.08" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <circle cx="136" cy="154" r="38" fill="#00E5FF" fill-opacity="0.08" stroke="#00E5FF" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="66" y1="154" x2="206" y2="154" stroke="#475569" stroke-width="1"/>
+    <line x1="136" y1="84" x2="136" y2="224" stroke="#475569" stroke-width="1"/>
+    <!-- Combined vector -->
+    <line x1="136" y1="154" x2="178" y2="118" stroke="#10B981" stroke-width="2.8" marker-end="url(#aEm)"/>
+    <line x1="136" y1="154" x2="178" y2="154" stroke="#00E5FF" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <line x1="178" y1="154" x2="178" y2="118" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <text x="190" y="114" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8" font-weight="700">√(Fx²+Fy²)</text>
+    <text x="218" y="138" fill="#C8D0DC" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.4">Radius = μ·F_z</text>
+    <text x="218" y="156" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• &lt;85% Linear</text>
+    <text x="218" y="172" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• 85-99% Limit</text>
+    <text x="218" y="188" fill="#EF4444" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• 100% Saturated</text>
+
+    <!-- Right: Matched Baseline Lock vs Native Specs -->
+    <rect x="362" y="56" width="338" height="188" rx="8" fill="#121720" stroke="#262F3D" stroke-width="1.2"/>
+    <text x="376" y="76" fill="#F59E0B" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Comparison Methodology</text>
+    <rect x="376" y="90" width="148" height="138" rx="6" fill="#0E222E" stroke="#00E5FF" stroke-width="1.4"/>
+    <text x="450" y="109" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="700">MATCHED BASELINE</text>
+    <text x="386" y="128" fill="#E2E8F0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">LOCKED EQUAL:</text>
+    <text x="386" y="144" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• m = 1550 kg</text>
+    <text x="386" y="159" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• Cd = 0.28, A = 2.25</text>
+    <text x="386" y="174" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• μ = road preset</text>
+    <text x="386" y="189" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• r_eff = 0.315 m</text>
+    <text x="386" y="212" fill="#6EE7B7" font-family="Inter, system-ui, sans-serif" font-size="8.2">Isolates pure drivetrain effect</text>
+
+    <rect x="538" y="90" width="148" height="138" rx="6" fill="#231B12" stroke="#F59E0B" stroke-width="1.4"/>
+    <text x="612" y="109" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="700">NATIVE SPECS</text>
+    <text x="548" y="128" fill="#E2E8F0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">REAL PACKAGING:</text>
+    <text x="548" y="144" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• ICE-FWD 1380 kg</text>
+    <text x="548" y="159" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• ICE-4WD 1880 kg</text>
+    <text x="548" y="174" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• EV h_cg = 0.48 m</text>
+    <text x="548" y="189" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2">• Native Cd &amp; r_eff</text>
+    <text x="548" y="212" fill="#FCD34D" font-family="Inter, system-ui, sans-serif" font-size="8.2">Shows real-world trade-offs</text>
+    
+</svg>

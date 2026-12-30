@@ -1,0 +1,7 @@
+{
+  "mode": "blueprint",
+  "postShader": "shader-depth-edge-contour",
+  "lut3d": "lut3d-blueprint-cyan-draft.cube",
+  "orthographic": true,
+  "bgHex": "#071120"
+}

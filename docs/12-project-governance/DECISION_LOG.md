@@ -6,6 +6,8 @@
 
 ---
 
+![Main project risks and the answer to each](../../apps/web/public/assets/docs/contracts-qa/doc-12-risk-register-severity-matrix.svg)
+
 ## 1. Purpose
 
 Maintains the unified executive register of locked product, mathematical, architectural, and governance decisions for KINERA V1, cross-referencing technical Architecture Decision Records (`ADR-001`–`ADR-007` in [`TECHNOLOGY_DECISIONS.md`](../06-software-architecture/TECHNOLOGY_DECISIONS.md)) and approved blueprint mandates.

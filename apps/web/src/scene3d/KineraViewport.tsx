@@ -1,10 +1,20 @@
-import { Grid } from '@react-three/drei';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { useEffect, useRef, useState } from 'react';
+import { Suspense, useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
+import { assetUrl } from '../assets/assets';
 import { CONFIG_BY_ID } from '../data/configs';
+import { StateArt } from '../shared/Icon';
 import { useKineraStore } from '../store/useKineraStore';
+import { useLookStore } from '../store/useLookStore';
+import { useStudioStore } from '../store/useStudioStore';
 import { CameraRig } from './CameraRig';
+import { VIEWS } from './look/catalog';
+import { Floor } from './look/Floor';
+import { Lighting } from './look/Lighting';
+import { CalibrationCard, LookDriver, useBackground } from './look/LookDriver';
+import { PostFx } from './look/PostFx';
+import { LabProp, TrajectoryDemo } from './studio/Stage';
+import { useCadCursor } from './useCadCursor';
 import { VehicleAssembly } from './VehicleAssembly';
 
 function RendererTelemetryAndClipping() {
@@ -21,11 +31,12 @@ function RendererTelemetryAndClipping() {
   }, [gl]);
 
   useFrame((_, delta) => {
+    // Runs before drawing, so the counters still hold the previous frame.
     accFrames.current += 1;
     accTime.current += delta;
     if (accTime.current >= 0.75) {
       const fps = Math.round(accFrames.current / accTime.current);
-      const info = gl.info.render;
+      const info = gl.info.render; // The frame that has just been drawn.
       setSceneStats({
         triangles: info.triangles,
         drawCalls: info.calls,
@@ -44,9 +55,32 @@ function RendererTelemetryAndClipping() {
       accFrames.current = 0;
       accTime.current = 0;
     }
+    gl.info.reset();
   });
 
   return null;
+}
+
+let webglSupport: boolean | null = null;
+function hasWebgl(): boolean {
+  if (webglSupport === null) {
+    try {
+      const gl = document.createElement('canvas').getContext('webgl2');
+      webglSupport = Boolean(gl);
+      gl?.getExtension('WEBGL_lose_context')?.loseContext();
+    } catch {
+      webglSupport = false;
+    }
+  }
+  return webglSupport;
+}
+
+/** Pre-rendered picture for browsers without WebGL. */
+function fallbackStill(configId: string, preset: string): string {
+  const slug = configId.replace('vehicle.config.', '');
+  return preset === 'isometric-front'
+    ? `assets/renders/states/state-${slug}-chassis-reveal.webp`
+    : `assets/renders/camera-presets/cam-${slug}-${preset}.webp`;
 }
 
 export function KineraViewport({
@@ -54,20 +88,33 @@ export function KineraViewport({
   journeyHighlightIds,
   regenMode = false,
   height = '100%',
+  studio = false,
 }: {
   autoRotate?: boolean;
   journeyHighlightIds?: Set<string>;
   regenMode?: boolean;
   height?: string | number;
+  studio?: boolean;
 }) {
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
   const qualityTier = useKineraStore((s) => s.qualityTier);
   const selectComponent = useKineraStore((s) => s.selectComponent);
-  const [webglError, setWebglError] = useState<string | null>(null);
+  const [webglError, setWebglError] = useState<string | null>(() =>
+    hasWebgl() ? null : 'This browser cannot show WebGL graphics',
+  );
+  const cameraPreset = useKineraStore((s) => s.cameraPreset);
   const config = CONFIG_BY_ID[activeConfigId];
+  const softbox = useStudioStore((s) => studio && s.labProp === 'overhead-softbox-rig');
+
+  const { view, vignette } = useLookStore();
+  const windup = useKineraStore((s) => s.activeConfigId === 'vehicle.config.ice-4wd' && s.fourWdMode !== '2H');
+  const background = useBackground(VIEWS[view].palette, view === 'print' ? '#ffffff' : '#0e1116');
 
   const dpr: [number, number] =
     qualityTier === 'high' ? [1, 2] : qualityTier === 'medium' ? [1, 1.5] : [1, 1];
+
+  const stageRef = useRef<HTMLDivElement>(null);
+  useCadCursor(stageRef);
 
   if (webglError) {
     return (
@@ -82,18 +129,21 @@ export function KineraViewport({
         }}
       >
         <div>
-          <h4 style={{ margin: '0 0 0.5rem', color: 'var(--accent-amber)' }}>
-            WebGL 3D Viewport Recovery
-          </h4>
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', maxWidth: 420 }}>
-            {webglError}. Architecture: <strong>{config.code}</strong> ({config.topology.placement}).
+          <img
+            src={assetUrl(fallbackStill(activeConfigId, cameraPreset))}
+            alt={`${config.code} still view`}
+            style={{ width: '100%', maxWidth: 720, borderRadius: 'var(--radius-md)', marginBottom: '0.9rem' }}
+          />
+          <StateArt name="state-webgl-fallback" alt="3D is not available. Showing a still picture instead." width={220} />
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', maxWidth: 420, margin: '0 auto 0.8rem' }}>
+            {webglError}. This is <strong>{config.code}</strong> from the selected camera angle.
           </p>
           <button
             type="button"
             className="kin-btn kin-btn-primary"
             onClick={() => setWebglError(null)}
           >
-            Retry WebGL Context
+            Try 3D again
           </button>
         </div>
       </div>
@@ -102,8 +152,12 @@ export function KineraViewport({
 
   return (
     <div
+      ref={stageRef}
       className="kin-viewport-stage"
       style={{ height }}
+      tabIndex={0}
+      role="group"
+      aria-label={`3D view of ${config.code}. Keys 1 to 7 change the camera, question mark lists all keys.`}
       data-testid="kinera-3d-viewport"
     >
       <Canvas
@@ -115,55 +169,47 @@ export function KineraViewport({
         onCreated={({ gl }) => {
           gl.localClippingEnabled = true;
           gl.toneMapping = THREE.ACESFilmicToneMapping;
-          gl.toneMappingExposure = 1.15;
+          // A composed frame is several render calls; count them all.
+          gl.info.autoReset = false;
           gl.domElement.addEventListener('webglcontextlost', (e) => {
             e.preventDefault();
             setWebglError('WebGL rendering context was lost');
           });
         }}
       >
-        <color attach="background" args={['#0b0f15']} />
-        <fog attach="fog" args={['#0b0f15', 14, 34]} />
-
-        {/* 3-Point Engineering Studio Lighting Rig */}
-        <ambientLight intensity={0.65} color="#cbd5e1" />
-        <directionalLight
-          position={[5, 8, 5]}
-          intensity={1.55}
-          color="#f8fafc"
-          castShadow={qualityTier !== 'low'}
-          shadow-mapSize-width={qualityTier === 'high' ? 1024 : 512}
-          shadow-mapSize-height={qualityTier === 'high' ? 1024 : 512}
-        />
-        <directionalLight position={[-6, 4, -4]} intensity={0.85} color="#38bdf8" />
-        <pointLight position={[0, 1.8, 0]} intensity={0.5} color="#00e5ff" />
-
-        {/* Calibration Metric Grid & Turntable Ring */}
-        <Grid
-          position={[0, 0, 0]}
-          args={[18, 18]}
-          cellSize={0.5}
-          cellThickness={0.6}
-          cellColor="#1e293b"
-          sectionSize={1.0}
-          sectionThickness={1.1}
-          sectionColor="#2b3b52"
-          fadeDistance={16}
-        />
-        <mesh position={[0, 0.002, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-          <ringGeometry args={[2.55, 2.6, 64]} />
-          <meshBasicMaterial color="#00e5ff" transparent opacity={0.32} />
-        </mesh>
+        <Lighting background={background} />
+        <LookDriver regenMode={regenMode} windup={windup} />
+        {softbox && <directionalLight position={[0, 6, 0]} intensity={1.6} color="#ffffff" />}
+        <Suspense fallback={null}>
+          <Floor />
+        </Suspense>
+        {studio && (
+          <>
+            <LabProp config={config} />
+            <TrajectoryDemo />
+            <CalibrationCard />
+          </>
+        )}
 
         <VehicleAssembly
           config={config}
           journeyHighlightIds={journeyHighlightIds}
           regenMode={regenMode}
+          studio={studio}
         />
 
         <CameraRig autoRotate={autoRotate} />
         <RendererTelemetryAndClipping />
+        <PostFx />
       </Canvas>
+      {vignette && view === 'studio' && (
+        <img
+          className="kin-viewport-vignette"
+          src={assetUrl('assets/textures/env-backdrops/lens-vignette-lab-subtle.png')}
+          alt=""
+          aria-hidden="true"
+        />
+      )}
     </div>
   );
 }

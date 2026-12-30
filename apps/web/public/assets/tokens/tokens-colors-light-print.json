@@ -1,0 +1,12 @@
+{
+  "theme": "light-print-wcag-aaa",
+  "canvas": "#FFFFFF",
+  "surface": "#F8FAFC",
+  "border": "#0F172A",
+  "textPrimary": "#0F172A",
+  "textSecondary": "#334155",
+  "accentCyan": "#0369A1",
+  "accentAmber": "#B45309",
+  "accentEmerald": "#047857",
+  "accentRose": "#BE123C"
+}

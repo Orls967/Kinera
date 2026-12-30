@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 394" width="760" height="394" role="img" aria-label="Energy Sankey: EV-FWD">
+  <rect width="760" height="394" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="760" height="4" fill="#06B6D4"/>
+  <text x="24" y="30" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">ENERGY &amp; THERMAL LOSS SANKEY // EV-FWD</text>
+  <text x="736" y="30" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">100% STORED ENERGY BALANCE</text>
+  <rect x="24" y="66" width="132" height="220" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="2"/>
+  <text x="90" y="168" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="12" font-weight="700">BATTERY</text>
+  <text x="90" y="188" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="15" font-weight="700">100%</text>
+  <path d="M 156 159.5 C 310 159.5 350 159.5 488 159.5" fill="none" stroke="#10B981" stroke-width="160.8" stroke-opacity="0.58"/>
+  <rect x="488" y="66.0" width="244" height="187.0" rx="5" fill="#0F172A" stroke="#10B981" stroke-width="1.3"/>
+  <text x="500" y="163.5" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Wheel Propulsion</text>
+  <text x="722" y="163.5" text-anchor="end" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">85.0%</text>
+  <path d="M 156 260.0 C 310 260.0 350 268.0 488 268.0" fill="none" stroke="#F59E0B" stroke-width="12.0" stroke-opacity="0.58"/>
+  <rect x="488" y="261.0" width="244" height="22.0" rx="5" fill="#0F172A" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="500" y="276.0" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Battery I²R Joule Loss</text>
+  <text x="722" y="276.0" text-anchor="end" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">4.0%</text>
+  <path d="M 156 274.0 C 310 274.0 350 302.0 488 302.0" fill="none" stroke="#06B6D4" stroke-width="12.0" stroke-opacity="0.58"/>
+  <rect x="488" y="295.0" width="244" height="22.0" rx="5" fill="#0F172A" stroke="#06B6D4" stroke-width="1.3"/>
+  <text x="500" y="310.0" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">SiC Inverter Switching</text>
+  <text x="722" y="310.0" text-anchor="end" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="11" font-weight="700">4.0%</text>
+  <path d="M 156 288.0 C 310 288.0 350 336.0 488 336.0" fill="none" stroke="#3B82F6" stroke-width="12.0" stroke-opacity="0.58"/>
+  <rect x="488" y="329.0" width="244" height="22.0" rx="5" fill="#0F172A" stroke="#3B82F6" stroke-width="1.3"/>
+  <text x="500" y="344.0" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Motor Copper/Iron Loss</text>
+  <text x="722" y="344.0" text-anchor="end" fill="#3B82F6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">4.0%</text>
+  <path d="M 156 302.0 C 310 302.0 350 370.0 488 370.0" fill="none" stroke="#64748B" stroke-width="12.0" stroke-opacity="0.58"/>
+  <rect x="488" y="363.0" width="244" height="22.0" rx="5" fill="#0F172A" stroke="#64748B" stroke-width="1.3"/>
+  <text x="500" y="378.0" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Single-Speed Gear Mesh</text>
+  <text x="722" y="378.0" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">3.0%</text>
+</svg>

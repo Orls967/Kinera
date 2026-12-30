@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 262" width="480" height="262" role="img" aria-label="How it is built: Automotive Engineering Fundamentals">
+  <rect x="0.75" y="0.75" width="478.5" height="260.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#A78BFA"/>
+  <text x="18" y="26" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 1 · HOW IT IS BUILT</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Automotive Engineering Fundamentals</text>
+  <rect x="18" y="71" width="444" height="82.66000000000001" rx="6" fill="#0F172A" stroke="#A78BFA"/>
+  <text x="30" y="87" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">UNIBODY MONOCOQUE SHELL</text>
+  <text x="30" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Stamped AHSS/aluminum closed-section beams welded into a stiff</text>
+  <text x="30" y="121.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">passenger safety cell; EV underfloor battery trays bolt directly</text>
+  <text x="30" y="137.7" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">into rocker rails to boost torsional stiffness and drop CG height.</text>
+  <rect x="18" y="163.66000000000003" width="444" height="82.66000000000001" rx="6" fill="#0F172A" stroke="#A78BFA"/>
+  <text x="30" y="179.66000000000003" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">ISOLATED SUBFRAMES &amp; ELASTIC MOUNTS</text>
+  <text x="30" y="197.7" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Front and rear subframes hold tight suspension pickup tolerances</text>
+  <text x="30" y="214" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">while elastomeric bushings attenuate high-frequency engine/road</text>
+  <text x="30" y="230.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">NVH.</text>
+</svg>

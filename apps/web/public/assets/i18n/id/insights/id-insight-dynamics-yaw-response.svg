@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" role="img" aria-label="Ringkasan: Laju Yaw dan Respons">
+  <rect x="0.75" y="0.75" width="478.5" height="198.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#3B82F6"/>
+  <text x="20" y="26" fill="#3B82F6" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">DINAMIKA</text>
+  <text x="20" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Laju Yaw dan Respons</text>
+  <text x="20" y="74" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="13">Mobil butuh waktu untuk mulai berputar karena punya inersia.</text>
+  <text x="20" y="92" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="13">Pada tikungan tetap, laju yaw sama dengan kecepatan dibagi</text>
+  <text x="20" y="110" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="13">jari-jari.</text>
+  <rect x="20" y="126" width="440" height="58" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="34" y="144" fill="#3B82F6" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">COBA SENDIRI</text>
+  <text x="34" y="161" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="12">Tab Dynamics, lateral: lihat grafik laju yaw pada setengah</text>
+  <text x="34" y="177" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="12">detik pertama.</text>
+</svg>

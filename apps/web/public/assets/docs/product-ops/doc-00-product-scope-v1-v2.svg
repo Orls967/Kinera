@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="What version 1 covers, and what waits">
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="942" height="3.5" fill="#34D399"/>
+  <text x="32" y="48" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">What version 1 covers, and what waits</text>
+  <text x="32" y="74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">docs/00-project-foundation/PRODUCT_SCOPE.md</text>
+  <rect x="32" y="98" width="438" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="50" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">In version 1</text>
+  <text x="50" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Six sections, seven cars, Rust/WASM physics, 3D</text>
+  <text x="50" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">anatomy, offline use.</text>
+  
+  <rect x="490" y="98" width="438" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="490" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="508" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Simplified on purpose</text>
+  <text x="508" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Linear two-wheel cornering model, friction circle,</text>
+  <text x="508" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">conceptual ABS.</text>
+  
+  <rect x="32" y="275" width="438" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="50" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Planned next</text>
+  <text x="50" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Quizzes and lab sheets (1.1), hybrid cars (1.2),</text>
+  <text x="50" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">nonlinear tires (2.0).</text>
+  
+  <rect x="490" y="275" width="438" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="490" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="508" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Left out</text>
+  <text x="508" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">CFD, combustion chemistry, crash and</text>
+  <text x="508" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">finite-element analysis.</text>
+  
+  <rect x="32" y="448" width="896" height="68" rx="6" fill="#111C2E" stroke="#26354D"/>
+  <text x="50" y="487" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Each result names the model behind it, so a simplified answer is never shown as a measured one.</text>
+</svg>

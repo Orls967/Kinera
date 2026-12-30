@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "palette.high-contrast-a11y",
+  "name": "WCAG AAA Colorblind-Safe Okabe-Ito 3D Palette",
+  "canvasBg": "#05070A",
+  "materials": {
+    "selected": "#56B4E9",
+    "upstream": "#0072B2",
+    "downstream": "#E69F00",
+    "critical": "#D55E00",
+    "regen": "#009E73",
+    "neutral": "#E2E8F0"
+  }
+}

@@ -6,6 +6,10 @@
 
 ---
 
+![From steering wheel to road wheel](../../apps/web/public/assets/docs/engineering/doc-02-steering-rack-ratio-geometry.svg)
+
+![Suspension terms](../../apps/web/public/assets/docs/engineering/doc-02-suspension-macpherson-multilink.svg)
+
 ## 1. Purpose
 
 Defines the Suspension, Steering, and Wheel/Tire components included in Vehicle Anatomy from V1 (`KIN-VEH-025`–`KIN-VEH-026`), clarifying their 3D educational representation, configuration-dependent geometry notes, and explicit boundary with V1 dynamics modeling.

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Security of a site without a server">
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="942" height="3.5" fill="#34D399"/>
+  <text x="32" y="48" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Security of a site without a server</text>
+  <text x="32" y="74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">docs/11-delivery-and-operations/SECURITY_CONSIDERATIONS.md</text>
+  <rect x="32" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="50" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">No accounts</text>
+  <text x="50" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Nothing to log in to and no</text>
+  <text x="50" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">personal data collected.</text>
+  
+  <rect x="337.3333333333333" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="337.3333333333333" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="355.3333333333333" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Local computing</text>
+  <text x="355.3333333333333" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Simulations run in the</text>
+  <text x="355.3333333333333" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">browser. Nothing is uploaded.</text>
+  
+  <rect x="642.6666666666666" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="642.6666666666666" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="660.6666666666666" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Checked imports</text>
+  <text x="660.6666666666666" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">A scenario file is parsed and</text>
+  <text x="660.6666666666666" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">range-checked before it is</text>
+  <text x="660.6666666666666" y="203" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">used.</text>
+  
+  <rect x="32" y="275" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="50" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Safe engine</text>
+  <text x="50" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Bad numbers return an error</text>
+  <text x="50" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">code instead of reaching the</text>
+  <text x="50" y="380" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">solver.</text>
+  
+  <rect x="337.3333333333333" y="275" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="337.3333333333333" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="355.3333333333333" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Self-hosted files</text>
+  <text x="355.3333333333333" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Fonts, engine and models come</text>
+  <text x="355.3333333333333" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">from the same address.</text>
+  
+  <rect x="32" y="448" width="896" height="68" rx="6" fill="#111C2E" stroke="#26354D"/>
+  <text x="50" y="477" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">A strict content security policy is specified. GitHub Pages cannot send that header, so it is not active</text>
+  <text x="50" y="498" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">there.</text>
+</svg>

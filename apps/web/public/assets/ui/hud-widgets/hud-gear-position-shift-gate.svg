@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="140" height="140" role="img" aria-label="6MT Shift Gate">
+  <rect width="140" height="140" rx="8" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="140" height="3" rx="1.5" fill="#06B6D4"/>
+
+  <text x="70" y="18" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">6MT SHIFT GATE</text>
+  <path d="M 38 42 L 38 106 M 70 42 L 70 106 M 102 42 L 102 106 M 38 74 L 102 74" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="70" cy="42" r="9" fill="#06B6D4" fill-opacity="0.28" stroke="#06B6D4" stroke-width="1.6"/>
+  <text x="38" y="35" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="10" font-weight="700">1</text>
+  <text x="70" y="35" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="10" font-weight="700">3</text>
+  <text x="102" y="35" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="10" font-weight="700">5</text>
+  <text x="38" y="122" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="10" font-weight="700">2</text>
+  <text x="70" y="122" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="10" font-weight="700">4</text>
+  <text x="102" y="122" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="10" font-weight="700">6</text>
+</svg>

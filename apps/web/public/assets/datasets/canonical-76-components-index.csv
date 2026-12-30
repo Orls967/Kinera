@@ -1,0 +1,77 @@
+canonical_id,name,category,glb_path
+vehicle.structure.unibody,Unibody Monocoque Shell,Chassis Structure,assets/models/components/vehicle-structure-unibody.glb
+vehicle.structure.ladder-frame,Body-on-Frame Ladder Chassis,Chassis Structure,assets/models/components/vehicle-structure-ladder-frame.glb
+vehicle.structure.front-subframe,Front Subframe Cradle,Chassis Structure,assets/models/components/vehicle-structure-front-subframe.glb
+vehicle.structure.rear-subframe,Rear Subframe Cradle,Chassis Structure,assets/models/components/vehicle-structure-rear-subframe.glb
+vehicle.structure.powertrain-mounts,Engine / E-Axle Elastic Mounts,Chassis Structure,assets/models/components/vehicle-structure-powertrain-mounts.glb
+ice.engine.assembly,2.0L Inline-4 Gasoline Engine,ICE Powerplant,assets/models/components/ice-engine-assembly.glb
+ice.engine.block,Engine Cylinder Block,ICE Powerplant,assets/models/components/ice-engine-block.glb
+ice.engine.cylinder-head,DOHC Cylinder Head,ICE Powerplant,assets/models/components/ice-engine-cylinder-head.glb
+ice.engine.piston,Piston Assembly,ICE Powerplant,assets/models/components/ice-engine-piston.glb
+ice.engine.connecting-rod,Connecting Rod,ICE Powerplant,assets/models/components/ice-engine-connecting-rod.glb
+ice.engine.crankshaft,Crankshaft,ICE Powerplant,assets/models/components/ice-engine-crankshaft.glb
+ice.engine.valvetrain,Camshaft & Valvetrain,ICE Powerplant,assets/models/components/ice-engine-valvetrain.glb
+ice.intake.manifold,Intake Manifold & Throttle Body,ICE Fuel & Air,assets/models/components/ice-intake-manifold.glb
+ice.fuel.delivery-system,"Fuel Tank, Pump & Injectors",ICE Fuel & Air,assets/models/components/ice-fuel-delivery-system.glb
+ice.exhaust.manifold-system,Exhaust Manifold & Catalytic Pipe,ICE Fuel & Air,assets/models/components/ice-exhaust-manifold-system.glb
+ice.cooling.radiator-loop,Liquid Cooling Radiator & Water Pump,ICE Thermal,assets/models/components/ice-cooling-radiator-loop.glb
+ice.lubrication.oil-circuit,"Oil Sump, Pump & Galleries",ICE Thermal,assets/models/components/ice-lubrication-oil-circuit.glb
+ev.battery.pack,High-Voltage Traction Battery Pack,EV Energy Storage,assets/models/components/ev-battery-pack.glb
+ev.battery.enclosure,Structural Battery Tray & Shield,EV Energy Storage,assets/models/components/ev-battery-enclosure.glb
+ev.battery.cell-module,Battery Cell Modules,EV Energy Storage,assets/models/components/ev-battery-cell-module.glb
+ev.bms.controller,Battery Management System (BMS),EV Control,assets/models/components/ev-bms-controller.glb
+ev.hv.pdu-cabling,HV Junction Box & Bus Cabling,EV Power Electronics,assets/models/components/ev-hv-pdu-cabling.glb
+ev.thermal.battery-motor-loop,EV Liquid Thermal Loop,EV Thermal,assets/models/components/ev-thermal-battery-motor-loop.glb
+ev.inverter.front,Front Traction Inverter,EV Power Electronics,assets/models/components/ev-inverter-front.glb
+ev.inverter.rear,Rear Traction Inverter,EV Power Electronics,assets/models/components/ev-inverter-rear.glb
+ev.motor.front,Front E-Axle Traction Motor,EV Electric Drive,assets/models/components/ev-motor-front.glb
+ev.motor.rear,Rear E-Axle Traction Motor,EV Electric Drive,assets/models/components/ev-motor-rear.glb
+ev.motor.pmsm,PMSM Architecture Reference,EV Electric Drive,assets/models/components/ev-motor-pmsm.glb
+ev.motor.induction,AC Induction Motor (Concept Variant),EV Electric Drive,assets/models/components/ev-motor-induction.glb
+ice.clutch.flywheel,Engine Flywheel,Transmission & Clutch,assets/models/components/ice-clutch-flywheel.glb
+ice.clutch.disc-pressure-plate,Friction Clutch Disc & Pressure Plate,Transmission & Clutch,assets/models/components/ice-clutch-disc-pressure-plate.glb
+ice.transmission.manual.gear-set,6-Speed Manual Gearbox,Transmission & Clutch,assets/models/components/ice-transmission-manual-gear-set.glb
+ice.transmission.transaxle,Integrated Front Transaxle,Transmission & Clutch,assets/models/components/ice-transmission-transaxle.glb
+ice.transmission.automatic-conceptual,Automatic Transmission (Conceptual),Transmission & Clutch,assets/models/components/ice-transmission-automatic-conceptual.glb
+ev.transmission.reduction-gearbox-front,Front Single-Speed Reduction Gearbox,Transmission & Clutch,assets/models/components/ev-transmission-reduction-gearbox-front.glb
+ev.transmission.reduction-gearbox-rear,Rear Single-Speed Reduction Gearbox,Transmission & Clutch,assets/models/components/ev-transmission-reduction-gearbox-rear.glb
+drivetrain.common.universal-joint,Universal Joint (U-Joint),Drivetrain Shafts,assets/models/components/drivetrain-common-universal-joint.glb
+drivetrain.common.driveshaft-main,Main Longitudinal Driveshaft,Drivetrain Shafts,assets/models/components/drivetrain-common-driveshaft-main.glb
+drivetrain.common.driveshaft-front,Front Propeller Shaft,Drivetrain Shafts,assets/models/components/drivetrain-common-driveshaft-front.glb
+drivetrain.common.driveshaft-rear,Rear Propeller Shaft,Drivetrain Shafts,assets/models/components/drivetrain-common-driveshaft-rear.glb
+drivetrain.fwd.front-differential,ICE FWD Front Differential,Differentials,assets/models/components/drivetrain-fwd-front-differential.glb
+drivetrain.rwd.rear-differential,ICE RWD Rear Differential,Differentials,assets/models/components/drivetrain-rwd-rear-differential.glb
+drivetrain.awd.center-differential,AWD Center Differential,Differentials,assets/models/components/drivetrain-awd-center-differential.glb
+drivetrain.awd.front-differential,AWD Front Differential,Differentials,assets/models/components/drivetrain-awd-front-differential.glb
+drivetrain.awd.rear-differential,AWD Rear Differential,Differentials,assets/models/components/drivetrain-awd-rear-differential.glb
+drivetrain.4wd.transfer-case,4WD Transfer Case (2H / 4H / 4L),Differentials,assets/models/components/drivetrain-4wd-transfer-case.glb
+drivetrain.4wd.front-differential,4WD Front Differential,Differentials,assets/models/components/drivetrain-4wd-front-differential.glb
+drivetrain.4wd.rear-differential,4WD Rear Differential,Differentials,assets/models/components/drivetrain-4wd-rear-differential.glb
+drivetrain.ev.front-differential,EV Front Differential,Differentials,assets/models/components/drivetrain-ev-front-differential.glb
+drivetrain.ev.rear-differential,EV Rear Differential,Differentials,assets/models/components/drivetrain-ev-rear-differential.glb
+drivetrain.common.cv-joint,Constant-Velocity (CV) Joint,Drivetrain Shafts,assets/models/components/drivetrain-common-cv-joint.glb
+drivetrain.common.axle-shaft-front-left,Front-Left Half-Shaft,Drivetrain Shafts,assets/models/components/drivetrain-common-axle-shaft-front-left.glb
+drivetrain.common.axle-shaft-front-right,Front-Right Half-Shaft,Drivetrain Shafts,assets/models/components/drivetrain-common-axle-shaft-front-right.glb
+drivetrain.common.axle-shaft-rear-left,Rear-Left Axle Shaft,Drivetrain Shafts,assets/models/components/drivetrain-common-axle-shaft-rear-left.glb
+drivetrain.common.axle-shaft-rear-right,Rear-Right Axle Shaft,Drivetrain Shafts,assets/models/components/drivetrain-common-axle-shaft-rear-right.glb
+vehicle.suspension.front-control-arm,Front Control Arms,Suspension,assets/models/components/vehicle-suspension-front-control-arm.glb
+vehicle.suspension.rear-control-arm,Rear Multi-Link Arms,Suspension,assets/models/components/vehicle-suspension-rear-control-arm.glb
+vehicle.suspension.coil-spring,Helical Coil Springs,Suspension,assets/models/components/vehicle-suspension-coil-spring.glb
+vehicle.suspension.damper,Hydraulic Telescopic Dampers,Suspension,assets/models/components/vehicle-suspension-damper.glb
+vehicle.suspension.anti-roll-bar,Anti-Roll Stabilizer Bar,Suspension,assets/models/components/vehicle-suspension-anti-roll-bar.glb
+vehicle.steering.column-wheel,Steering Column & Wheel,Steering,assets/models/components/vehicle-steering-column-wheel.glb
+vehicle.steering.rack-pinion,Rack-and-Pinion Steering Gear,Steering,assets/models/components/vehicle-steering-rack-pinion.glb
+vehicle.steering.tie-rod,Steering Tie Rods,Steering,assets/models/components/vehicle-steering-tie-rod.glb
+vehicle.braking.pedal-booster,Brake Pedal & Booster,Braking System,assets/models/components/vehicle-braking-pedal-booster.glb
+vehicle.braking.master-cylinder,Tandem Brake Master Cylinder,Braking System,assets/models/components/vehicle-braking-master-cylinder.glb
+vehicle.braking.abs-modulator,ABS Hydraulic Modulator,Braking System,assets/models/components/vehicle-braking-abs-modulator.glb
+vehicle.braking.hydraulic-lines,Brake Hydraulic Circuit & Lines,Braking System,assets/models/components/vehicle-braking-hydraulic-lines.glb
+vehicle.braking.caliper,Hydraulic Brake Caliper,Braking System,assets/models/components/vehicle-braking-caliper.glb
+vehicle.braking.pads,Friction Brake Pads,Braking System,assets/models/components/vehicle-braking-pads.glb
+vehicle.braking.disc-rotor,Vented Cast-Iron Disc Rotors,Braking System,assets/models/components/vehicle-braking-disc-rotor.glb
+vehicle.wheel.rim,Alloy Wheel Rim,Wheels & Tires,assets/models/components/vehicle-wheel-rim.glb
+vehicle.wheel.hub-bearing,Wheel Hub & Bearing Unit,Wheels & Tires,assets/models/components/vehicle-wheel-hub-bearing.glb
+vehicle.wheel.tire,Pneumatic Radial Tire,Wheels & Tires,assets/models/components/vehicle-wheel-tire.glb
+vehicle.wheel.contact-patch,Tire-Road Contact Patch,Wheels & Tires,assets/models/components/vehicle-wheel-contact-patch.glb
+vehicle.axle.front,Front Axle Assembly,Vehicle Axles,assets/models/components/vehicle-axle-front.glb
+vehicle.axle.rear,Rear Axle Assembly,Vehicle Axles,assets/models/components/vehicle-axle-rear.glb

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 180" width="560" height="180" role="img" aria-label="Working principle: Anti-Roll Stabilizer Bar">
+  <rect x="0.75" y="0.75" width="558.5" height="178.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#10B981"/>
+  <text x="14" y="25" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Anti-Roll Stabilizer Bar</text>
+  <text x="546" y="24" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="end">WORKING PRINCIPLE</text>
+  <text x="14" y="41" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9">vehicle.suspension.anti-roll-bar</text>
+  <rect x="14" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="30" cy="67" r="8" fill="#10B981" fill-opacity="0.22"/><text x="30" y="70.2" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">1</text>
+  <text x="22" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">When both left and right</text>
+  <text x="22" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">wheels compress equally over</text>
+  <text x="22" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">a bump, the bar rotates</text>
+  <text x="22" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">freely in its subframe</text>
+  <text x="22" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">bushings with zero twist.</text>
+  <rect x="196" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="212" cy="67" r="8" fill="#10B981" fill-opacity="0.22"/><text x="212" y="70.2" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">2</text>
+  <text x="204" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">During cornering, outer</text>
+  <text x="204" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">suspension compresses while</text>
+  <text x="204" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">inner suspension extends,</text>
+  <text x="204" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">twisting the central bar.</text>
+  <path d="M 185 105 l 7 4 l -7 4 z" fill="#10B981"/>
+  <rect x="378" y="52" width="168" height="114" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="394" cy="67" r="8" fill="#10B981" fill-opacity="0.22"/><text x="394" y="70.2" fill="#10B981" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+  <text x="386" y="90" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">Torsional resistance</text>
+  <text x="386" y="103" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">transfers part of the</text>
+  <text x="386" y="116" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">cornering roll moment across</text>
+  <text x="386" y="129" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">the axle, influencing</text>
+  <text x="386" y="142" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">front-vs-rear lateral load</text>
+  <text x="386" y="155" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="9.5">transfer distribution.</text>
+  <path d="M 367 105 l 7 4 l -7 4 z" fill="#10B981"/>
+</svg>

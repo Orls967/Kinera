@@ -1,0 +1,170 @@
+{
+ "examId": "exam.mod05-architecture",
+ "moduleId": "library.module.vehicle-architecture",
+ "title": "Module 5 exam: Vehicle Architecture and Layout",
+ "passThresholdPct": 80,
+ "questionCount": 10,
+ "stimulusAsset": "assets/education/quizzes-ext/exam-stim-mod05-architecture.svg",
+ "questions": [
+  {
+   "id": "Q-05-01",
+   "module": "mod05-architecture",
+   "topic": "Reading a chart",
+   "prompt": "The line shows the front axle load of a front-wheel-drive car during acceleration. Why is it lower at B than at A?",
+   "usesStimulus": true,
+   "options": [
+    "Load moves to the rear axle as acceleration grows",
+    "Air drag pushes the front down",
+    "The car becomes lighter",
+    "The engine loses torque"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.dynamics.weight-transfer-longitudinal",
+   "explanation": "ΔF_z = m·a_x·h / L moves from front to rear, and the total stays m·g."
+  },
+  {
+   "id": "Q-05-02",
+   "module": "mod05-architecture",
+   "topic": "Layouts",
+   "prompt": "Which layout has a transverse engine and a transaxle at the driven front axle?",
+   "usesStimulus": false,
+   "options": [
+    "ICE-RWD",
+    "EV-RWD",
+    "ICE-4WD",
+    "ICE-FWD"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.powertrain.tractive-force",
+   "explanation": "The engine, gearbox and final drive form one unit between the front wheels."
+  },
+  {
+   "id": "Q-05-03",
+   "module": "mod05-architecture",
+   "topic": "Transaxle",
+   "prompt": "What does a transaxle combine in one housing?",
+   "usesStimulus": false,
+   "options": [
+    "Engine, clutch and radiator",
+    "Inverter and battery",
+    "Gearbox, final drive and differential",
+    "Transfer case and rear axle"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.powertrain.gearbox-torque",
+   "explanation": "This saves space and needs no driveshaft to the rear."
+  },
+  {
+   "id": "Q-05-04",
+   "module": "mod05-architecture",
+   "topic": "Low CG",
+   "prompt": "Why do the electric cars in KINERA have the lowest center of gravity (0.48 m)?",
+   "usesStimulus": false,
+   "options": [
+    "They have no suspension",
+    "The heavy battery lies flat under the floor",
+    "They weigh less than the ICE cars",
+    "They have smaller wheels"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.dynamics.weight-transfer-longitudinal",
+   "explanation": "The battery is one of the heaviest parts, and its position pulls the center of gravity down."
+  },
+  {
+   "id": "Q-05-05",
+   "module": "mod05-architecture",
+   "topic": "Launch on dry road",
+   "prompt": "Which axle gains grip when a car accelerates hard?",
+   "usesStimulus": false,
+   "options": [
+    "Both axles",
+    "The front axle",
+    "The rear axle",
+    "Neither axle"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.dynamics.weight-transfer-longitudinal",
+   "explanation": "Acceleration moves load to the rear, which helps rear-wheel drive."
+  },
+  {
+   "id": "Q-05-06",
+   "module": "mod05-architecture",
+   "topic": "Ladder frame",
+   "prompt": "Why does the ICE-4WD use a ladder frame?",
+   "usesStimulus": false,
+   "options": [
+    "It is lighter than a unibody",
+    "It takes towing and off-road loads apart from the body",
+    "It lowers the center of gravity",
+    "It holds the high-voltage battery"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.dynamics.weight-transfer-longitudinal",
+   "explanation": "The frame is strong and separate, but it also raises mass and center of gravity."
+  },
+  {
+   "id": "Q-05-07",
+   "module": "mod05-architecture",
+   "topic": "All-wheel drive on snow",
+   "prompt": "What does all-wheel drive improve on snow?",
+   "usesStimulus": false,
+   "options": [
+    "Acceleration, because all four tires can push",
+    "Stopping distance, because the engine brakes harder",
+    "The top speed",
+    "The friction coefficient of the snow"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.dynamics.friction-limit",
+   "explanation": "Every car already brakes with four wheels. Driving all four adds grip for acceleration."
+  },
+  {
+   "id": "Q-05-08",
+   "module": "mod05-architecture",
+   "topic": "Two motors",
+   "prompt": "What links the front and rear axle of the EV-DUAL-AWD?",
+   "usesStimulus": false,
+   "options": [
+    "A transfer case",
+    "A long driveshaft",
+    "A center differential",
+    "High-voltage cables and control software"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.ev.motor-envelope",
+   "explanation": "Each axle has its own motor, so no shaft runs through the floor."
+  },
+  {
+   "id": "Q-05-09",
+   "module": "mod05-architecture",
+   "topic": "Equal comparison",
+   "prompt": "What does the Matched Baseline switch make equal in the comparison?",
+   "usesStimulus": false,
+   "options": [
+    "The axle loads and the peak power",
+    "Engine power and price",
+    "Mass, drag, rolling resistance and tire radius",
+    "The number of gears"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.dynamics.longitudinal-accel",
+   "explanation": "With these values equal, the remaining differences come from the drivetrain itself."
+  },
+  {
+   "id": "Q-05-10",
+   "module": "mod05-architecture",
+   "topic": "Steering ratio",
+   "prompt": "The steering ratio is 15:1. How far do the road wheels turn for 45° at the steering wheel?",
+   "usesStimulus": false,
+   "options": [
+    "0.33°",
+    "15°",
+    "45°",
+    "3°"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.dynamics.bicycle-lateral",
+   "explanation": "45 / 15 = 3°."
+  }
+ ]
+}

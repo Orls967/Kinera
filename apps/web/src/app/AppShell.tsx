@@ -1,4 +1,4 @@
-import { NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import {
   Activity,
   BookOpen,
@@ -6,14 +6,21 @@ import {
   Cpu,
   Gauge,
   Layers,
-  RefreshCw,
-  Wifi,
-  WifiOff,
+  HelpCircle,
 } from 'lucide-react';
-import type { ReactNode } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
+import { useSoundscape } from '../audio/useSoundscape';
+import { assetUrl } from '../assets/assets';
 import { VEHICLE_CONFIGURATIONS } from '../data/configs';
+import { useLoadLanguage, useT } from '../i18n/useT';
+import { Lightbox } from '../shared/AssetImage';
+import { Icon } from '../shared/Icon';
 import { useKineraStore } from '../store/useKineraStore';
+import { useUiStore } from '../store/useUiStore';
 import type { ConfigId } from '../types/kinera';
+import { HelpDialog } from './HelpDialog';
+import { Toaster } from './Toaster';
+import { useShortcuts } from './useShortcuts';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Overview', icon: Compass, end: true },
@@ -32,27 +39,52 @@ export function AppShell({ children }: { children: ReactNode }) {
   const isOnline = useKineraStore((s) => s.isOnline);
   const swUpdateAvailable = useKineraStore((s) => s.swUpdateAvailable);
 
+  const lang = useUiStore((s) => s.lang);
+  const muted = useUiStore((s) => s.muted);
+  const setPreference = useUiStore((s) => s.setPreference);
+  const openHelp = useUiStore((s) => s.openHelp);
+  const t = useT();
+  useLoadLanguage();
+  // On a phone the menu is one row that scrolls sideways; keep the current page in view.
+  const nav = useRef<HTMLElement>(null);
+  const { pathname } = useLocation();
+  useEffect(() => {
+    const link = nav.current?.querySelector<HTMLElement>('.active');
+    if (nav.current && link) nav.current.scrollLeft = link.offsetLeft - (nav.current.clientWidth - link.offsetWidth) / 2;
+  }, [pathname, lang]);
+
+  // A new page starts at the top, also when it was opened from the footer.
+  useEffect(() => {
+    document.documentElement.scrollTop = 0;
+  }, [pathname]);
+
+  useShortcuts();
+  useSoundscape();
+
   return (
     <div className="kin-app-shell">
-      <header className="kin-header">
+      <button type="button" className="kin-skip" onClick={() => document.getElementById('main')?.focus()}>
+        {t('Skip to the page')}
+      </button>
+      <header className="kin-header" lang={lang}>
         <div className="kin-header-inner">
           <NavLink to="/" className="kin-brand" style={{ textDecoration: 'none' }}>
-            <div className="kin-brand-mark" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.8" />
-                <circle cx="12" cy="12" r="3.5" stroke="#C8D0DC" strokeWidth="1.8" />
-                <path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="#F59E0B" strokeWidth="1.8" />
-              </svg>
-            </div>
+            <img
+              className="kin-brand-mark-img"
+              src={assetUrl('icons/brand-logo-mark.svg')}
+              alt=""
+              width={34}
+              height={34}
+            />
             <div>
               <span className="kin-brand-title">KINERA</span>
               <span className="kin-brand-sub">Explore the Mechanics. Understand the Motion.</span>
             </div>
           </NavLink>
 
-          <nav className="kin-nav" aria-label="Primary sections">
+          <nav ref={nav} className="kin-nav" aria-label="Primary sections">
             {NAV_ITEMS.map((item) => {
-              const Icon = item.icon;
+              const NavIcon = item.icon;
               return (
                 <NavLink
                   key={item.to}
@@ -60,8 +92,8 @@ export function AppShell({ children }: { children: ReactNode }) {
                   end={item.end}
                   className={({ isActive }) => `kin-nav-link ${isActive ? 'active' : ''}`}
                 >
-                  <Icon size={15} />
-                  <span>{item.label}</span>
+                  <NavIcon size={15} />
+                  <span>{t(item.label)}</span>
                 </NavLink>
               );
             })}
@@ -69,7 +101,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
           <div className="kin-header-tools">
             <label style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', fontSize: '0.76rem' }}>
-              <span style={{ color: 'var(--text-muted)' }}>Config</span>
+              <span className="kin-wide-only" style={{ color: 'var(--text-muted)' }}>{t('Car')}</span>
               <select
                 aria-label="Active vehicle configuration"
                 className="kin-select mono"
@@ -92,15 +124,51 @@ export function AppShell({ children }: { children: ReactNode }) {
               title="Toggle between strict SI units and engineering display units"
               data-testid="unit-mode-toggle"
             >
-              {unitMode === 'si' ? 'SI Strict' : 'km/h · kW'}
+              <Icon name={`controls/${unitMode === 'si' ? 'ctrl-unit-si-strict' : 'ctrl-unit-display-metric'}`} />
+              {unitMode === 'si' ? t('SI Strict') : 'km/h · kW'}
+            </button>
+
+            <button
+              type="button"
+              className="kin-btn kin-btn-sm mono"
+              onClick={() => setPreference({ lang: lang === 'en' ? 'id' : 'en' })}
+              aria-label={lang === 'en' ? 'Ganti ke bahasa Indonesia' : 'Switch to English'}
+              data-testid="language-toggle"
+            >
+              {lang === 'en' ? 'EN' : 'ID'}
+            </button>
+
+            <button
+              type="button"
+              className="kin-btn kin-btn-sm"
+              onClick={() => setPreference({ muted: !muted })}
+              aria-pressed={!muted}
+              aria-label={t('Sound')}
+              title={muted ? t('Sound is off') : t('Sound is on')}
+              data-testid="sound-toggle"
+            >
+              <span className={muted ? 'kin-muted' : undefined}>
+                <Icon name="controls/ctrl-audio-mute-toggle" />
+              </span>
+            </button>
+
+            <button
+              type="button"
+              className="kin-btn kin-btn-sm"
+              onClick={() => openHelp('controls')}
+              aria-label={t('Help and settings')}
+              title={t('Help and settings')}
+              data-testid="help-open"
+            >
+              <HelpCircle size={15} />
             </button>
 
             <span
               className={`kin-badge ${isOnline ? 'kin-badge-emerald' : 'kin-badge-amber'}`}
               title={isOnline ? 'Online — PWA assets cached' : 'Offline Mode — Running locally'}
             >
-              {isOnline ? <Wifi size={12} /> : <WifiOff size={12} />}
-              {isOnline ? 'Ready' : 'Offline'}
+              <Icon name={`controls/${isOnline ? 'ctrl-status-online-ready' : 'ctrl-status-offline-active'}`} size={14} />
+              <span className="kin-wide-only">{isOnline ? t('Ready') : 'Offline'}</span>
             </span>
 
             {swUpdateAvailable && (
@@ -109,15 +177,28 @@ export function AppShell({ children }: { children: ReactNode }) {
                 className="kin-btn kin-btn-sm kin-btn-primary"
                 onClick={() => window.location.reload()}
               >
-                <RefreshCw size={13} />
-                Update
+                <Icon name="controls/ctrl-sw-update-available" size={14} />
+                {t('Update')}
               </button>
             )}
           </div>
         </div>
       </header>
 
-      <main className="kin-main">{children}</main>
+      <main className="kin-main" id="main" tabIndex={-1}>{children}</main>
+
+      <footer className="kin-footer">
+        <img
+          src={assetUrl('icons/brand-logo-horizontal.svg')}
+          alt="KINERA — Automotive Powertrain and Vehicle Dynamics Explorer"
+          height={34}
+        />
+        <span lang={lang}>{t('Educational estimates in SI units. Not for road or safety decisions.')}</span>
+        <Link to="/resources">{t('Resources')}</Link>
+      </footer>
+      <Lightbox />
+      <HelpDialog />
+      <Toaster />
     </div>
   );
 }

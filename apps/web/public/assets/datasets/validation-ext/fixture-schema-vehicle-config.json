@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "vehicle.config.ice-fwd",
+  "code": "ICE-FWD",
+  "powertrainType": "ice",
+  "drivetrainLayout": "fwd",
+  "specification": {
+    "massKg": 1380,
+    "wheelbaseM": 2.7,
+    "cgHeightM": 0.54
+  }
+}

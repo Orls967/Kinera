@@ -1,0 +1,19 @@
+{
+  "suite": "TOPOLOGY_VALIDATION_TESTS",
+  "validConfigs": 7,
+  "negativeGuards": 5,
+  "cases": [
+    "TEST-TOPO-001",
+    "TEST-TOPO-002",
+    "TEST-TOPO-003",
+    "TEST-TOPO-004",
+    "TEST-TOPO-005",
+    "TEST-TOPO-006",
+    "TEST-TOPO-007",
+    "TEST-TOPO-NEG-001",
+    "TEST-TOPO-NEG-002",
+    "TEST-TOPO-NEG-003",
+    "TEST-TOPO-NEG-004",
+    "TEST-TOPO-NEG-005"
+  ]
+}

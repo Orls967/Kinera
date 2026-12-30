@@ -110,9 +110,19 @@ export interface KineraState {
   setJourneyEvFrontSplit: (s: number) => void;
 
   // Engineering Simulator
+  simActiveTab: 'powertrain' | 'dynamics' | 'comparison';
+  dynamicsSubTab: 'longitudinal' | 'lateral' | 'braking' | 'traction';
+  setSimActiveTab: (tab: 'powertrain' | 'dynamics' | 'comparison') => void;
+  setDynamicsSubTab: (subTab: 'longitudinal' | 'lateral' | 'braking' | 'traction') => void;
+  selectedInsightId: string | null;
+  setSelectedInsightId: (id: string | null) => void;
+  selectedLibraryModuleId: string | null;
+  setSelectedLibraryModuleId: (id: string | null) => void;
   simThrottle: number;
   simBrakeDemand: number;
   simGearIndex: number;
+  /** Gear held during a dynamics run; ICE only. */
+  simDynamicsGear: number;
   simPrimeMoverRpm: number;
   simDiffMode: DiffMode;
   simEvFrontSplit: number;
@@ -199,7 +209,7 @@ export const useKineraStore = create<KineraState>((set, get) => ({
   setSwUpdateAvailable: (swUpdateAvailable) => set({ swUpdateAvailable }),
 
   overviewRevealMode: 'chassis',
-  turntableEnabled: true,
+  turntableEnabled: !(typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches),
   setOverviewRevealMode: (overviewRevealMode) => {
     const shellTransparency =
       overviewRevealMode === 'exterior' ? 0.12 : overviewRevealMode === 'chassis' ? 0.72 : 0.9;
@@ -324,9 +334,19 @@ export const useKineraStore = create<KineraState>((set, get) => ({
   setJourneyEvRegen: (journeyEvRegen) => set({ journeyEvRegen, journeyStepIndex: 0 }),
   setJourneyEvFrontSplit: (journeyEvFrontSplit) => set({ journeyEvFrontSplit }),
 
+  // Engineering Simulator
+  simActiveTab: 'powertrain',
+  dynamicsSubTab: 'longitudinal',
+  setSimActiveTab: (simActiveTab) => set({ simActiveTab }),
+  setDynamicsSubTab: (dynamicsSubTab) => set({ dynamicsSubTab }),
+  selectedInsightId: null,
+  setSelectedInsightId: (selectedInsightId) => set({ selectedInsightId }),
+  selectedLibraryModuleId: null,
+  setSelectedLibraryModuleId: (selectedLibraryModuleId) => set({ selectedLibraryModuleId }),
   simThrottle: 1.0,
   simBrakeDemand: 0.0,
   simGearIndex: 3,
+  simDynamicsGear: 2,
   simPrimeMoverRpm: 3500,
   simDiffMode: 'open',
   simEvFrontSplit: 0.4,
@@ -368,7 +388,16 @@ export const useKineraStore = create<KineraState>((set, get) => ({
   resetSimToConfigDefaults: () => {
     const cfg = CONFIG_BY_ID[get().activeConfigId];
     set({
-      simThrottle: 1.0,
+      // Engineering Simulator
+  simActiveTab: 'powertrain',
+  dynamicsSubTab: 'longitudinal',
+  setSimActiveTab: (simActiveTab) => set({ simActiveTab }),
+  setDynamicsSubTab: (dynamicsSubTab) => set({ dynamicsSubTab }),
+  selectedInsightId: null,
+  setSelectedInsightId: (selectedInsightId) => set({ selectedInsightId }),
+  selectedLibraryModuleId: null,
+  setSelectedLibraryModuleId: (selectedLibraryModuleId) => set({ selectedLibraryModuleId }),
+  simThrottle: 1.0,
       simBrakeDemand: 0.0,
       simGearIndex: cfg.powertrainType === 'ev' ? 1 : 3,
       simPrimeMoverRpm: cfg.powertrainType === 'ev' ? 3000 : 3500,
@@ -380,6 +409,7 @@ export const useKineraStore = create<KineraState>((set, get) => ({
             : cfg.id === 'vehicle.config.ice-4wd'
               ? 'locked'
               : 'open',
+      simDynamicsGear: 2,
       simEvFrontSplit: 0.4,
       simWheelMu: [0.9, 0.9, 0.9, 0.9],
       simRoadGradeRad: 0.0,

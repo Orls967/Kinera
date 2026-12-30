@@ -6,6 +6,8 @@
 
 ---
 
+![Targets for speed, accuracy and reach](../../apps/web/public/assets/docs/product-ops/doc-01-nfr-budgets-dashboard.svg)
+
 ## 1. Purpose
 
 Defines measurable, verifiable quality attributes (`KIN-NFR-001`–`KIN-NFR-022`) covering performance, simulation determinism, 3D rendering budgets, offline resilience, accessibility, responsiveness, browser compatibility, security, and maintainability.

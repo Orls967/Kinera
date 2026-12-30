@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" fill="none">
+  <rect width="794" height="1123" fill="#FFFFFF"/><rect width="794" height="130" fill="#0F172A"/><rect width="794" height="8" fill="#10B981"/>
+  <text x="36" y="54" fill="#10B981" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="700">ISO 8855 COORDINATE &amp; STRICT SI UNIT REFERENCE (A4)</text>
+  <text x="36" y="98" fill="#FFFFFF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="28" font-weight="700">Coordinate Convention, Unit Conversions &amp; Symbol Rules</text>
+  <rect x="36" y="160" width="722" height="210" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="2"/>
+  <text x="56" y="196" fill="#0284C7" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="18" font-weight="700">1. ISO 8855 → THREE.JS DETERMINISTIC MAPPING (det = +1)</text>
+  <text x="56" y="234" fill="#0F172A" font-family="JetBrains Mono, ui-monospace, monospace" font-size="15">ISO 8855: +X Forward  |  +Y Left  |  +Z Up  |  +r CCW Yaw</text>
+  <text x="56" y="268" fill="#0F172A" font-family="JetBrains Mono, ui-monospace, monospace" font-size="15">Three.js: (x_iso, y_iso, z_iso) → (y_iso, z_iso, x_iso)</text>
+  <text x="56" y="302" fill="#334155" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14">Scale: 1.0 Scene Unit = 1.000 Meter · Origin [0,0,0] = Mid-Wheelbase Ground</text>
+  <text x="56" y="336" fill="#059669" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14">Gravity g = 9.80665 m/s²  ·  Air Density ρ = 1.225 kg/m³</text>
+  <rect x="36" y="400" width="722" height="280" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="56" y="436" fill="#0F172A" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="18" font-weight="700">2. EXACT DISPLAY CONVERSIONS (INTERNAL CORE ALWAYS SI)</text>
+  <text x="56" y="478" fill="#0F172A" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14">Speed       :  1 m/s = 3.600 km/h   (100 km/h = 27.7778 m/s)</text>
+  <text x="56" y="514" fill="#0F172A" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14">Rotation    :  1,000 RPM = 104.7198 rad/s   (ω = 2π·RPM/60)</text>
+  <text x="56" y="550" fill="#0F172A" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14">Energy      :  1 kWh = 3.600 MJ   (64 kWh = 230.40 MJ)</text>
+  <text x="56" y="586" fill="#0F172A" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14">Angle       :  1 rad = 57.2958°   (6° linear cap = 0.10472 rad)</text>
+  <text x="56" y="622" fill="#0F172A" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14">Road Grade  :  θ = arctan(grade% / 100)   (15% = 8.53° = 0.1489 rad)</text>
+  <rect x="36" y="710" width="722" height="350" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="56" y="748" fill="#92400E" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="18" font-weight="700">3. MANDATORY SYMBOL DISAMBIGUATION RULES</text>
+  <text x="56" y="788" fill="#78350F" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5">• a (CG front offset [m]) ≠ a_x, a_y (acceleration [m/s²])</text>
+  <text x="56" y="822" fill="#78350F" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5">• F (final drive ratio) ≠ F_x, F_y, F_z, F_drag (force vectors [N])</text>
+  <text x="56" y="856" fill="#78350F" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5">• G (transmission gear ratio) ≠ g (9.80665 m/s² gravity)</text>
+  <text x="56" y="890" fill="#78350F" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5">• L (wheelbase a+b) ≠ overall vehicle length; t_track ≠ simulation time t</text>
+  <text x="56" y="924" fill="#78350F" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5">• β (body sideslip v_y/v_x) ≠ β_b (front brake bias fraction)</text>
+  <text x="56" y="958" fill="#78350F" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5">• Always qualify Torque: Shaft vs Axle vs Per-Wheel Torque</text>
+  <text x="56" y="1008" fill="#0F172A" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Source: docs/09-learning-and-content/GLOSSARY_AND_TERMINOLOGY.md · ISO 8855:2011</text>
+</svg>

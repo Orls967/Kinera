@@ -1,4 +1,11 @@
-import { useMemo, useState } from 'react';
+import { Download, Volume2 } from 'lucide-react';
+import { useMemo, useRef, useState } from 'react';
+import { assetUrl } from '../assets/assets';
+import { playCurve } from '../audio/chartTune';
+import { unmute } from '../audio/sound';
+import { useUiStore } from '../store/useUiStore';
+import { safeStyle } from './colorSafe';
+import { saveBlob, svgToPng } from './saveFile';
 
 export interface ChartSeries {
   id: string;
@@ -8,6 +15,13 @@ export interface ChartSeries {
   points: { x: number; y: number }[];
 }
 
+/** Vertical line at a value of x, such as a limit or the current point. */
+export interface ChartMarker {
+  x: number;
+  label: string;
+  color: string;
+}
+
 interface EngineeringChartProps {
   title: string;
   xLabel: string;
@@ -15,17 +29,55 @@ interface EngineeringChartProps {
   series: ChartSeries[];
   height?: number;
   equalAspect?: boolean;
+  markers?: ChartMarker[];
 }
+
+/** Saves the plot with its title, legend and the KINERA mark. */
+async function exportChart(svg: SVGSVGElement, title: string, series: ChartSeries[], width: number, height: number) {
+  const styles = getComputedStyle(document.documentElement);
+  const mono = styles.getPropertyValue('--font-mono').replace(/"/g, "'") || 'monospace';
+  const mark = await fetch(assetUrl('assets/marketing/template-chart-export-watermark.svg')).then((r) => r.text());
+  const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const legend = series
+    .slice(0, 7)
+    .map((s, i) => {
+      const x = 16 + (i % 4) * 134;
+      const y = 44 + Math.floor(i / 4) * 14;
+      return `<rect x="${x}" y="${y - 5}" width="12" height="3" fill="${s.color}"/><text x="${x + 17}" y="${y}" fill="#A8B3C5" font-size="9">${esc(s.label.slice(0, 24))}</text>`;
+    })
+    .join('');
+  const top = series.length > 4 ? 68 : 54;
+  const total = top + height + 34;
+  const body = svg.innerHTML.replace(/var\(--font-mono\)/g, mono);
+  const doc = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${total}" width="${width}" height="${total}" font-family="system-ui,sans-serif"><rect width="100%" height="100%" fill="#0E1116"/><text x="16" y="25" fill="#F1F5F9" font-size="14" font-weight="700">${esc(title)}</text>${legend}<svg x="0" y="${top}" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">${body}</svg>${mark.replace('<svg ', `<svg x="${width - 172}" y="${total - 30}" width="160" height="26.7" `)}</svg>`;
+  const name = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  saveBlob(await svgToPng(doc, width * 3, total * 3), `kinera-${name}.png`);
+}
+
+const NO_MARKERS: ChartMarker[] = [];
 
 export function EngineeringChart({
   title,
   xLabel,
   yLabel,
-  series,
+  series: input,
   height = 240,
   equalAspect = false,
+  markers = NO_MARKERS,
 }: EngineeringChartProps) {
+  const colorSafe = useUiStore((s) => s.colorSafe);
+  const series = useMemo(
+    () =>
+      colorSafe
+        ? input.map((s, i) => {
+            const safe = safeStyle(s.label, i);
+            return { ...s, color: safe.color, dashed: safe.dash };
+          })
+        : input,
+    [input, colorSafe],
+  );
   const [hoverX, setHoverX] = useState<number | null>(null);
+  const svgRef = useRef<SVGSVGElement>(null);
   const width = 560;
   const padL = 56;
   const padR = 18;
@@ -98,23 +150,41 @@ export function EngineeringChart({
                 color: 'var(--text-secondary)',
               }}
             >
-              <span
-                style={{
-                  width: 12,
-                  height: 3,
-                  background: s.color,
-                  display: 'inline-block',
-                  borderRadius: 2,
-                }}
-              />
+              <svg width="22" height="4" aria-hidden="true">
+                <line x1="0" x2="22" y1="2" y2="2" stroke={s.color} strokeWidth="3" strokeDasharray={s.dashed} />
+              </svg>
               {s.label}
             </span>
           ))}
+          <button
+            type="button"
+            className="kin-icon-btn"
+            aria-label={`Hear chart: ${title}. ${series[0]?.label ?? ''} as rising and falling tones`}
+            title={`Hear ${series[0]?.label ?? 'the line'} as tones`}
+            onClick={() => {
+              unmute();
+              playCurve(series[0]?.points ?? [], bounds.minY, bounds.maxY);
+            }}
+          >
+            <Volume2 size={13} />
+          </button>
+          <button
+            type="button"
+            className="kin-icon-btn"
+            aria-label={`Save chart: ${title}`}
+            title="Save as PNG"
+            onClick={() => {
+              if (svgRef.current) exportChart(svgRef.current, title, series, width, height).catch(() => undefined);
+            }}
+          >
+            <Download size={13} />
+          </button>
         </div>
       </div>
 
       <div style={{ padding: '0.35rem 0.5rem 0.5rem' }}>
         <svg
+          ref={svgRef}
           viewBox={`0 0 ${width} ${height}`}
           style={{ width: '100%', height: 'auto', display: 'block' }}
           onMouseMove={(e) => {
@@ -211,6 +281,27 @@ export function EngineeringChart({
               />
             );
           })}
+
+          {/* Limits and the current point */}
+          {markers
+            .filter((m) => m.x >= bounds.minX && m.x <= bounds.maxX)
+            .map((m, i) => {
+              const right = mapX(m.x) > width - padR - 90;
+              return (
+                <g key={m.label}>
+                  <line x1={mapX(m.x)} x2={mapX(m.x)} y1={padT} y2={padT + plotH} stroke={m.color} strokeDasharray="4 3" />
+                  <text
+                    x={mapX(m.x) + (right ? -4 : 4)}
+                    y={padT + 11 + i * 12}
+                    textAnchor={right ? 'end' : 'start'}
+                    fill={m.color}
+                    fontSize="9.5"
+                  >
+                    {m.label}
+                  </text>
+                </g>
+              );
+            })}
 
           {/* Hover cursor */}
           {hoverX !== null && (

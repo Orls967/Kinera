@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 190" width="560" height="190" role="img" aria-label="Modul 5: Arsitektur Kendaraan">
+  <rect x="0.75" y="0.75" width="558.5" height="188.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="542" height="3.5" fill="#06B6D4"/>
+  <text x="24" y="28" fill="#06B6D4" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.5" font-weight="700">MODUL 05</text>
+  <text x="24" y="53" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Arsitektur Kendaraan</text>
+  <text x="24" y="78" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="13.5">Tujuh susunan mobil, letak titik berat, dan pembandingan yang</text>
+  <text x="24" y="97" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="13.5">adil.</text>
+  <rect x="24" y="112" width="512" height="54" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="38" y="134" fill="#E2E8F0" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12.5">Beban depan = m·g·b / L</text>
+  <text x="38" y="154" fill="#E2E8F0" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12.5">Massa pembanding 1.550 kg</text>
+</svg>

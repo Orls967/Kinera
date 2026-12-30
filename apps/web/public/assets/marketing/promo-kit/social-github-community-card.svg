@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="KINERA Open Automotive Education Repository">
+  <rect width="1200" height="630" rx="16" fill="#0B111C"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#10B981"/>
+  <circle cx="1010" cy="315" r="180" fill="none" stroke="#10B981" stroke-width="3" stroke-dasharray="16 10" opacity="0.35"/>
+  <rect x="64" y="74" width="340" height="40" rx="8" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-width="1.8"/>
+  <text x="234" y="100" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="16" font-weight="700">OPEN ENGINEERING COMMUNITY</text>
+  <text x="64" y="277" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="44" font-weight="700">KINERA Open Automotive</text>
+  <text x="64" y="340" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="44" font-weight="700">Education Repository</text>
+  <text x="64" y="415" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="23">29 Equations · 37 Insights · 10 Modules · Zero Telemetry</text>
+  <line x1="64" y1="538" x2="1136" y2="538" stroke="#26354D" stroke-width="2"/>
+  <text x="64" y="582" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA — Explore the Mechanics. Understand the Motion.</text>
+</svg>

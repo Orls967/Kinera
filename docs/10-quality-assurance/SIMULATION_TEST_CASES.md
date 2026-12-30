@@ -84,3 +84,33 @@ In addition to the 19 edge cases above, verify non-fatal advisory codes:
 - [`TOPOLOGY_VALIDATION_TESTS.md`](TOPOLOGY_VALIDATION_TESTS.md)
 - [`../05-simulation-engine/SIMULATION_ERROR_HANDLING.md`](../05-simulation-engine/SIMULATION_ERROR_HANDLING.md)
 - [`../07-data-and-contracts/ERROR_CONTRACTS.md`](../07-data-and-contracts/ERROR_CONTRACTS.md)
+
+---
+
+## Result Cards
+
+Each card shows the input, the expected answer and what the engine returned. They are rebuilt with `npm run assets:docs`, and `apps/web/tests/qa-cases.test.ts` runs the same cases.
+
+![TEST-SIM-001: Front-wheel drive at a fixed point](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-001-ice-fwd-cruise.svg)
+
+![TEST-SIM-002: Load moves back at launch](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-002-ice-rwd-launch.svg)
+
+![TEST-SIM-003: One side on ice](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-003-ice-awd-split-mu.svg)
+
+![TEST-SIM-004: Transfer case ranges](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-004-ice-4wd-4h-4l.svg)
+
+![TEST-SIM-005: Above base speed](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-005-ev-fwd-field-weakening.svg)
+
+![TEST-SIM-006: Moving torque between axles](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-006-ev-dual-awd-split.svg)
+
+![TEST-SIM-007: Braking charges the battery](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-007-ev-rwd-regen.svg)
+
+![TEST-SIM-008: Forces add up](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-008-longitudinal-wot.svg)
+
+![TEST-SIM-009: Steady turn](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-009-lateral-2dof-bicycle.svg)
+
+![TEST-SIM-010: Stop from 100 km/h](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-010-braking-abs-bias.svg)
+
+![TEST-SIM-011: Turning and accelerating together](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-011-friction-circle-clamp.svg)
+
+![TEST-SIM-012: Fair comparison](../../apps/web/public/assets/diagrams/qa-validation/qa-test-sim-012-matched-baseline.svg)

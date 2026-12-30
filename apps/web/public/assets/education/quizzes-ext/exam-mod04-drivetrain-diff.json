@@ -1,0 +1,170 @@
+{
+ "examId": "exam.mod04-drivetrain-diff",
+ "moduleId": "library.module.drivetrain-differential",
+ "title": "Module 4 exam: Drivetrain and Differential Systems",
+ "passThresholdPct": 80,
+ "questionCount": 10,
+ "stimulusAsset": "assets/education/quizzes-ext/exam-stim-mod04-drivetrain-diff.svg",
+ "questions": [
+  {
+   "id": "Q-04-01",
+   "module": "mod04-drivetrain-diff",
+   "topic": "Reading a chart",
+   "prompt": "The chart shows total axle torque against the grip torque of the weaker wheel. Why is A, the limited-slip differential, above B, the open one?",
+   "usesStimulus": true,
+   "options": [
+    "It has a larger final drive",
+    "It can send extra torque to the wheel with grip",
+    "It increases the friction of the road",
+    "It makes the engine stronger"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.powertrain.lsd-diff",
+   "explanation": "The clutch pack allows T_high up to 2.5 × T_low + 40 N·m, while an open unit keeps both sides equal."
+  },
+  {
+   "id": "Q-04-02",
+   "module": "mod04-drivetrain-diff",
+   "topic": "Open differential",
+   "prompt": "One wheel can hold 250 N·m and the other 1,350 N·m. How much can an open differential transfer in total?",
+   "usesStimulus": false,
+   "options": [
+    "1,350 N·m",
+    "1,600 N·m",
+    "500 N·m",
+    "250 N·m"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.powertrain.open-diff",
+   "explanation": "Both wheels get the same torque, limited by the weaker one: 2 × 250 N·m."
+  },
+  {
+   "id": "Q-04-03",
+   "module": "mod04-drivetrain-diff",
+   "topic": "Limited slip",
+   "prompt": "The bias ratio is 2.5 and the preload 40 N·m. The weaker wheel holds 250 N·m. How much can the other wheel get?",
+   "usesStimulus": false,
+   "options": [
+    "665 N·m",
+    "1,350 N·m",
+    "290 N·m",
+    "625 N·m"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.powertrain.lsd-diff",
+   "explanation": "2.5 × 250 + 40 = 665 N·m."
+  },
+  {
+   "id": "Q-04-04",
+   "module": "mod04-drivetrain-diff",
+   "topic": "Locked axle",
+   "prompt": "What do both wheels of a locked axle always share?",
+   "usesStimulus": false,
+   "options": [
+    "The same normal load",
+    "The same friction",
+    "The same torque",
+    "The same speed"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.powertrain.locked-diff",
+   "explanation": "A rigid connection forces equal speed. Torque splits according to grip."
+  },
+  {
+   "id": "Q-04-05",
+   "module": "mod04-drivetrain-diff",
+   "topic": "Cornering",
+   "prompt": "Why does a driven axle need a differential?",
+   "usesStimulus": false,
+   "options": [
+    "The brakes need equal torque",
+    "The tires have different pressures",
+    "The outer wheel travels farther than the inner wheel in a turn",
+    "The engine turns in only one direction"
+   ],
+   "correctIndex": 2,
+   "equationRef": "eq.powertrain.open-diff",
+   "explanation": "Without it, the tires would have to slip in every turn."
+  },
+  {
+   "id": "Q-04-06",
+   "module": "mod04-drivetrain-diff",
+   "topic": "Wind-up",
+   "prompt": "Why should part-time 4H not be used on dry pavement in tight turns?",
+   "usesStimulus": false,
+   "options": [
+    "Front and rear axles are locked together and twist the driveline",
+    "The rear axle receives no torque",
+    "The low range is always active",
+    "The engine reaches its redline"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.powertrain.locked-diff",
+   "explanation": "The front axle travels farther than the rear. On loose ground the tires can slip to release the twist."
+  },
+  {
+   "id": "Q-04-07",
+   "module": "mod04-drivetrain-diff",
+   "topic": "Low range",
+   "prompt": "What is the total 1st gear ratio in 4L: 3.62 × 2.48 × 4.10?",
+   "usesStimulus": false,
+   "options": [
+    "14.8",
+    "25.4",
+    "10.2",
+    "36.8"
+   ],
+   "correctIndex": 3,
+   "equationRef": "eq.powertrain.gearbox-torque",
+   "explanation": "All three stages multiply the torque: 36.81:1."
+  },
+  {
+   "id": "Q-04-08",
+   "module": "mod04-drivetrain-diff",
+   "topic": "Drivetrain efficiency",
+   "prompt": "Stages with 0.965, 0.96 and 0.99 efficiency work in series. What is the total?",
+   "usesStimulus": false,
+   "options": [
+    "0.972",
+    "0.917",
+    "2.915",
+    "0.892"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.powertrain.gearbox-torque",
+   "explanation": "Efficiencies multiply: 0.965 × 0.96 × 0.99 = 0.917."
+  },
+  {
+   "id": "Q-04-09",
+   "module": "mod04-drivetrain-diff",
+   "topic": "Hypoid gears",
+   "prompt": "Why does a rear axle with hypoid gears lose more than the helical final drive of a transaxle?",
+   "usesStimulus": false,
+   "options": [
+    "Its teeth slide more as they turn the drive by 90°",
+    "It carries less torque",
+    "It has no lubrication",
+    "It turns faster than the engine"
+   ],
+   "correctIndex": 0,
+   "equationRef": "eq.powertrain.gearbox-torque",
+   "explanation": "Sliding contact makes more heat than the mostly rolling contact of parallel helical gears."
+  },
+  {
+   "id": "Q-04-10",
+   "module": "mod04-drivetrain-diff",
+   "topic": "Center differential",
+   "prompt": "What does the center differential of the ICE-AWD do?",
+   "usesStimulus": false,
+   "options": [
+    "It locks both axles in every situation",
+    "It splits torque between the axles and lets them turn at different speeds",
+    "It replaces the gearbox",
+    "It adds a low range"
+   ],
+   "correctIndex": 1,
+   "equationRef": "eq.powertrain.open-diff",
+   "explanation": "Full-time all-wheel drive needs a speed difference between the axles on dry roads."
+  }
+ ]
+}

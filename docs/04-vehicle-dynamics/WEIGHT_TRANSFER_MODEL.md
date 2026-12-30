@@ -6,6 +6,8 @@
 
 ---
 
+![Load on each tire](../../apps/web/public/assets/docs/engineering/doc-04-coupled-pitch-roll-transfer.svg)
+
 ## 1. Purpose
 
 Specifies the quasi-static longitudinal and lateral load transfer equations (`KIN-VDY-019`–`KIN-VDY-021`) computing dynamic vertical tire loads $F_{z,FL}, F_{z,FR}, F_{z,RL}, F_{z,RR}$ across acceleration, braking, cornering, and CG height experiments.

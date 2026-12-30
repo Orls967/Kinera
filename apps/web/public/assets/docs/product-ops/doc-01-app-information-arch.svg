@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Six sections around one selected car">
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="942" height="3.5" fill="#34D399"/>
+  <text x="32" y="48" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Six sections around one selected car</text>
+  <text x="32" y="74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">docs/01-product-specification/APPLICATION_STRUCTURE.md</text>
+  <rect x="32" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="50" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Overview</text>
+  <text x="50" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Shows the active car in 3D and</text>
+  <text x="50" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">where to start.</text>
+  
+  <rect x="337.3333333333333" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="337.3333333333333" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="355.3333333333333" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Vehicle Anatomy</text>
+  <text x="355.3333333333333" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Take the car apart, isolate</text>
+  <text x="355.3333333333333" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">and section its components.</text>
+  
+  <rect x="642.6666666666666" y="98" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="642.6666666666666" y="112" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="660.6666666666666" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Powertrain Journey</text>
+  <text x="660.6666666666666" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Follow energy step by step</text>
+  <text x="660.6666666666666" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">from source to road.</text>
+  
+  <rect x="32" y="275" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="32" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="50" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Engineering Simulator</text>
+  <text x="50" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Powertrain, vehicle dynamics</text>
+  <text x="50" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">and configuration comparison.</text>
+  
+  <rect x="337.3333333333333" y="275" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="337.3333333333333" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="355.3333333333333" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Engineering Insights</text>
+  <text x="355.3333333333333" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">37 short briefs, each on one</text>
+  <text x="355.3333333333333" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">concept.</text>
+  
+  <rect x="642.6666666666666" y="275" width="285.3333333333333" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <rect x="642.6666666666666" y="289" width="4" height="125" rx="2" fill="#34D399"/>
+  <text x="660.6666666666666" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Technical Library</text>
+  <text x="660.6666666666666" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Ten modules with equations,</text>
+  <text x="660.6666666666666" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">examples and references.</text>
+  
+  <rect x="32" y="448" width="896" height="68" rx="6" fill="#111C2E" stroke="#26354D"/>
+  <text x="50" y="487" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Changing the car in the header updates all six sections at once.</text>
+</svg>

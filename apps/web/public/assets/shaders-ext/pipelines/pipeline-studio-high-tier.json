@@ -1,0 +1,15 @@
+{
+  "tier": "high",
+  "lod": 0,
+  "dpr": [
+    1,
+    2
+  ],
+  "antialias": "MSAA_4x",
+  "toneMapping": "ACESFilmic",
+  "bloom": {
+    "enabled": true,
+    "strength": 0.22
+  },
+  "ssao": true
+}

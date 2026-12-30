@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" role="img" aria-label="Simulator Model Card: BRAKING &amp; CONCEPTUAL ABS SOLVER">
+  <rect width="680" height="320" rx="12" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="680" height="5" fill="#E11D48"/>
+  <text x="22" y="32" fill="#E11D48" font-family="ui-monospace,monospace" font-size="11" font-weight="700">KINERA RUST/WASM PHYSICS ARCHITECTURE</text>
+  <text x="22" y="56" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="18" font-weight="800">BRAKING &amp; CONCEPTUAL ABS SOLVER</text>
+  <rect x="22" y="72" width="636" height="44" rx="8" fill="#111827" stroke="#E11D48" stroke-width="1.2"/>
+  <text x="36" y="90" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9">NUMERICAL METHOD</text>
+  <text x="36" y="106" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Coupled Decel + Dynamic Forward Load Shift</text>
+  <rect x="22" y="128" width="636" height="50" rx="8" fill="#0F172A" stroke="#26354D"/>
+  <text x="36" y="146" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="9" font-weight="700">GOVERNING PHYSICAL MODEL (SI)</text>
+  <text x="36" y="165" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11.5">Brake Force Split (F/R Bias) vs Tire Lockup Threshold μ·F_z,i · ABS holds 0.95 μ·F_z</text>
+  <rect x="22" y="190" width="636" height="48" rx="8" fill="#1C1911" stroke="#F59E0B" stroke-width="1"/>
+  <text x="36" y="208" fill="#FBBF24" font-family="ui-monospace,monospace" font-size="9" font-weight="700">VALIDITY DOMAIN &amp; GUARDRAILS</text>
+  <text x="36" y="226" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11">ABS OFF triggers WARN_WHEEL_LOCK_FRONT/REAR; locked tires keep 0.80 μ·F_z</text>
+  <rect x="22" y="250" width="636" height="48" rx="8" fill="#0E201C" stroke="#10B981" stroke-width="1"/>
+  <text x="36" y="268" fill="#34D399" font-family="ui-monospace,monospace" font-size="9" font-weight="700">DETERMINISTIC TELEMETRY OUTPUTS</text>
+  <text x="36" y="286" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="11">Output: Stopping Distance d_stop [m], Decel a_x [m/s²], 4-Wheel F_z &amp; Lock Status</text>
+</svg>

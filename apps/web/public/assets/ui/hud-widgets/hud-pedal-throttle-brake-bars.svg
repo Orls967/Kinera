@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" width="120" height="160" role="img" aria-label="Throttle &amp; Brake Pedals">
+  <rect width="120" height="160" rx="8" fill="#0B111C" stroke="#26354D" stroke-width="1.4"/>
+  <rect x="0" y="0" width="120" height="3" rx="1.5" fill="#06B6D4"/>
+
+  <text x="60" y="18" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700">PEDAL INPUTS</text>
+  <rect x="24" y="30" width="24" height="100" rx="4" fill="#0F172A" stroke="#1E293B"/>
+  <rect x="24" y="56" width="24" height="74" rx="4" fill="#10B981"/>
+  <rect x="72" y="30" width="24" height="100" rx="4" fill="#0F172A" stroke="#1E293B"/>
+  <rect x="72" y="102" width="24" height="28" rx="4" fill="#E11D48"/>
+  <text x="36" y="147" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="9" font-weight="700">THR</text>
+  <text x="84" y="147" text-anchor="middle" fill="#E11D48" font-family="ui-monospace,monospace" font-size="9" font-weight="700">BRK</text>
+</svg>

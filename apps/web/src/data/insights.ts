@@ -1,4 +1,8 @@
 import type { ConfigId, InsightDomain, LearningInsightTopic } from '../types/kinera';
+import { INSIGHT_ENRICHMENT_AB } from './insightDetailsA';
+import { INSIGHT_ENRICHMENT_CD } from './insightDetailsB';
+
+const ALL_ENRICHMENT = { ...INSIGHT_ENRICHMENT_AB, ...INSIGHT_ENRICHMENT_CD };
 
 interface InsightSeed {
   id: string;
@@ -803,22 +807,37 @@ const SEEDS: InsightSeed[] = [
   },
 ];
 
-export const ENGINEERING_INSIGHTS: LearningInsightTopic[] = SEEDS.map((s) => ({
-  id: s.id,
-  schemaVersion: '1.0.0',
-  kind: 'insight_topic',
-  group: s.group,
-  title: s.title,
-  summary: s.summary,
-  learningObjectives: s.objectives,
-  prerequisites: s.prerequisites,
-  explanation: s.explanation,
-  equationIds: s.equationIds,
-  componentIds: s.componentIds,
-  simLink: s.simLink,
-  workedExample: {
-    prompt: s.workedPrompt,
-    resultSummary: s.workedResult,
-  },
-  referenceIds: s.referenceIds,
-}));
+export const ENGINEERING_INSIGHTS: LearningInsightTopic[] = SEEDS.map((s) => {
+  const extra = ALL_ENRICHMENT[s.id];
+  return {
+    id: s.id,
+    schemaVersion: '1.0.0',
+    kind: 'insight_topic',
+    group: s.group,
+    title: s.title,
+    summary: s.summary,
+    background: extra?.background,
+    corePrinciple: extra?.corePrinciple,
+    learningObjectives: s.objectives,
+    prerequisites: s.prerequisites,
+    explanation: extra?.extraExplanation ? [...s.explanation, extra.extraExplanation] : s.explanation,
+    equationIds: s.equationIds,
+    componentIds: s.componentIds,
+    simLink: {
+      ...s.simLink,
+      tab: extra?.tab,
+      subTab: extra?.subTab,
+    },
+    workedExample: {
+      prompt: s.workedPrompt,
+      steps: extra?.workedSteps,
+      resultSummary: s.workedResult,
+      interpretation: extra?.workedInterpretation,
+    },
+    practicalApplication: extra?.practicalApplication,
+    systemRelationships: extra?.systemRelationships,
+    assumptionsAndLimitations: extra?.assumptionsAndLimitations,
+    relatedLibraryIds: extra?.relatedLibraryIds,
+    referenceIds: s.referenceIds,
+  };
+});

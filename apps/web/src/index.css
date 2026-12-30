@@ -1,5 +1,90 @@
 @import 'katex/dist/katex.min.css';
 
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/inter-400-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/inter-500-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/inter-600-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/inter-700-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/space-grotesk-400-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/space-grotesk-500-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/space-grotesk-600-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/space-grotesk-700-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono-400-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono-500-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono-600-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono-700-latin.woff2') format('woff2');
+}
+
 :root {
   --bg-canvas: #0e1116;
   --bg-panel: rgba(21, 26, 34, 0.92);
@@ -432,7 +517,41 @@ select:focus-visible {
 
 @media (max-width: 767px) {
   .kin-header-inner {
-    padding: 0.55rem 0.75rem;
+    padding: 0.5rem 0.75rem;
+    gap: 0.45rem;
+  }
+
+  .kin-nav {
+    position: relative;
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .kin-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .kin-nav-link {
+    flex: none;
+  }
+
+  .kin-header-tools {
+    gap: 0.35rem;
+  }
+
+  .kin-brand-sub {
+    display: none;
+  }
+
+  /* Still read aloud by screen readers. */
+  .kin-wide-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
 
   .kin-lab-workspace {
@@ -458,4 +577,734 @@ select:focus-visible {
 ::-webkit-scrollbar-thumb {
   background: #2b3545;
   border-radius: 4px;
+}
+
+/* Asset images, galleries and the lightbox */
+.kin-asset {
+  margin: 0;
+  position: relative;
+  min-width: 0;
+}
+.kin-asset img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+}
+.kin-asset figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+.kin-asset-zoom {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  background: var(--bg-panel-solid);
+  overflow: hidden;
+  cursor: zoom-in;
+  position: relative;
+}
+.kin-asset-zoom:hover,
+.kin-asset-zoom:focus-visible {
+  border-color: var(--accent-cyan);
+}
+.kin-asset-zoom-hint {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+  padding: 0.25rem;
+  line-height: 0;
+  border-radius: var(--radius-sm);
+  background: rgba(14, 17, 22, 0.8);
+  color: var(--text-secondary);
+  opacity: 0;
+  transition: opacity 150ms;
+}
+.kin-asset-zoom:hover .kin-asset-zoom-hint,
+.kin-asset-zoom:focus-visible .kin-asset-zoom-hint {
+  opacity: 1;
+}
+.kin-asset-missing {
+  padding: 1rem;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+.kin-asset-grid {
+  display: grid;
+  gap: 0.9rem;
+}
+.kin-lightbox {
+  width: min(96vw, 1500px);
+  height: min(94vh, 1000px);
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: var(--bg-panel-solid);
+  color: var(--text-primary);
+}
+.kin-lightbox[open] {
+  display: flex;
+  flex-direction: column;
+}
+.kin-lightbox::backdrop {
+  background: rgba(5, 7, 10, 0.82);
+}
+.kin-lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid var(--border-hairline);
+  font-size: 0.86rem;
+}
+.kin-lightbox-stage {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  padding: 0.75rem;
+}
+.kin-lightbox-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.kin-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-top: 1px solid var(--border-hairline);
+  color: var(--text-muted);
+  font-size: 0.76rem;
+}
+
+/* Studio tools under the Anatomy viewport */
+.kin-studio {
+  padding: 0.55rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.kin-studio h3 {
+  margin: 0.2rem 0 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.kin-studio-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.kin-studio-demo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+.kin-studio-demo progress {
+  width: 90px;
+  height: 4px;
+  accent-color: var(--accent-cyan);
+}
+.kin-studio-demo dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.1rem;
+  margin: 0;
+}
+.kin-studio-demo dt {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+.kin-studio-demo dd {
+  margin: 0;
+  font-size: 0.8rem;
+}
+.kin-studio-demo p {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.kin-part-viewer {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  background: #10161f;
+  overflow: hidden;
+  cursor: grab;
+}
+.kin-field {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.45rem;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+.kin-field select {
+  flex: 1;
+  min-width: 0;
+}
+
+.kin-look {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.55rem 0.75rem;
+}
+.kin-look > .kin-studio-row {
+  grid-column: 1 / -1;
+}
+.kin-look-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+.kin-viewport-vignette {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Badges over the 3D view stay readable on light floors and backdrops. */
+[data-testid='kinera-3d-viewport'] ~ div .kin-badge {
+  background: rgba(11, 15, 21, 0.82);
+}
+
+.kin-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.kin-details summary {
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.kin-details[open] summary {
+  margin-bottom: 0.6rem;
+}
+
+.kin-gauge {
+  position: relative;
+  aspect-ratio: 1;
+}
+.kin-gauge img,
+.kin-gauge svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.kin-gauge-needle {
+  transition: transform 0.25s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .kin-gauge-needle {
+    transition: none;
+  }
+}
+
+.kin-instruments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: center;
+  justify-content: center;
+}
+.kin-hud {
+  display: block;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.kin-icon-btn {
+  display: inline-flex;
+  padding: 0.2rem;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.kin-icon-btn:hover {
+  color: var(--accent-cyan);
+}
+
+.kin-lut {
+  font-size: 0.74rem;
+}
+.kin-lut-label {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-secondary);
+}
+.kin-lut-track {
+  position: relative;
+  height: 9px;
+  margin: 0.25rem 0;
+  border-radius: 4px;
+  background-size: 100% 100%;
+}
+.kin-lut-track span {
+  position: absolute;
+  top: -3px;
+  width: 3px;
+  height: 15px;
+  margin-left: -1.5px;
+  border-radius: 2px;
+  background: var(--text-primary);
+  box-shadow: 0 0 0 1.5px #0b0e13;
+}
+
+.kin-scenario {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+}
+.kin-scenario strong {
+  flex: 1;
+}
+
+.kin-data-table,
+.kin-data-text {
+  max-height: 340px;
+  margin: 0;
+  overflow: auto;
+  border: 1px solid var(--border-hairline);
+  border-radius: 8px;
+  font-size: 0.74rem;
+}
+.kin-data-text {
+  padding: 0.75rem;
+  white-space: pre-wrap;
+}
+.kin-data-table th {
+  position: sticky;
+  top: 0;
+  background: #11161f;
+}
+
+.kin-sim-split {
+  grid-template-columns: minmax(290px, 340px) minmax(0, 1fr);
+}
+@media (max-width: 820px) {
+  .kin-sim-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.kin-reader {
+  display: grid;
+  grid-template-columns: minmax(270px, 350px) minmax(0, 1fr);
+  gap: 0.9rem;
+}
+@media (max-width: 820px) {
+  .kin-reader {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .kin-reader > aside {
+    max-height: 38vh !important;
+    overflow-y: auto;
+  }
+}
+.kin-equation {
+  border: 1px solid var(--border-hairline);
+  border-radius: 6px;
+  padding: 0.8rem;
+  background: #0e1116;
+}
+.kin-references {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+.kin-references li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+}
+.kin-references .kin-asset {
+  flex: none;
+  width: 44px;
+}
+.kin-references .kin-asset-zoom-hint {
+  display: none;
+}
+.kin-quiz {
+  border: 1px solid rgba(0, 229, 255, 0.3);
+  border-radius: 8px;
+  padding: 0.95rem 1.05rem;
+  background: rgba(0, 229, 255, 0.04);
+}
+.kin-quiz-options {
+  display: grid;
+  gap: 0.4rem;
+}
+.kin-quiz-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  text-align: left;
+  font: inherit;
+  font-size: 0.86rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-hairline);
+  background: #0e1116;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+.kin-quiz-option:disabled {
+  cursor: default;
+}
+.kin-quiz-option:hover:not(:disabled) {
+  border-color: var(--accent-cyan);
+}
+.kin-quiz-option[data-state='right'] {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.12);
+}
+.kin-quiz-option[data-state='wrong'] {
+  border-color: var(--accent-amber);
+  background: rgba(245, 158, 11, 0.12);
+}
+.kin-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 0.75rem;
+  align-items: start;
+}
+
+/* Help, notices and states */
+.kin-icon {
+  flex: none;
+  vertical-align: middle;
+}
+.kin-skip {
+  position: absolute;
+  left: 0.75rem;
+  top: -4rem;
+  z-index: 60;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--accent-cyan);
+  border-radius: var(--radius-sm);
+  background: var(--bg-panel-solid);
+  color: var(--text-primary);
+}
+.kin-skip:focus {
+  top: 0.6rem;
+}
+#main:focus {
+  outline: none;
+}
+.kin-muted {
+  position: relative;
+  display: inline-flex;
+}
+.kin-muted .kin-icon {
+  opacity: 0.55;
+}
+.kin-muted::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -1px;
+  height: calc(100% + 2px);
+  border-left: 2px solid var(--accent-red);
+  transform: rotate(45deg);
+}
+.kin-state-art {
+  display: grid;
+  justify-items: center;
+  gap: 0.8rem;
+  padding: 1rem;
+  text-align: center;
+}
+.kin-state-art img {
+  width: 100%;
+  height: auto;
+}
+.kin-toasts {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 70;
+  display: grid;
+  gap: 0.5rem;
+  max-width: calc(100vw - 2rem);
+  pointer-events: none;
+}
+.kin-toast {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-right: 0.5rem;
+  border-radius: 10px;
+  background: #0b111c;
+  box-shadow: var(--shadow-panel);
+  pointer-events: auto;
+}
+.kin-toast img {
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+}
+.kin-toast-close {
+  border: 0;
+  background: none;
+  color: var(--text-secondary);
+  padding: 0.4rem;
+  cursor: pointer;
+}
+.kin-skeleton {
+  max-width: 1200px;
+  margin: 1rem auto;
+  padding: 0 1rem;
+}
+.kin-skeleton img {
+  width: 100%;
+}
+.kin-help {
+  width: min(860px, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 2rem);
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--bg-panel-solid);
+  color: var(--text-primary);
+}
+.kin-help::backdrop {
+  background: rgba(5, 8, 12, 0.72);
+}
+.kin-help-body {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1rem;
+}
+.kin-help-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+.kin-gesture {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+.kin-gesture figcaption {
+  margin-top: 0.4rem;
+}
+.kin-setting {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+}
+.kin-setting p {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+.kin-setting input[type='checkbox'] {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  accent-color: var(--accent-cyan);
+}
+.kin-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.kin-choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+.kin-choice-label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.3rem;
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+.kin-tour-offer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0.65rem 1rem;
+  margin-bottom: 0.9rem;
+  font-size: 0.88rem;
+}
+.kin-bars {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+}
+.kin-bar-row {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr 3.6rem;
+  align-items: center;
+  gap: 0.6rem;
+}
+.kin-bar-row > :last-child {
+  text-align: right;
+}
+.kin-bar {
+  height: 18px;
+  border-radius: 3px;
+}
+.kin-code-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.74rem;
+}
+.kin-code-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.lucide {
+  flex: none;
+}
+.kin-resource {
+  padding: 1rem 1.1rem 1.2rem;
+}
+.kin-resource > header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-bottom: 0.8rem;
+}
+.kin-resource h2 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  margin: 0;
+}
+.kin-resource > p,
+.kin-resource header p {
+  margin: 0.2rem 0 0;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+.kin-resource-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.kin-resource-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+}
+.kin-resource-actions > span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.kin-note-planned {
+  margin: 0;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--accent-amber);
+  border-radius: 6px;
+  font-size: 0.86rem;
+}
+.kin-model-picker {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+.kin-model-picker button {
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-hairline);
+  border-radius: 6px;
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.76rem;
+  text-align: left;
+  cursor: pointer;
+}
+.kin-model-picker button[aria-pressed='true'] {
+  border-color: var(--accent-cyan);
+}
+.kin-model-picker img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.kin-model-picker span {
+  display: block;
+  padding: 0.4rem 0.5rem;
+}
+
+/* 3D view on the anatomy and journey pages: fills its column but always fits the window. */
+.kin-stage {
+  position: relative;
+  flex: 1;
+  min-height: 500px;
+  max-height: max(500px, calc(100vh - 210px));
+}
+@media (max-width: 1279px) {
+  .kin-stage {
+    flex: none;
+    height: min(62vh, 560px);
+    min-height: 330px;
+  }
+}
+.kin-stage .kin-viewport-stage {
+  min-height: 0;
+}
+[data-testid='kinera-3d-viewport'] ~ div .kin-btn-primary {
+  background: #0c3a45;
+}
+.kin-on-light .kin-asset-zoom,
+.kin-on-light img {
+  background: #fff;
 }

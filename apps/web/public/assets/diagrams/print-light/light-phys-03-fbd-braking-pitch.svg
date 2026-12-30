@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 428" width="720" height="428" role="img" aria-label="Print sheet: Load moves to the front axle">
+  <rect x="1" y="1" width="718" height="426" rx="7" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="24" y="32" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="700">BRAKING</text>
+  <text x="24" y="58" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700">Load moves to the front axle</text>
+  <line x1="24" x2="696" y1="70" y2="70" stroke="#0F172A"/>
+  <line x1="100" y1="270" x2="620" y2="270" stroke="#0F172A" stroke-width="1.5"/>
+  <g transform="translate(210 270) scale(1)" fill="none" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"><path d="M 0 -18 L 4 -52 L 74 -62 L 112 -98 L 214 -98 L 262 -62 L 296 -54 L 300 -18 Z"/><circle cx="62" cy="-20" r="20" fill="#fff"/><circle cx="238" cy="-20" r="20" fill="#fff"/></g>
+  <line x1="410" y1="196" x2="326.0" y2="196.0" stroke="#B91C1C" stroke-width="2.5"/><polygon points="320,196 330.0,200.5 330.0,191.5" fill="#B91C1C"/><text x="312" y="201" fill="#B91C1C" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" text-anchor="end">m·|a_x|</text>
+  <circle cx="410" cy="196" r="6" fill="#fff" stroke="#B91C1C" stroke-width="2.5"/>
+  <line x1="272" y1="326" x2="272.0" y2="284.0" stroke="#1D4ED8" stroke-width="2.5"/><polygon points="272,278 267.5,288.0 276.5,288.0" fill="#1D4ED8"/><text x="262" y="308" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" text-anchor="end">F_zf grows</text>
+  <line x1="448" y1="306" x2="448.0" y2="284.0" stroke="#1D4ED8" stroke-width="2.5"/><polygon points="448,278 443.5,288.0 452.5,288.0" fill="#1D4ED8"/><text x="458" y="302" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">F_zr falls</text>
+  <line x1="212" y1="286" x2="256.0" y2="286.0" stroke="#B45309" stroke-width="2.5"/><polygon points="262,286 252.0,281.5 252.0,290.5" fill="#B45309"/>
+  <text x="204" y="291" fill="#B45309" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" text-anchor="end">F_xf</text>
+  <line x1="484" y1="286" x2="514.0" y2="286.0" stroke="#B45309" stroke-width="2.5"/><polygon points="520,286 510.0,281.5 510.0,290.5" fill="#B45309"/><text x="528" y="290" fill="#B45309" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">F_xr</text>
+  <line x1="560" y1="196" x2="560" y2="270" stroke="#475569" stroke-width="1.5"/>
+  <line x1="554" y1="196" x2="566" y2="196" stroke="#475569" stroke-width="1.5"/>
+  <line x1="554" y1="270" x2="566" y2="270" stroke="#475569" stroke-width="1.5"/>
+  <text x="574" y="238" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">h</text>
+  <rect x="24" y="362" width="672" height="30" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="36" y="379" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">ΔF_z = m·|a_x|·h / L | F_zf = F_zf0 + ΔF_z | F_zr = F_zr0 − ΔF_z</text>
+  <text x="24" y="416" fill="#475569" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5">KINERA print sheet</text>
+</svg>

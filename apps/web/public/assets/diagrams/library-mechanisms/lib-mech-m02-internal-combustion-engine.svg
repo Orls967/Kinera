@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 339" width="480" height="339" role="img" aria-label="How it is built: Internal Combustion Engines">
+  <rect x="0.75" y="0.75" width="478.5" height="337.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#A78BFA"/>
+  <text x="18" y="26" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">MODULE 2 · HOW IT IS BUILT</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Internal Combustion Engines</text>
+  <rect x="18" y="71" width="444" height="82.66000000000001" rx="6" fill="#0F172A" stroke="#A78BFA"/>
+  <text x="30" y="87" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">RECIPROCATING CORE</text>
+  <text x="30" y="105" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Four 86 mm forged aluminum pistons with compression/oil rings</text>
+  <text x="30" y="121.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">drive forged I-beam connecting rods onto a flat-plane 43 mm throw</text>
+  <text x="30" y="137.7" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">crankshaft riding in hydrodynamic oil films.</text>
+  <rect x="18" y="163.66000000000003" width="444" height="82.66000000000001" rx="6" fill="#0F172A" stroke="#A78BFA"/>
+  <text x="30" y="179.66000000000003" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">DOHC 16-VALVE TOP END</text>
+  <text x="30" y="197.7" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Twin overhead camshafts spin at 0.5x crank speed inside the</text>
+  <text x="30" y="214" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">aluminum head, actuating intake and exhaust poppet valves over</text>
+  <text x="30" y="230.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">pent-roof 10.5:1 compression chambers.</text>
+  <rect x="18" y="256.32000000000005" width="444" height="66.32999999999997" rx="6" fill="#0F172A" stroke="#A78BFA"/>
+  <text x="30" y="272.32000000000005" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">SUPPORTING THERMAL/FLUID LOOPS</text>
+  <text x="30" y="290.3" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">Ethylene-glycol coolant rejects ~30–35% waste heat at the front</text>
+  <text x="30" y="306.7" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11.5">radiator while a gerotor oil pump maintains bearing lubrication.</text>
+</svg>

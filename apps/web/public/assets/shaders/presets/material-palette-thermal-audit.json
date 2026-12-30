@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "palette.thermal-audit",
+  "name": "Thermal & Mechanical Load Audit Mode",
+  "canvasBg": "#0A0C10",
+  "lutPath": "./assets/animations/lut-thermal-braking.png",
+  "zones": {
+    "cold": "#1E3A8A",
+    "nominal": "#00E5FF",
+    "elevated": "#F59E0B",
+    "critical": "#EF4444"
+  }
+}

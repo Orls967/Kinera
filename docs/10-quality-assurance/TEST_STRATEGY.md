@@ -6,6 +6,8 @@
 
 ---
 
+![Five test levels](../../apps/web/public/assets/docs/architecture/arch-test-pyramid-l1-l5.svg)
+
 ## 1. Purpose
 
 Defines the end-to-end Quality Assurance and verification strategy for KINERA, spanning Rust/WASM mathematical kernels, closed-form analytical engineering benchmarks, topology validation, TypeScript/Worker/FastAPI contracts, Three.js 3D viewport & interaction checks, offline PWA operation, and V1 release acceptance gates.

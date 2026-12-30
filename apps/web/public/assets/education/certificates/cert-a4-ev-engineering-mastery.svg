@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1123 794" width="1123" height="794" role="img" aria-label="Certificate: EV POWERTRAIN &amp; POWER ELECTRONICS MASTERY">
+  <rect width="1123" height="794" fill="#FFFFFF"/>
+  <rect x="28" y="28" width="1067" height="738" rx="14" fill="none" stroke="#0B111C" stroke-width="5"/>
+  <rect x="42" y="42" width="1039" height="710" rx="10" fill="none" stroke="#06B6D4" stroke-width="2"/>
+  <rect x="42" y="42" width="1039" height="122" rx="10" fill="#0B111C"/>
+  <text x="561" y="96" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA</text>
+  <text x="561" y="136" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="30" font-weight="700">SELF-STUDY CERTIFICATE</text>
+  <text x="561" y="242" text-anchor="middle" fill="#475569" font-family="system-ui,sans-serif" font-size="18">THIS CERTIFIES THAT</text>
+  <line x1="260" y1="336" x2="862" y2="336" stroke="#0F172A" stroke-width="2"/>
+  <text x="561" y="320" text-anchor="middle" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="22">[ LEARNER / STUDENT FULL NAME ]</text>
+  <text x="561" y="394" text-anchor="middle" fill="#334155" font-family="system-ui,sans-serif" font-size="18">HAS PASSED THE KINERA QUIZ</text>
+  <rect x="160" y="424" width="803" height="86" rx="10" fill="#F8FAFC" stroke="#06B6D4" stroke-width="2"/>
+  <text x="561" y="462" text-anchor="middle" fill="#0F172A" font-family="system-ui,sans-serif" font-size="26" font-weight="700">EV POWERTRAIN &amp; POWER ELECTRONICS</text>
+  <text x="561" y="492" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="14" font-weight="700">400V Thevenin Battery · SiC 3Φ Inverter · PMSM Field Weakening &amp; Regen</text>
+  <circle cx="561" cy="616" r="56" fill="#0B111C" stroke="#06B6D4" stroke-width="4"/>
+  <text x="561" y="611" text-anchor="middle" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="14" font-weight="700">PASSED</text>
+  <text x="561" y="632" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="11">ISO 8855 · SI</text>
+  <line x1="120" y1="670" x2="400" y2="670" stroke="#64748B" stroke-width="1.5"/>
+  <text x="260" y="694" text-anchor="middle" fill="#475569" font-family="ui-monospace,monospace" font-size="12">DATE OF COMPLETION</text>
+  <line x1="722" y1="670" x2="1002" y2="670" stroke="#64748B" stroke-width="1.5"/>
+  <text x="862" y="694" text-anchor="middle" fill="#475569" font-family="ui-monospace,monospace" font-size="12">SCORE</text>
+</svg>

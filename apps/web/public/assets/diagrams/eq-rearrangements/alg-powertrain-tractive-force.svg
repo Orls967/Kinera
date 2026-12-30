@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 279" width="480" height="279" role="img" aria-label="Rearranged: Wheel Tractive Force">
+  <rect x="0.75" y="0.75" width="478.5" height="277.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="462" height="3.5" fill="#A78BFA"/>
+  <text x="18" y="26" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700">SOLVE FOR SOMETHING ELSE · EQUATION 7 OF 29</text>
+  <text x="18" y="50" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700">Wheel Tractive Force</text>
+  <rect x="18" y="71" width="444" height="49.999999999999986" rx="6" fill="#0F172A" stroke="#22D3EE"/>
+  <text x="30" y="87" fill="#22D3EE" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">START FROM</text>
+  <text x="30" y="105" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="13.5">F = T_w / r_eff</text>
+  <rect x="18" y="131" width="444" height="71.75" rx="6" fill="#0F172A" stroke="#A78BFA"/>
+  <text x="30" y="147" fill="#A78BFA" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">REARRANGED</text>
+  <text x="30" y="165" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12.5">T_w = F·r_eff</text>
+  <text x="30" y="186.8" fill="#F8FAFC" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12.5">r_eff = T_w / F</text>
+  <rect x="18" y="212.75" width="444" height="50" rx="6" fill="#0F172A" stroke="#F59E0B"/>
+  <text x="30" y="228.75" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9.5" font-weight="700">REMEMBER</text>
+  <text x="30" y="246.8" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="12.5">A smaller tire gives more force from the same wheel torque.</text>
+</svg>
