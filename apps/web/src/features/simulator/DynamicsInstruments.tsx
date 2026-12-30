@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Pause, Play } from 'lucide-react';
+import { driveLayers } from '../../audio/mix';
+import { playSound, setLoops } from '../../audio/sound';
 import { Gauge } from '../../shared/Gauge';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { TimeSeriesFrame } from '../../types/kinera';
@@ -30,6 +32,8 @@ export function DynamicsInstruments({
   const simFrontBrakeBias = useKineraStore((s) => s.simFrontBrakeBias);
   const simAbsEnabled = useKineraStore((s) => s.simAbsEnabled);
   const simWheelMu = useKineraStore((s) => s.simWheelMu);
+  const configId = useKineraStore((s) => s.activeConfigId);
+  const gear = useKineraStore((s) => s.simDynamicsGear);
 
   useEffect(() => {
     setIndex(null);
@@ -68,6 +72,28 @@ export function DynamicsInstruments({
   const brake = braking ? Math.max(0.2, simBrakeDemand || 0.85) : trailBraking ? simBrakeDemand : 0;
   const steers = subTab === 'lateral' || subTab === 'traction';
   const mu = simWheelMu.reduce((a, b) => a + b, 0) / 4;
+  const absActive = simAbsEnabled && warnings.some((w) => w.code === 'INFO_ABS_ACTIVE');
+
+  // The run is heard only while it plays.
+  useEffect(() => {
+    setLoops(
+      'drive',
+      playing
+        ? driveLayers({ configId, frame, mu, throttle: braking || trailBraking ? 0 : simThrottle, brake, gear, absActive })
+        : [],
+    );
+  }, [playing, configId, frame, mu, braking, trailBraking, simThrottle, brake, gear, absActive]);
+  useEffect(() => () => setLoops('drive', []), []);
+
+  const togglePlay = () => {
+    setPlaying(!playing);
+    if (playing) return;
+    // The nose dips under braking and lifts at launch.
+    playSound('suspension-bump-compression', { gain: 0.5, delay: 0.1 });
+    if (brake > 0) playSound('brake-pad-bite-dry', { gain: 0.8 });
+    if (brake > 0 && configId.includes('.ev-')) playSound('ev-regen-decel-whine', { gain: 0.5 });
+  };
+
   const gTotal = Math.hypot(frame.accelLongMps2, frame.accelLatMps2) / G;
 
   return (
@@ -84,7 +110,7 @@ export function DynamicsInstruments({
         {(braking || trailBraking) && (
           <HudWidget
             id="abs"
-            value={{ state: !simAbsEnabled ? 'off' : warnings.some((w) => w.code === 'INFO_ABS_ACTIVE') ? 'active' : 'ready' }}
+            value={{ state: !simAbsEnabled ? 'off' : absActive ? 'active' : 'ready' }}
             height={78}
           />
         )}
@@ -105,7 +131,7 @@ export function DynamicsInstruments({
         <button
           type="button"
           className="kin-btn kin-btn-sm"
-          onClick={() => setPlaying((p) => !p)}
+          onClick={togglePlay}
           aria-label={playing ? 'Pause playback' : 'Play the run'}
         >
           {playing ? <Pause size={13} /> : <Play size={13} />}

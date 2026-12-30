@@ -107,6 +107,44 @@ function Settings() {
           />
         </label>
       ))}
+      <div className="kin-setting">
+        <div>
+          <strong>{t('Sound')}</strong>
+          <p>{t('Engine, road and part sounds, and short tones for the controls.')}</p>
+        </div>
+        <button
+          type="button"
+          className={`kin-btn kin-btn-sm ${ui.muted ? '' : 'kin-btn-primary'}`}
+          aria-pressed={!ui.muted}
+          onClick={() => ui.setPreference({ muted: !ui.muted })}
+        >
+          {t(ui.muted ? 'Sound is off' : 'Sound is on')}
+        </button>
+      </div>
+      {!ui.muted && (
+        <>
+          <label className="kin-setting">
+            <strong>{t('Volume')}</strong>
+            <input
+              type="range"
+              className="kin-range"
+              style={{ maxWidth: 220 }}
+              min={0}
+              max={1}
+              step={0.05}
+              value={ui.volume}
+              onChange={(e) => ui.setPreference({ volume: Number(e.target.value) })}
+            />
+          </label>
+          <label className="kin-setting">
+            <div>
+              <strong>{t('Room sound')}</strong>
+              <p>{t('A quiet background on the 3D and simulator pages.')}</p>
+            </div>
+            <input type="checkbox" checked={ui.ambience} onChange={(e) => ui.setPreference({ ambience: e.target.checked })} />
+          </label>
+        </>
+      )}
       {Boolean(navigator.serviceWorker?.controller) && (
         <StateArt name="state-offline-ready" alt={t('Ready for offline use. The simulator works without internet.')} width={240} />
       )}

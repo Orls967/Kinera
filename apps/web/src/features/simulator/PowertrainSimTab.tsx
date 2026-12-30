@@ -8,6 +8,7 @@ import { EngineeringChart } from '../../shared/EngineeringChart';
 import { Gauge } from '../../shared/Gauge';
 import { EquationDrawer } from '../../shared/EquationDrawer';
 import { Icon } from '../../shared/Icon';
+import { EngineSound } from './EngineSound';
 import { SurfacePicker } from './SurfacePicker';
 import { InputParamHelp, OutputMetricHelp } from '../../shared/ParamHelp';
 import { useKineraStore } from '../../store/useKineraStore';
@@ -190,6 +191,7 @@ export function PowertrainSimTab() {
         </div>
 
         <div className="kin-panel-body">
+          <EngineSound ev={isEv} />
           <div className="kin-slider-row">
             <div className="kin-slider-label">
               <span style={{ display: 'inline-flex', alignItems: 'center' }}>

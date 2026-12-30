@@ -9,6 +9,7 @@ import {
   HelpCircle,
 } from 'lucide-react';
 import type { ReactNode } from 'react';
+import { useSoundscape } from '../audio/useSoundscape';
 import { assetUrl } from '../assets/assets';
 import { VEHICLE_CONFIGURATIONS } from '../data/configs';
 import { useLoadLanguage, useT } from '../i18n/useT';
@@ -45,6 +46,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   const t = useT();
   useLoadLanguage();
   useShortcuts();
+  useSoundscape();
 
   return (
     <div className="kin-app-shell">

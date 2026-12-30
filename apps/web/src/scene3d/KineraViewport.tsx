@@ -155,6 +155,9 @@ export function KineraViewport({
       ref={stageRef}
       className="kin-viewport-stage"
       style={{ height }}
+      tabIndex={0}
+      role="group"
+      aria-label={`3D view of ${config.code}. Keys 1 to 7 change the camera, question mark lists all keys.`}
       data-testid="kinera-3d-viewport"
     >
       <Canvas

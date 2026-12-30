@@ -9,6 +9,10 @@ interface Preferences {
   /** Color-blind safe charts and scales. */
   colorSafe: boolean;
   muted: boolean;
+  /** 0 to 1. */
+  volume: number;
+  /** Quiet room sound behind the 3D and simulator pages. */
+  ambience: boolean;
   shortcuts: boolean;
   tourSeen: boolean;
 }
@@ -24,7 +28,7 @@ interface UiState extends Preferences {
 }
 
 const KEY = 'kinera.preferences';
-const DEFAULTS: Preferences = { lang: 'en', colorSafe: false, muted: true, shortcuts: true, tourSeen: false };
+const DEFAULTS: Preferences = { lang: 'en', colorSafe: false, muted: true, volume: 0.6, ambience: true, shortcuts: true, tourSeen: false };
 
 function readPreferences(): Preferences {
   try {
@@ -33,6 +37,8 @@ function readPreferences(): Preferences {
       lang: saved.lang === 'id' ? 'id' : 'en',
       colorSafe: saved.colorSafe === true,
       muted: saved.muted !== false,
+      volume: typeof saved.volume === 'number' ? Math.min(1, Math.max(0, saved.volume)) : DEFAULTS.volume,
+      ambience: saved.ambience !== false,
       shortcuts: saved.shortcuts !== false,
       tourSeen: saved.tourSeen === true,
     };
@@ -49,9 +55,9 @@ export const useUiStore = create<UiState>((set, get) => ({
   help: null,
   setPreference: (patch) => {
     set(patch);
-    const { lang, colorSafe, muted, shortcuts, tourSeen } = get();
+    const { lang, colorSafe, muted, volume, ambience, shortcuts, tourSeen } = get();
     try {
-      localStorage.setItem(KEY, JSON.stringify({ lang, colorSafe, muted, shortcuts, tourSeen }));
+      localStorage.setItem(KEY, JSON.stringify({ lang, colorSafe, muted, volume, ambience, shortcuts, tourSeen }));
     } catch {
       // Private windows may refuse storage; the choice then lasts for this visit.
     }

@@ -1,6 +1,8 @@
-import { Download } from 'lucide-react';
+import { Download, Volume2 } from 'lucide-react';
 import { useMemo, useRef, useState } from 'react';
 import { assetUrl } from '../assets/assets';
+import { playCurve } from '../audio/chartTune';
+import { unmute } from '../audio/sound';
 import { useUiStore } from '../store/useUiStore';
 import { safeStyle } from './colorSafe';
 import { saveBlob, svgToPng } from './saveFile';
@@ -154,6 +156,18 @@ export function EngineeringChart({
               {s.label}
             </span>
           ))}
+          <button
+            type="button"
+            className="kin-icon-btn"
+            aria-label={`Hear chart: ${title}. ${series[0]?.label ?? ''} as rising and falling tones`}
+            title={`Hear ${series[0]?.label ?? 'the line'} as tones`}
+            onClick={() => {
+              unmute();
+              playCurve(series[0]?.points ?? [], bounds.minY, bounds.maxY);
+            }}
+          >
+            <Volume2 size={13} />
+          </button>
           <button
             type="button"
             className="kin-icon-btn"

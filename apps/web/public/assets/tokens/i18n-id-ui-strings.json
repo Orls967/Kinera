@@ -108,6 +108,10 @@
     "EV Engineering (8)": "Mobil listrik (8)",
     "Search insights...": "Cari topik...",
     "Search library modules...": "Cari modul...",
-    "Clear the filter": "Hapus filter"
+    "Clear the filter": "Hapus filter",
+    "Engine, road and part sounds, and short tones for the controls.": "Suara mesin, jalan, dan komponen, serta nada pendek untuk tombol.",
+    "Volume": "Volume",
+    "Room sound": "Suara ruangan",
+    "A quiet background on the 3D and simulator pages.": "Latar pelan di halaman 3D dan simulator."
   }
 }

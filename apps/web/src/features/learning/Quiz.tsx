@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react';
 import { assetUrl } from '../../assets/assets';
 import { useAssetJson } from '../../assets/useAssetJson';
 import { EQUATIONS } from '../../data/equations';
+import { playSound } from '../../audio/sound';
 import { AssetImage } from '../../shared/AssetImage';
 import { printHtml } from '../../shared/saveFile';
 import type { Problem } from '../../assets/learningAssets';
@@ -126,7 +127,10 @@ function QuizRound({ path, title, certificate, onAgain }: { path: string; title:
         {q.options.map((option, i) => {
           const state = !answered ? '' : i === q.correctIndex ? 'right' : i === pick ? 'wrong' : '';
           return (
-            <button key={option} type="button" className="kin-quiz-option" data-state={state} disabled={answered} onClick={() => setPicks([...picks, i])}>
+            <button key={option} type="button" className="kin-quiz-option" data-state={state} disabled={answered} onClick={() => {
+                setPicks([...picks, i]);
+                if (i === q.correctIndex) playSound('ui-quiz-correct-chime');
+              }}>
               <span>{option}</span>
               {state === 'right' && <Check size={15} aria-label="Correct answer" />}
               {state === 'wrong' && <X size={15} aria-label="Your answer, not correct" />}

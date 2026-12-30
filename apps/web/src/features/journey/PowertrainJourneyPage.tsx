@@ -5,6 +5,8 @@ import { buildJourneyStagesForConfig } from '../../data/animations';
 import { COMPONENT_BY_ID } from '../../data/components';
 import { CONFIG_BY_ID } from '../../data/configs';
 import { EQUATIONS } from '../../data/equations';
+import { STAGE_SOUNDS } from '../../audio/mix';
+import { playSound, setLoops } from '../../audio/sound';
 import { KineraViewport } from '../../scene3d/KineraViewport';
 import { AssetImage } from '../../shared/AssetImage';
 import { Gauge as Dial } from '../../shared/Gauge';
@@ -106,6 +108,15 @@ export function PowertrainJourneyPage() {
     }, intervalMs);
     return () => window.clearInterval(id);
   }, [journeyPlaying, journeySpeed, stages.length, setJourneyStepIndex]);
+
+  // Each step has its own sound while the journey plays.
+  const stageId = currentStage?.id;
+  useEffect(() => {
+    const sound = journeyPlaying && stageId ? STAGE_SOUNDS[stageId] : undefined;
+    if (sound?.open) playSound(sound.open, { gain: 0.8 });
+    setLoops('journey', sound?.loops ?? []);
+    return () => setLoops('journey', []);
+  }, [journeyPlaying, stageId]);
 
   // Keep telemetry synchronized with shared Rust/WASM powertrain solver
   useEffect(() => {

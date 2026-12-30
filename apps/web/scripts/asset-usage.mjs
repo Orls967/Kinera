@@ -54,7 +54,7 @@ function scan(file) {
 
 /**
  * Names under which the 3D code and its catalogs know a file: a model without its detail level,
- * a texture set by its folder, a vertex shader by its fragment shader, an icon by its name.
+ * a texture set by its folder, a vertex shader by its fragment shader, an icon or a sound by its name.
  */
 function aliases(file) {
   const model = /^assets\/models\/(?:lod\d\/)?(?:components\/)?(.+?)(?:\.(?:high|med|low))?\.glb$/.exec(file);
@@ -63,6 +63,8 @@ function aliases(file) {
   if (texture) return [`${texture[1]}/${texture[2]}`, texture[2], texture[2].replace(/^surface-/, '')];
   const icon = /^assets\/ui\/icons\/(.+)\.svg$/.exec(file);
   if (icon) return [icon[1]];
+  const sound = /^assets\/audio\/.+\/([^/]+)\.\w+$/.exec(file);
+  if (sound) return [sound[1]];
   return file.endsWith('.vert') ? [file.replace(/vert$/, 'frag')] : [];
 }
 

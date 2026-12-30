@@ -17,6 +17,9 @@ import { EQUATIONS } from '../../data/equations';
 import { ENGINEERING_INSIGHTS } from '../../data/insights';
 import { TECHNICAL_LIBRARY_MODULES } from '../../data/library';
 import { REFERENCES } from '../../data/references';
+import { ListenButton } from '../../audio/ListenButton';
+import { partSound } from '../../audio/mix';
+import { playSound, unmute } from '../../audio/sound';
 import { AssetImage } from '../../shared/AssetImage';
 import { Icon } from '../../shared/Icon';
 import { KatexMath } from '../../shared/KatexMath';
@@ -64,6 +67,7 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
   const setSelectedInsightId = useKineraStore((s) => s.setSelectedInsightId);
   const setSelectedLibraryModuleId = useKineraStore((s) => s.setSelectedLibraryModuleId);
 
+  const sound = partSound(selectedComp.id);
   const know = COMPONENT_KNOWLEDGE[selectedComp.id];
 
   const upstreamRels = selectedComp.relationships.filter(
@@ -116,6 +120,18 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
         <div style={{ fontSize: '0.73rem', color: 'var(--text-muted)' }}>
           {know?.classification ?? selectedComp.category} · {selectedComp.subsystemId}
         </div>
+        {sound && (
+          <div style={{ marginTop: '0.35rem' }}>
+            <ListenButton
+              label="Hear this part"
+              onClick={() => {
+                unmute();
+                playSound(sound);
+              }}
+              testId="part-listen"
+            />
+          </div>
+        )}
         </div>
       </div>
 
