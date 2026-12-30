@@ -6,6 +6,8 @@
 
 ---
 
+![A slider moves. What happens next?](../../apps/web/public/assets/docs/architecture/arch-rust-wasm-worker-pipeline.svg)
+
 ## 1. Purpose
 
 Defines internal crate structure, public WASM ABI functions, SI unit enforcement, deterministic solver layout, panic-free error handling, and versioning for the Rust/WASM simulation engine (`kinera-sim`).

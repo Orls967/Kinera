@@ -17,6 +17,7 @@ const PowertrainJourneyPage = lazy(() =>
 const SimulatorPage = lazy(() => import('./features/simulator/SimulatorPage').then((m) => ({ default: m.SimulatorPage })));
 const InsightsPage = lazy(() => import('./features/insights/InsightsPage').then((m) => ({ default: m.InsightsPage })));
 const LibraryPage = lazy(() => import('./features/library/LibraryPage').then((m) => ({ default: m.LibraryPage })));
+const ResourcesPage = lazy(() => import('./features/resources/ResourcesPage').then((m) => ({ default: m.ResourcesPage })));
 
 function NotFound() {
   return (
@@ -66,6 +67,7 @@ export function App() {
               <Route path="/simulator/*" element={<SimulatorPage />} />
               <Route path="/insights" element={<InsightsPage />} />
               <Route path="/library" element={<LibraryPage />} />
+              <Route path="/resources" element={<ResourcesPage />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
             </Suspense>

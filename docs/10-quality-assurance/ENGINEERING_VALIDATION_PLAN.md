@@ -90,3 +90,47 @@ Using Matched Baseline presets (`vehicleMassKg = 1550 kg`, `dragCoefficient = 0.
 - [`SIMULATION_TEST_CASES.md`](SIMULATION_TEST_CASES.md)
 - [`../04-vehicle-dynamics/LATERAL_DYNAMICS_BICYCLE_MODEL.md`](../04-vehicle-dynamics/LATERAL_DYNAMICS_BICYCLE_MODEL.md)
 - [`../03-powertrain-engineering/DRIVETRAIN_EFFICIENCY_MODEL.md`](../03-powertrain-engineering/DRIVETRAIN_EFFICIENCY_MODEL.md)
+
+---
+
+## Result Cards
+
+Each card shows the input, the expected answer and what the engine returned. They are rebuilt with `npm run assets:docs`, and `apps/web/tests/qa-cases.test.ts` runs the same cases.
+
+![TEST-EDGE-001: Engine standing still](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-001-zero-rpm.svg)
+
+![TEST-EDGE-002: Closed throttle](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-002-zero-torque.svg)
+
+![TEST-EDGE-003: Steering while parked](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-003-zero-speed-steer.svg)
+
+![TEST-EDGE-004: Neutral at speed](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-004-zero-tractive.svg)
+
+![TEST-EDGE-005: Past the redline](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-005-over-redline.svg)
+
+![TEST-EDGE-006: A gear that does not exist](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-006-invalid-gear.svg)
+
+![TEST-EDGE-007: Impossible gear ratio](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-007-extreme-ratios.svg)
+
+![TEST-EDGE-008: Zero efficiency](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-008-invalid-efficiency.svg)
+
+![TEST-EDGE-009: Empty battery](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-009-battery-depleted.svg)
+
+![TEST-EDGE-010: Zero pack voltage](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-010-invalid-voltage.svg)
+
+![TEST-EDGE-011: A 50 kg car](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-011-invalid-mass.svg)
+
+![TEST-EDGE-012: Rolling downhill](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-012-downhill-grade.svg)
+
+![TEST-EDGE-013: Too steep to climb](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-013-steep-45pct-grade.svg)
+
+![TEST-EDGE-014: No grip at all](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-014-zero-mu-ice.svg)
+
+![TEST-EDGE-015: Inner wheels lift](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-015-zero-normal-load.svg)
+
+![TEST-EDGE-016: Steering past the lock](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-016-invalid-steering.svg)
+
+![TEST-EDGE-017: Time step too large](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-017-extreme-dt.svg)
+
+![TEST-EDGE-018: Path that stops short](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-018-disconnected-drivetrain.svg)
+
+![TEST-EDGE-019: Low range on an electric car](../../apps/web/public/assets/diagrams/qa-validation/qa-test-edge-019-unsupported-topology.svg)

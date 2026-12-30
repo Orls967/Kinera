@@ -239,7 +239,7 @@ export function VehicleAnatomyPage() {
 
       {/* Center Stage: 3D Viewport + Camera Bar + Telemetry */}
       <section style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem', minWidth: 0 }}>
-        <div style={{ position: 'relative', flex: 1, minHeight: 520 }}>
+        <div className="kin-stage">
           <KineraViewport height="100%" studio />
 
           {/* Top-left Active Config & Telemetry HUD */}
@@ -248,6 +248,7 @@ export function VehicleAnatomyPage() {
               position: 'absolute',
               top: '0.65rem',
               left: '0.65rem',
+              right: '8.5rem',
               display: 'flex',
               gap: '0.4rem',
               flexWrap: 'wrap',

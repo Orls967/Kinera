@@ -6,6 +6,8 @@
 
 ---
 
+![Acceptance criteria AC-001 to AC-022 by subject](../../apps/web/public/assets/docs/product-ops/doc-01-acceptance-criteria-tree.svg)
+
 ## 1. Purpose
 
 Defines objective, pass/fail V1 release acceptance criteria (`AC-001`–`AC-022`) mapped directly to PRD, Functional, and Non-Functional requirements along with their required verification methods.

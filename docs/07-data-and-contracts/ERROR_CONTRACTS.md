@@ -6,6 +6,10 @@
 
 ---
 
+![Errors and warnings are different things](../../apps/web/public/assets/docs/architecture/arch-error-envelope-contract.svg)
+
+![Checks before the physics runs](../../apps/web/public/assets/docs/contracts-qa/doc-07-error-validation-pipeline.svg)
+
 ## 1. Purpose
 
 Defines the unified `ErrorEnvelope` structure and canonical error/warning codes shared across Rust/WASM, Web Worker, Frontend Registry Validation, 3D Asset Loading, and optional FastAPI (`KIN-DATA-022`–`KIN-DATA-023`).

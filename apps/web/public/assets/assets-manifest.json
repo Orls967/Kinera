@@ -11,19 +11,19 @@
           "path": "./assets/models/shells/body-passenger.high.glb",
           "bytes": 26804,
           "triangles": 648,
-          "sha256": "1cbce698c6fe5bc7b3fe27d9f088f151a47488a75013f1943e21e39f8897ce1d"
+          "sha256": "12d1c9941b6651e019049544b394d740ceb73c44a814ca1c410084c06c29fabd"
         },
         "med": {
           "path": "./assets/models/shells/body-passenger.med.glb",
           "bytes": 18356,
           "triangles": 288,
-          "sha256": "85b9bf9fe5a60abfe4a3088655ed1fff73d2e28af8fa08a668e41a72d002cf1b"
+          "sha256": "70e10d6b0271b6e178dc33f8db9d9debefa3dca9e4bbe5f80b41fb423d2d5261"
         },
         "low": {
           "path": "./assets/models/shells/body-passenger.low.glb",
           "bytes": 16512,
           "triangles": 216,
-          "sha256": "13b7b2c45aa4a4597465726a98c9af88e18d2a3d49e5d3a6dc22f7c8b274dc9c"
+          "sha256": "c3172ca21b205f4a775c93aa3cf0cf04514ebd25a17fd93f7a05816e7eacb8b6"
         }
       },
       "canonicalIds": [
@@ -38,19 +38,19 @@
           "path": "./assets/models/shells/body-utility-4wd.high.glb",
           "bytes": 31876,
           "triangles": 728,
-          "sha256": "e952e1bbab1ac117c091b1687ca5cb861f635aca6cfb7a13f277d650c3ff1482"
+          "sha256": "6ebb00a5540f9450468060612a5b54486fd6652e2c8271cb6be793933f187c69"
         },
         "med": {
           "path": "./assets/models/shells/body-utility-4wd.med.glb",
           "bytes": 23428,
           "triangles": 368,
-          "sha256": "0f91039c8cc073bce53f2533f84e8bdb991278306de84e0a3086842316ca80f4"
+          "sha256": "2dce29d92b9f78eb777d22e9ecce0c7b823c90c2a8118cdedcd6adc5e04337f8"
         },
         "low": {
           "path": "./assets/models/shells/body-utility-4wd.low.glb",
           "bytes": 21584,
           "triangles": 296,
-          "sha256": "cd163e6aa79bf335fae79254338eb2916061517e50ee8957b706b8ad8a67d5f3"
+          "sha256": "b6ee028e63ce57678b1a3b4382430fa29ddd4fa4179c1936ffd748131d928432"
         }
       },
       "canonicalIds": [
@@ -65,19 +65,19 @@
           "path": "./assets/models/assemblies/shared-chassis-wheels.high.glb",
           "bytes": 1666444,
           "triangles": 40724,
-          "sha256": "4f94ee55d149ac005026ad312476cb688d8889fc6919f3be64b2f928e1b00943"
+          "sha256": "ebd9d367396c719ee652d1c1520bec43f7d8c9e2ae07a18911551126f926ada7"
         },
         "med": {
           "path": "./assets/models/assemblies/shared-chassis-wheels.med.glb",
           "bytes": 1170676,
           "triangles": 24924,
-          "sha256": "b761b7e9ff946d55352921d321a21f63c2222462340ba47e27f304f3b3f5863d"
+          "sha256": "4d9ba94b11e0ea78d7f723dd3c241fb5c56f2288d0ed72b5a5f2fd2e7a8951a9"
         },
         "low": {
           "path": "./assets/models/assemblies/shared-chassis-wheels.low.glb",
           "bytes": 945504,
           "triangles": 18284,
-          "sha256": "b5547491b23e25c86ad0e864c5cc0c94c458e8352de62744dcab3decc49dfcbb"
+          "sha256": "bc1e457129aeef6224ba4faf11e8f238c58ca0f6ae8856c855a88cf1faf621fa"
         }
       },
       "canonicalIds": [
@@ -114,19 +114,19 @@
           "path": "./assets/models/assemblies/chassis-ladder-4wd.high.glb",
           "bytes": 596596,
           "triangles": 17156,
-          "sha256": "4f20cae21d834b908a263e0f94f7e9ae6a6204a5498672c707f7212cc78462a3"
+          "sha256": "f6982aca4028c517cc132dcc9b1777a32f9026fb97418de7e4dd5eddbe445c5f"
         },
         "med": {
           "path": "./assets/models/assemblies/chassis-ladder-4wd.med.glb",
           "bytes": 409436,
           "triangles": 9828,
-          "sha256": "99a373e91678e1c9cf798c0df8f186cde9de22be901910bcfe35e0510e2135ca"
+          "sha256": "4f12bb764221e29f5c08719ee13900f47d600051a62486359b3411162a98d325"
         },
         "low": {
           "path": "./assets/models/assemblies/chassis-ladder-4wd.low.glb",
           "bytes": 316580,
           "triangles": 6404,
-          "sha256": "37d2b0588e1dfd11a4b4a7fe8f4f79f7b57c04c80f7838dc575b641417ea822f"
+          "sha256": "cf0bbffd8f9318267998d98bbae58238662d6dc06d2d960ba13cb756a5bfd608"
         }
       },
       "canonicalIds": [
@@ -146,19 +146,19 @@
           "path": "./assets/models/assemblies/ice-inline4-cutaway.high.glb",
           "bytes": 736616,
           "triangles": 16400,
-          "sha256": "e53ef30785f356b5ea993113a53154056ae740875604031ef62818b511881a18"
+          "sha256": "d09347b88367ac024f16d8bdf33dcc2d56ed72094d78d1d6b4247a4885f39ee8"
         },
         "med": {
           "path": "./assets/models/assemblies/ice-inline4-cutaway.med.glb",
           "bytes": 586364,
           "triangles": 11296,
-          "sha256": "0223cddb6ccefe30aba4352d4abc3d16cb43df8f26a8a10ee769d52dd747258e"
+          "sha256": "2979d6c03772af1b921540e749e1056ecb866c622ba40daa2b4730c77fc32303"
         },
         "low": {
           "path": "./assets/models/assemblies/ice-inline4-cutaway.low.glb",
           "bytes": 507004,
           "triangles": 9324,
-          "sha256": "99152cb7d8a66aadec95d9e4c3330b5e7276211b2345b828b1e0f0934738e6d2"
+          "sha256": "5651f436ffd036dde68f9812a1caf231433a45e49e6de70b08240b24c23dab77"
         }
       },
       "canonicalIds": [
@@ -184,19 +184,19 @@
           "path": "./assets/models/assemblies/ice-drivetrain-fwd.high.glb",
           "bytes": 1282868,
           "triangles": 21512,
-          "sha256": "f41da26df407c2259935762d82f070b4283ab580ee3073cdcb10744e655d34bf"
+          "sha256": "454014162e2db1e6861303d723501395b0a85560936184579220bf2dfebc8b38"
         },
         "med": {
           "path": "./assets/models/assemblies/ice-drivetrain-fwd.med.glb",
           "bytes": 818244,
           "triangles": 15232,
-          "sha256": "6654d8b41196a2b494938710ceca576ee43b7320f03e9793cc39f9903f241c40"
+          "sha256": "6ce043c6b0090a4be7270c62dba67292b629c85231e7e93dd444f8a9a5dc7cdb"
         },
         "low": {
           "path": "./assets/models/assemblies/ice-drivetrain-fwd.low.glb",
           "bytes": 627280,
           "triangles": 11972,
-          "sha256": "b857cdf00c3c25a2d590418167a0fbc6cd6a53729dfbaf65e0de29126da017cc"
+          "sha256": "16cd837a43ce95bea3e35a3bcbb5ec657ad93c7749b03ad335e7b2b2682076f7"
         }
       },
       "canonicalIds": [
@@ -217,19 +217,19 @@
           "path": "./assets/models/assemblies/ice-drivetrain-rwd.high.glb",
           "bytes": 1480560,
           "triangles": 24512,
-          "sha256": "681764aad75fd8cc39645ab3ab30f44fc5bae6dda9241926e6c1f6345364232e"
+          "sha256": "97683b4303b35ac82ed3f236bdb03ba81ac774d94c163356426a5898ceb879c2"
         },
         "med": {
           "path": "./assets/models/assemblies/ice-drivetrain-rwd.med.glb",
           "bytes": 928568,
           "triangles": 17120,
-          "sha256": "b7d547fccec1a90cde2b758d563507dc7c53bb2a4bfccf9fb89b6b53fb751cfd"
+          "sha256": "89e68e350cc6fef4cac49bbc42df07211c19ad1c32c99e0f149482a379cff6cb"
         },
         "low": {
           "path": "./assets/models/assemblies/ice-drivetrain-rwd.low.glb",
           "bytes": 713480,
           "triangles": 13468,
-          "sha256": "8f155fc08f249a3daa6efc100cc8c197b959bab580593d80a5fc75eea918b225"
+          "sha256": "c82f9bc8948b1775272af3a801a1d88bfa63f76a739fb1134cbf60a3ed7dfe90"
         }
       },
       "canonicalIds": [
@@ -252,19 +252,19 @@
           "path": "./assets/models/assemblies/ice-drivetrain-awd.high.glb",
           "bytes": 2022236,
           "triangles": 30576,
-          "sha256": "18cccd74aa3aef771774502b9e2ca7dd05d70d06e422fff8b1c2b85754787a87"
+          "sha256": "41c012452dcdf6a94e0ed31564fa3105d83fe766211693705cc82e57f65ac546"
         },
         "med": {
           "path": "./assets/models/assemblies/ice-drivetrain-awd.med.glb",
           "bytes": 1276508,
           "triangles": 21872,
-          "sha256": "030bb1d8354b3f06f969ed6e823f4a3677a3eaf8e5d4ca57e59dd352a679a98c"
+          "sha256": "675ccf53ce0de420c6ecb7e9ffd63c277eb701d2494ddc38757b0deaae57f1f0"
         },
         "low": {
           "path": "./assets/models/assemblies/ice-drivetrain-awd.low.glb",
           "bytes": 968764,
           "triangles": 16860,
-          "sha256": "5d5ec307e6076cc0218e04fb6706e5180d996ecd2135c3a4e6a72e9acaca25af"
+          "sha256": "b767b8e703170b6b8cdbb3ef9bef7311fb3c4f5585d8720dac75f61eca423745"
         }
       },
       "canonicalIds": [
@@ -291,19 +291,19 @@
           "path": "./assets/models/assemblies/ice-drivetrain-4wd.high.glb",
           "bytes": 2050040,
           "triangles": 31424,
-          "sha256": "d151cd7696c94b10418cf36e548ef24583fd9e06ad82f5efd49674015c53bfe6"
+          "sha256": "27df6b2a5e4f65654a437614b90ade9328d98151090f865dfad0a72f8fd02160"
         },
         "med": {
           "path": "./assets/models/assemblies/ice-drivetrain-4wd.med.glb",
           "bytes": 1330700,
           "triangles": 22904,
-          "sha256": "b4eda7b85d0a31441b1db22fc04dac3d80c818146c79931b30500d7a9c61464e"
+          "sha256": "7583b7bcb552fa321e0c13c709e586e6bbf7c66f06cef07f23a3bee9e2e7fb85"
         },
         "low": {
           "path": "./assets/models/assemblies/ice-drivetrain-4wd.low.glb",
           "bytes": 1008884,
           "triangles": 17644,
-          "sha256": "94e47cfdd3627a7a50e6f2cd39935ebf8e253e67c7dc81fbe6d7c34df2af88ee"
+          "sha256": "ccc93441063b88397bd0062ef7555776ab86b90b8893646838f7075254e3005b"
         }
       },
       "canonicalIds": [
@@ -330,19 +330,19 @@
           "path": "./assets/models/assemblies/ev-battery-pack.high.glb",
           "bytes": 167940,
           "triangles": 2600,
-          "sha256": "ea7ddbf7452cb4ecaa2cc412f8d873c4932fd485776858f8c65490c871d80048"
+          "sha256": "50850d64f4496cb4124a67520be6b41863195ed8b82170c27782f7850e5fc1d7"
         },
         "med": {
           "path": "./assets/models/assemblies/ev-battery-pack.med.glb",
           "bytes": 155960,
           "triangles": 2120,
-          "sha256": "c8ba195abd24a97df70f28bea4e5ac32a7dc6433cd197b3a386e3730becab1f2"
+          "sha256": "37bd1af14d0bf627babb411c528b5619d11a27ab84de344a404e851a6fa024e7"
         },
         "low": {
           "path": "./assets/models/assemblies/ev-battery-pack.low.glb",
           "bytes": 149188,
           "triangles": 1848,
-          "sha256": "39fdf90c54fa77d6a12d26e8a12ce2f2993e7d60a6ef586551c4fb7df2808aa3"
+          "sha256": "f39a6559bdade72bd5d1b0cfd541d792d7429c9bdb47f577aed3ac86efa23e29"
         }
       },
       "canonicalIds": [
@@ -362,19 +362,19 @@
           "path": "./assets/models/assemblies/ev-e-axle-front.high.glb",
           "bytes": 844788,
           "triangles": 14992,
-          "sha256": "42d321bebfebcbbf38144b3ab5a835fc8189367168bb242732fdc36c227c0276"
+          "sha256": "5c6c2c085798813da6d8348b7873fa880f702cdda4a3b3df2247a4798bd34202"
         },
         "med": {
           "path": "./assets/models/assemblies/ev-e-axle-front.med.glb",
           "bytes": 572600,
           "triangles": 10808,
-          "sha256": "841511399f9538034576bf93124cd0820f167a6609bfdc99d04f29a8400e04f3"
+          "sha256": "77886f4c179fa1e77e3355567fa6405470b0489f00e2a6110d17c2e2b31757aa"
         },
         "low": {
           "path": "./assets/models/assemblies/ev-e-axle-front.low.glb",
           "bytes": 455288,
           "triangles": 8840,
-          "sha256": "0e00f108292124d7b9981ca8f6c82dee0b29f980046ca7940c8e341da16efadb"
+          "sha256": "2e3386e60a6559fd40bf5757aee801e63de9a44ae8c57e130b8193ebaba07a0c"
         }
       },
       "canonicalIds": [
@@ -395,19 +395,19 @@
           "path": "./assets/models/assemblies/ev-e-axle-rear.high.glb",
           "bytes": 844784,
           "triangles": 14992,
-          "sha256": "9e05da6a4bba1ab4732eb551cc6daaf16a846ac7050c1b045e2358bb1318929c"
+          "sha256": "3805d4aeadb4a14042ea961d140a3945c49f8e817027e2def52e223c1331a676"
         },
         "med": {
           "path": "./assets/models/assemblies/ev-e-axle-rear.med.glb",
           "bytes": 572600,
           "triangles": 10808,
-          "sha256": "31fd25e7624be92ca86dacad7ed49577a13a53292e736a564613b09c661740a4"
+          "sha256": "7f741b97cbcbd5ff8f06a22f038226d496e5c28096490850e3cb6cdd0ef6d836"
         },
         "low": {
           "path": "./assets/models/assemblies/ev-e-axle-rear.low.glb",
           "bytes": 455288,
           "triangles": 8840,
-          "sha256": "16a3bb60b90501934e59f726f8e28eab5463733ae655ba6e25fece7f8c11e558"
+          "sha256": "d525b365f30995956713ed52e7be3bbb754283a6239ec3d919823871126ae212"
         }
       },
       "canonicalIds": [
@@ -427,7 +427,7 @@
       "path": "./assets/models/components/structure/unibody.glb",
       "bytes": 65628,
       "triangles": 1092,
-      "sha256": "69f063bf61bec22b6ae37a27f77ef67266666485e49293d59945d34cddc7dfda",
+      "sha256": "426a1cac3e3dfc345a23d032da83146e1d902005ae7aad89a42ab32f6702a505",
       "extras": {
         "canonicalId": "vehicle.structure.unibody",
         "layer": "structure",
@@ -467,7 +467,7 @@
       "path": "./assets/models/components/structure/front-subframe.glb",
       "bytes": 24560,
       "triangles": 252,
-      "sha256": "8122c83016c8186d49a46d0370c750b47340780ad89d558d5f50d592738f4d60",
+      "sha256": "f7d73e3015dd785113afec009414a3b2b681e917577a9dc0c21c5dcbbbb7e3fa",
       "extras": {
         "canonicalId": "vehicle.structure.front-subframe",
         "layer": "structure",
@@ -486,7 +486,7 @@
       "path": "./assets/models/components/structure/rear-subframe.glb",
       "bytes": 22936,
       "triangles": 240,
-      "sha256": "ac1eb3fef694bb611448724de5073ae3c68dae1dc45b832290ee9b73f09ab25b",
+      "sha256": "97b002f0ab84bc50eca8ea0f1f4172519533a65ef5edd4ba28a0e935e9f7418a",
       "extras": {
         "canonicalId": "vehicle.structure.rear-subframe",
         "layer": "structure",
@@ -505,7 +505,7 @@
       "path": "./assets/models/components/structure/powertrain-mounts.glb",
       "bytes": 30764,
       "triangles": 412,
-      "sha256": "361a322ff70623ebcc7d13e9f1b8a9ea19d5fe08b6038616232801ab5b35c17e",
+      "sha256": "864045bb0520806f0be2178efe0cb26afc77d3a82921ed6ecbb7e43e4f814f0a",
       "extras": {
         "canonicalId": "vehicle.structure.powertrain-mounts",
         "layer": "structure",
@@ -524,7 +524,7 @@
       "path": "./assets/models/components/ice/engine-assembly-envelope.glb",
       "bytes": 28696,
       "triangles": 560,
-      "sha256": "7d88018e21e7c13dec71f1b4a09d5d9fe626b245a36087c02b5910c09699d63c",
+      "sha256": "62b217aa39ec76cd1b99041a20ac1c56aaa034a338e9bf1b76c38c9f58ae8239",
       "extras": {
         "canonicalId": "ice.engine.assembly",
         "layer": "powerplant",
@@ -543,7 +543,7 @@
       "path": "./assets/models/components/ice/engine-block.glb",
       "bytes": 49256,
       "triangles": 764,
-      "sha256": "9c83c6da65037010f978d23b1d30793bd1da6cb4e2cd544635dd83870ab2ad64",
+      "sha256": "d44a4501a90bd6fb04882c296ea4fd6ece58123b86c98e8fc1d502a3ce1ab6d8",
       "extras": {
         "canonicalId": "ice.engine.block",
         "layer": "powerplant",
@@ -563,7 +563,7 @@
       "path": "./assets/models/components/ice/engine-cylinder-head.glb",
       "bytes": 24908,
       "triangles": 232,
-      "sha256": "718f4ca6a58e0c570e8fb415fd36d2b18c87a802e9659a9895dd49beda64204b",
+      "sha256": "845de40915773e5e38637978df199a6d5f1475da98fdd5720ae6ee58cfacbfec",
       "extras": {
         "canonicalId": "ice.engine.cylinder-head",
         "layer": "powerplant",
@@ -583,7 +583,7 @@
       "path": "./assets/models/components/ice/engine-piston.glb",
       "bytes": 41436,
       "triangles": 1200,
-      "sha256": "68287d13b8c6b872c29ee216474f02b371ab2c4922e8a4023106fb31dc48ef43",
+      "sha256": "b51cb08052a397f695631cb232f0c0a19841222556375badeeb31fd79c88448d",
       "extras": {
         "canonicalId": "ice.engine.piston",
         "layer": "powerplant",
@@ -603,7 +603,7 @@
       "path": "./assets/models/components/ice/engine-connecting-rod.glb",
       "bytes": 24240,
       "triangles": 328,
-      "sha256": "13da2d3916af549d7f6af63d9cd7217b9af289d2466abd94fc5f9ddbf5cf274f",
+      "sha256": "f629ebb975ff1f3c9d1a220d2423674b0f8bc726713795e6a382f4b924e1be8d",
       "extras": {
         "canonicalId": "ice.engine.connecting-rod",
         "layer": "powerplant",
@@ -623,7 +623,7 @@
       "path": "./assets/models/components/ice/engine-crankshaft.glb",
       "bytes": 70188,
       "triangles": 1032,
-      "sha256": "bb7c8ab6063669a5640621b934d9ae2b7c0f971e5c31c7f005c6bd1667ad5856",
+      "sha256": "9b1d8f356bb3a4bd4e13a663f77e95270fdb02da050c55ce6daf7b6421d074a1",
       "extras": {
         "canonicalId": "ice.engine.crankshaft",
         "layer": "powerplant",
@@ -644,7 +644,7 @@
       "path": "./assets/models/components/ice/engine-valvetrain.glb",
       "bytes": 206032,
       "triangles": 3312,
-      "sha256": "bcf410ab83a6cc3f4494038b0cca513926cb30ff973eeac8e75ddc2d05fe0b51",
+      "sha256": "0205260640458ec4157764874d9e6cb97d9d953e21d801dda0bdca4e02e1640c",
       "extras": {
         "canonicalId": "ice.engine.valvetrain",
         "layer": "powerplant",
@@ -665,7 +665,7 @@
       "path": "./assets/models/components/ice/intake-manifold.glb",
       "bytes": 44956,
       "triangles": 1208,
-      "sha256": "cf3ab141e0f292b9628d3f82b8bc4ebb2b1a7d5282626b9ee6339a2982044a9d",
+      "sha256": "59a20040b4405a9fa573273c5e3de0989aba7470cfef9c125dc804269ea9d553",
       "extras": {
         "canonicalId": "ice.intake.manifold",
         "layer": "powerplant",
@@ -684,7 +684,7 @@
       "path": "./assets/models/components/ice/fuel-delivery-system.glb",
       "bytes": 29672,
       "triangles": 532,
-      "sha256": "745c7c2cb4cb017a7d8cf5755d3c870354046060f3250e797499dd75d821701b",
+      "sha256": "ae4c78798a7eded03e3052441ca76451d0e853e22ccf0e9a027d32778895cc07",
       "extras": {
         "canonicalId": "ice.fuel.delivery-system",
         "layer": "powerplant",
@@ -703,7 +703,7 @@
       "path": "./assets/models/components/ice/exhaust-manifold-system.glb",
       "bytes": 51864,
       "triangles": 1568,
-      "sha256": "a824e741508ff3fb088e92b905445cf5b0fa266072d53e37b834849c00f4616f",
+      "sha256": "49a11a9aa098bda18b6d2ebadf06b5de5e3e1a635dfae838c0cd74f271556b74",
       "extras": {
         "canonicalId": "ice.exhaust.manifold-system",
         "layer": "powerplant",
@@ -722,7 +722,7 @@
       "path": "./assets/models/components/ice/cooling-radiator-loop.glb",
       "bytes": 39508,
       "triangles": 788,
-      "sha256": "d44828d55c7ab3a0d4d9d8249894f0700a4dc471dba00587f3634fbd3bd3eb38",
+      "sha256": "e5fd894be8cc7f2a4ba354ae718f75d9c2eb87a4df64d4e44f08521f20eb048a",
       "extras": {
         "canonicalId": "ice.cooling.radiator-loop",
         "layer": "powerplant",
@@ -741,7 +741,7 @@
       "path": "./assets/models/components/ice/lubrication-oil-circuit.glb",
       "bytes": 19040,
       "triangles": 292,
-      "sha256": "4ffd0682a06b2396af4cc969c5dc4000e71f0df6f5a1061fc91a7d278d4d2942",
+      "sha256": "43cf95d781aae10257b689700902060a595ff91366e361c1ba46d9dc6e1ac977",
       "extras": {
         "canonicalId": "ice.lubrication.oil-circuit",
         "layer": "powerplant",
@@ -838,7 +838,7 @@
       "path": "./assets/models/components/ev/hv-pdu-cabling.glb",
       "bytes": 44456,
       "triangles": 1260,
-      "sha256": "e950760ff48ba6a6a8bc058a2208fe88203208a87b8df184936adef9b627a7a1",
+      "sha256": "5d963159683fec15a825296bd81d20f3330a3a60f19ef8d236095ab3a2d7d856",
       "extras": {
         "canonicalId": "ev.hv.pdu-cabling",
         "layer": "powerplant",
@@ -914,7 +914,7 @@
       "path": "./assets/models/components/ev/motor-front.glb",
       "bytes": 30424,
       "triangles": 544,
-      "sha256": "5e72ae577dcaa64171a913442a450b0138ac72ce63908f768fe69bd71286dcee",
+      "sha256": "28e2af67292239a9508fb71897bf39e331dfde4301b06ff0c7459125e161de4c",
       "extras": {
         "canonicalId": "ev.motor.front",
         "layer": "powerplant",
@@ -935,7 +935,7 @@
       "path": "./assets/models/components/ev/motor-rear.glb",
       "bytes": 30424,
       "triangles": 544,
-      "sha256": "2e215327e2fd48622197622b56ef71077bffb659bec448787f187f54e3070876",
+      "sha256": "928fc2154aeb2749a147ec1d601b03330b70217dde90895ad13d401828c351d8",
       "extras": {
         "canonicalId": "ev.motor.rear",
         "layer": "powerplant",
@@ -956,7 +956,7 @@
       "path": "./assets/models/components/ev/motor-pmsm-reference.glb",
       "bytes": 43332,
       "triangles": 648,
-      "sha256": "feedb1b77f095260e5d1f3a834dfd2fc9b72f9c78f2057dd8fc0b98ecef432a3",
+      "sha256": "fe0fb80d445c8cf3238f348998d80ca1db7f2bdd08da84a3c5fb2d50e201b433",
       "extras": {
         "canonicalId": "ev.motor.pmsm",
         "layer": "powerplant",
@@ -976,7 +976,7 @@
       "path": "./assets/models/components/ev/motor-induction-reference.glb",
       "bytes": 71704,
       "triangles": 1456,
-      "sha256": "bf2e3c39634da3db7e689138e706d6ebd15d3656c9a0d1509672b0ce8da5bc54",
+      "sha256": "51f93d13f3d3e7d30fc6c9f2c89fa734e5feffd10cfcb2e5661a9b2455f0f924",
       "extras": {
         "canonicalId": "ev.motor.induction",
         "layer": "powerplant",
@@ -996,7 +996,7 @@
       "path": "./assets/models/components/drivetrain/clutch-flywheel.glb",
       "bytes": 76780,
       "triangles": 1296,
-      "sha256": "159bf7dab3de15a66bd42af4594fe14b79cd18e7ae52511c2f83241f8a22df19",
+      "sha256": "5ef9d3f2523d095cbbce3358380c8e9c518f3778d490dd7d7877fb131524a620",
       "extras": {
         "canonicalId": "ice.clutch.flywheel",
         "layer": "drivetrain",
@@ -1016,7 +1016,7 @@
       "path": "./assets/models/components/drivetrain/clutch-disc-pressure-plate.glb",
       "bytes": 41020,
       "triangles": 704,
-      "sha256": "2047a737f271d72fa1aab9a1bf02a2c8667bfd63f3b93dc23b95a5a8b3a94965",
+      "sha256": "2043f4bd2fb5de0b33037f574e2b83e7998af6304a276ca4f33ef2a63b783181",
       "extras": {
         "canonicalId": "ice.clutch.disc-pressure-plate",
         "layer": "drivetrain",
@@ -1036,7 +1036,7 @@
       "path": "./assets/models/components/drivetrain/manual-gearbox-6spd.glb",
       "bytes": 856676,
       "triangles": 11932,
-      "sha256": "7031b516d2651fec2c1bc8a71914921d5927e8baca56dc3cd5b51a4d6416e975",
+      "sha256": "6defbb5ef3a48b315d60bd6b3151b34274244cf771a2fe31058045efc6985d4f",
       "extras": {
         "canonicalId": "ice.transmission.manual.gear-set",
         "layer": "drivetrain",
@@ -1056,7 +1056,7 @@
       "path": "./assets/models/components/drivetrain/transaxle-fwd.glb",
       "bytes": 725400,
       "triangles": 9932,
-      "sha256": "79e5cbaa7029f1b82665e3c3df5ba48357dc3280dfb46662d54d31f7567f02f8",
+      "sha256": "751fc3b1ad7e1d113087ef33827e53812515f15b355bc938b919330b3cedbf6f",
       "extras": {
         "canonicalId": "ice.transmission.transaxle",
         "layer": "drivetrain",
@@ -1076,7 +1076,7 @@
       "path": "./assets/models/components/drivetrain/automatic-transmission-conceptual.glb",
       "bytes": 265680,
       "triangles": 4228,
-      "sha256": "553dcc725bd4a1952c848127b570895e597258ce1973dcb751a85b264fcf6002",
+      "sha256": "89c63cdcff3d1dafabb014fcdc121338fd8084df1aa67ef27822c29584262d5c",
       "extras": {
         "canonicalId": "ice.transmission.automatic-conceptual",
         "layer": "drivetrain",
@@ -1096,7 +1096,7 @@
       "path": "./assets/models/components/drivetrain/ev-reduction-gearbox-front.glb",
       "bytes": 344240,
       "triangles": 4676,
-      "sha256": "e36a342eb12881f4365839f772d3753df9a8b87fb0932cc2b2e8a518e530128c",
+      "sha256": "145918ad982da5375352205ce929ca3d1ac84b13a88491966da7913ab7ce9e59",
       "extras": {
         "canonicalId": "ev.transmission.reduction-gearbox-front",
         "layer": "drivetrain",
@@ -1116,7 +1116,7 @@
       "path": "./assets/models/components/drivetrain/ev-reduction-gearbox-rear.glb",
       "bytes": 344240,
       "triangles": 4676,
-      "sha256": "087b821b8867ef28a8339be08ca0c2475e7b8da5475a53c285269e5229bab9df",
+      "sha256": "75db25678c63562679b8498d340a1cd98fcfe4af9419dc5538a0570842607e6c",
       "extras": {
         "canonicalId": "ev.transmission.reduction-gearbox-rear",
         "layer": "drivetrain",
@@ -1136,7 +1136,7 @@
       "path": "./assets/models/components/drivetrain/universal-joint.glb",
       "bytes": 16912,
       "triangles": 128,
-      "sha256": "6485a289318a195878595c670baf60f2069abb6c766f0ad50bcc2f74a4bf0c57",
+      "sha256": "de50bc6d95e980b29fdab6e93a582ee21697ccb0689c2670b51b98f85edc29f6",
       "extras": {
         "canonicalId": "drivetrain.common.universal-joint",
         "layer": "drivetrain",
@@ -1156,7 +1156,7 @@
       "path": "./assets/models/components/drivetrain/driveshaft-main.glb",
       "bytes": 19496,
       "triangles": 288,
-      "sha256": "5a74645d25eedb51a3fb2ad0ae8890b7beee42967e3237d612d74f4b3d3757fb",
+      "sha256": "55bdb37e368218c77c0b6901a7b0d18e7d5d55ab9d77b9ed15c469364dbfd654",
       "extras": {
         "canonicalId": "drivetrain.common.driveshaft-main",
         "layer": "drivetrain",
@@ -1176,7 +1176,7 @@
       "path": "./assets/models/components/drivetrain/driveshaft-front.glb",
       "bytes": 19512,
       "triangles": 288,
-      "sha256": "568a36b460c72dcf3ff1f502893b4274f57ec40d7cc1c3397bcee01e09e94582",
+      "sha256": "312f6cc95df6582fc8851a13e9e93156caadcaddb480ecdf7a4c8283886bb7f6",
       "extras": {
         "canonicalId": "drivetrain.common.driveshaft-front",
         "layer": "drivetrain",
@@ -1196,7 +1196,7 @@
       "path": "./assets/models/components/drivetrain/driveshaft-rear.glb",
       "bytes": 19476,
       "triangles": 288,
-      "sha256": "5c1b35822bc0f12351e3355e0aa8dd4f9217f18366e1603efff73c7339b30d65",
+      "sha256": "ff4f11bbd4911f7cc4788fdc719cc96118e6c53c1758aac7db395842836b82b4",
       "extras": {
         "canonicalId": "drivetrain.common.driveshaft-rear",
         "layer": "drivetrain",
@@ -1216,7 +1216,7 @@
       "path": "./assets/models/components/drivetrain/diff-fwd-front.glb",
       "bytes": 201332,
       "triangles": 3140,
-      "sha256": "f759d88ad99a8786b964f6060dbb5109a287be05bda9abf3114ca9bd36b78b5c",
+      "sha256": "a428c8fae48ed7ce77bff98d481a6ff16705af838fcdeb939bbe758b91fdd25b",
       "extras": {
         "canonicalId": "drivetrain.fwd.front-differential",
         "layer": "drivetrain",
@@ -1237,7 +1237,7 @@
       "path": "./assets/models/components/drivetrain/diff-rwd-rear.glb",
       "bytes": 241940,
       "triangles": 3724,
-      "sha256": "2709fa4dd45a08268de5f66080fc0222b6844a744a9ac54d9d0050f56f938692",
+      "sha256": "17f832810e62eb8f6668b2a9951dfd722a18b26727cf15032a123291b9770a66",
       "extras": {
         "canonicalId": "drivetrain.rwd.rear-differential",
         "layer": "drivetrain",
@@ -1258,7 +1258,7 @@
       "path": "./assets/models/components/drivetrain/diff-awd-center.glb",
       "bytes": 302312,
       "triangles": 4140,
-      "sha256": "cdb7684a735b8cb11c7943a59822b76353b0a130092e5aef8bac74f807b49648",
+      "sha256": "7ce715e1c0606ef2272c91bfd16a28aa13b065c2610ade85dd820b99ec04ab56",
       "extras": {
         "canonicalId": "drivetrain.awd.center-differential",
         "layer": "drivetrain",
@@ -1278,7 +1278,7 @@
       "path": "./assets/models/components/drivetrain/diff-awd-front.glb",
       "bytes": 241944,
       "triangles": 3724,
-      "sha256": "23a2ac01760971f9d8a6b4c4f206b8d5ae2639a1f9580907e7e6cdeeaa31af44",
+      "sha256": "383f23b1b15f72c12e1336a93a301122f5477b58429a0050295872f3a6b366e4",
       "extras": {
         "canonicalId": "drivetrain.awd.front-differential",
         "layer": "drivetrain",
@@ -1299,7 +1299,7 @@
       "path": "./assets/models/components/drivetrain/diff-awd-rear.glb",
       "bytes": 241940,
       "triangles": 3724,
-      "sha256": "aee3d2a81a96940780d805b1b98921fc6f20fd44b3e166e8c3daaf82fa24225e",
+      "sha256": "4a1b3451c070c880eb9d40a2a4bb97db83d72be400cc26f65b393d8747aa8b00",
       "extras": {
         "canonicalId": "drivetrain.awd.rear-differential",
         "layer": "drivetrain",
@@ -1320,7 +1320,7 @@
       "path": "./assets/models/components/drivetrain/transfer-case-4wd.glb",
       "bytes": 330068,
       "triangles": 4988,
-      "sha256": "eddb8f2c8496f21126a39e2474d0560efea6414ae78cfe087ce5e830616c355b",
+      "sha256": "75a0b0146ad4c014dd79fd97aee901bda3300bcd956a1c23538f49f7ac25eb4e",
       "extras": {
         "canonicalId": "drivetrain.4wd.transfer-case",
         "layer": "drivetrain",
@@ -1340,7 +1340,7 @@
       "path": "./assets/models/components/drivetrain/diff-4wd-front.glb",
       "bytes": 241960,
       "triangles": 3724,
-      "sha256": "6deb6c6354d6735f4551601a6adca0ed29763398c6df0dc30805c8f4258528d2",
+      "sha256": "ce18922e066bb2aed027bc95327608e00e934273b38fa54fb6148718cd602cad",
       "extras": {
         "canonicalId": "drivetrain.4wd.front-differential",
         "layer": "drivetrain",
@@ -1361,7 +1361,7 @@
       "path": "./assets/models/components/drivetrain/diff-4wd-rear.glb",
       "bytes": 241960,
       "triangles": 3724,
-      "sha256": "491a071556c6b44d7904e551a3b77343b490f368a8b6173d5df8ae617143eece",
+      "sha256": "4bca46407fb1e5f67888e487b80a8250b897e288ae35a07023140c2b948fb95a",
       "extras": {
         "canonicalId": "drivetrain.4wd.rear-differential",
         "layer": "drivetrain",
@@ -1382,7 +1382,7 @@
       "path": "./assets/models/components/drivetrain/diff-ev-front.glb",
       "bytes": 201348,
       "triangles": 3140,
-      "sha256": "317d4229d11562aa69b2504af821359d449c95e3b006b66f2e40be6c14e919c9",
+      "sha256": "f43a3b92aebdbe9f20a65e0cf05e5cee4b250d0e8742fe3ea1af3ed2a4ff65b1",
       "extras": {
         "canonicalId": "drivetrain.ev.front-differential",
         "layer": "drivetrain",
@@ -1403,7 +1403,7 @@
       "path": "./assets/models/components/drivetrain/diff-ev-rear.glb",
       "bytes": 201348,
       "triangles": 3140,
-      "sha256": "1f372616a9832ccfd0dfc085dd80f3f0c9a0110ac6b88e98371bab881777626a",
+      "sha256": "00eb6752baca837572feab5767f28c5cb4cad32e75a2385e80008fa589de759e",
       "extras": {
         "canonicalId": "drivetrain.ev.rear-differential",
         "layer": "drivetrain",
@@ -1424,7 +1424,7 @@
       "path": "./assets/models/components/drivetrain/cv-joint.glb",
       "bytes": 70380,
       "triangles": 2132,
-      "sha256": "62050cbd81e609405962dfef0103d18e87fea2ac54809f5e438a9abda80398ce",
+      "sha256": "62c110c365b7c027c026a258fbd0d80cb07b5c7972b71804960a5a1ef5f2a684",
       "extras": {
         "canonicalId": "drivetrain.common.cv-joint",
         "layer": "drivetrain",
@@ -1444,7 +1444,7 @@
       "path": "./assets/models/components/drivetrain/axle-shaft-front-left.glb",
       "bytes": 67408,
       "triangles": 1088,
-      "sha256": "4a81c96323e308cb419d1e5f3158faf6c6c03c5b3eabf4142fc67ad55183e672",
+      "sha256": "db4120d82a00580e3c418cb36594ee740c2efc1e0bbaa934e2a1fbc0589c9fe4",
       "extras": {
         "canonicalId": "drivetrain.common.axle-shaft-front-left",
         "layer": "drivetrain",
@@ -1464,7 +1464,7 @@
       "path": "./assets/models/components/drivetrain/axle-shaft-front-right.glb",
       "bytes": 67412,
       "triangles": 1088,
-      "sha256": "b1f53be5b5d6244641efee2d36ad78177597c6bb23fbefd300955df693168509",
+      "sha256": "53f3d1265eb38f6208c92251049be8dd49324a58db93ff7ef087bf4c98d7d183",
       "extras": {
         "canonicalId": "drivetrain.common.axle-shaft-front-right",
         "layer": "drivetrain",
@@ -1484,7 +1484,7 @@
       "path": "./assets/models/components/drivetrain/axle-shaft-rear-left.glb",
       "bytes": 67404,
       "triangles": 1088,
-      "sha256": "7ebc1154f53277a43d415ef2d5d846d7a5b855144cfb5095cbf4e2052a46196e",
+      "sha256": "e359c31e8e32befbe67a880adeb43b45b5856edad6c2fca2dcab45a228d52d36",
       "extras": {
         "canonicalId": "drivetrain.common.axle-shaft-rear-left",
         "layer": "drivetrain",
@@ -1504,7 +1504,7 @@
       "path": "./assets/models/components/drivetrain/axle-shaft-rear-right.glb",
       "bytes": 67408,
       "triangles": 1088,
-      "sha256": "5ddaf877fe4a06ca03778509a95be082c08cca934f5779f365813af3a50f1518",
+      "sha256": "2d6beb12e5e85bc8cb1b28e93906feeec80e45cdc11b91f980a78eebd2e54540",
       "extras": {
         "canonicalId": "drivetrain.common.axle-shaft-rear-right",
         "layer": "drivetrain",
@@ -1524,7 +1524,7 @@
       "path": "./assets/models/components/chassis/front-control-arm.glb",
       "bytes": 25184,
       "triangles": 540,
-      "sha256": "3f930bbefd5c7174254c64c6f120635a770210ab85c0527f20f0c27c00dcd0a8",
+      "sha256": "90b051ffc447389efac887bb845eb3f573a63d233e441301dc7c70f03fbdccc0",
       "extras": {
         "canonicalId": "vehicle.suspension.front-control-arm",
         "layer": "suspension",
@@ -1562,7 +1562,7 @@
       "path": "./assets/models/components/chassis/coil-spring.glb",
       "bytes": 53356,
       "triangles": 1712,
-      "sha256": "2339717c75bf78cac486fd3fdfe035b950e070947806fa083399257d229bc9e6",
+      "sha256": "5d837ea5b9dd7b431680b1d171873d23b795d6affdb4e6a3d5879b77fb71cf20",
       "extras": {
         "canonicalId": "vehicle.suspension.coil-spring",
         "layer": "suspension",
@@ -1581,7 +1581,7 @@
       "path": "./assets/models/components/chassis/damper.glb",
       "bytes": 22876,
       "triangles": 348,
-      "sha256": "6bb3e03d2e91eb55ccd663c53e5d141670ba8f8c267f09847acc2d48082feff0",
+      "sha256": "a751f7d800b8ab2c707f7cfb53d6865a78c8c17cb034235fc2100345630c40de",
       "extras": {
         "canonicalId": "vehicle.suspension.damper",
         "layer": "suspension",
@@ -1619,7 +1619,7 @@
       "path": "./assets/models/components/chassis/steering-column-wheel.glb",
       "bytes": 33688,
       "triangles": 828,
-      "sha256": "2e12480379eeec7371112342d24c3faf7f92b4f77f1b5cdf7e6f7640782bc7b1",
+      "sha256": "61a7b00402a0a341bbbc18f56a0020fda8399df5d7513119b6d36cabab87ed3c",
       "extras": {
         "canonicalId": "vehicle.steering.column-wheel",
         "layer": "suspension",
@@ -1639,7 +1639,7 @@
       "path": "./assets/models/components/chassis/steering-rack-pinion.glb",
       "bytes": 60400,
       "triangles": 832,
-      "sha256": "0301d0c6a3fde814262b43c4b65497c56121a19bb390575c32f85d5f3130f074",
+      "sha256": "8eef865365d7abeae23b1f85d8f313a193251766930bbe7f9b5eff35fc70fcf1",
       "extras": {
         "canonicalId": "vehicle.steering.rack-pinion",
         "layer": "suspension",
@@ -1658,7 +1658,7 @@
       "path": "./assets/models/components/chassis/steering-tie-rod.glb",
       "bytes": 31576,
       "triangles": 784,
-      "sha256": "c37c6901e2b5e95b6496f5555df595ce0c4a3ef4105da0b8fba43d47a9a2cc03",
+      "sha256": "e150351b5c4cdedfc4f4a2800d411dc7882ac962ec2bbbf81043b88710da14b1",
       "extras": {
         "canonicalId": "vehicle.steering.tie-rod",
         "layer": "suspension",
@@ -1677,7 +1677,7 @@
       "path": "./assets/models/components/chassis/brake-pedal-booster.glb",
       "bytes": 13096,
       "triangles": 112,
-      "sha256": "171db5de47ab6b27ee8c54357365ab859af98c2a8de8037f7c1d81dd54b07510",
+      "sha256": "7e8a27d3fdd5a50d1eb980ca8b305fa24847d84af88eb56bb4db805ad4df1c47",
       "extras": {
         "canonicalId": "vehicle.braking.pedal-booster",
         "layer": "braking",
@@ -1696,7 +1696,7 @@
       "path": "./assets/models/components/chassis/brake-master-cylinder.glb",
       "bytes": 22276,
       "triangles": 304,
-      "sha256": "3803f384b3cd39cb45fd3490eed7890fd830cb848ee637581ca3890da31234ff",
+      "sha256": "cb11f3aa5fa6e8fd67e10cac52f358be9eb0cd2bae7ef98b2036f7f5aa171a7f",
       "extras": {
         "canonicalId": "vehicle.braking.master-cylinder",
         "layer": "braking",
@@ -1715,7 +1715,7 @@
       "path": "./assets/models/components/chassis/brake-abs-modulator.glb",
       "bytes": 25036,
       "triangles": 280,
-      "sha256": "1aa099521fd239de1df18a58b1003dedde886b81f1d0b90250d8d0304e18299a",
+      "sha256": "3b556424222da3c9b1e600d370c075f5730cc76a02a52aa1577ead796be0a063",
       "extras": {
         "canonicalId": "vehicle.braking.abs-modulator",
         "layer": "braking",
@@ -1753,7 +1753,7 @@
       "path": "./assets/models/components/chassis/brake-caliper.glb",
       "bytes": 19808,
       "triangles": 216,
-      "sha256": "882b9f0f4236fc7d95c8613b4b27dd5b86c5a216fc7cc0947251de937d032643",
+      "sha256": "5523bb6dcbb996ad2cd382a78f8c52f8df8ebcd10fb8ee70210a3378dd464ed4",
       "extras": {
         "canonicalId": "vehicle.braking.caliper",
         "layer": "braking",
@@ -1791,7 +1791,7 @@
       "path": "./assets/models/components/chassis/brake-disc-rotor.glb",
       "bytes": 63980,
       "triangles": 864,
-      "sha256": "358d0b09e7c7137759ce2697e42449807d07af6561f66eef0d28b18c13e27735",
+      "sha256": "9b729d4a5d6e27fc1de90ff8ad53b6643911686b7a54231950ab45593e4279b2",
       "extras": {
         "canonicalId": "vehicle.braking.disc-rotor",
         "layer": "braking",
@@ -1811,7 +1811,7 @@
       "path": "./assets/models/components/chassis/wheel-rim.glb",
       "bytes": 37640,
       "triangles": 472,
-      "sha256": "486c22bd6a348c47cba4ab5a097cac3cab6fab82f5e7d6934881e8ca619375cb",
+      "sha256": "4a44f405e18f7df608b49a602a6dd830bf635cf47994c3b72c8f756358e435c7",
       "extras": {
         "canonicalId": "vehicle.wheel.rim",
         "layer": "wheels",
@@ -1831,7 +1831,7 @@
       "path": "./assets/models/components/chassis/wheel-hub-bearing.glb",
       "bytes": 59296,
       "triangles": 1320,
-      "sha256": "810bee01d50d4e157ddcbe80f655ab9d77f9f2c61a2b0e2aef03ee891f4e2c24",
+      "sha256": "4323adaf46f45448783cf263c8ef0eee4551a30b3c4daa14b72f56d0dd2b93a5",
       "extras": {
         "canonicalId": "vehicle.wheel.hub-bearing",
         "layer": "wheels",
@@ -1851,7 +1851,7 @@
       "path": "./assets/models/components/chassis/wheel-tire.glb",
       "bytes": 95636,
       "triangles": 3392,
-      "sha256": "5d2096cf2880bba455ce1f8d09d91ae9198b7c61b35085cddbaed56b99be3cf6",
+      "sha256": "367cb1a66a0ab1f368b33b13bd222ad72ec0e7007b283e3dc2cb03bbcc355547",
       "extras": {
         "canonicalId": "vehicle.wheel.tire",
         "layer": "wheels",
@@ -1890,7 +1890,7 @@
       "path": "./assets/models/components/chassis/axle-front-assembly-overlay.glb",
       "bytes": 17532,
       "triangles": 240,
-      "sha256": "b1930931feb5b4c4b62d3afab26aab453cb11e6a20e6ee130858953e83a9946a",
+      "sha256": "df72bfa077c655ab044274e52f1d229c7d578f2ef74c9f6b55a2dfc2d3891911",
       "extras": {
         "canonicalId": "vehicle.axle.front",
         "layer": "wheels",
@@ -1909,7 +1909,7 @@
       "path": "./assets/models/components/chassis/axle-rear-assembly-overlay.glb",
       "bytes": 17528,
       "triangles": 240,
-      "sha256": "f44bcbe1ea00e119e08ab72ad348c501f192ca1972be8dfcab8dcede8ed21b50",
+      "sha256": "5ebdd82c7efdc848cc6a1ea6eca9da0d8eb3b15339c05289ddb8bd59b32becc2",
       "extras": {
         "canonicalId": "vehicle.axle.rear",
         "layer": "wheels",
@@ -1928,7 +1928,7 @@
       "path": "./assets/models/cutaways/cutaway-ice-single-cylinder-4stroke.glb",
       "bytes": 108980,
       "triangles": 2632,
-      "sha256": "8dafc7af4b486a2de83bd16cdbcfc87902eb427b1b81f887de33648c49b98adb"
+      "sha256": "ccbd478ce61af6f2c53b9c5c816ca33ea3811f218adf906f8b2288069acdd2c6"
     },
     "asset.cutaway.cutaway-diff-open-bevel": {
       "id": "asset.cutaway.cutaway-diff-open-bevel",
@@ -1937,7 +1937,7 @@
       "path": "./assets/models/cutaways/cutaway-diff-open-bevel.glb",
       "bytes": 251184,
       "triangles": 3964,
-      "sha256": "0e76a5f6141e3165d84f2cf36428a7b7ff681658d6e57f56fe377f3d0e533c93"
+      "sha256": "4d8ca20a95ef340edc3fb2fd374f923de842efe29f93976784b5bb8d180587cc"
     },
     "asset.cutaway.cutaway-diff-lsd-clutchpack": {
       "id": "asset.cutaway.cutaway-diff-lsd-clutchpack",
@@ -1946,7 +1946,7 @@
       "path": "./assets/models/cutaways/cutaway-diff-lsd-clutchpack.glb",
       "bytes": 297748,
       "triangles": 5012,
-      "sha256": "a29b4d41cb3a2e81be8b6cf0cd1d60a8f6b1a63a2d607bac3f9ef0b0e465244f"
+      "sha256": "97afc615d9580e045e480069f424476afd39764bca740f5c1c74df57f68da2d2"
     },
     "asset.cutaway.cutaway-diff-locked-spool": {
       "id": "asset.cutaway.cutaway-diff-locked-spool",
@@ -1955,7 +1955,7 @@
       "path": "./assets/models/cutaways/cutaway-diff-locked-spool.glb",
       "bytes": 286788,
       "triangles": 4588,
-      "sha256": "20e96f1fe940474ee54687d216e16889b5a2bef5d076af4ca1b0757f4f1f2259"
+      "sha256": "440946cb726cd62eeae0d1fc1c98a1a8e431c5fa9620bc18282c92576f2c6aa2"
     },
     "asset.cutaway.cutaway-gearbox-6spd-synchromesh": {
       "id": "asset.cutaway.cutaway-gearbox-6spd-synchromesh",
@@ -1964,7 +1964,7 @@
       "path": "./assets/models/cutaways/cutaway-gearbox-6spd-synchromesh.glb",
       "bytes": 879316,
       "triangles": 12524,
-      "sha256": "ee57f1f47b10a4db7b4ffe84a027bccacb44ca35d76e6e99155a77d3520c31e4"
+      "sha256": "bfebd05373e0f369b323eab11149a537c96b7c9833928029b8c35a57403fc3b1"
     },
     "asset.cutaway.cutaway-automatic-torque-converter-planetary": {
       "id": "asset.cutaway.cutaway-automatic-torque-converter-planetary",
@@ -1973,7 +1973,7 @@
       "path": "./assets/models/cutaways/cutaway-automatic-torque-converter-planetary.glb",
       "bytes": 285992,
       "triangles": 4936,
-      "sha256": "c4036a666b961aa033ccbc8bf6c6592e6c6ae8c0cafdffa9540528f629a46ad4"
+      "sha256": "b34e9bda28332b7f46f5555aaba109c9e6a3af021b95b9eddd06b90f0bbb4248"
     },
     "asset.cutaway.cutaway-transfer-case-2h-4h-4l": {
       "id": "asset.cutaway.cutaway-transfer-case-2h-4h-4l",
@@ -1982,7 +1982,7 @@
       "path": "./assets/models/cutaways/cutaway-transfer-case-2h-4h-4l.glb",
       "bytes": 340492,
       "triangles": 5284,
-      "sha256": "9d29bd150e783458403ddfc62d30977c1f4e774a699d2f9c4018beb954475092"
+      "sha256": "78df76a3e79cf83375da292e50649e5ca21c8d5bda70d73b64fe7e2a460637c5"
     },
     "asset.cutaway.cutaway-ev-pmsm-rotor-stator": {
       "id": "asset.cutaway.cutaway-ev-pmsm-rotor-stator",
@@ -1991,7 +1991,7 @@
       "path": "./assets/models/cutaways/cutaway-ev-pmsm-rotor-stator.glb",
       "bytes": 49552,
       "triangles": 808,
-      "sha256": "082fec70a6c7a38e8f8b05d8140ebec061d472aa697e89bfa37aa9a4d4a063b3"
+      "sha256": "541db474bef8855e7e88dccda52450c4a92eda8333397889046040f3b0d05b7c"
     },
     "asset.cutaway.cutaway-ev-induction-squirrel-cage": {
       "id": "asset.cutaway.cutaway-ev-induction-squirrel-cage",
@@ -2000,7 +2000,7 @@
       "path": "./assets/models/cutaways/cutaway-ev-induction-squirrel-cage.glb",
       "bytes": 89488,
       "triangles": 1896,
-      "sha256": "53ea331e114386d5da48ef5c95bde65b7c70d1672a5375c155de4864e2364617"
+      "sha256": "4fc7467d2518140d252ad2412718b3f646581e512f8c862804d1f6f68017480e"
     },
     "asset.cutaway.cutaway-ev-inverter-igbt-sic": {
       "id": "asset.cutaway.cutaway-ev-inverter-igbt-sic",
@@ -2027,7 +2027,7 @@
       "path": "./assets/models/cutaways/cutaway-rzeppa-cv-joint.glb",
       "bytes": 93880,
       "triangles": 3092,
-      "sha256": "df722e6fc4021d709cf367ad331aa94859afe9bbd3838d171f51a6080b172d84"
+      "sha256": "3d152a2b49829d1cfc9c4e768d39f212a3526705d300672fbe8afb74df14bae6"
     },
     "asset.cutaway.cutaway-steering-rack-pinion": {
       "id": "asset.cutaway.cutaway-steering-rack-pinion",
@@ -2036,7 +2036,7 @@
       "path": "./assets/models/cutaways/cutaway-steering-rack-pinion.glb",
       "bytes": 64028,
       "triangles": 924,
-      "sha256": "d131e8cda0c03276511b502dda58c5964ba83090946b835609d8cd57d21634c4"
+      "sha256": "1f7a97c3f193760c81383a7a51a1d973ab7d2e61841d250862f2fb6cd94038ed"
     },
     "asset.cutaway.cutaway-brake-caliper-vented-rotor": {
       "id": "asset.cutaway.cutaway-brake-caliper-vented-rotor",
@@ -2045,7 +2045,7 @@
       "path": "./assets/models/cutaways/cutaway-brake-caliper-vented-rotor.glb",
       "bytes": 101004,
       "triangles": 1396,
-      "sha256": "8b34c4902c31a0862cc2006dd273c7caa6e3abbc0afac3f8514489949a87b889"
+      "sha256": "d4e935adcdc746e1686ac439f77eaab82547d5b37129ffb4aaa3b57ddc04f876"
     },
     "asset.stage.lab-turntable-platform": {
       "id": "asset.stage.lab-turntable-platform",
@@ -2053,7 +2053,7 @@
       "path": "./assets/models/stage/lab-turntable-platform.glb",
       "bytes": 74632,
       "triangles": 1056,
-      "sha256": "d306ca2204a56f3fe1a510b3c3da82e9a669f3e1f3ab34bd1cae451a2225313f"
+      "sha256": "2595206c49499ae9d6bf9e0bec19efc073d9ff4826017b9196ed17040745e6ba"
     },
     "asset.stage.lab-floor-calibration-ticks": {
       "id": "asset.stage.lab-floor-calibration-ticks",
@@ -2069,7 +2069,7 @@
       "path": "./assets/models/stage/gizmo-iso8855-axis-triad.glb",
       "bytes": 28176,
       "triangles": 510,
-      "sha256": "39f28a42971573d6be309fd25495f215939db76d51f6df8d157960139310c348"
+      "sha256": "4174702ed782bc8196cf1033d74fe498b1c34af65d8e8380497c959a12286420"
     },
     "asset.stage.gizmo-cg-marker-sphere": {
       "id": "asset.stage.gizmo-cg-marker-sphere",
@@ -2077,7 +2077,7 @@
       "path": "./assets/models/stage/gizmo-cg-marker-sphere.glb",
       "bytes": 42408,
       "triangles": 1360,
-      "sha256": "3ddce803c03e1ab6b5b7b01a63f16bdeb02c04e574e7412d8a863ec3f1ef52cd"
+      "sha256": "276298755882b47eb85d29bee854ffc95d5cb304383f77ffdbdd49dd936afc91"
     },
     "asset.stage.overlay-wheelbase-dimension-brackets": {
       "id": "asset.stage.overlay-wheelbase-dimension-brackets",
@@ -2101,7 +2101,7 @@
       "path": "./assets/models/stage/overlay-friction-circle-ground-ring.glb",
       "bytes": 25520,
       "triangles": 388,
-      "sha256": "5598c5b7cb9925b657a9e1dc044c3345dba682735d25f820470fc36834ed54cc"
+      "sha256": "d422760873291d535ea39f7d94b74f704c5248c2032cae0fdcc1f1121309ce08"
     },
     "asset.stage.overlay-force-vector-arrow": {
       "id": "asset.stage.overlay-force-vector-arrow",
@@ -2109,7 +2109,7 @@
       "path": "./assets/models/stage/overlay-force-vector-arrow.glb",
       "bytes": 11236,
       "triangles": 104,
-      "sha256": "04f0ff5c746467b9f146048ae0802985f75451a37377c4f5d5a73009cb7f2102"
+      "sha256": "025f75dcd22c794fed0c1fcfc7eb54c0e362323049b2dc0f0945df8780cf5be5"
     },
     "asset.stage.overlay-torque-rotation-arc": {
       "id": "asset.stage.overlay-torque-rotation-arc",
@@ -2117,7 +2117,7 @@
       "path": "./assets/models/stage/overlay-torque-rotation-arc.glb",
       "bytes": 17528,
       "triangles": 264,
-      "sha256": "a44b383854311a0e46c1acc1f85d7c0fd72efb4ce4bea5ee6ea02df7600f7656"
+      "sha256": "ff194fb4c70ea894b6a32ed4f1a659e89e3d48f38224c2bb37b2fa8fa7cb2e27"
     },
     "asset.stage.overlay-powerflow-chevron-pulse": {
       "id": "asset.stage.overlay-powerflow-chevron-pulse",
@@ -2125,7 +2125,7 @@
       "path": "./assets/models/stage/overlay-powerflow-chevron-pulse.glb",
       "bytes": 7756,
       "triangles": 36,
-      "sha256": "3b4d2434574255511264081ac24ee2da6417ef08b266b7f7daa3cf0019cc7fca"
+      "sha256": "abb95c072e6be17b59d2fd28d1379ad25310d8302d1e6e58381008a490f17fb3"
     },
     "asset.stage.overlay-section-cut-laser-frame": {
       "id": "asset.stage.overlay-section-cut-laser-frame",
@@ -2141,7 +2141,7 @@
       "path": "./assets/models/stage/overlay-relationship-bezier-connector.glb",
       "bytes": 15460,
       "triangles": 318,
-      "sha256": "971156345162909ab284b0dfa43a03aa495ef8f2812d4bef5dcd69150173efe8"
+      "sha256": "6138a73a59bfc65a94a66f8e1e28513c57356e2e6b2b1b6eff0bede6760ca698"
     },
     "asset.stage.mini-trajectory-vehicle-marker": {
       "id": "asset.stage.mini-trajectory-vehicle-marker",
@@ -2149,7 +2149,7 @@
       "path": "./assets/models/stage/mini-trajectory-vehicle-marker.glb",
       "bytes": 13472,
       "triangles": 212,
-      "sha256": "abbd1b0df445d18d0e4e3f3be5b3741cbf1800026dad46ee1f28f1240b6c9bea"
+      "sha256": "f2bdd77c90dc3066a53571dbebb5845e77c6644ce33df4bcfc56b099e3ea8886"
     },
     "asset.stage.overlay-chassis-pitch-roll-wireframe": {
       "id": "asset.stage.overlay-chassis-pitch-roll-wireframe",
@@ -2181,7 +2181,7 @@
       "path": "./assets/roadmap/model-hev-ecvt-power-split.glb",
       "bytes": 274928,
       "triangles": 3856,
-      "sha256": "d452acb53d78a5626069f620ca4f5b2e9db24e55b2e7db6ffa49e4aebd141ac0"
+      "sha256": "f083fb4e1877e3a3f179ee71be1b11a2047e566bf3bfddddf39e5410009f94ca"
     },
     "asset.roadmap.ev-tri-motor": {
       "id": "asset.roadmap.ev-tri-motor",
@@ -2189,7 +2189,7 @@
       "path": "./assets/roadmap/model-ev-tri-motor-torque-vectoring.glb",
       "bytes": 80764,
       "triangles": 1280,
-      "sha256": "d47f39ec5b4f0c8165a7c457dd43b1173b3373c358740d76eb3ee87f73163a7a"
+      "sha256": "3b31958dc53d6097dc56fcfa227205b772e882d0751647dd8311eacfdd607f03"
     },
     "asset.roadmap.esc-overlay": {
       "id": "asset.roadmap.esc-overlay",
@@ -2197,7 +2197,7 @@
       "path": "./assets/roadmap/overlay-3d-esc-brake-intervention.glb",
       "bytes": 26156,
       "triangles": 484,
-      "sha256": "b6c7817d0bb89d66f30f2805b1b1e6fb52f210ad6cfa0b9d7e9840467a2cbe40"
+      "sha256": "069d529d083ff4b43cc419f1f4f8c404b9c0a3f153d28c405d062cccdffac620"
     }
   }
 }

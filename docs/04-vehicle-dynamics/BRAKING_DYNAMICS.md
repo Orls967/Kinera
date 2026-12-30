@@ -6,6 +6,8 @@
 
 ---
 
+![Sharing the braking between motor and pads](../../apps/web/public/assets/docs/engineering/doc-04-regen-friction-blending-map.svg)
+
 ## 1. Purpose
 
 Defines KINERA V1 mathematical models, inputs, outputs, friction boundaries, brake bias effects, EV regenerative blending, and conceptual ABS wheel-slip indicators for **Braking Dynamics** (`KIN-VDY-015`–`KIN-VDY-018`).

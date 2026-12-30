@@ -6,6 +6,8 @@
 
 ---
 
+![Exploded view and section cut](../../apps/web/public/assets/docs/product-ops/doc-08-explode-section-cut.svg)
+
 ## 1. Purpose
 
 Specifies the parametric exploded-assembly separation mechanics and WebGL local/global clipping-plane section cut behavior (`KIN-3D-016`–`KIN-3D-018`) for inspecting internal mechanisms inside Vehicle Anatomy.

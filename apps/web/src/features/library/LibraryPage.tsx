@@ -75,6 +75,10 @@ export function LibraryPage() {
             10 structured automotive engineering modules built on the 9-part academic reference specification
           </div>
         </div>
+        <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', alignItems: 'center' }}>
+        <button type="button" className="kin-btn" onClick={() => navigate('/resources')} data-testid="open-resources">
+          {t('Resources')}
+        </button>
         <div style={{ position: 'relative', minWidth: 260 }}>
           <Search size={14} style={{ position: 'absolute', left: 10, top: 10, color: 'var(--text-muted)' }} />
           <input
@@ -86,6 +90,7 @@ export function LibraryPage() {
             style={{ width: '100%', paddingLeft: '1.9rem' }}
             aria-label="Search technical library"
           />
+        </div>
         </div>
       </div>
 

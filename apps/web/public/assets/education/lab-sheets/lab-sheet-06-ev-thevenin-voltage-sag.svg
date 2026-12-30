@@ -1,34 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-label="LAB 06: 400V Battery Thevenin Voltage Sag &amp; I²R Thermal Loss">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-label="Lab 06: Battery voltage under load">
   <rect width="794" height="1123" fill="#FFFFFF"/>
-  <rect x="0" y="0" width="794" height="96" fill="#0B111C"/>
-  <rect x="0" y="96" width="794" height="6" fill="#06B6D4"/>
-  <text x="48" y="42" fill="#06B6D4" font-family="ui-monospace,monospace" font-size="13" font-weight="700">KINERA UNIVERSITY AUTOMOTIVE ENGINEERING LAB // LAB 06</text>
-  <text x="48" y="74" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="21" font-weight="700">400V Battery Thevenin Voltage Sag &amp; I²R Thermal Loss</text>
-  <rect x="48" y="128" width="698" height="64" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-  <text x="64" y="153" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12">Student Name: _________________________   ID: _______________   Date: ___________</text>
-  <text x="64" y="177" fill="#0284C7" font-family="ui-monospace,monospace" font-size="12" font-weight="700">KINERA Setup: Powertrain Tab · EV-RWD  |  Units: STRICT SI (m, kg, s, N, N·m, W)</text>
-  <text x="48" y="228" fill="#0F172A" font-family="system-ui,sans-serif" font-size="16" font-weight="700">1. Learning Objectives &amp; Experimental Procedure</text>
-  <text x="48" y="254" fill="#334155" font-family="system-ui,sans-serif" font-size="12.5">• Configure KINERA simulator to strict SI mode and load the designated configuration baseline.</text>
-  <text x="48" y="276" fill="#334155" font-family="system-ui,sans-serif" font-size="12.5">• Sweep primary control inputs across 6 operating points and record raw Rust/WASM telemetry outputs.</text>
-  <text x="48" y="298" fill="#334155" font-family="system-ui,sans-serif" font-size="12.5">• Cross-verify measured simulation outputs against analytical textbook equations (relative error &lt; 1%).</text>
-  <text x="48" y="320" fill="#334155" font-family="system-ui,sans-serif" font-size="12.5">• Document physical regime transitions and any emitted WARN_* / saturation limits observed.</text>
-  <text x="48" y="366" fill="#0F172A" font-family="system-ui,sans-serif" font-size="16" font-weight="700">2. Governing Equations &amp; Pre-Lab Analytical Prediction</text>
-  <rect x="48" y="382" width="698" height="84" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="5 3"/>
-  <text x="64" y="408" fill="#64748B" font-family="ui-monospace,monospace" font-size="11">Show analytical derivation and dimensional SI unit verification before running live sweep:</text>
-  <text x="48" y="502" fill="#0F172A" font-family="system-ui,sans-serif" font-size="16" font-weight="700">3. Strict SI Experimental Data Log</text>
-  <rect x="48" y="520" width="698" height="36" fill="#F8FAFC" stroke="#CBD5E1"/><text x="64" y="543" fill="#334155" font-family="ui-monospace,monospace" font-size="11">Trial 1</text>
-  <rect x="48" y="556" width="698" height="36" fill="#FFFFFF" stroke="#CBD5E1"/><text x="64" y="579" fill="#334155" font-family="ui-monospace,monospace" font-size="11">Trial 2</text>
-  <rect x="48" y="592" width="698" height="36" fill="#F8FAFC" stroke="#CBD5E1"/><text x="64" y="615" fill="#334155" font-family="ui-monospace,monospace" font-size="11">Trial 3</text>
-  <rect x="48" y="628" width="698" height="36" fill="#FFFFFF" stroke="#CBD5E1"/><text x="64" y="651" fill="#334155" font-family="ui-monospace,monospace" font-size="11">Trial 4</text>
-  <rect x="48" y="664" width="698" height="36" fill="#F8FAFC" stroke="#CBD5E1"/><text x="64" y="687" fill="#334155" font-family="ui-monospace,monospace" font-size="11">Trial 5</text>
-  <rect x="48" y="700" width="698" height="36" fill="#FFFFFF" stroke="#CBD5E1"/><text x="64" y="723" fill="#334155" font-family="ui-monospace,monospace" font-size="11">Trial 6</text>
-  <text x="48" y="778" fill="#0F172A" font-family="system-ui,sans-serif" font-size="16" font-weight="700">4. Engineering Analysis &amp; Grading Rubric (100 Points)</text>
-  <rect x="48" y="796" width="698" height="196" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-  <text x="64" y="828" fill="#0F172A" font-family="ui-monospace,monospace" font-size="12" font-weight="700">Criteria                                          Max Pts    Score</text>
-  <text x="64" y="860" fill="#334155" font-family="ui-monospace,monospace" font-size="12">1. Pre-Lab SI Equation Derivation &amp; Units            25       _____</text>
-  <text x="64" y="892" fill="#334155" font-family="ui-monospace,monospace" font-size="12">2. Complete 6-Trial KINERA Data Table                25       _____</text>
-  <text x="64" y="924" fill="#334155" font-family="ui-monospace,monospace" font-size="12">3. Analytical vs. Simulation Error Comparison        25       _____</text>
-  <text x="64" y="956" fill="#334155" font-family="ui-monospace,monospace" font-size="12">4. Physical Interpretation &amp; Model Limits            25       _____</text>
-  <line x1="48" y1="1064" x2="746" y2="1064" stroke="#CBD5E1"/>
-  <text x="48" y="1090" fill="#64748B" font-family="ui-monospace,monospace" font-size="10">KINERA Automotive Engineering Laboratory · Offline Printable A4 Lab Manual · ISO 8855 / Strict SI</text>
+  <rect width="794" height="6" fill="#1D4ED8"/>
+  <text x="46" y="44" fill="#1D4ED8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" font-weight="700">KINERA LAB 06</text>
+  <text x="748" y="44" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12" text-anchor="end">About 35 minutes</text>
+  <text x="46" y="76" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Battery voltage under load</text>
+  <text x="46" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Name</text><text x="426" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Class</text><text x="591" y="112" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="12">Date</text>
+  <path d="M 88 114 H 406 M 464 114 H 576 M 626 114 H 748" stroke="#94A3B8"/>
+  <text x="46" y="150" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Goal</text>
+  <text x="46" y="171" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Follow how battery current rises and terminal voltage falls as the battery empties.</text>
+  <text x="46" y="203" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Setup</text>
+  <text x="46" y="224" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Powertrain Simulation. Car EV-RWD. Motor speed 4,621 RPM, throttle 100%. Change only the state</text>
+  <text x="46" y="243" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">of charge.</text>
+  <text x="46" y="275" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Equations</text>
+  <rect x="46" y="281" width="702" height="34" rx="5" fill="#F1F5F9"/>
+  <text x="60" y="303" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700">Voc = 400 · (0.875 + 0.175 · SOC)  Vterm = Voc − I · R  R = 0.065 Ω</text>
+  <text x="46" y="343" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Predict first</text>
+  <text x="46" y="364" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Calculate Voc at 100% and at 20% charge.</text>
+  <line x1="46" x2="748" y1="397" y2="397" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="425" y2="425" stroke="#94A3B8"/>
+  <text x="46" y="455" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Measure</text>
+  <rect x="46" y="468" width="702" height="42" fill="#E2E8F0"/>
+  <text x="53" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">State of charge</text>
+  <text x="171" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Voc (V),</text>
+  <text x="171" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">calculated</text>
+  <text x="287.8" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Current I (A)</text>
+  <text x="404.6" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Vterm = Voc − I</text>
+  <text x="404.6" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">· R (V)</text>
+  <text x="521.4" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Vterm · I (kW)</text>
+  <text x="638.2" y="486" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">Heat I² · R</text>
+  <text x="638.2" y="500" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="700">(kW)</text>
+  <text x="53" y="530" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">100%</text>
+  <text x="53" y="561" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">80%</text>
+  <text x="53" y="592" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">60%</text>
+  <text x="53" y="623" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">40%</text>
+  <text x="53" y="654" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">20%</text>
+  <text x="53" y="685" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="12.5">10%</text>
+  <line x1="46" x2="748" y1="510" y2="510" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="541" y2="541" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="572" y2="572" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="603" y2="603" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="634" y2="634" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="665" y2="665" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="696" y2="696" stroke="#94A3B8"/>
+  <line x1="46" x2="748" y1="468" y2="468" stroke="#94A3B8"/>
+  <line x1="46" x2="46" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="164" x2="164" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="280.8" x2="280.8" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="397.6" x2="397.6" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="514.4" x2="514.4" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="631.2" x2="631.2" y1="468" y2="696" stroke="#94A3B8"/>
+  <line x1="748" x2="748" y1="468" y2="696" stroke="#94A3B8"/>
+  <text x="46" y="730" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700">Explain</text>
+  <text x="46" y="751" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">1.</text>
+  <text x="70" y="751" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">Motor power stays the same. Why does the current rise?</text>
+  <line x1="70" x2="748" y1="781" y2="781" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="806" y2="806" stroke="#CBD5E1"/>
+  <text x="46" y="855.3333333333334" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">2.</text>
+  <text x="70" y="855.3" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">What share of the battery power becomes heat at 100% and at 10% charge?</text>
+  <line x1="70" x2="748" y1="885.3333333333334" y2="885.3333333333334" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="910.3333333333334" y2="910.3333333333334" stroke="#CBD5E1"/>
+  <text x="46" y="959.6666666666667" fill="#1D4ED8" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700">3.</text>
+  <text x="70" y="959.7" fill="#0F172A" font-family="Inter,system-ui,sans-serif" font-size="13">How would an 800 V battery change the heat for the same power?</text>
+  <line x1="70" x2="748" y1="989.6666666666667" y2="989.6666666666667" stroke="#CBD5E1"/>
+  <line x1="70" x2="748" y1="1014.6666666666667" y2="1014.6666666666667" stroke="#CBD5E1"/>
+  <line x1="46" x2="748" y1="1078" y2="1078" stroke="#94A3B8"/>
+  <text x="46" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11">Marks: prediction 20, measurements 40, explanation 40</text>
+  <text x="748" y="1100" fill="#475569" font-family="Inter,system-ui,sans-serif" font-size="11" text-anchor="end">All values in SI units unless a column says otherwise</text>
 </svg>

@@ -1,15 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Architecture Diagram: ERROR CONTRACT PIPELINE">
-  <rect width="960" height="540" rx="14" fill="#0B111C" stroke="#26354D" stroke-width="2"/>
-  <rect x="0" y="0" width="960" height="6" fill="#F59E0B"/>
-  <rect x="40" y="28" width="248" height="28" rx="6" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B"/>
-  <text x="164" y="47" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">05 · SIMULATION ENGINE</text>
-  <text x="920" y="47" text-anchor="end" fill="#64748B" font-family="ui-monospace,monospace" font-size="11">KINERA DOCS ARCHITECTURE · #3587</text>
-  <text x="40" y="96" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="26" font-weight="800">ERROR CONTRACT PIPELINE</text>
-  <text x="40" y="124" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="12">Source Spec: docs/05-simulation-engine/SIMULATION_ERROR_HANDLING.md</text>
-  <rect x="40" y="152" width="880" height="196" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
-  <rect x="54" y="188" width="186" height="122" rx="12" fill="#111827" stroke="#38BDF8" stroke-width="2"/><rect x="54" y="188" width="186" height="28" rx="10" fill="#38BDF8" fill-opacity="0.18"/><text x="147" y="207" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="11" font-weight="700">INPUT / SPEC</text><text x="147" y="250" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">Canonical Data &amp; Contracts</text><text x="147" y="284" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10">STAGE 01</text><line x1="244" y1="249" x2="268" y2="249" stroke="#64748B" stroke-width="2.5"/><polygon points="266,243 276,249 266,255" fill="#F59E0B"/><rect x="276" y="188" width="186" height="122" rx="12" fill="#111827" stroke="#F59E0B" stroke-width="2"/><rect x="276" y="188" width="186" height="28" rx="10" fill="#F59E0B" fill-opacity="0.18"/><text x="369" y="207" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">CORE ENGINE</text><text x="369" y="250" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">Deterministic Processing</text><text x="369" y="284" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10">STAGE 02</text><line x1="466" y1="249" x2="490" y2="249" stroke="#64748B" stroke-width="2.5"/><polygon points="488,243 498,249 488,255" fill="#F59E0B"/><rect x="498" y="188" width="186" height="122" rx="12" fill="#111827" stroke="#10B981" stroke-width="2"/><rect x="498" y="188" width="186" height="28" rx="10" fill="#10B981" fill-opacity="0.18"/><text x="591" y="207" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">VERIFICATION</text><text x="591" y="250" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">Strict SI / Budget Gate</text><text x="591" y="284" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10">STAGE 03</text><line x1="688" y1="249" x2="712" y2="249" stroke="#64748B" stroke-width="2.5"/><polygon points="710,243 720,249 710,255" fill="#F59E0B"/><rect x="720" y="188" width="186" height="122" rx="12" fill="#111827" stroke="#F59E0B" stroke-width="2"/><rect x="720" y="188" width="186" height="28" rx="10" fill="#F59E0B" fill-opacity="0.18"/><text x="813" y="207" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">DELIVERABLE</text><text x="813" y="250" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">Offline-First UI &amp; QA</text><text x="813" y="284" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10">STAGE 04</text>
-  <rect x="40" y="372" width="880" height="128" rx="12" fill="#131D2E" stroke="#26354D" stroke-width="1.5"/>
-  <text x="64" y="404" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="12" font-weight="700">ARCHITECTURAL SPECIFICATION SUMMARY</text>
-  <text x="64" y="438" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Pipeline Penanganan 14 `ERR_*` (Hard Reject) vs 10 `WARN_*` (Soft Clamp + Diagnostic Banner)</text>
-  <text x="64" y="470" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11.5">Zero-Backend · Deterministic Rust/WASM · Strict SI &amp; ISO 8855 · CSP-Safe Static SVG</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="What happens to a bad input">
+  <rect x="0.75" y="0.75" width="958.5" height="538.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="942" height="3.5" fill="#34D399"/>
+  <text x="32" y="48" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">What happens to a bad input</text>
+  <text x="32" y="74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12">docs/05-simulation-engine/SIMULATION_ERROR_HANDLING.md</text>
+  <rect x="32" y="98" width="276" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="60" cy="129" r="14" fill="none" stroke="#34D399" stroke-width="2"/><text x="60" y="134" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">1</text>
+  <text x="86" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Input arrives</text>
+  <text x="50" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Every number has to be</text>
+  <text x="50" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">finite.</text>
+  <path d="M 313 174.5 h 20 m -7 -6 l 7 6 l -7 6" fill="none" stroke="#34D399" stroke-width="2.5"/>
+  <rect x="342" y="98" width="276" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="370" cy="129" r="14" fill="none" stroke="#34D399" stroke-width="2"/><text x="370" y="134" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">2</text>
+  <text x="396" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Range check</text>
+  <text x="360" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">Mass, voltage, efficiency,</text>
+  <text x="360" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">ratio, steering and time step</text>
+  <text x="360" y="203" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">have limits.</text>
+  <path d="M 623 174.5 h 20 m -7 -6 l 7 6 l -7 6" fill="none" stroke="#34D399" stroke-width="2.5"/>
+  <rect x="652" y="98" width="276" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="680" cy="129" r="14" fill="none" stroke="#34D399" stroke-width="2"/><text x="680" y="134" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">3</text>
+  <text x="706" y="135" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Layout check</text>
+  <text x="670" y="161" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">The car must exist, and its</text>
+  <text x="670" y="182" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">drive path must reach the</text>
+  <text x="670" y="203" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">driven axle.</text>
+  <path d="M 790 251 v 12 H 170 v 12 m -5 -6 l 5 6 l 5 -6" fill="none" stroke="#34D399" stroke-width="2"/>
+  <rect x="32" y="275" width="276" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="60" cy="306" r="14" fill="none" stroke="#34D399" stroke-width="2"/><text x="60" y="311" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">4</text>
+  <text x="86" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Reject or run</text>
+  <text x="50" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">A failure returns an error</text>
+  <text x="50" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">code and the field that caused</text>
+  <text x="50" y="380" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">it.</text>
+  <path d="M 313 351.5 h 20 m -7 -6 l 7 6 l -7 6" fill="none" stroke="#34D399" stroke-width="2.5"/>
+  <rect x="342" y="275" width="276" height="153" rx="6" fill="#0F172A" stroke="#26354D"/>
+  <circle cx="370" cy="306" r="14" fill="none" stroke="#34D399" stroke-width="2"/><text x="370" y="311" fill="#34D399" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">5</text>
+  <text x="396" y="312" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Warn</text>
+  <text x="360" y="338" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">A valid run can still report</text>
+  <text x="360" y="359" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">limits, such as wheel lift or</text>
+  <text x="360" y="380" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">saturated grip.</text>
+  
+  <rect x="32" y="448" width="896" height="68" rx="6" fill="#111C2E" stroke="#26354D"/>
+  <text x="50" y="487" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="14.5">The specification lists 19 edge cases. The Resources page shows the engine's answer to each one.</text>
 </svg>

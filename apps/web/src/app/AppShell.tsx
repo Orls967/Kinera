@@ -1,4 +1,4 @@
-import { NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import {
   Activity,
   BookOpen,
@@ -8,7 +8,7 @@ import {
   Layers,
   HelpCircle,
 } from 'lucide-react';
-import type { ReactNode } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import { useSoundscape } from '../audio/useSoundscape';
 import { assetUrl } from '../assets/assets';
 import { VEHICLE_CONFIGURATIONS } from '../data/configs';
@@ -45,6 +45,14 @@ export function AppShell({ children }: { children: ReactNode }) {
   const openHelp = useUiStore((s) => s.openHelp);
   const t = useT();
   useLoadLanguage();
+  // On a phone the menu is one row that scrolls sideways; keep the current page in view.
+  const nav = useRef<HTMLElement>(null);
+  const { pathname } = useLocation();
+  useEffect(() => {
+    const link = nav.current?.querySelector<HTMLElement>('.active');
+    if (nav.current && link) nav.current.scrollLeft = link.offsetLeft - (nav.current.clientWidth - link.offsetWidth) / 2;
+  }, [pathname, lang]);
+
   useShortcuts();
   useSoundscape();
 
@@ -69,7 +77,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             </div>
           </NavLink>
 
-          <nav className="kin-nav" aria-label="Primary sections">
+          <nav ref={nav} className="kin-nav" aria-label="Primary sections">
             {NAV_ITEMS.map((item) => {
               const NavIcon = item.icon;
               return (
@@ -88,7 +96,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
           <div className="kin-header-tools">
             <label style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', fontSize: '0.76rem' }}>
-              <span style={{ color: 'var(--text-muted)' }}>{t('Car')}</span>
+              <span className="kin-wide-only" style={{ color: 'var(--text-muted)' }}>{t('Car')}</span>
               <select
                 aria-label="Active vehicle configuration"
                 className="kin-select mono"
@@ -155,7 +163,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               title={isOnline ? 'Online — PWA assets cached' : 'Offline Mode — Running locally'}
             >
               <Icon name={`controls/${isOnline ? 'ctrl-status-online-ready' : 'ctrl-status-offline-active'}`} size={14} />
-              {isOnline ? t('Ready') : 'Offline'}
+              <span className="kin-wide-only">{isOnline ? t('Ready') : 'Offline'}</span>
             </span>
 
             {swUpdateAvailable && (
@@ -181,6 +189,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           height={34}
         />
         <span lang={lang}>{t('Educational estimates in SI units. Not for road or safety decisions.')}</span>
+        <Link to="/resources">{t('Resources')}</Link>
       </footer>
       <Lightbox />
       <HelpDialog />

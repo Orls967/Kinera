@@ -6,6 +6,10 @@
 
 ---
 
+![What the engine is given](../../apps/web/public/assets/docs/contracts-qa/doc-07-sim-input-contract-tree.svg)
+
+![What the engine returns](../../apps/web/public/assets/docs/contracts-qa/doc-07-sim-output-timeseries-schema.svg)
+
 ## 1. Purpose
 
 Locks the exact TypeScript/Rust/JSON data contracts for `SimulationInput`, `SimulationOutput`, `PowertrainState`, `TimeSeriesFrame`, and `ComparisonResult` (`KIN-DATA-015`–`KIN-DATA-018`), validated by [`../schemas/simulation-input.schema.json`](../schemas/simulation-input.schema.json) and [`../schemas/simulation-output.schema.json`](../schemas/simulation-output.schema.json).

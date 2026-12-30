@@ -6,6 +6,20 @@
 
 ---
 
+![Alya me student](../../apps/web/public/assets/education/personas/persona-01-alya-me-student.svg)
+
+![Rafi ev learner](../../apps/web/public/assets/education/personas/persona-02-rafi-ev-learner.svg)
+
+![Dr hendra lecturer](../../apps/web/public/assets/education/personas/persona-03-dr-hendra-lecturer.svg)
+
+![Dito auto enthusiast](../../apps/web/public/assets/education/personas/persona-04-dito-auto-enthusiast.svg)
+
+![J1: MECHANICS-TO-MOTION (ICE-FWD vs ICE-RWD)](../../apps/web/public/assets/education/journeys/journey-map-j1-mechanics-to-motion.svg)
+
+![J2: EV ARCHITECTURE & REGENERATIVE LOOP](../../apps/web/public/assets/education/journeys/journey-map-j2-ev-propulsion-regen.svg)
+
+![J3: CORNERING, FRICTION CIRCLE & BRAKING](../../apps/web/public/assets/education/journeys/journey-map-j3-cornering-friction-braking.svg)
+
 ## 1. Purpose
 
 Defines primary target user personas and concrete end-to-end learning/engineering workflows validating how KINERA's six sections and seven configurations interact coherently.

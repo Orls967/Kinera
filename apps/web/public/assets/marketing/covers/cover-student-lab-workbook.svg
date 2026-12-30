@@ -9,9 +9,9 @@
   <text x="64" y="96" fill="#10B981" font-family="ui-monospace,monospace" font-size="18" font-weight="700">KINERA AUTOMOTIVE ENGINEERING LABORATORY</text>
   <rect x="64" y="132" width="380" height="42" rx="8" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-width="1.8"/>
   <text x="254" y="159" text-anchor="middle" fill="#10B981" font-family="ui-monospace,monospace" font-size="15" font-weight="700">STUDENT LAB WORKBOOK</text>
-  <text x="64" y="290" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="38" font-weight="700">Automotive Powertrain &amp; Vehicle Dy</text>
-  <text x="64" y="342" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="38" font-weight="700">namics (12 Laboratory Modules)</text>
-  <text x="64" y="404" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="18">Strict SI Worksheets · Analytical Cross-Checks · Grading Rubrics</text>
+  <text x="64" y="290" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="38" font-weight="700">Automotive Powertrain &amp; Vehicle</text>
+  <text x="64" y="342" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="38" font-weight="700">Dynamics (12 Laboratory Modules)</text>
+  <text x="64" y="404" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="18">Strict SI Worksheets · Analytical Cross-Checks · Marking Scheme</text>
   <circle cx="397" cy="680" r="180" fill="none" stroke="#10B981" stroke-width="2.5" stroke-dasharray="16 10" opacity="0.45"/>
   <circle cx="397" cy="680" r="126" fill="#0F172A" stroke="#10B981" stroke-width="3"/>
   <circle cx="397" cy="680" r="44" fill="none" stroke="#F59E0B" stroke-width="3"/>

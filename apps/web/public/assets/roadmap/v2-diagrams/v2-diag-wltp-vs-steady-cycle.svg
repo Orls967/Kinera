@@ -1,13 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="WLTP CLASS 3 DRIVE CYCLE vs STEADY CRUISE">
-  <rect width="640" height="320" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="640" height="4" fill="#10B981"/>
-  <text x="20" y="28" fill="#10B981" font-family="ui-monospace,monospace" font-size="11" font-weight="700">V2.0 NON-LINEAR MODEL // WLTP CLASS 3 DRIVE CYCLE vs STEADY CRUISE</text>
-  <text x="20" y="48" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="11.5">Transient Urban/Extra-Urban Acceleration &amp; Regen Recovery Profile</text>
-  <rect x="52" y="66" width="554" height="202" rx="8" fill="#0F172A" stroke="#1E293B"/>
-  <line x1="76" y1="250" x2="588" y2="250" stroke="#475569" stroke-width="1.5"/>
-  <line x1="76" y1="80" x2="76" y2="250" stroke="#475569" stroke-width="1.5"/>
-  <path d="M 76 245 L 130 190 L 175 235 L 250 155 L 310 220 L 410 120 L 495 90 L 580 240" fill="none" stroke="#10B981" stroke-width="3.2" stroke-linecap="round"/>
-  <rect x="378" y="76" width="214" height="26" rx="5" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-width="1"/>
-  <text x="485" y="93" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10" font-weight="700">WLTP 23.27 km · 1,800 s</text>
-  <text x="20" y="298" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">KINERA ROADMAP V1.2–V2.0 · HIGH-FIDELITY EXTENSION PREVIEW</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="WLTP class 3: four phases against a steady cruise">
+  <rect x="0.75" y="0.75" width="638.5" height="318.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="622" height="3.5" fill="#F59E0B"/>
+  <text x="20" y="30" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700">WLTP class 3: four phases against a steady cruise</text>
+  <text x="620" y="29" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700" text-anchor="end">PLANNED</text>
+  <line x1="78" x2="100" y1="49.5" y2="49.5" stroke="#22D3EE" stroke-width="3"/><text x="106" y="53.35" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11">Highest speed</text>
+  <line x1="208.94" x2="230.94" y1="49.5" y2="49.5" stroke="#F59E0B" stroke-width="3"/><text x="236.94" y="53.35" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11">Average with stops</text>
+  <line x1="371.78" x2="393.78" y1="49.5" y2="49.5" stroke="#94A3B8" stroke-width="3" stroke-dasharray="6 5"/><text x="399.78" y="53.35" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11">Steady 100 km/h</text>
+  <rect x="78" y="66" width="540" height="168" fill="#0F172A" stroke="#1E293B"/>
+  <line x1="78" x2="78" y1="66" y2="234" stroke="#1E293B"/><text x="78" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">0</text>
+  <line x1="168" x2="168" y1="66" y2="234" stroke="#1E293B"/><text x="168" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">300</text>
+  <line x1="258" x2="258" y1="66" y2="234" stroke="#1E293B"/><text x="258" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">600</text>
+  <line x1="348" x2="348" y1="66" y2="234" stroke="#1E293B"/><text x="348" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">900</text>
+  <line x1="438" x2="438" y1="66" y2="234" stroke="#1E293B"/><text x="438" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">1,200</text>
+  <line x1="528" x2="528" y1="66" y2="234" stroke="#1E293B"/><text x="528" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">1,500</text>
+  <line x1="618" x2="618" y1="66" y2="234" stroke="#1E293B"/><text x="618" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">1,800</text>
+  <line x1="78" x2="618" y1="234" y2="234" stroke="#1E293B"/><text x="72" y="237.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">0</text>
+  <line x1="78" x2="618" y1="178" y2="178" stroke="#1E293B"/><text x="72" y="181.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">50</text>
+  <line x1="78" x2="618" y1="122" y2="122" stroke="#1E293B"/><text x="72" y="125.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">100</text>
+  <line x1="78" x2="618" y1="66" y2="66" stroke="#1E293B"/><text x="72" y="69.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">150</text>
+  <polyline points="78,170.7 254.7,170.7 254.7,148.2 384.6,148.2 384.6,124.9 521.1,124.9 521.1,86.9 618,86.9" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linejoin="round"/>
+  <polyline points="78,212.8 254.7,212.8 254.7,189.8 384.6,189.8 384.6,170.6 521.1,170.6 521.1,131 618,131" fill="none" stroke="#F59E0B" stroke-width="2.4" stroke-linejoin="round"/>
+  <polyline points="78,122 618,122" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 5"/>
+  <text x="348" y="267" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11.55" text-anchor="middle">Time (s)</text>
+  <text transform="translate(39.9 150) rotate(-90)" text-anchor="middle" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11.55">Speed (km/h)</text>
+  <text x="20" y="288" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="11.5">Low, medium, high and extra-high phase, 23.27 km in 1,800 s. The simulator reports energy at a</text>
+  <text x="20" y="304" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="11.5">steady speed only.</text>
 </svg>

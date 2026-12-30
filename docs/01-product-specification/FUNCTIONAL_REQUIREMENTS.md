@@ -6,6 +6,8 @@
 
 ---
 
+![Functional requirements KIN-FR-001 to 048 by section](../../apps/web/public/assets/docs/product-ops/doc-01-functional-req-map.svg)
+
 ## 1. Purpose
 
 Decomposes high-level PRD goals (`KIN-PRD-001`–`KIN-PRD-020`) into atomic, uniquely identified, testable functional requirements (`KIN-FR-001`–`KIN-FR-048`) organized by application domain.

@@ -6,6 +6,8 @@
 
 ---
 
+![Three connected pillars](../../apps/web/public/assets/docs/product-ops/doc-00-product-vision-pillars.svg)
+
 ## 1. Purpose
 
 This document articulates the product vision, six foundational design philosophies, pedagogical bridge between mechanics and motion, and target user groups for **KINERA — Automotive Powertrain & Vehicle Dynamics Explorer**.

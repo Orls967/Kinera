@@ -6,6 +6,8 @@
 
 ---
 
+![Six sections around one selected car](../../apps/web/public/assets/docs/product-ops/doc-01-app-information-arch.svg)
+
 ## 1. Purpose
 
 Defines the information architecture, six top-level sections, global persistent controls (including the unified Configuration Selector), routing model, and responsive layout behavior for **KINERA**.

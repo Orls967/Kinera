@@ -275,6 +275,9 @@ export function OverviewPage() {
             <button type="button" className="kin-btn kin-btn-sm" onClick={() => navigate('/library')}>
               Technical Library
             </button>
+            <button type="button" className="kin-btn kin-btn-sm" onClick={() => navigate('/resources')}>
+              {t('Resources')}
+            </button>
           </div>
         </div>
 

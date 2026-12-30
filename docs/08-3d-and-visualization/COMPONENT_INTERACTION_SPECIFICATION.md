@@ -6,6 +6,8 @@
 
 ---
 
+![What a click on a part does](../../apps/web/public/assets/docs/product-ops/doc-08-component-interaction-fsm.svg)
+
 ## 1. Purpose
 
 Specifies interactive raycast selection, hover feedback, isolation, layer visibility toggles, housing transparency, power-flow overlay highlighting, and keyboard accessibility parity inside the 3D viewport (`KIN-3D-012`–`KIN-3D-015`).

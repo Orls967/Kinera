@@ -1,13 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="SUSPENSION INSTANT CENTER: ANTI-DIVE &amp; ANTI-SQUAT">
-  <rect width="640" height="320" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="640" height="4" fill="#F59E0B"/>
-  <text x="20" y="28" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="11" font-weight="700">V2.0 NON-LINEAR MODEL // SUSPENSION INSTANT CENTER: ANTI-DIVE &amp; ANTI-SQUAT</text>
-  <text x="20" y="48" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="11.5">Linkage Pitch Reaction Line Relative to CG Height h</text>
-  <rect x="52" y="66" width="554" height="202" rx="8" fill="#0F172A" stroke="#1E293B"/>
-  <line x1="76" y1="250" x2="588" y2="250" stroke="#475569" stroke-width="1.5"/>
-  <line x1="76" y1="80" x2="76" y2="250" stroke="#475569" stroke-width="1.5"/>
-  <path d="M 76 242 L 340 120 L 580 185" fill="none" stroke="#F59E0B" stroke-width="3.2" stroke-linecap="round"/>
-  <rect x="378" y="76" width="214" height="26" rx="5" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1"/>
-  <text x="485" y="93" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10" font-weight="700">IC Elevation → Pitch Stiffness</text>
-  <text x="20" y="298" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">KINERA ROADMAP V1.2–V2.0 · HIGH-FIDELITY EXTENSION PREVIEW</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="Anti-dive and anti-squat grow with the swing arm angle">
+  <rect x="0.75" y="0.75" width="638.5" height="318.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="622" height="3.5" fill="#F59E0B"/>
+  <text x="20" y="30" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700">Anti-dive and anti-squat grow with the swing arm angle</text>
+  <text x="620" y="29" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700" text-anchor="end">PLANNED</text>
+  <line x1="78" x2="100" y1="49.5" y2="49.5" stroke="#22D3EE" stroke-width="3"/><text x="106" y="53.35" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11">Anti-dive, front</text>
+  <line x1="228.07999999999998" x2="250.07999999999998" y1="49.5" y2="49.5" stroke="#F59E0B" stroke-width="3"/><text x="256.08" y="53.35" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11">Anti-squat, rear drive</text>
+  <rect x="78" y="66" width="540" height="168" fill="#0F172A" stroke="#1E293B"/>
+  <line x1="78" x2="78" y1="66" y2="234" stroke="#1E293B"/><text x="78" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">0</text>
+  <line x1="168" x2="168" y1="66" y2="234" stroke="#1E293B"/><text x="168" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">2</text>
+  <line x1="258" x2="258" y1="66" y2="234" stroke="#1E293B"/><text x="258" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">4</text>
+  <line x1="348" x2="348" y1="66" y2="234" stroke="#1E293B"/><text x="348" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">6</text>
+  <line x1="438" x2="438" y1="66" y2="234" stroke="#1E293B"/><text x="438" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">8</text>
+  <line x1="528" x2="528" y1="66" y2="234" stroke="#1E293B"/><text x="528" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">10</text>
+  <line x1="618" x2="618" y1="66" y2="234" stroke="#1E293B"/><text x="618" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">12</text>
+  <line x1="78" x2="618" y1="234" y2="234" stroke="#1E293B"/><text x="72" y="237.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">0</text>
+  <line x1="78" x2="618" y1="200.4" y2="200.4" stroke="#1E293B"/><text x="72" y="204.14000000000001" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">25</text>
+  <line x1="78" x2="618" y1="166.8" y2="166.8" stroke="#1E293B"/><text x="72" y="170.54000000000002" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">50</text>
+  <line x1="78" x2="618" y1="133.2" y2="133.2" stroke="#1E293B"/><text x="72" y="136.94" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">75</text>
+  <line x1="78" x2="618" y1="99.6" y2="99.6" stroke="#1E293B"/><text x="72" y="103.33999999999999" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">100</text>
+  <line x1="78" x2="618" y1="66" y2="66" stroke="#1E293B"/><text x="72" y="69.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">125</text>
+  <polyline points="78,234 100.5,229.9 123,225.8 145.5,221.7 168,217.6 190.5,213.5 213,209.3 235.5,205.2 258,201.1 280.5,197 303,192.8 325.5,188.7 348,184.6 370.5,180.4 393,176.2 415.5,172.1 438,167.9 460.5,163.7 483,159.5 505.5,155.3 528,151.1 550.5,146.8 573,142.6 595.5,138.3 618,134" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linejoin="round"/>
+  <polyline points="78,234 100.5,228.1 123,222.3 145.5,216.4 168,210.5 190.5,204.7 213,198.8 235.5,192.9 258,187 280.5,181.1 303,175.2 325.5,169.3 348,163.4 370.5,157.4 393,151.5 415.5,145.5 438,139.6 460.5,133.6 483,127.6 505.5,121.5 528,115.5 550.5,109.5 573,103.4 595.5,97.3 618,91.2" fill="none" stroke="#F59E0B" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="348" y="267" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11.55" text-anchor="middle">Side-view swing arm angle (deg)</text>
+  <text transform="translate(39.9 150) rotate(-90)" text-anchor="middle" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11.55">Load carried by the links (%)</text>
+  <text x="20" y="288" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="11.5">L = 2.70 m, h = 0.54 m, 70% front braking. At 100% the springs do not move under braking or</text>
+  <text x="20" y="304" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="11.5">drive.</text>
 </svg>

@@ -6,6 +6,10 @@
 
 ---
 
+![Where a unibody carries its load](../../apps/web/public/assets/docs/engineering/doc-02-unibody-load-paths.svg)
+
+![Ladder frame of the 4WD car](../../apps/web/public/assets/docs/engineering/doc-02-ladder-frame-articulation.svg)
+
 ## 1. Purpose
 
 Defines KINERA's **configuration-driven vehicle architecture** philosophy across seven canonical ICE and EV layouts, proving how one modular registry, one 3D assembly system, and one shared physics framework serve all seven configurations without architectural duplication.

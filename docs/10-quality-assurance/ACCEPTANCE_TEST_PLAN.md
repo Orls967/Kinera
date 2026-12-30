@@ -6,6 +6,8 @@
 
 ---
 
+![From requirement to test](../../apps/web/public/assets/docs/contracts-qa/doc-10-requirements-traceability-map.svg)
+
 ## 1. Purpose
 
 Defines the binding release-gating Acceptance Test Plan mapping every V1 acceptance criterion (`AC-001` through `AC-022` from [`ACCEPTANCE_CRITERIA.md`](../01-product-specification/ACCEPTANCE_CRITERIA.md)) to executable E2E verification steps, pass thresholds, and release sign-off evidence requirements.

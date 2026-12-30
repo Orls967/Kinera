@@ -6,6 +6,12 @@
 
 ---
 
+![What GitHub Actions runs](../../apps/web/public/assets/docs/architecture/arch-ci-cd-github-pages-pipeline.svg)
+
+![From source to a published page](../../apps/web/public/assets/docs/product-ops/doc-11-rust-wasm-build-pipeline.svg)
+
+![Planned versions](../../apps/web/public/assets/docs/contracts-qa/doc-12-semver-release-governance.svg)
+
 ## 1. Purpose
 
 Defines the reproducible build pipeline, toolchain pinning, asset optimization steps, multi-stage CI verification, Semantic Versioning rules, and artifact release procedures for KINERA.

@@ -6,6 +6,8 @@
 
 ---
 
+![What happens to a bad input](../../apps/web/public/assets/docs/product-ops/doc-05-error-contract-pipeline.svg)
+
 ## 1. Purpose
 
 Defines comprehensive input validation bounds, structured error codes, and deterministic fallback behavior for all 19 mandatory edge cases (`KIN-SIM-028`–`KIN-SIM-030`), guaranteeing the Rust/WASM solver never panics, loops infinitely, or emits `NaN`/`Inf`.

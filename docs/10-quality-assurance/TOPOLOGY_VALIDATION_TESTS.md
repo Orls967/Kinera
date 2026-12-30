@@ -53,3 +53,33 @@ Defines automated structural, graph-connectivity, mode-compatibility, and effici
 - [`../02-vehicle-architecture/POWER_FLOW_TOPOLOGY.md`](../02-vehicle-architecture/POWER_FLOW_TOPOLOGY.md)
 - [`SIMULATION_TEST_CASES.md`](SIMULATION_TEST_CASES.md)
 - [`../07-data-and-contracts/ERROR_CONTRACTS.md`](../07-data-and-contracts/ERROR_CONTRACTS.md)
+
+---
+
+## Result Cards
+
+Each card shows the input, the expected answer and what the engine returned. They are rebuilt with `npm run assets:docs`, and `apps/web/tests/qa-cases.test.ts` runs the same cases.
+
+![TEST-TOPO-001: ICE-FWD layout is complete](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-001-ice-fwd.svg)
+
+![TEST-TOPO-002: ICE-RWD layout is complete](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-002-ice-rwd.svg)
+
+![TEST-TOPO-003: ICE-AWD layout is complete](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-003-ice-awd.svg)
+
+![TEST-TOPO-004: ICE-4WD layout is complete](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-004-ice-4wd.svg)
+
+![TEST-TOPO-005: EV-FWD layout is complete](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-005-ev-fwd.svg)
+
+![TEST-TOPO-006: EV-RWD layout is complete](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-006-ev-rwd.svg)
+
+![TEST-TOPO-007: EV-DUAL-AWD layout is complete](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-007-ev-dual-awd.svg)
+
+![TEST-TOPO-NEG-001: Missing driveshaft](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-neg-001-disconnected.svg)
+
+![TEST-TOPO-NEG-002: Engine listed twice](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-neg-002-cycle.svg)
+
+![TEST-TOPO-NEG-003: Low range without a transfer case](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-neg-003-awd-4l.svg)
+
+![TEST-TOPO-NEG-004: Third gear on an electric car](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-neg-004-ev-gear3.svg)
+
+![TEST-TOPO-NEG-005: Unknown car](../../apps/web/public/assets/diagrams/qa-validation/qa-test-topo-neg-005-unknown-cfg.svg)

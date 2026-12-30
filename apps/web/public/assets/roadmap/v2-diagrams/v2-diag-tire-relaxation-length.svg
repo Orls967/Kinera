@@ -1,13 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="TRANSIENT TIRE RELAXATION LENGTH σ_y">
-  <rect width="640" height="320" rx="10" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="640" height="4" fill="#8B5CF6"/>
-  <text x="20" y="28" fill="#8B5CF6" font-family="ui-monospace,monospace" font-size="11" font-weight="700">V2.0 NON-LINEAR MODEL // TRANSIENT TIRE RELAXATION LENGTH σ_y</text>
-  <text x="20" y="48" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="11.5">First-Order Slip Build-Up Delay: τ = σ_y / v_x</text>
-  <rect x="52" y="66" width="554" height="202" rx="8" fill="#0F172A" stroke="#1E293B"/>
-  <line x1="76" y1="250" x2="588" y2="250" stroke="#475569" stroke-width="1.5"/>
-  <line x1="76" y1="80" x2="76" y2="250" stroke="#475569" stroke-width="1.5"/>
-  <path d="M 76 250 Q 160 102 320 95 L 580 95" fill="none" stroke="#8B5CF6" stroke-width="3.2" stroke-linecap="round"/>
-  <rect x="378" y="76" width="214" height="26" rx="5" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-width="1"/>
-  <text x="485" y="93" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="10" font-weight="700">63.2% Fy @ x = σ_y ≈ 0.35 m</text>
-  <text x="20" y="298" fill="#64748B" font-family="ui-monospace,monospace" font-size="9.5">KINERA ROADMAP V1.2–V2.0 · HIGH-FIDELITY EXTENSION PREVIEW</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="Side force needs some distance to build up">
+  <rect x="0.75" y="0.75" width="638.5" height="318.5" rx="9" fill="#0B111C" stroke="#26354D" stroke-width="1.5"/>
+  <rect x="9" y="0" width="622" height="3.5" fill="#F59E0B"/>
+  <text x="20" y="30" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700">Side force needs some distance to build up</text>
+  <text x="620" y="29" fill="#F59E0B" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="700" text-anchor="end">PLANNED</text>
+  <line x1="78" x2="100" y1="49.5" y2="49.5" stroke="#22D3EE" stroke-width="3"/><text x="106" y="53.35" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11">Relaxation length 0.35 m</text>
+  <line x1="279.12" x2="301.12" y1="49.5" y2="49.5" stroke="#F59E0B" stroke-width="3" stroke-dasharray="7 5"/><text x="307.12" y="53.35" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11">Version 1: immediate</text>
+  <rect x="78" y="66" width="540" height="168" fill="#0F172A" stroke="#1E293B"/>
+  <line x1="78" x2="78" y1="66" y2="234" stroke="#1E293B"/><text x="78" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">0</text>
+  <line x1="186" x2="186" y1="66" y2="234" stroke="#1E293B"/><text x="186" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">0.35</text>
+  <line x1="294" x2="294" y1="66" y2="234" stroke="#1E293B"/><text x="294" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">0.7</text>
+  <line x1="402" x2="402" y1="66" y2="234" stroke="#1E293B"/><text x="402" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">1.05</text>
+  <line x1="510" x2="510" y1="66" y2="234" stroke="#1E293B"/><text x="510" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">1.4</text>
+  <line x1="618" x2="618" y1="66" y2="234" stroke="#1E293B"/><text x="618" y="248.85" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="middle">1.75</text>
+  <line x1="78" x2="618" y1="234" y2="234" stroke="#1E293B"/><text x="72" y="237.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">0</text>
+  <line x1="78" x2="618" y1="192" y2="192" stroke="#1E293B"/><text x="72" y="195.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">25</text>
+  <line x1="78" x2="618" y1="150" y2="150" stroke="#1E293B"/><text x="72" y="153.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">50</text>
+  <line x1="78" x2="618" y1="108" y2="108" stroke="#1E293B"/><text x="72" y="111.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">75</text>
+  <line x1="78" x2="618" y1="66" y2="66" stroke="#1E293B"/><text x="72" y="69.74" fill="#94A3B8" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10.120000000000001" text-anchor="end">100</text>
+  <polyline points="78,234 88.8,218 99.6,203.5 110.4,190.5 121.2,178.6 132,167.9 142.8,158.2 153.6,149.4 164.4,141.5 175.2,134.3 186,127.8 196.8,121.9 207.6,116.6 218.4,111.8 229.2,107.4 240,103.5 250.8,99.9 261.6,96.7 272.4,93.8 283.2,91.1 294,88.7 304.8,86.6 315.6,84.6 326.4,82.8 337.2,81.2 348,79.8 358.8,78.5 369.6,77.3 380.4,76.2 391.2,75.2 402,74.4 412.8,73.6 423.6,72.8 434.4,72.2 445.2,71.6 456,71.1 466.8,70.6 477.6,70.2 488.4,69.8 499.2,69.4 510,69.1 520.8,68.8 531.6,68.5 542.4,68.3 553.2,68.1 564,67.9 574.8,67.7 585.6,67.5 596.4,67.4 607.2,67.3 618,67.1" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linejoin="round"/>
+  <polyline points="78,66 618,66" fill="none" stroke="#F59E0B" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <text x="196" y="139.8" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700">63% after 0.35 m</text>
+  <text x="348" y="267" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11.55" text-anchor="middle">Distance rolled (m)</text>
+  <text transform="translate(39.9 150) rotate(-90)" text-anchor="middle" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="11.55">Share of the final side force (%)</text>
+  <text x="20" y="288" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="11.5">After a sudden steering input the tire reaches 63% of its force after one relaxation length.</text>
 </svg>

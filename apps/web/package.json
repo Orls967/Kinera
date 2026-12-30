@@ -8,6 +8,7 @@
     "assets:id": "vite-node scripts/build-indonesian-cards.ts",
     "assets:ui": "vite-node scripts/build-ui-cards.ts",
     "assets:learning": "vite-node scripts/build-learning-assets.ts && vite-node scripts/build-print-sheets.ts",
+    "assets:docs": "vite-node scripts/build-document-cards.ts && vite-node scripts/build-lab-sheets.ts",
     "assets:sim": "vite-node scripts/build-sim-assets.ts",
     "assets:inventory": "node scripts/build-asset-inventory.mjs",
     "dev": "vite",

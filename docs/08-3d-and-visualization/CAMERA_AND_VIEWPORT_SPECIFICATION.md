@@ -6,6 +6,8 @@
 
 ---
 
+![Camera presets](../../apps/web/public/assets/docs/product-ops/doc-08-camera-viewport-rig.svg)
+
 ## 1. Purpose
 
 Defines camera presets, smooth damped orbit/zoom constraints, component auto-framing, and responsive viewport behaviors (`KIN-3D-019`–`KIN-3D-020`).

@@ -6,6 +6,10 @@
 
 ---
 
+![Keeping the integration stable](../../apps/web/public/assets/docs/product-ops/doc-05-rk4-numerical-stability.svg)
+
+![The RK4 loop](../../apps/web/public/assets/docs/architecture/arch-rk4-solver-loop.svg)
+
 ## 1. Purpose
 
 Specifies numerical integration algorithms, step-size bounds, stiffness/stability criteria for the bicycle and longitudinal models, root-finding tolerances, and IEEE-754 floating-point safeguards (`KIN-SIM-025`–`KIN-SIM-027`).

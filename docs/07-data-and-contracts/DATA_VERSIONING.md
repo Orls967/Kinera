@@ -6,6 +6,8 @@
 
 ---
 
+![Version numbers for data files](../../apps/web/public/assets/docs/contracts-qa/doc-07-data-versioning-migration.svg)
+
 ## 1. Purpose
 
 Establishes Semantic Versioning (`MAJOR.MINOR.PATCH`), schema migration, and canonical ID deprecation rules for all KINERA datasets, JSON schemas, and simulation contracts (`KIN-DATA-024`–`KIN-DATA-025`).

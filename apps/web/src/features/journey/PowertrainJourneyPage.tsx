@@ -281,7 +281,7 @@ export function PowertrainJourneyPage() {
 
       {/* Center: 3D Stage & Playback Transport */}
       <section style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem', minWidth: 0 }}>
-        <div style={{ position: 'relative', flex: 1, minHeight: 500 }}>
+        <div className="kin-stage">
           <KineraViewport
             height="100%"
             journeyHighlightIds={highlightIds}

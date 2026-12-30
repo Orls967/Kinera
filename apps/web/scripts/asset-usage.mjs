@@ -83,6 +83,9 @@ export function unusedAssets() {
   }
   for (const file of ['index.html', 'vite.config.ts'].map((f) => join(ROOT, f)))
     for (const m of readFileSync(file, 'utf8').matchAll(/['"`]([^'"`\s]+\.[a-z0-9]+)['"`]/g)) patterns.add(escape(m[1]));
+  scan(join(ROOT, 'vite.config.ts')).forEach((p) => patterns.add(p));
+  // Link previews need the full address of the site.
+  for (const m of readFileSync(join(ROOT, 'index.html'), 'utf8').matchAll(/https:\/\/[^/"]+\/Kinera\/([^"]+\.[a-z]+)"/g)) patterns.add(escape(m[1]));
   // Exams name the chart that belongs to them.
   for (const f of files.filter((x) => /quizzes-ext\/.+\.json$/.test(x)))
     patterns.add(escape(JSON.parse(readFileSync(join(ROOT, 'public', f), 'utf8')).stimulusAsset));

@@ -6,6 +6,8 @@
 
 ---
 
+![Checking the 3D models](../../apps/web/public/assets/docs/contracts-qa/doc-10-3d-visual-regression-gate.svg)
+
 ## 1. Purpose
 
 Defines verification methods for 3D scene assembly, interactive raycasting, component inspection binding, parametric exploded view, section-cut clipping, Powertrain Journey synchronization, camera presets, and accessibility controls (`KIN-3D-*`, `AC-005`, `AC-006`, `AC-007`).

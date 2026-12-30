@@ -1,24 +1,29 @@
 {
   "tier0CriticalPrecache": [
-    "icons/*",
     "fonts/*",
+    "icons/*",
     "assets/tokens/*",
-    "assets/ui/icons/*",
-    "assets/models/lod2/*"
+    "assets/ui/icons/**",
+    "assets/ui/states/*",
+    "assets/ui/cursors/*",
+    "assets/models/lod2/assemblies/*.low.glb",
+    "assets/models/lod2/shells/*.low.glb",
+    "assets/models/lod2/components/**"
   ],
   "tier1OnDemandCacheFirst": [
-    "assets/models/assemblies/*",
-    "assets/models/components/*",
-    "assets/models/lod1/*",
-    "assets/diagrams/*",
-    "assets/renders/*",
-    "assets/env/*",
-    "assets/textures/*"
+    "assets/**",
+    "og/*"
   ],
   "tier2OptionalDownload": [
-    "assets/education/posters-a3/*",
-    "assets/education/slides/*",
-    "assets/roadmap/*",
-    "assets/audio/*"
+    "assets/education/posters-a3",
+    "assets/education/slides",
+    "assets/education/lab-sheets",
+    "assets/education/flashcards-a4",
+    "assets/marketing/cheatsheets",
+    "assets/marketing/spec-sheets",
+    "assets/roadmap",
+    "assets/models/lod1/roadmap",
+    "assets/renders/roadmap-3d",
+    "assets/audio"
   ]
 }

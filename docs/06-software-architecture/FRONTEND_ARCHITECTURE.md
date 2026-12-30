@@ -6,6 +6,8 @@
 
 ---
 
+![How 3D models are loaded](../../apps/web/public/assets/docs/architecture/arch-3d-lod-draco-loading-pipeline.svg)
+
 ## 1. Purpose
 
 Defines the React + TypeScript + Vite + Three.js + React Three Fiber + Drei module structure, code splitting, unit formatting boundary, and shared 3D viewport lifecycle.

@@ -6,6 +6,8 @@
 
 ---
 
+![What defines a car](../../apps/web/public/assets/docs/contracts-qa/doc-07-vehicle-config-schema-map.svg)
+
 ## 1. Purpose
 
 Documents the normative structure, validation rules, and concrete JSON payload examples for `VehicleConfiguration` instances validated by [`../schemas/vehicle-configuration.schema.json`](../schemas/vehicle-configuration.schema.json) (`KIN-DATA-010`–`KIN-DATA-012`).

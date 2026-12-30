@@ -4,6 +4,13 @@ Chronological log of implementation milestones following Phase 0 completion (`81
 
 ---
 
+## [Unreleased] Asset installation
+
+- Installed all 3,761 files under `apps/web/public`: 3D models, materials, icons, study cards, sounds and printed material. `apps/web/tests/asset-usage.test.ts` fails when a file is not used.
+- Added the Resources page, the Indonesian interface, sound (off by default), scenarios, reports, quizzes and certificates.
+- Replaced placeholder drawings and unverified figures with values computed by the engine (`npm run assets:sim`, `npm run assets:docs`).
+- Known issue: for two-wheel-drive cars the engine applies braking force twice, so ABS and brake bias do not change the stopping distance. All-wheel-drive cars are not affected.
+
 ## [1.0.0] — 2026-11-16 (Implementation Complete & Verified on GitHub Pages)
 
 ### Stage 14 — Final Acceptance & Handover

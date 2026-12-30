@@ -6,6 +6,8 @@
 
 ---
 
+![What the colors mean](../../apps/web/public/assets/docs/product-ops/doc-08-visual-identity-hierarchy.svg)
+
 ## 1. Purpose
 
 Defines KINERA's **Premium Automotive Engineering Laboratory** visual identity (`KIN-3D-001`–`KIN-3D-003`), ensuring the UI and 3D stage read as a precision CAD cutaway & simulation laboratory rather than an arcade game or consumer dashboard.

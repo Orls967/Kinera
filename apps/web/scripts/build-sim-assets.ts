@@ -14,57 +14,12 @@ import {
   type DynamicsSubTab,
   type SimSettings,
 } from '../src/features/simulator/simInputs';
-import type { ConfigId, SimulationInput, SimulationOutput } from '../src/types/kinera';
-import {
-  evaluate_powertrain_single,
-  initSync,
-  run_configuration_comparison,
-  run_dynamics_simulation,
-  run_performance_benchmark,
-} from '../src/wasm-pkg/kinera_wasm';
+import type { ConfigId, SimulationInput } from '../src/types/kinera';
+import { evaluate_powertrain_single, run_configuration_comparison, run_dynamics_simulation } from '../src/wasm-pkg/kinera_wasm';
+import { call, runDyn, runPerf, runPt, settingsFor } from './engine';
 import { box, card, lines, num, plot, text, wrap } from './svg-card';
 
-initSync({ module: readFileSync('src/wasm-pkg/kinera_wasm_bg.wasm') });
-
 const A = 'public/assets';
-const call = (fn: (s: string) => string, input: SimulationInput): SimulationOutput => {
-  const out = JSON.parse(fn(JSON.stringify(input)));
-  if (out.error) throw new Error(`${out.error.code}: ${out.error.message}`);
-  return out;
-};
-
-const settingsFor = (id: ConfigId): SimSettings => {
-  const ev = CONFIG_BY_ID[id].powertrainType === 'ev';
-  return {
-    activeConfigId: id,
-    fourWdMode: '4H',
-    simThrottle: 1,
-    simBrakeDemand: 0,
-    simGearIndex: ev ? 1 : 3,
-    simDynamicsGear: 2,
-    simPrimeMoverRpm: ev ? 3000 : 3500,
-    simDiffMode: CONFIG_BY_ID[id].supportedDiffModes[0],
-    simEvFrontSplit: 0.4,
-    simWheelMu: [0.9, 0.9, 0.9, 0.9],
-    simRoadGradeRad: 0,
-    simMassOverrideKg: null,
-    simCdOverride: null,
-    simCrrOverride: null,
-    simCgFrontOverrideM: null,
-    simSteeringAngleRad: 0,
-    simInitialSpeedMps: 0,
-    simInitialSoc: 0.85,
-    simFrontBrakeBias: 0.7,
-    simAbsEnabled: true,
-    simDurationSec: 6,
-    simAggregateEffOverride: null,
-  };
-};
-
-const runPt = (s: SimSettings) => call(evaluate_powertrain_single, buildPowertrainInput(s));
-const runDyn = (s: SimSettings, tab: DynamicsSubTab) => call(run_dynamics_simulation, buildDynamicsInput(s, tab));
-const runPerf = (s: SimSettings) =>
-  call(run_performance_benchmark, { ...buildDynamicsInput(s, 'longitudinal'), mode: 'performance_benchmark' });
 
 /* ---------------------------------------------------------------- scenarios */
 

@@ -6,6 +6,8 @@
 
 ---
 
+![From engine or motor to the road](../../apps/web/public/assets/docs/product-ops/doc-05-powertrain-solver-flow.svg)
+
 ## 1. Purpose
 
 Defines exact input/output fields, configuration-aware routing algorithms, differential solver logic, and stage loss computation for Module 1 (**Powertrain Simulation**, `KIN-SIM-010`–`KIN-SIM-014`).
