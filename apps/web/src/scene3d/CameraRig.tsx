@@ -4,6 +4,7 @@ import { useEffect, useRef } from 'react';
 import * as THREE from 'three';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
 import { useKineraStore } from '../store/useKineraStore';
+import { useStudioStore } from '../store/useStudioStore';
 import type { CameraPresetId } from '../types/kinera';
 
 const PRESET_MAP: Record<
@@ -31,6 +32,7 @@ export function CameraRig({
   const fit = Math.round(Math.min(1.9, Math.max(1, 1.45 / aspect)) * 20) / 20;
   const cameraPreset = useKineraStore((s) => s.cameraPreset);
   const cameraPresetTrigger = useKineraStore((s) => s.cameraPresetTrigger);
+  const turntable = useStudioStore((s) => s.demo?.id === 'anim.cinematic.turntable-360' && s.demo.playing);
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
 
   const desiredPos = useRef(new THREE.Vector3(3.4, 1.75, 3.6));
@@ -77,6 +79,10 @@ export function CameraRig({
       camera.position.distanceTo(desiredPos.current) < 0.02 &&
       controlsRef.current.target.distanceTo(desiredTarget.current) < 0.02
     ) {
+      // Snap the rest of the way: a residue of centimetres skews the heading in the top view.
+      camera.position.copy(desiredPos.current);
+      controlsRef.current.target.copy(desiredTarget.current);
+      controlsRef.current.update();
       animating.current = false;
     }
   });
@@ -93,8 +99,9 @@ export function CameraRig({
       minDistance={0.6}
       maxDistance={12.0}
       maxPolarAngle={maxPolar}
-      autoRotate={autoRotate}
-      autoRotateSpeed={0.9}
+      autoRotate={autoRotate || turntable}
+      // 5 at 60 fps is one turn in 12 s, the length of the turntable sequence.
+      autoRotateSpeed={turntable ? 5 : 0.9}
       onStart={() => {
         animating.current = false;
       }}

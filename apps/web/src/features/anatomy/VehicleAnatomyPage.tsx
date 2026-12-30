@@ -17,6 +17,7 @@ import { EquationDrawer } from '../../shared/EquationDrawer';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { CameraPresetId, FourWdMode, SystemLayerId } from '../../types/kinera';
 import { ComponentInspectorPanel } from './ComponentInspectorPanel';
+import { StudioPanel } from './StudioPanel';
 
 const LAYER_LABELS: { id: SystemLayerId; label: string }[] = [
   { id: 'exterior', label: 'Exterior Shell' },
@@ -220,7 +221,7 @@ export function VehicleAnatomyPage() {
       {/* Center Stage: 3D Viewport + Camera Bar + Telemetry */}
       <section style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem', minWidth: 0 }}>
         <div style={{ position: 'relative', flex: 1, minHeight: 520 }}>
-          <KineraViewport height="100%" />
+          <KineraViewport height="100%" studio />
 
           {/* Top-left Active Config & Telemetry HUD */}
           <div
@@ -290,6 +291,8 @@ export function VehicleAnatomyPage() {
             </button>
           </div>
         </div>
+
+        <StudioPanel config={config} />
       </section>
 
       {/* Right Rail: Spatial Inspection Tools + Component Metadata Inspector */}

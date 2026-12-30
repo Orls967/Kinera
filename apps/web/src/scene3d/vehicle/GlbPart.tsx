@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
 import { useKineraStore } from '../../store/useKineraStore';
 import { getHighlightEmissive, type HighlightState } from '../materials';
+import { registerPart, unregisterPart } from '../studio/partRegistry';
 import { pose } from './pose';
 import type { PartInstance, VehiclePart } from './parts';
 
@@ -173,6 +174,12 @@ export function GlbPart({
       if (exploded) mesh.boundingSphere = null;
     }
   });
+
+  useEffect(() => {
+    const mesh = hidden ? null : meshRefs.current[0];
+    registerPart(part.canonicalId, mesh);
+    return () => unregisterPart(part.canonicalId, mesh);
+  }, [hidden, part]);
 
   useEffect(() => {
     lastExplode.current = -1;

@@ -18,6 +18,7 @@ import { ENGINEERING_INSIGHTS } from '../../data/insights';
 import { TECHNICAL_LIBRARY_MODULES } from '../../data/library';
 import { REFERENCES } from '../../data/references';
 import { KatexMath } from '../../shared/KatexMath';
+import { ComponentModels } from './ComponentModels';
 import { useKineraStore } from '../../store/useKineraStore';
 import type { ComponentMetadata, ConfigId } from '../../types/kinera';
 
@@ -176,6 +177,7 @@ export function ComponentInspectorPanel({ selectedComp, activeConfigId, onOpenEq
       {/* TAB 2: Internal Anatomy & 3D Representation */}
       {tab === 'anatomy' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
+          <ComponentModels componentId={selectedComp.id} />
           {know ? (
             <>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>

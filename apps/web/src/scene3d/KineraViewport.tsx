@@ -1,10 +1,11 @@
-import { Grid } from '@react-three/drei';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { CONFIG_BY_ID } from '../data/configs';
 import { useKineraStore } from '../store/useKineraStore';
+import { useStudioStore } from '../store/useStudioStore';
 import { CameraRig } from './CameraRig';
+import { LabProp, StageFloor, TrajectoryDemo } from './studio/Stage';
 import { VehicleAssembly } from './VehicleAssembly';
 
 function RendererTelemetryAndClipping() {
@@ -54,17 +55,20 @@ export function KineraViewport({
   journeyHighlightIds,
   regenMode = false,
   height = '100%',
+  studio = false,
 }: {
   autoRotate?: boolean;
   journeyHighlightIds?: Set<string>;
   regenMode?: boolean;
   height?: string | number;
+  studio?: boolean;
 }) {
   const activeConfigId = useKineraStore((s) => s.activeConfigId);
   const qualityTier = useKineraStore((s) => s.qualityTier);
   const selectComponent = useKineraStore((s) => s.selectComponent);
   const [webglError, setWebglError] = useState<string | null>(null);
   const config = CONFIG_BY_ID[activeConfigId];
+  const softbox = useStudioStore((s) => studio && s.labProp === 'overhead-softbox-rig');
 
   const dpr: [number, number] =
     qualityTier === 'high' ? [1, 2] : qualityTier === 'medium' ? [1, 1.5] : [1, 1];
@@ -138,27 +142,20 @@ export function KineraViewport({
         <directionalLight position={[-6, 4, -4]} intensity={0.85} color="#38bdf8" />
         <pointLight position={[0, 1.8, 0]} intensity={0.5} color="#00e5ff" />
 
-        {/* Calibration Metric Grid & Turntable Ring */}
-        <Grid
-          position={[0, 0, 0]}
-          args={[18, 18]}
-          cellSize={0.5}
-          cellThickness={0.6}
-          cellColor="#1e293b"
-          sectionSize={1.0}
-          sectionThickness={1.1}
-          sectionColor="#2b3b52"
-          fadeDistance={16}
-        />
-        <mesh position={[0, 0.002, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-          <ringGeometry args={[2.55, 2.6, 64]} />
-          <meshBasicMaterial color="#00e5ff" transparent opacity={0.32} />
-        </mesh>
+        {softbox && <directionalLight position={[0, 6, 0]} intensity={1.6} color="#ffffff" />}
+        <StageFloor />
+        {studio && (
+          <>
+            <LabProp config={config} />
+            <TrajectoryDemo />
+          </>
+        )}
 
         <VehicleAssembly
           config={config}
           journeyHighlightIds={journeyHighlightIds}
           regenMode={regenMode}
+          studio={studio}
         />
 
         <CameraRig autoRotate={autoRotate} />

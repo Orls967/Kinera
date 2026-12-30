@@ -8,6 +8,10 @@ export const pose = {
   wheelAngle: 0,
   shaftAngle: 0,
   crankAngle: 0,
+  /** Speed multipliers; a demo sets one to 0 to drive the matching angle itself. */
+  wheelRate: 1,
+  shaftRate: 1,
+  crankRate: 1,
   /** Road-wheel steering angles in radians, positive to the left. */
   steerLeft: 0,
   steerRight: 0,
@@ -23,6 +27,9 @@ export const pose = {
 };
 
 export function resetPose() {
+  pose.wheelRate = 1;
+  pose.shaftRate = 1;
+  pose.crankRate = 1;
   pose.steerLeft = 0;
   pose.steerRight = 0;
   pose.jounce = [0, 0, 0, 0];

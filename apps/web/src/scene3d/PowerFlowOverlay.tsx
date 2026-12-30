@@ -1,7 +1,11 @@
 import { useFrame } from '@react-three/fiber';
-import { useMemo, useRef } from 'react';
+import { Suspense, useMemo, useRef } from 'react';
 import * as THREE from 'three';
+import { STAGE_MODELS } from './studio/catalog';
+import { StudioModel } from './studio/StudioModel';
 import type { FourWdMode, VehicleConfiguration } from '../types/kinera';
+
+const tangent = new THREE.Vector3();
 
 interface PowerFlowOverlayProps {
   config: VehicleConfiguration;
@@ -166,8 +170,11 @@ export function PowerFlowOverlay({
       if (!curveObj) return;
       let u = (tBase + (idx * 0.37)) % 1;
       if (regenMode) u = 1 - u;
-      const pt = curveObj.curve.getPointAt(u);
-      child.position.copy(pt);
+      child.position.copy(curveObj.curve.getPointAt(u));
+      // The chevron points along +Z, so turning it to the tangent shows drive versus regen.
+      curveObj.curve.getTangentAt(u, tangent);
+      if (regenMode) tangent.negate();
+      child.lookAt(tangent.add(child.position));
     });
   });
 
@@ -190,14 +197,11 @@ export function PowerFlowOverlay({
       <group ref={pulseGroupRef}>
         {curves.flatMap((c) =>
           [0, 1].map((n) => (
-            <mesh key={`${c.id}-p-${n}`}>
-              <sphereGeometry args={[0.032, 10, 10]} />
-              <meshStandardMaterial
-                color="#FFFFFF"
-                emissive={flowColor}
-                emissiveIntensity={1.6}
-              />
-            </mesh>
+            <group key={`${c.id}-p-${n}`}>
+              <Suspense fallback={null}>
+                <StudioModel name={STAGE_MODELS.chevron} tint={flowColor} scale={1.25} />
+              </Suspense>
+            </group>
           )),
         )}
       </group>

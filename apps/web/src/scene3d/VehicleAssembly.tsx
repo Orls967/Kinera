@@ -1,12 +1,19 @@
 import { useFrame } from '@react-three/fiber';
-import { Suspense, useEffect, useMemo, useRef } from 'react';
+import { Suspense, useEffect, useMemo, useRef, type ReactNode } from 'react';
 import * as THREE from 'three';
 import { COMPONENT_ASSETS } from '../assets/assets';
 import { COMPONENT_BY_ID } from '../data/components';
 import { useKineraStore } from '../store/useKineraStore';
+import { useStudioStore } from '../store/useStudioStore';
 import type { QualityTier, VehicleConfiguration } from '../types/kinera';
 import type { HighlightState } from './materials';
 import { PowerFlowOverlay } from './PowerFlowOverlay';
+import { rimModel, VARIANT_MODELS } from './studio/catalog';
+import { DemoDriver } from './studio/DemoDriver';
+import { InspectionAids, Overlays } from './studio/Overlays';
+import { partRoot } from './studio/partRegistry';
+import { Hardware } from './studio/Stage';
+import { StudioModel, useModelFile } from './studio/StudioModel';
 import {
   assembliesFor,
   componentModelPath,
@@ -16,8 +23,8 @@ import {
   type AssemblySpec,
   type LodLevel,
 } from './vehicle/assemblies';
-import { GlbPart } from './vehicle/GlbPart';
-import { extractParts } from './vehicle/parts';
+import { GlbPart, type PartMotion } from './vehicle/GlbPart';
+import { extractParts, type VehiclePart } from './vehicle/parts';
 import { pose } from './vehicle/pose';
 import { ModelBoundary, useCameraLod, useModel } from './vehicle/useModel';
 
@@ -36,11 +43,42 @@ const FRONT_DRIVELINE_2H = new Set([
   'drivetrain.common.axle-shaft-front-right',
 ]);
 
+/** Motions of parts that stay with the wheels when the body pitches or rolls. */
+const UNSPRUNG: PartMotion[] = ['wheel', 'corner', 'axle'];
+
+const FASCIA_POSITION: [number, number, number] = [0, 0.46, 1.99];
+
 interface SceneProps {
   tier: QualityTier;
   lod: LodLevel;
   highlightState: HighlightState;
   clipPlanes: THREE.Plane[];
+}
+
+/** Tilts its children with the sprung mass, about the roll centre near axle height. */
+function SprungGroup({ children }: { children: ReactNode }) {
+  const ref = useRef<THREE.Group>(null);
+  useFrame(() => ref.current?.rotation.set(pose.pitch, 0, pose.roll));
+  return (
+    <group position={[0, 0.35, 0]} ref={ref}>
+      <group position={[0, -0.35, 0]}>{children}</group>
+    </group>
+  );
+}
+
+/** A fitted part drawn with the mesh of an accessory, e.g. a different rim design. */
+function SwappedPart({
+  model,
+  part,
+  tier,
+  ...props
+}: { model: string; part: VehiclePart; tier: QualityTier } & Omit<Parameters<typeof GlbPart>[0], 'part'>) {
+  const { scene } = useModel(useModelFile(model));
+  const swapped = useMemo(() => {
+    const surfaces = extractParts(scene, tier === 'low').flatMap((p) => p.surfaces);
+    return { ...part, key: `${part.key}-${model}`, surfaces };
+  }, [scene, part, tier, model]);
+  return <GlbPart part={swapped} {...props} />;
 }
 
 function AssemblyModel({
@@ -59,31 +97,81 @@ function AssemblyModel({
     [parts, spec],
   );
 
+  const rimStyle = useStudioStore((s) => s.rimStyle);
+  const slottedRotors = useStudioStore((s) => s.slottedRotors);
+  const swapFor = (id: string) => {
+    if (id === 'vehicle.wheel.rim' && rimStyle !== 'standard') return rimModel(rimStyle);
+    if (id === 'vehicle.braking.disc-rotor' && slottedRotors) return VARIANT_MODELS.rotor;
+    return null;
+  };
+
   const shown = parts.filter((p) => !spec.skip?.(p.canonicalId) && !hiddenIds.has(p.canonicalId));
   const render = (list: typeof shown) =>
     list.map((part) => {
       const idle = idleIds.has(part.canonicalId);
-      return (
-        <GlbPart
-          key={part.key}
-          part={part}
-          highlightState={highlightState}
-          clipPlanes={clipPlanes}
-          castShadow={SHADOW_CASTERS.has(part.canonicalId)}
-          opacity={idle ? 0.3 : 1}
-          {...placements.get(part.key)}
-          {...(idle ? { motion: 'static' as const } : {})}
-        />
+      const props = {
+        highlightState,
+        clipPlanes,
+        castShadow: SHADOW_CASTERS.has(part.canonicalId),
+        opacity: idle ? 0.3 : 1,
+        ...placements.get(part.key),
+        ...(idle ? { motion: 'static' as const } : {}),
+      };
+      const swap = swapFor(part.canonicalId);
+      return swap ? (
+        <Suspense key={part.key} fallback={<GlbPart part={part} {...props} />}>
+          <SwappedPart model={swap} part={part} tier={tier} {...props} />
+        </Suspense>
+      ) : (
+        <GlbPart key={part.key} part={part} {...props} />
       );
     });
 
-  return (
-    <group position={spec.position}>
-      <group rotation={spec.rotation}>
-        {render(shown.filter((p) => !spec.unrotated?.has(p.canonicalId)))}
+  const placed = (list: typeof shown) =>
+    list.length > 0 && (
+      <group position={spec.position}>
+        <group rotation={spec.rotation}>
+          {render(list.filter((p) => !spec.unrotated?.has(p.canonicalId)))}
+        </group>
+        {spec.unrotated && render(list.filter((p) => spec.unrotated?.has(p.canonicalId)))}
       </group>
-      {spec.unrotated && render(shown.filter((p) => spec.unrotated?.has(p.canonicalId)))}
-    </group>
+    );
+  const sprung = (p: VehiclePart) => !UNSPRUNG.includes(placements.get(p.key)?.motion ?? 'static');
+
+  return (
+    <>
+      <SprungGroup>{placed(shown.filter(sprung))}</SprungGroup>
+      {placed(shown.filter((p) => !sprung(p)))}
+    </>
+  );
+}
+
+/** Bolt-on body panels: fascias, roof rack and the EV floor cover. */
+function BodyAccessories({ config }: { config: VehicleConfiguration }) {
+  const visible = useKineraStore((s) => s.visibleLayers.exterior);
+  const isolated = useKineraStore((s) => s.isolatedComponentId !== null);
+  const seeThrough = useKineraStore((s) => s.shellTransparency > 0.5);
+  const { fascia, roofRack, aeroUnderbody } = useStudioStore();
+  const ref = useRef<THREE.Group>(null);
+  useFrame(() => {
+    if (ref.current) ref.current.position.y = pose.explode * 0.95;
+  });
+  if (!visible || isolated) return null;
+  const ev = config.powertrainType === 'ev';
+  const offroad = config.id === 'vehicle.config.ice-4wd';
+  return (
+    <Suspense fallback={null}>
+      <group ref={ref}>
+        {fascia && !offroad && !seeThrough && (
+          <StudioModel
+            name={ev ? VARIANT_MODELS.fasciaEv : VARIANT_MODELS.fasciaIce}
+            position={FASCIA_POSITION}
+          />
+        )}
+        {roofRack && offroad && !seeThrough && <StudioModel name={VARIANT_MODELS.roofRack} position={[0, -0.06, -0.16]} />}
+      </group>
+      {aeroUnderbody && ev && <StudioModel name={VARIANT_MODELS.underbody} />}
+    </Suspense>
   );
 }
 
@@ -192,7 +280,10 @@ function VehicleModels({
       {specs.map((spec) => (
         <AssemblyModel key={spec.name} spec={spec} hiddenIds={hiddenIds} idleIds={idleIds} {...scene} />
       ))}
-      <BodyShell config={config} {...scene} />
+      <SprungGroup>
+        <BodyShell config={config} {...scene} />
+        <BodyAccessories config={config} />
+      </SprungGroup>
       {referenceId && (
         <Suspense fallback={null}>
           <ReferencePart
@@ -221,9 +312,9 @@ function VehicleDriver() {
     const target = useKineraStore.getState().explodeFactor;
     const next = pose.explode + (target - pose.explode) * Math.min(1, dt * 10);
     pose.explode = Math.abs(target - next) < 0.0005 ? target : next;
-    pose.wheelAngle = (pose.wheelAngle + WHEEL_SPEED * dt) % (Math.PI * 2);
-    pose.shaftAngle = (pose.shaftAngle + WHEEL_SPEED * SHAFT_RATIO * dt) % (Math.PI * 2);
-    pose.crankAngle = (pose.crankAngle + CRANK_SPEED * dt) % (Math.PI * 4);
+    pose.wheelAngle = (pose.wheelAngle + WHEEL_SPEED * pose.wheelRate * dt) % (Math.PI * 2);
+    pose.shaftAngle = (pose.shaftAngle + WHEEL_SPEED * SHAFT_RATIO * pose.wheelRate * pose.shaftRate * dt) % (Math.PI * 2);
+    pose.crankAngle = (pose.crankAngle + CRANK_SPEED * pose.crankRate * dt) % (Math.PI * 4);
   });
   return null;
 }
@@ -232,10 +323,13 @@ export function VehicleAssembly({
   config,
   journeyHighlightIds,
   regenMode = false,
+  studio = false,
 }: {
   config: VehicleConfiguration;
   journeyHighlightIds?: Set<string>;
   regenMode?: boolean;
+  /** Shows the overlays, hardware and demos chosen in the studio panel. */
+  studio?: boolean;
 }) {
   const selectedId = useKineraStore((s) => s.selectedComponentId);
   const hoveredId = useKineraStore((s) => s.hoveredComponentId);
@@ -249,6 +343,8 @@ export function VehicleAssembly({
   const fourWdMode = useKineraStore((s) => s.fourWdMode);
   const tier = useKineraStore((s) => s.qualityTier);
   const lod = useCameraLod();
+  const onRamp = useStudioStore((s) => studio && s.labProp === 'grade-test-ramp-15pct');
+  const demoHighlight = useStudioStore((s) => s.highlightIds);
 
   useEffect(() => {
     document.body.style.cursor = hoveredId ? 'pointer' : 'auto';
@@ -274,9 +370,9 @@ export function VehicleAssembly({
       downstreamIds,
       isolatedId,
       soloIsolation,
-      activeJourneyIds: journeyHighlightIds ?? new Set<string>(),
+      activeJourneyIds: new Set([...(journeyHighlightIds ?? []), ...(studio ? demoHighlight : [])]),
     };
-  }, [selectedId, hoveredId, isolatedId, soloIsolation, showRelationships, config.id, journeyHighlightIds]);
+  }, [selectedId, hoveredId, isolatedId, soloIsolation, showRelationships, config.id, journeyHighlightIds, studio, demoHighlight]);
 
   const clipPlanes = useMemo(() => {
     if (!sectionCutEnabled) return [];
@@ -316,8 +412,17 @@ export function VehicleAssembly({
   const shared = { config, hiddenIds, idleIds, referenceId, highlightState, clipPlanes };
 
   return (
-    <group name="VehicleAssemblyRoot">
+    <group
+      name="VehicleAssemblyRoot"
+      ref={(g) => {
+        partRoot.current = g;
+      }}
+      // The grade ramp climbs 15% toward +Z and stands 0.61 m tall at its middle.
+      position={onRamp ? [0, 0.615, 0] : [0, 0, 0]}
+      rotation={onRamp ? [-Math.atan(0.15), 0, 0] : [0, 0, 0]}
+    >
       <VehicleDriver />
+      {studio && <DemoDriver />}
       <ModelBoundary
         resetKey={`${config.id}-${tier}-${lod}`}
         // The lowest LOD is precached, so the car still renders offline.
@@ -337,6 +442,13 @@ export function VehicleAssembly({
         regenMode={regenMode}
         fourWdMode={fourWdMode}
       />
+      {studio && (
+        <>
+          <InspectionAids config={config} />
+          <Overlays config={config} />
+          <Hardware />
+        </>
+      )}
     </group>
   );
 }
