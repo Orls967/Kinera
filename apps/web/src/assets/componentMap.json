@@ -1,0 +1,1157 @@
+{
+ "vehicle.structure.unibody": {
+  "short": "structure-unibody",
+  "glb": "structure/unibody.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-unibody-front-and-rear-longitudinal-rails",
+    "name": "Front & Rear Longitudinal Rails"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-unibody-rocker-sills-and-central-tunnel-fl",
+    "name": "Rocker Sills & Central Tunnel / Floorpan"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-unibody-strut-shock-towers-and-bulkhead",
+    "name": "Strut/Shock Towers & Bulkhead"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.structure.ladder-frame": {
+  "short": "structure-ladder-frame",
+  "glb": "structure/ladder-frame.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-ladder-frame-body-isolator-mounts",
+    "name": "Body Isolator Mounts"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-ladder-frame-main-longitudinal-frame-rails",
+    "name": "Main Longitudinal Frame Rails"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-ladder-frame-tubular-and-stamped-crossmembers",
+    "name": "Tubular & Stamped Crossmembers"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.structure.front-subframe": {
+  "short": "structure-front-subframe",
+  "glb": "structure/front-subframe.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-hydro-bushing",
+    "name": "Hydro Bushing"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-front-subframe-perimeter-cradle-box",
+    "name": "Perimeter Cradle Box"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-front-subframe-steering-rack-and-powertrain-mount",
+    "name": "Steering Rack & Powertrain Mount Bosses"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.structure.rear-subframe": {
+  "short": "structure-rear-subframe",
+  "glb": "structure/rear-subframe.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-rear-subframe-crossmember-carrier-frame",
+    "name": "Crossmember Carrier Frame"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-rear-subframe-differential-e-axle-bushings",
+    "name": "Differential / E-Axle Bushings"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.structure.powertrain-mounts": {
+  "short": "structure-powertrain-mounts",
+  "glb": "structure/powertrain-mounts.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-powertrain-mounts-elastomeric-hydraulic-core",
+    "name": "Elastomeric / Hydraulic Core"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-powertrain-mounts-torque-strut-roll-restrictor",
+    "name": "Torque Strut / Roll Restrictor"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.engine.assembly": {
+  "short": "ice-engine-assembly",
+  "glb": "ice/engine-assembly-envelope.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ice-assembly-gas-exchange-top-end",
+    "name": "Gas-Exchange Top End"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-assembly-reciprocating-core",
+    "name": "Reciprocating Core"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.engine.block": {
+  "short": "ice-engine-block",
+  "glb": "ice/engine-block.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ice-block-coolant-water-jackets",
+    "name": "Coolant Water Jackets"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-block-cylinder-bores-4x-86-mm",
+    "name": "Cylinder Bores (4x 86 mm)"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-block-main-bearing-webs-and-bulkheads",
+    "name": "Main Bearing Webs & Bulkheads"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.engine.cylinder-head": {
+  "short": "ice-engine-cylinder-head",
+  "glb": "ice/engine-cylinder-head.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ice-spark-plug-cutaway",
+    "name": "Spark Plug Cutaway"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-cylinder-head-intake-and-exhaust-ports",
+    "name": "Intake & Exhaust Ports"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-cylinder-head-pent-roof-combustion-chambers",
+    "name": "Pent-Roof Combustion Chambers"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.engine.piston": {
+  "short": "ice-engine-piston",
+  "glb": "ice/engine-piston.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ice-piston-ring-set",
+    "name": "Piston Ring Set"
+   },
+   {
+    "file": "subparts/subpart-ice-wrist-pin-circlips",
+    "name": "Wrist Pin Circlips"
+   }
+  ],
+  "cutaways": [
+   "cutaway-ice-single-cylinder-4stroke"
+  ]
+ },
+ "ice.engine.connecting-rod": {
+  "short": "ice-engine-connecting-rod",
+  "glb": "ice/engine-connecting-rod.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ice-conrod-bearing-shells",
+    "name": "Conrod Bearing Shells"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-connecting-rod-i-beam-shank-and-split-big-end",
+    "name": "I-Beam Shank & Split Big End"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-connecting-rod-small-end-and-wrist-pin-bush",
+    "name": "Small End & Wrist Pin Bush"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.engine.crankshaft": {
+  "short": "ice-engine-crankshaft",
+  "glb": "ice/engine-crankshaft.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ice-crankshaft-counterweights",
+    "name": "Counterweights"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-crankshaft-main-journals-and-crankpins",
+    "name": "Main Journals & Crankpins"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.engine.valvetrain": {
+  "short": "ice-engine-valvetrain",
+  "glb": "ice/engine-valvetrain.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ice-cam-lobe-follower",
+    "name": "Cam Lobe Follower"
+   },
+   {
+    "file": "subparts/subpart-ice-poppet-valve-spring",
+    "name": "Poppet Valve Spring"
+   },
+   {
+    "file": "subparts/subpart-ice-timing-chain-tensioner",
+    "name": "Timing Chain Tensioner"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-valvetrain-overhead-camshafts",
+    "name": "Overhead Camshafts"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.intake.manifold": {
+  "short": "ice-intake-manifold",
+  "glb": "ice/intake-manifold.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ice-throttle-butterfly",
+    "name": "Throttle Butterfly"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-manifold-plenum-and-tuned-runners",
+    "name": "Plenum & Tuned Runners"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.fuel.delivery-system": {
+  "short": "ice-fuel-delivery-system",
+  "glb": "ice/fuel-delivery-system.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ice-fuel-injector-solenoid",
+    "name": "Fuel Injector Solenoid"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-delivery-system-in-tank-electric-pump-and-pressure",
+    "name": "In-Tank Electric Pump & Pressure Regulator"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.exhaust.manifold-system": {
+  "short": "ice-exhaust-manifold",
+  "glb": "ice/exhaust-manifold-system.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ice-catalytic-monolith",
+    "name": "Catalytic Monolith"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-manifold-system-4-into-1-exhaust-header",
+    "name": "4-into-1 Exhaust Header"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.cooling.radiator-loop": {
+  "short": "ice-cooling-radiator",
+  "glb": "ice/cooling-radiator-loop.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ice-wax-thermostat",
+    "name": "Wax Thermostat"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-radiator-loop-aluminum-crossflow-radiator",
+    "name": "Aluminum Crossflow Radiator"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.lubrication.oil-circuit": {
+  "short": "ice-lubrication-oil",
+  "glb": "ice/lubrication-oil-circuit.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ice-gerotor-oil-pump",
+    "name": "Gerotor Oil Pump"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-oil-circuit-oil-sump-and-pickup-strainer",
+    "name": "Oil Sump & Pickup Strainer"
+   }
+  ],
+  "cutaways": []
+ },
+ "ev.battery.pack": {
+  "short": "ev-battery-pack",
+  "glb": "ev/battery-pack.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ev-pack-integrated-cold-plate-and-hv-busba",
+    "name": "Integrated Cold Plate & HV Busbars"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-pack-lithium-ion-cell-modules",
+    "name": "Lithium-Ion Cell Modules"
+   }
+  ],
+  "cutaways": []
+ },
+ "ev.battery.enclosure": {
+  "short": "ev-battery-enclosure",
+  "glb": "ev/battery-enclosure.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ev-enclosure-bottom-skid-shield-and-crossbeams",
+    "name": "Bottom Skid Shield & Crossbeams"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-enclosure-extruded-side-impact-crush-rails",
+    "name": "Extruded Side Impact Crush Rails"
+   }
+  ],
+  "cutaways": []
+ },
+ "ev.battery.cell-module": {
+  "short": "ev-battery-cell-module",
+  "glb": "ev/battery-cell-module.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ev-prismatic-cell-stack",
+    "name": "Prismatic Cell Stack"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-cell-module-series-parallel-weld-tabs",
+    "name": "Series-Parallel Weld Tabs"
+   }
+  ],
+  "cutaways": [
+   "cutaway-ev-battery-cell-thermal"
+  ]
+ },
+ "ev.bms.controller": {
+  "short": "ev-bms-controller",
+  "glb": "ev/bms-controller.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ev-controller-cell-monitoring-ics-and-shunt-sens",
+    "name": "Cell Monitoring ICs & Shunt Sensor"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-controller-contactor-and-isolation-logic",
+    "name": "Contactor & Isolation Logic"
+   }
+  ],
+  "cutaways": []
+ },
+ "ev.hv.pdu-cabling": {
+  "short": "ev-hv-pdu-cabling",
+  "glb": "ev/hv-pdu-cabling.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ev-hv-contactor-relay",
+    "name": "HV Contactor Relay"
+   },
+   {
+    "file": "subparts/subpart-ev-pyro-fuse-disconnect",
+    "name": "Pyro Fuse Disconnect"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-pdu-cabling-shielded-orange-hv-bus-cables",
+    "name": "Shielded Orange HV Bus Cables"
+   }
+  ],
+  "cutaways": []
+ },
+ "ev.thermal.battery-motor-loop": {
+  "short": "ev-thermal-loop",
+  "glb": "ev/thermal-battery-motor-loop.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ev-battery-cold-plate",
+    "name": "Battery Cold Plate"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-battery-motor-loop-inverter-and-stator-water-jackets",
+    "name": "Inverter & Stator Water Jackets"
+   }
+  ],
+  "cutaways": []
+ },
+ "ev.inverter.front": {
+  "short": "ev-inverter-front",
+  "glb": "ev/inverter-front.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ev-dc-link-capacitor",
+    "name": "DC-link Capacitor"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-front-3-phase-igbt-sic-bridge",
+    "name": "3-Phase IGBT / SiC Bridge"
+   }
+  ],
+  "cutaways": []
+ },
+ "ev.inverter.rear": {
+  "short": "ev-inverter-rear",
+  "glb": "ev/inverter-rear.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ev-sic-mosfet-module",
+    "name": "SiC MOSFET Module"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-rear-phase-current-sensors",
+    "name": "Phase Current Sensors"
+   }
+  ],
+  "cutaways": [
+   "cutaway-ev-inverter-igbt-sic"
+  ]
+ },
+ "ev.motor.front": {
+  "short": "ev-motor-front",
+  "glb": "ev/motor-front.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ev-motor-resolver-sensor",
+    "name": "Motor Resolver Sensor"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-front-3-phase-copper-stator",
+    "name": "3-Phase Copper Stator"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-front-high-speed-rotor-and-shaft",
+    "name": "High-Speed Rotor & Shaft"
+   }
+  ],
+  "cutaways": []
+ },
+ "ev.motor.rear": {
+  "short": "ev-motor-rear",
+  "glb": "ev/motor-rear.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ev-rear-stator-windings-and-cooling-jacket",
+    "name": "Stator Windings & Cooling Jacket"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-rear-v-shaped-interior-magnet-rotor",
+    "name": "V-Shaped Interior Magnet Rotor"
+   }
+  ],
+  "cutaways": []
+ },
+ "ev.motor.pmsm": {
+  "short": "ev-motor-pmsm",
+  "glb": "ev/motor-pmsm-reference.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ev-hairpin-stator-segment",
+    "name": "Hairpin Stator Segment"
+   },
+   {
+    "file": "subparts/subpart-ev-ipm-v-magnet-rotor",
+    "name": "IPM V Magnet Rotor"
+   }
+  ],
+  "cutaways": [
+   "cutaway-ev-pmsm-rotor-stator"
+  ]
+ },
+ "ev.motor.induction": {
+  "short": "ev-motor-induction",
+  "glb": "ev/motor-induction-reference.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ev-squirrel-cage-bars",
+    "name": "Squirrel Cage Bars"
+   }
+  ],
+  "cutaways": [
+   "cutaway-ev-induction-squirrel-cage"
+  ]
+ },
+ "ice.clutch.flywheel": {
+  "short": "ice-clutch-flywheel",
+  "glb": "drivetrain/clutch-flywheel.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ice-flywheel-inertia-mass-and-friction-surface",
+    "name": "Inertia Mass & Friction Surface"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-flywheel-starter-ring-gear",
+    "name": "Starter Ring Gear"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.clutch.disc-pressure-plate": {
+  "short": "ice-clutch-disc",
+  "glb": "drivetrain/clutch-disc-pressure-plate.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-dt-clutch-diaphragm-spring",
+    "name": "Clutch Diaphragm Spring"
+   },
+   {
+    "file": "subparts/subpart-dt-clutch-torsion-damper",
+    "name": "Clutch Torsion Damper"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-disc-pressure-plate-clutch-friction-disc",
+    "name": "Clutch Friction Disc"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.transmission.manual.gear-set": {
+  "short": "ice-manual-gearbox",
+  "glb": "drivetrain/manual-gearbox-6spd.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-dt-shift-fork-rail",
+    "name": "Shift Fork Rail"
+   },
+   {
+    "file": "subparts/subpart-dt-synchromesh-hub-ring",
+    "name": "Synchromesh Hub Ring"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-gear-set-input-layshaft-and-output-mainshaf",
+    "name": "Input, Layshaft & Output Mainshaft"
+   }
+  ],
+  "cutaways": [
+   "cutaway-gearbox-6spd-synchromesh"
+  ]
+ },
+ "ice.transmission.transaxle": {
+  "short": "ice-transaxle",
+  "glb": "drivetrain/transaxle-fwd.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ice-transaxle-helical-final-drive-3-94-1",
+    "name": "Helical Final Drive (3.94:1)"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-transaxle-parallel-6-speed-gear-shafts",
+    "name": "Parallel 6-Speed Gear Shafts"
+   }
+  ],
+  "cutaways": []
+ },
+ "ice.transmission.automatic-conceptual": {
+  "short": "ice-automatic-conceptual",
+  "glb": "drivetrain/automatic-transmission-conceptual.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-dt-torque-converter-stator",
+    "name": "Torque Converter Stator"
+   },
+   {
+    "file": "subparts-ext/subpart2-ice-automatic-conceptual-planetary-gearsets-and-wet-clutche",
+    "name": "Planetary Gearsets & Wet Clutches"
+   }
+  ],
+  "cutaways": [
+   "cutaway-automatic-torque-converter-planetary"
+  ]
+ },
+ "ev.transmission.reduction-gearbox-front": {
+  "short": "ev-reduction-front",
+  "glb": "drivetrain/ev-reduction-gearbox-front.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ev-reduction-gearbox-front-motor-pinion-and-intermediate-shaf",
+    "name": "Motor Pinion & Intermediate Shaft"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-reduction-gearbox-front-output-bull-gear",
+    "name": "Output Bull Gear"
+   }
+  ],
+  "cutaways": []
+ },
+ "ev.transmission.reduction-gearbox-rear": {
+  "short": "ev-reduction-rear",
+  "glb": "drivetrain/ev-reduction-gearbox-rear.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ev-reduction-gearbox-rear-high-speed-input-pinion",
+    "name": "High-Speed Input Pinion"
+   },
+   {
+    "file": "subparts-ext/subpart2-ev-reduction-gearbox-rear-secondary-countershaft-and-differe",
+    "name": "Secondary Countershaft & Differential Ring Gear"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.common.universal-joint": {
+  "short": "dt-universal-joint",
+  "glb": "drivetrain/universal-joint.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-dt-ujoint-needle-cross",
+    "name": "U-joint Needle Cross"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.common.driveshaft-main": {
+  "short": "dt-driveshaft-main",
+  "glb": "drivetrain/driveshaft-main.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-driveshaft-main-hollow-propeller-tube",
+    "name": "Hollow Propeller Tube"
+   },
+   {
+    "file": "subparts-ext/subpart2-dt-driveshaft-main-splined-slip-yoke",
+    "name": "Splined Slip Yoke"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.common.driveshaft-front": {
+  "short": "dt-driveshaft-front",
+  "glb": "drivetrain/driveshaft-front.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-driveshaft-front-forward-propeller-tube",
+    "name": "Forward Propeller Tube"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.common.driveshaft-rear": {
+  "short": "dt-driveshaft-rear",
+  "glb": "drivetrain/driveshaft-rear.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-driveshaft-rear-rear-propeller-tube-and-slip-yoke",
+    "name": "Rear Propeller Tube & Slip Yoke"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.fwd.front-differential": {
+  "short": "dt-diff-fwd-front",
+  "glb": "drivetrain/diff-fwd-front.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-front-differential-carrier-and-spider-pinions",
+    "name": "Carrier & Spider Pinions"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.rwd.rear-differential": {
+  "short": "dt-diff-rwd-rear",
+  "glb": "drivetrain/diff-rwd-rear.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-dt-bevel-spider-cross",
+    "name": "Bevel Spider Cross"
+   },
+   {
+    "file": "subparts/subpart-dt-lsd-clutch-pack",
+    "name": "LSD Clutch Pack"
+   },
+   {
+    "file": "subparts-ext/subpart2-dt-rear-differential-hypoid-pinion-and-ring-gear-3-94-1",
+    "name": "Hypoid Pinion & Ring Gear (3.94:1)"
+   }
+  ],
+  "cutaways": [
+   "cutaway-diff-lsd-clutchpack",
+   "cutaway-diff-open-bevel"
+  ]
+ },
+ "drivetrain.awd.center-differential": {
+  "short": "dt-diff-awd-center",
+  "glb": "drivetrain/diff-awd-center.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-center-differential-inter-axle-differential-carrier",
+    "name": "Inter-Axle Differential Carrier"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.awd.front-differential": {
+  "short": "dt-diff-awd-front",
+  "glb": "drivetrain/diff-awd-front.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-front-differential-matched-3-94-1-ring-and-pinion-spi",
+    "name": "Matched 3.94:1 Ring & Pinion + Spider Gears"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.awd.rear-differential": {
+  "short": "dt-diff-awd-rear",
+  "glb": "drivetrain/diff-awd-rear.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-rear-differential-hypoid-ring-and-pinion-3-94-1",
+    "name": "Hypoid Ring & Pinion (3.94:1)"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.4wd.transfer-case": {
+  "short": "dt-transfer-case-4wd",
+  "glb": "drivetrain/transfer-case-4wd.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-dt-hyvo-transfer-chain",
+    "name": "HyVo Transfer Chain"
+   },
+   {
+    "file": "subparts/subpart-dt-planetary-gear-carrier",
+    "name": "Planetary Gear Carrier"
+   }
+  ],
+  "cutaways": [
+   "cutaway-transfer-case-2h-4h-4l"
+  ]
+ },
+ "drivetrain.4wd.front-differential": {
+  "short": "dt-diff-4wd-front",
+  "glb": "drivetrain/diff-4wd-front.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-front-differential-4-10-1-heavy-duty-ring-and-pinion",
+    "name": "4.10:1 Heavy-Duty Ring & Pinion"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.4wd.rear-differential": {
+  "short": "dt-diff-4wd-rear",
+  "glb": "drivetrain/diff-4wd-rear.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-dt-locker-dog-collar",
+    "name": "Locker Dog Collar"
+   },
+   {
+    "file": "subparts-ext/subpart2-dt-rear-differential-4-10-1-hypoid-gearset-and-spool-lo",
+    "name": "4.10:1 Hypoid Gearset & Spool/Locker"
+   }
+  ],
+  "cutaways": [
+   "cutaway-diff-locked-spool"
+  ]
+ },
+ "drivetrain.ev.front-differential": {
+  "short": "dt-diff-ev-front",
+  "glb": "drivetrain/diff-ev-front.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-front-differential-coaxial-differential-carrier",
+    "name": "Coaxial Differential Carrier"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.ev.rear-differential": {
+  "short": "dt-diff-ev-rear",
+  "glb": "drivetrain/diff-ev-rear.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-rear-differential-coaxial-spider-carrier",
+    "name": "Coaxial Spider Carrier"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.common.cv-joint": {
+  "short": "dt-cv-joint",
+  "glb": "drivetrain/cv-joint.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-dt-rzeppa-ball-cage",
+    "name": "Rzeppa Ball Cage"
+   },
+   {
+    "file": "subparts-ext/subpart2-dt-cv-joint-plunging-tripod-inboard",
+    "name": "Plunging Tripod (Inboard)"
+   }
+  ],
+  "cutaways": [
+   "cutaway-rzeppa-cv-joint"
+  ]
+ },
+ "drivetrain.common.axle-shaft-front-left": {
+  "short": "dt-axle-fl",
+  "glb": "drivetrain/axle-shaft-front-left.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-axle-shaft-front-left-splined-alloy-steel-shaft",
+    "name": "Splined Alloy Steel Shaft"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.common.axle-shaft-front-right": {
+  "short": "dt-axle-fr",
+  "glb": "drivetrain/axle-shaft-front-right.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-axle-shaft-front-right-alloy-steel-half-shaft",
+    "name": "Alloy Steel Half-Shaft"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.common.axle-shaft-rear-left": {
+  "short": "dt-axle-rl",
+  "glb": "drivetrain/axle-shaft-rear-left.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-axle-shaft-rear-left-rear-half-shaft-bar",
+    "name": "Rear Half-Shaft Bar"
+   }
+  ],
+  "cutaways": []
+ },
+ "drivetrain.common.axle-shaft-rear-right": {
+  "short": "dt-axle-rr",
+  "glb": "drivetrain/axle-shaft-rear-right.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-dt-axle-shaft-rear-right-rear-half-shaft-bar",
+    "name": "Rear Half-Shaft Bar"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.suspension.front-control-arm": {
+  "short": "susp-front-arm",
+  "glb": "chassis/front-control-arm.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-ball-joint-cutaway",
+    "name": "Ball Joint Cutaway"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-front-control-arm-forged-arm-body",
+    "name": "Forged Arm Body"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-front-control-arm-inner-pivot-bushings",
+    "name": "Inner Pivot Bushings"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.suspension.rear-control-arm": {
+  "short": "susp-rear-arm",
+  "glb": "chassis/rear-control-arm.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-rear-control-arm-lower-lateral-and-toe-links",
+    "name": "Lower Lateral & Toe Links"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-rear-control-arm-trailing-link",
+    "name": "Trailing Link"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.suspension.coil-spring": {
+  "short": "susp-coil-spring",
+  "glb": "chassis/coil-spring.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-coil-spring-active-helical-coils",
+    "name": "Active Helical Coils"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-coil-spring-upper-and-lower-spring-seats",
+    "name": "Upper & Lower Spring Seats"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.suspension.damper": {
+  "short": "susp-damper",
+  "glb": "chassis/damper.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-damper-shim-piston",
+    "name": "Damper Shim Piston"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-damper-pressurized-gas-twin-tube-chamber",
+    "name": "Pressurized Gas / Twin-Tube Chamber"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.suspension.anti-roll-bar": {
+  "short": "susp-anti-roll-bar",
+  "glb": "chassis/anti-roll-bar.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-anti-roll-bar-central-torsion-section",
+    "name": "Central Torsion Section"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-anti-roll-bar-drop-links-and-subframe-bushings",
+    "name": "Drop Links & Subframe Bushings"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.steering.column-wheel": {
+  "short": "steer-column-wheel",
+  "glb": "chassis/steering-column-wheel.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-column-wheel-collapsible-shaft-and-u-joints",
+    "name": "Collapsible Shaft & U-Joints"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-column-wheel-steering-handwheel",
+    "name": "Steering Handwheel"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.steering.rack-pinion": {
+  "short": "steer-rack-pinion",
+  "glb": "chassis/steering-rack-pinion.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-eps-rack-pinion-mesh",
+    "name": "EPS Rack and Pinion Mesh"
+   }
+  ],
+  "cutaways": [
+   "cutaway-steering-rack-pinion"
+  ]
+ },
+ "vehicle.steering.tie-rod": {
+  "short": "steer-tie-rod",
+  "glb": "chassis/steering-tie-rod.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-tie-rod-inner-axial-ball-joint",
+    "name": "Inner Axial Ball Joint"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-tie-rod-outer-tie-rod-end",
+    "name": "Outer Tie-Rod End"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.braking.pedal-booster": {
+  "short": "brake-pedal-booster",
+  "glb": "chassis/brake-pedal-booster.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-pedal-booster-brake-force-booster",
+    "name": "Brake Force Booster"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-pedal-booster-brake-pedal-lever",
+    "name": "Brake Pedal Lever"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.braking.master-cylinder": {
+  "short": "brake-master-cylinder",
+  "glb": "chassis/brake-master-cylinder.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-master-tandem-pistons",
+    "name": "Master Tandem Pistons"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-master-cylinder-compensating-ports-and-reservoir",
+    "name": "Compensating Ports & Reservoir"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.braking.abs-modulator": {
+  "short": "brake-abs-modulator",
+  "glb": "chassis/brake-abs-modulator.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-abs-solenoid-valve",
+    "name": "ABS Solenoid Valve"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-abs-modulator-wheel-speed-sensors-and-ecu",
+    "name": "Wheel Speed Sensors & ECU"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.braking.hydraulic-lines": {
+  "short": "brake-hydraulic-lines",
+  "glb": "chassis/brake-hydraulic-lines.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-hydraulic-lines-chassis-hardlines",
+    "name": "Chassis Hardlines"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-hydraulic-lines-flexible-corner-hoses",
+    "name": "Flexible Corner Hoses"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.braking.caliper": {
+  "short": "brake-caliper",
+  "glb": "chassis/brake-caliper.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-caliper-piston-seal",
+    "name": "Caliper Piston Seal"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-caliper-caliper-bridge-carrier",
+    "name": "Caliper Bridge / Carrier"
+   }
+  ],
+  "cutaways": [
+   "cutaway-brake-caliper-vented-rotor"
+  ]
+ },
+ "vehicle.braking.pads": {
+  "short": "brake-pads",
+  "glb": "chassis/brake-pads.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-pads-composite-friction-material",
+    "name": "Composite Friction Material"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-pads-steel-backing-plate-and-shim",
+    "name": "Steel Backing Plate & Shim"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.braking.disc-rotor": {
+  "short": "brake-disc-rotor",
+  "glb": "chassis/brake-disc-rotor.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-brake-rotor-vane-slice",
+    "name": "Brake Rotor Vane Slice"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-disc-rotor-cast-iron-friction-faces",
+    "name": "Cast-Iron Friction Faces"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.wheel.rim": {
+  "short": "wheel-rim",
+  "glb": "chassis/wheel-rim.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-lug-nut-stud-set",
+    "name": "Lug Nut Stud Set"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-rim-rim-barrel-and-bead-seats",
+    "name": "Rim Barrel & Bead Seats"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-rim-spoke-web-and-hub-flange",
+    "name": "Spoke Web & Hub Flange"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.wheel.hub-bearing": {
+  "short": "wheel-hub-bearing",
+  "glb": "chassis/wheel-hub-bearing.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-double-row-hub-bearing",
+    "name": "Double Row Hub Bearing"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-hub-bearing-splined-drive-flange",
+    "name": "Splined Drive Flange"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.wheel.tire": {
+  "short": "wheel-tire",
+  "glb": "chassis/wheel-tire.glb",
+  "subparts": [
+   {
+    "file": "subparts/subpart-ch-tire-carcass-slice",
+    "name": "Tire Carcass Slice"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-tire-tread-compound-and-grooves",
+    "name": "Tread Compound & Grooves"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.wheel.contact-patch": {
+  "short": "wheel-contact-patch",
+  "glb": "chassis/wheel-contact-patch.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-contact-patch-adhesion-region",
+    "name": "Adhesion Region"
+   },
+   {
+    "file": "subparts-ext/subpart2-ch-contact-patch-slip-region",
+    "name": "Slip Region"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.axle.front": {
+  "short": "axle-front",
+  "glb": "chassis/axle-front-assembly-overlay.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-front-fl-and-fr-steered-wheel-corners",
+    "name": "FL & FR Steered Wheel Corners"
+   }
+  ],
+  "cutaways": []
+ },
+ "vehicle.axle.rear": {
+  "short": "axle-rear",
+  "glb": "chassis/axle-rear-assembly-overlay.glb",
+  "subparts": [
+   {
+    "file": "subparts-ext/subpart2-ch-rear-rl-and-rr-stabilizing-corners",
+    "name": "RL & RR Stabilizing Corners"
+   }
+  ],
+  "cutaways": []
+ }
+}

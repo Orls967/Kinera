@@ -11,7 +11,9 @@ import {
   WifiOff,
 } from 'lucide-react';
 import type { ReactNode } from 'react';
+import { assetUrl } from '../assets/assets';
 import { VEHICLE_CONFIGURATIONS } from '../data/configs';
+import { Lightbox } from '../shared/AssetImage';
 import { useKineraStore } from '../store/useKineraStore';
 import type { ConfigId } from '../types/kinera';
 
@@ -37,13 +39,13 @@ export function AppShell({ children }: { children: ReactNode }) {
       <header className="kin-header">
         <div className="kin-header-inner">
           <NavLink to="/" className="kin-brand" style={{ textDecoration: 'none' }}>
-            <div className="kin-brand-mark" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.8" />
-                <circle cx="12" cy="12" r="3.5" stroke="#C8D0DC" strokeWidth="1.8" />
-                <path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="#F59E0B" strokeWidth="1.8" />
-              </svg>
-            </div>
+            <img
+              className="kin-brand-mark-img"
+              src={assetUrl('icons/brand-logo-mark.svg')}
+              alt=""
+              width={34}
+              height={34}
+            />
             <div>
               <span className="kin-brand-title">KINERA</span>
               <span className="kin-brand-sub">Explore the Mechanics. Understand the Motion.</span>
@@ -118,6 +120,16 @@ export function AppShell({ children }: { children: ReactNode }) {
       </header>
 
       <main className="kin-main">{children}</main>
+
+      <footer className="kin-footer">
+        <img
+          src={assetUrl('icons/brand-logo-horizontal.svg')}
+          alt="KINERA — Automotive Powertrain and Vehicle Dynamics Explorer"
+          height={34}
+        />
+        <span>Educational estimates in SI units. Not for road or safety decisions.</span>
+      </footer>
+      <Lightbox />
     </div>
   );
 }

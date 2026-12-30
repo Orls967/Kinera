@@ -8,11 +8,37 @@
       name="description"
       content="KINERA — Automotive Powertrain & Vehicle Dynamics Explorer. Explore the Mechanics. Understand the Motion."
     />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png" />
+    <link rel="alternate icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/icons/safari-pinned-tab.svg" color="#00E5FF" />
+    <link rel="preload" href="/fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="KINERA — Automotive Powertrain &amp; Vehicle Dynamics Explorer" />
+    <meta
+      property="og:description"
+      content="Explore the Mechanics. Understand the Motion. Interactive 3D powertrain and vehicle dynamics laboratory."
+    />
+    <meta property="og:url" content="https://orls967.github.io/Kinera/" />
+    <meta property="og:image" content="https://orls967.github.io/Kinera/og/og-image-main.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://orls967.github.io/Kinera/og/twitter-card-large.png" />
     <title>KINERA — Automotive Powertrain &amp; Vehicle Dynamics Explorer</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div
+        style="display:grid;place-items:center;min-height:100vh;background:#0E1116"
+        role="status"
+        aria-label="Loading KINERA"
+      >
+        <img src="/icons/brand-splash-loader.svg" alt="" width="220" />
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

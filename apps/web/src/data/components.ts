@@ -1085,7 +1085,7 @@ export const COMPONENTS: ComponentMetadata[] = SEEDS.map((s) => ({
   physicalProperties: null,
   technicalSpecifications: s.specs ?? {},
   relationships: RAW_RELATIONSHIPS.filter((r) => r.sourceId === s.id || r.targetId === s.id),
-  assetReferences: [`asset.${s.layer}.${s.id.split('.').slice(-1)[0]}`],
+  assetReferences: [`asset.comp.${s.id.replace(/\./g, '-')}`],
   animationReferences: s.animRefs ?? [],
   engineeringReferences: s.refs ?? ['ref.book.gillespie-2021'],
 }));
